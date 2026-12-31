@@ -4,22 +4,22 @@
 
 Remote jobs from around the world, each with where you can live and a link to the company's own page. Updated December 31, 2026. Star it to find it again.
 
-**25,197 remote jobs**, 5,937 of them in tech · **9,017 companies**
+**25,073 remote jobs**, 5,922 of them in tech · **9,011 companies**
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
 | | |
 |---|---|
-| **Most wanted** | [Work from anywhere](jobs/work-from-anywhere.md) 80 · [Pays $100K or more](jobs/pays-100k-or-more.md) 6,160 · [Entry level and internships](jobs/entry-level.md) 2,579 · [Companies hiring remotely now](jobs/companies-hiring-remotely.md) 2,742 |
-| **By place** | [United States](jobs/united-states.md) 16,735 · [Canada](jobs/canada.md) 1,523 · [United Kingdom](jobs/united-kingdom.md) 1,408 · [Europe](jobs/europe.md) 2,686 · [India](jobs/india.md) 697 · [Latin America](jobs/latin-america.md) 1,517 |
-| **Tech** | [Software engineering](jobs/software.md) 3,903 · [AI and data science](jobs/ai-and-data-science.md) 576 · [Data and analytics](jobs/data-and-analytics.md) 548 · [Product and design](jobs/product-and-design.md) 820 · [Chips and hardware](jobs/chips-and-hardware.md) 62 |
-| **Other fields** | [Customer support](jobs/customer-support.md) 911 · [Marketing](jobs/marketing.md) 1,855 · [Sales](jobs/sales.md) 4,232 · [Finance and accounting](jobs/finance.md) 1,700 · [HR and recruiting](jobs/hr-and-recruiting.md) 686 · [Healthcare](jobs/healthcare.md) 2,457 · [Project management](jobs/project-management.md) 609 · [Operations and administration](jobs/operations.md) 2,413 · [Legal and compliance](jobs/legal.md) 858 · [Teaching and training](jobs/education.md) 354 · [Everything else](jobs/everything-else.md) 2,979 |
+| **Most wanted** | [Work from anywhere](jobs/work-from-anywhere.md) 80 · [Pays $100K or more](jobs/pays-100k-or-more.md) 6,140 · [Entry level and internships](jobs/entry-level.md) 2,559 · [Companies hiring remotely now](jobs/companies-hiring-remotely.md) 2,741 |
+| **By place** | [United States](jobs/united-states.md) 16,617 · [Canada](jobs/canada.md) 1,517 · [United Kingdom](jobs/united-kingdom.md) 1,407 · [Europe](jobs/europe.md) 2,686 · [India](jobs/india.md) 696 · [Latin America](jobs/latin-america.md) 1,517 |
+| **Tech** | [Software engineering](jobs/software.md) 3,894 · [AI and data science](jobs/ai-and-data-science.md) 576 · [Data and analytics](jobs/data-and-analytics.md) 546 · [Product and design](jobs/product-and-design.md) 816 · [Chips and hardware](jobs/chips-and-hardware.md) 62 |
+| **Other fields** | [Customer support](jobs/customer-support.md) 910 · [Marketing](jobs/marketing.md) 1,854 · [Sales](jobs/sales.md) 4,222 · [Finance and accounting](jobs/finance.md) 1,692 · [HR and recruiting](jobs/hr-and-recruiting.md) 683 · [Healthcare](jobs/healthcare.md) 2,397 · [Project management](jobs/project-management.md) 604 · [Operations and administration](jobs/operations.md) 2,400 · [Legal and compliance](jobs/legal.md) 858 · [Teaching and training](jobs/education.md) 354 · [Everything else](jobs/everything-else.md) 2,971 |
 
 The newest tech jobs are below. The last 24 hours come first, and each day starts with the jobs that show their pay. [How this list works](#how-this-list-works) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 
 ## Software engineering
 
-Software engineers and developers of every kind, cloud, security, testing, architects and IT systems. [See all 3,903](jobs/software.md).
+Software engineers and developers of every kind, cloud, security, testing, architects and IT systems. [See all 3,894](jobs/software.md).
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
@@ -124,7 +124,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Pythian** | [Senior SQL Server Database Consultant](https://ats.rippling.com/pythian/jobs/97c90991-c302-4f4e-afe7-76b6f00e3623)<br>**Romania** |  | Dec 20 |
 | **Sport Alliance** | [Senior Backend Software Engineer - PayPal Integration (m/f/d)](https://jobs.eu.lever.co/sportalliance/c87d4549-c5cb-427f-b7f0-76a5e8e58b3e)<br>**UK** · also [Poland](https://jobs.eu.lever.co/sportalliance/95c86658-fd8e-4899-92ef-08ef7f80b69f) · Contract |  | Dec 21 |
 
-[See all 3,903](jobs/software.md) · [Back to the top](#remote-jobs)
+[See all 3,894](jobs/software.md) · [Back to the top](#remote-jobs)
 
 ## AI and data science
 
@@ -192,7 +192,7 @@ Machine learning and AI engineers, data scientists and applied scientists. [See 
 
 ## Data and analytics
 
-Data engineers, data analysts and business intelligence. [See all 548](jobs/data-and-analytics.md).
+Data engineers, data analysts and business intelligence. [See all 546](jobs/data-and-analytics.md).
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
@@ -249,11 +249,11 @@ Data engineers, data analysts and business intelligence. [See all 548](jobs/data
 | **Form Health** | [Senior Data Analyst](https://boards.greenhouse.io/formhealth/jobs/5494617008)<br>**US** · 3+ years | $125K to $165K | Dec 1 |
 | **CDW** | [Principal Consulting Snowflake Architect](https://cdw.wd5.myworkdayjobs.com/careers/job/remote--usa/principal-consulting-snowflake-architect_r26_00003564)<br>**US** · 10+ years | $156K to $241K | Dec 1 |
 
-[See all 548](jobs/data-and-analytics.md) · [Back to the top](#remote-jobs)
+[See all 546](jobs/data-and-analytics.md) · [Back to the top](#remote-jobs)
 
 ## Product and design
 
-Product managers, technical program managers and product designers. [See all 820](jobs/product-and-design.md).
+Product managers, technical program managers and product designers. [See all 816](jobs/product-and-design.md).
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
@@ -324,7 +324,7 @@ Product managers, technical program managers and product designers. [See all 820
 | **Alteryx** | [Sr. Director, Product Management (AI)](https://alteryx.wd108.myworkdayjobs.com/alteryxcareers/job/us---remote/director--product-management--ai-_r12526)<br>**US** · 10+ years | $200K to $250K | Dec 1 |
 | **NEOGOV** | [Product Manager, Recruiting & Commercial Strategy](https://www.governmentjobs.com/careers/neogovpe/jobs/5565629/product-manager-recruiting-commercial-strategy)<br>**US** |  | Dec 1 |
 
-[See all 820](jobs/product-and-design.md) · [Back to the top](#remote-jobs)
+[See all 816](jobs/product-and-design.md) · [Back to the top](#remote-jobs)
 
 ## How this list works
 

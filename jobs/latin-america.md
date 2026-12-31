@@ -18,7 +18,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **Sinch** | [Network Impleme­ntation Analyst](https://sinchgroup.teamtailor.com/jobs/8956048-network-implementation-analyst)<br>**Americas** · 10+ years | $75K to $94K | Dec 30 |
 | **Cloudera** | [Staff DevSecOps Engineer - Product Security](https://cloudera.wd5.myworkdayjobs.com/external_career/job/us-california-remote/staff-devsecops-engineer---product-security_261676)<br>**US, Spain or Mexico** · listed in Barcelona and 13 more |  | Dec 31 |
 | **PERCEPTIO S.A.S** | [CONSULTOR SAP TÉCNICO S/4HANA](https://jobs.perceptio.co/jobs/8956320-consultor-sap-tecnico-s-4hana)<br>**Colombia** · listed in Medellín |  | Dec 30 |
-| **Somnio Software** | [AI UX/UI Designer](https://somniosoftware.recruitee.com/o/ai-uxui-designer)<br>**Uruguay** |  | Dec 30 |
+| **Somnio Software** | [AI UX/UI Designer](https://somniosoftware.recruitee.com/o/ai-uxui-designer)<br>**Uruguay or Argentina** |  | Dec 30 |
 | **Capgemini UK** | [Engenheiro​(a) DevOps](https://career5.successfactors.eu/career?career_job_req_id=622064&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**Brazil** · listed in Barueri |  | Dec 30 |
 | **Zillow Group** | [Software Development Engineer, Fullstack](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/mexico-city/software-development-engineer--fullstack_p751530)<br>**Mexico** · listed in Mexico City · 8+ years |  | Dec 30 |
 | **Americanflat** | [Data & AI Engineer](https://americanflat.bamboohr.com/careers/217)<br>**Latin America** · Contract | $45K to $50K | Dec 29 |
@@ -276,7 +276,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **Somnio Software** | [Senior Fullstack Developer (.NET / Vue)](https://somniosoftware.recruitee.com/o/senior-fullstack-developer-net-vue)<br>**Uruguay or Argentina** · Contract |  | Dec 15 |
 | **Workana** | [AWS Engineer (Systems Engineer)](https://apply.workable.com/workana-premium/j/24FE1F7DFF)<br>**Mexico, Brazil, Argentina and 3 more** · 3+ years |  | Dec 15 |
 | **Artefact** | [Analytics Engineer - Fluent English](https://boards.greenhouse.io/artefactlinkedin/jobs/7324527002)<br>**Brazil** · listed in São Paulo |  | Dec 15 |
-| **Keyrus Colombia** | [SAP C4C Developer (V1 & V2)](https://keyruscolombia.teamtailor.com/jobs/8891545-sap-c4c-developer-v1-v2)<br>**Mexico or Colombia** · 3+ years |  | Dec 15 |
+| **Keyrus Colombia** | [SAP C4C Developer (V1 & V2)](https://keyruscolombia.teamtailor.com/jobs/8891545-sap-c4c-developer-v1-v2)<br>**Mexico or Colombia** · listed in Monterrey · 3+ years |  | Dec 15 |
 | **Fleetio** | [Senior Product Engineer, Parts](https://boards.greenhouse.io/fleetio/jobs/5327805007)<br>**US, Canada or Mexico** |  | Dec 15 |
 | **Tenable** | [Technical Support Engineer - Bilingual English/​Portuguese - Brasil/ São Paulo (Remote)](https://boards.greenhouse.io/tenableinc/jobs/5511752008)<br>**Brazil** · 2+ years |  | Dec 15 |
 | **GitLab** | [Senior Solutions Architect, LATAM Public Sector](https://boards.greenhouse.io/gitlab/jobs/8971680002)<br>**Brazil (some time zones)** · up to 25% travel |  | Dec 15 |
@@ -394,7 +394,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **Tilt (formerly Empower)** | [Senior Backend Engineer, Blipay](https://jobs.ashbyhq.com/tilthq/a1bdd46c-a121-4325-bd96-e1f1de5f89fb)<br>**Brazil** · 4+ years |  | Dec 9 |
 | **NetPartners Interna­tional** | [Solution Architect Senior - TMS (Tourism Management System) / Travel Management Suite](https://www.careers-page.com/netpartners-international/job/7X78YY63)<br>**Colombia** · 5+ years |  | Dec 9 |
 | **Innovecture** | [Senior Certinia Salesforce Consultant](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d06a0eda09016a129a6f9e014a&id=8a78839fa2397dff01a25c85b23379bf)<br>**Mexico** · listed in Mexico City |  | Dec 9 |
-| **Cimpress** | [Lead Software Engineer, Comet Manufac­turing - Ciudad Juarez, Remote](https://jobs.vista.com/Cimpress-Technology/job/Ciudad-Ju%C3%A1rez-Lead-Software-Engineer%2C-Comet-Manufacturing-Ciudad-Juarez%2C-Remote/1457323400)<br>**Mexico** |  | Dec 9 |
+| **Cimpress** | [Lead Software Engineer, Comet Manufac­turing - Ciudad Juarez, Remote](https://jobs.vista.com/Cimpress-Technology/job/Ciudad-Ju%C3%A1rez-Lead-Software-Engineer%2C-Comet-Manufacturing-Ciudad-Juarez%2C-Remote/1457323400)<br>**Mexico** · listed in Ciudad Juárez |  | Dec 9 |
 | **Nortal** | [1647 - Senior WAF Engineer](https://boards.greenhouse.io/nortal/jobs/5321921007)<br>**Latin America** |  | Dec 9 |
 | **GreenSlate** | [Product Owner](https://gslate.applytojob.com/apply/NoutZGooKT/Product-Owner)<br>**Costa Rica** |  | Dec 9 |
 | **Makai Labs** | [Senior QA Engineer](https://jobs.ashbyhq.com/makai-labs/b0986a43-cc00-4a39-ab4e-dde60ccce83a)<br>**Romania, Croatia, Serbia and 2 more** · 5+ years · Contract |  | Dec 9 |
@@ -459,7 +459,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **Félix** | [Senior Data Engineer](https://jobs.gem.com/felix/am9icG9zdDq4sLbfrVTjNRmI0De3RVD2)<br>**Brazil** |  | Dec 4 |
 | **Wellhub** | [Senior AI Builder](https://boards.greenhouse.io/gympass/jobs/8944998002)<br>**Brazil** |  | Dec 4 |
 | **Cobli** | [Software Engineer Sênior - GF Core](https://cobli.inhire.app/vagas/9a71f5cf-2e31-449e-ab43-9c3d954ca1ae/software-engineer-senior-gf-core)<br>**Brazil** |  | Dec 4 |
-| **Keyrus** | [Senior Analytics Engineer](https://jobs.keyrus.co/jobs/8844969-senior-analytics-engineer)<br>**Colombia** · 6+ years |  | Dec 4 |
+| **Keyrus** | [Senior Analytics Engineer](https://jobs.keyrus.co/jobs/8844969-senior-analytics-engineer)<br>**Colombia** · listed in Medellín · 6+ years |  | Dec 4 |
 | **Segura** | [Harness Engineer (Brazil - Remote)](https://segura.inhire.app/vagas/53489964-8b64-43f9-8573-71ea7c6c7a0b/harness-engineer-brazil-remote)<br>**Brazil** · Contract |  | Dec 4 |
 | **Trustly** | [Back-End Engineer (Vaga Afirmativa PcD)](https://app.careerpuck.com/job-board/trustly/job/d7c8112d-c464-420c-820b-415c6fd755c2)<br>**Brazil** |  | Dec 4 |
 | **QAD** | [Sr. Web Engineer](https://jobs.smartrecruiters.com/QADInc/744000165325499)<br>**Mexico** · listed in Mexico City · 5+ years |  | Dec 4 |
@@ -478,7 +478,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **Ruvixx** | [LATAM - Jr Solutions Developer (Argentina Listed for Platform Purposes)](https://ruvixx.breezy.hr/p/51b217d7eb04-latam-jr-solutions-developer-argentina-listed-for-platform-purposes)<br>**Latin America** · 1+ years · Temporary | $600 to $1,000 a month | Dec 2 |
 | **J.S. Held** | [Sr Manager, Application & Integration Engineering](https://jobs.smartrecruiters.com/JSHeldLLC/744000164892729)<br>**Mexico** · 15+ years | MXN 1,300K to MXN 2,200K | Dec 2 |
 | **LawnStarter** | [Senior Quality Engineer](https://apply.workable.com/lawnstarter/j/FB65B0DA30)<br>**Mexico** · also [Brazil](https://apply.workable.com/lawnstarter/j/C9CA43609B), [Mexico, Peru, Colombia and 1 more](https://apply.workable.com/j/FB65B0DA30) | MXN 60K to MXN 80K | Dec 2 |
-| **DaCodes.** | [Fullstack Developer (React, Node.js & Agentic Development )- México Only](https://apply.workable.com/dacodes-mx/j/7A09EFF19A)<br>**Mexico** |  | Dec 2 |
+| **DaCodes.** | [Fullstack Developer (React, Node.js & Agentic Development )- México Only](https://apply.workable.com/dacodes-mx/j/7A09EFF19A)<br>**Mexico** · listed in Guadalajara |  | Dec 2 |
 | **Echelon Risk + Cyber** | [CrowdStrike Falcon Platform Services Senior Cyberse­curity Engineer - Cloud and Identity Focus - Remote...](https://echeloncyber.applicantpro.com/jobs/4294238)<br>**Mexico** |  | Dec 2 |
 | **Find Job Latam** | [Product Manager, Advertiser Integrations AA-16](https://www.careers-page.com/find-job-latam/job/X973Y75R)<br>**Latin America** · 4+ years · Contract |  | Dec 2 |
 | **Supabase** | [Engineering Manager - Data API](https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc)<br>**Anywhere** · 5+ years |  | Dec 2 |
@@ -733,7 +733,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **Resolv.​Global** | [Remote IT Service Desk Analyst](https://www.comeet.com/jobs/resolvglobal/BA.006/remote-it-service-desk-analyst/BF.E6E-99.601)<br>**Mexico** · 2+ years |  | Dec 22 |
 | **GRAN** | [Analista de CX Sênior com foco em CRM e Dados (CLT) \| Remoto](https://vemsergran.gupy.io/jobs/13031779)<br>**Brazil** |  | Dec 22 |
 | **Mimica** | [Senior / Lead Recruiter - Product & Design](https://jobs.ashbyhq.com/mimica/02986094-47fa-4a28-a4ef-32f445e58bfb)<br>**US, Canada, UK and 2 more (some time zones)** |  | Dec 22 |
-| **PERCEPTIO S.A.S** | [CONSULTOR SAP PS](https://jobs.perceptio.co/jobs/8936280-consultor-sap-ps)<br>**Mexico** |  | Dec 22 |
+| **PERCEPTIO S.A.S** | [CONSULTOR SAP PS](https://jobs.perceptio.co/jobs/8936280-consultor-sap-ps)<br>**Mexico** · listed in Mexico City |  | Dec 22 |
 | **Aleph** | [People & Talent Operations Manager](https://jobs.ashbyhq.com/aleph/4384b254-2224-4093-849f-80903e3bb6b7)<br>**Americas** · 6+ years | $130K to $160K | Dec 22 |
 | **Wikimedia Foundation** | [Committee Support Specialist, Affiliations Committee (Contract)](https://boards.greenhouse.io/wikimedia/jobs/8501766)<br>**US, Canada, UK and 17 more** · 2+ years · Contract | $34 to $52 an hour | Dec 22 |
 | **Hazan Gestão de RH** | [Social Media](https://jobs.recrutei.com.br/hazan-gestao-de-rh/vacancy/171571-social-media)<br>**Brazil** | R$3,000 a month | Dec 22 |
@@ -755,7 +755,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **Capgemini** | [Stress Engineer DTA - Remote](https://careers.capgemini.com/job/Aguascalientes-Stress-Engineer-DTA-Remote/1441589833)<br>**Mexico** · listed in Aguasca­lientes · 5+ years |  | Dec 22 |
 | **EasySof­tGroup** | [Executive Assistant](https://jobs.ashbyhq.com/easysoft/96784125-5ed9-4c94-b570-cf78d5d6bea0)<br>**Latin America or Europe** · Temporary |  | Dec 22 |
 | **Worldwide Clinical Trials** | [Strategic Finance Manager (Bulgaria, Romania, Serbia, Brazil)](https://worldwide.wd1.myworkdayjobs.com/external/job/sofia-bulgaria/strategic-finance-manager--bulgaria--romania--serbia--brazil-_jr103617)<br>**Bulgaria, Brazil, Serbia and 1 more** · listed in Belgrade · 3+ years |  | Dec 22 |
-| **Avedo** | [Customer Support Touristik - Deutsch und Englisch (m/w/d) 100% Remote](https://jobs.avedo.de/o/customer-support-touristik-brasilien-2886762)<br>**Brazil** · Contract |  | Dec 22 |
+| **Avedo** | [Customer Support Touristik - Deutsch und Englisch (m/w/d) 100% Remote](https://jobs.avedo.de/o/customer-support-touristik-brasilien-2886762)<br>**Brazil** · listed in Blumenau · Contract |  | Dec 22 |
 | **Red Hat** | [OpenShift Technical Account Manager](https://redhat.wd5.myworkdayjobs.com/jobs/job/remote-mexico/openshift-technical-account-manager_r-059959-1)<br>**Mexico** · 5+ years |  | Dec 22 |
 | **DaCodes.** | [Ingeniero de IA- LLMs & Convers­ational Agents - México Only](https://apply.workable.com/dacodes-mx/j/79B1CB1425)<br>**Mexico** |  | Dec 21 |
 | **Infios** | [Incentive Compensation Analyst](https://infios.wd502.myworkdayjobs.com/infios/job/remote-mexico/incentive-compensation-analyst_jr103118)<br>**Mexico** |  | Dec 21 |
@@ -794,7 +794,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **Your Startup Operations** | [Events Admin Coordinator](https://boards.greenhouse.io/yourstartupoperationsllc/jobs/4560531009)<br>**Latin America** · 2+ years |  | Dec 21 |
 | **Thermo Fisher Scientific** | [FSP Contract Specialist](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-peru/fsp-contract-specialist_r-01379233)<br>**Peru** · also [Mexico](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/mexico-city-mexico/fsp-contract-specialist_r-01379445) · 2+ years |  | Dec 21 |
 | **360Dialog** | [Senior Community Marketing Manager (with Tech Background) \| Remote](https://apply.workable.com/j/D98D99E9DF)<br>**Anywhere** · Contract | €5,000 to €7,500 a month | Dec 21 |
-| **DYOPATH** | [Service Desk Level 1 Analyst](https://boards.greenhouse.io/dyopath/jobs/4737408006)<br>**Mexico** · 1+ years | MXN 17K a month | Dec 21 |
+| **DYOPATH** | [Service Desk Level 1 Analyst](https://boards.greenhouse.io/dyopath/jobs/4737408006)<br>**Mexico, near Monterrey** · 1+ years | MXN 17K a month | Dec 21 |
 | **AvantStay** | [Business Operations Program Manager (Global)](https://careers.kula.ai/avantstay/71282)<br>**Mexico, Brazil or Argentina** · 3+ years | $35K to $45K | Dec 21 |
 | **Alpaca** | [Global Head of Compliance](https://boards.greenhouse.io/alpaca/jobs/6302363004)<br>**Americas** · 15+ years |  | Dec 21 |
 | **Thermo Fisher Scientific** | [FSP Clinical Trial Coordinator](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/mexico-city-mexico/fsp-country-approval-specialist_r-01379448)<br>**Mexico** · 2+ years |  | Dec 21 |
@@ -876,7 +876,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **Planet** | [Sales Development Represe­ntative](https://boards.greenhouse.io/planetlabs/jobs/8499195)<br>**Brazil** · 2+ years | R$126K to R$162K | Dec 18 |
 | **Stayd Collective** | [Accounts Receivable Accountant](https://www.careers-page.com/stayd-collective/job/X97VRV73)<br>**Venezuela** · 3+ years | $18K to $26K | Dec 17 |
 | **Rei da Abundancia Mentorias** | [Closer](https://jobs.recrutei.com.br/rei-da-abundancia-mentorias/vacancy/171115-closer)<br>**Brazil** · Contract | R$2,000 to R$8,000 a month | Dec 17 |
-| **Avenga** | [Senior Application Support & Maintenance](https://career.avenga.com/jobs/8912675-senior-application-support-maintenance)<br>**Argentina** · 5+ years |  | Dec 18 |
+| **Avenga** | [Senior Application Support & Maintenance](https://career.avenga.com/jobs/8912675-senior-application-support-maintenance)<br>**Argentina** · listed in Buenos Aires · 5+ years |  | Dec 18 |
 | **Growmodo** | [Strategic Account Manager (AI Specialist)](https://careers.growmodo.com/o/strategic-account-manager-ai-specialist)<br>**Honduras, Colombia, Mexico and 29 more** · 5+ years |  | Dec 18 |
 | **GoGlobal** | [Tax Specialist - Mexico](https://apply.workable.com/goglobal/j/851A8EB2B4)<br>**Mexico** · 3+ years |  | Dec 18 |
 | **Thera Consulting** | [Consultor SAP PM Sênior](https://jobs.recrutei.com.br/thera-consulting/vacancy/171191-consultor-sap-pm-senior)<br>**Brazil** · listed in São Paulo · Contract |  | Dec 18 |
@@ -935,16 +935,16 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **V360** | [Estágio em Suporte](https://v360.inhire.app/vagas/8cf1fe6b-9f92-4ad6-ae82-d9fa12b5e70c/estagio-em-suporte)<br>**Brazil** · Internship | R$2,300 a month | Dec 17 |
 | **DIGITAL CLOSER LTDA** | [Gestor(a) de Operações \| Instituto Furlan - Furlan Academy](https://universidadecomercial.vagas.solides.com.br/vaga/968024)<br>**Brazil** · listed in Barueri · Contract | R$6,000 a month | Dec 16 |
 | **Atento** | [Especialista em Retenção (Grupo Educacional) - Unidade Cabula (Home Office)](https://atentoacredita.gupy.io/jobs/13041615)<br>**Brazil** | R$1,327 to R$1,621 a month | Dec 16 |
-| **Nuuvem** | [Pessoa Desenvo­lvedora Mobile Sr (Flutter)](https://careers.nuuvem.com/o/pessoa-desenvolvedora-mobile-sr-flutter)<br>**Brazil** | R$12K a month | Dec 16 |
+| **Nuuvem** | [Pessoa Desenvo­lvedora Mobile Sr (Flutter)](https://careers.nuuvem.com/o/pessoa-desenvolvedora-mobile-sr-flutter)<br>**Brazil** · listed in Rio de Janeiro | R$12K a month | Dec 16 |
 | **Netrix Global** | [Customer Success Specialist](https://netrix-global.breezy.hr/p/54c82c8ab613-customer-success-specialist)<br>**Argentina** · listed in Buenos Aires |  | Dec 17 |
 | **Maipu Diagnosis** | [Médico/a especialista en informes de Tomografía y Resonancia](https://diagnosticomaipu.na.teamtailor.com/jobs/761173-medico-a-especialista-en-informes-de-tomografia-y-resonancia)<br>**Argentina** · listed in Buenos Aires and 1 more |  | Dec 17 |
 | **MM Coaching Limited (Marriage Reset)** | [Inbound Appointment Setter \| Full-Time \| Remote](https://apply.workable.com/mm-coaching-limited/j/1C2C39F905)<br>**US, Pakistan, Mexico and 3 more** · also [Colombia, Argentina, Peru and 3 more](https://apply.workable.com/mm-coaching-limited/j/46AB375FA5) · 2+ years |  | Dec 17 |
 | **Capgemini** | [Document Control Analyst (Adobe InDesign) (Remote)](https://apply.workable.com/capgemini-insurance/j/CDB12C347D)<br>**Brazil or Mexico** |  | Dec 16 |
 | **Generation** | [Global Marketing Operations Specialist (1-year Fixed-term/​Remote)](https://generation.bamboohr.com/careers/184)<br>**Colombia** · 3+ years · Temporary |  | Dec 16 |
-| **Kodland** | [Spain \| Trial Class Manager](https://kodland.recruitee.com/o/spain-trial-class-manager)<br>**Ecuador** |  | Dec 16 |
+| **Kodland** | [Spain \| Trial Class Manager](https://kodland.recruitee.com/o/spain-trial-class-manager)<br>**Ecuador, Colombia or Argentina** |  | Dec 16 |
 | **Tilt (formerly Empower)** | [Recruiter, Americas](https://jobs.ashbyhq.com/tilthq/19a7abc8-58cf-4867-85de-e7119d4a0d72)<br>**Americas** |  | Dec 16 |
 | **ICON plc** | [Clinical Trial Manager](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/brazil-sao-paulo/clinical-trial-manager_jr166717)<br>**Brazil** · up to 25% travel |  | Dec 16 |
-| **Resolv.​Global** | [Appointment Confirmation Specialist](https://www.comeet.com/jobs/resolvglobal/BA.006/appointment-confirmation-specialist/1E.677-5F.607)<br>**Mexico** · 1+ years |  | Dec 16 |
+| **Resolv.​Global** | [Appointment Confirmation Specialist](https://www.comeet.com/jobs/resolvglobal/BA.006/appointment-confirmation-specialist/1E.677-5F.607)<br>**Mexico** · listed in Tijuana and 21 more · 1+ years |  | Dec 16 |
 | **Connext Global Solutions Inc.** | [Accounting Associate 1](https://job-boards.anz.greenhouse.io/connextglobal/jobs/4010639201)<br>**Colombia** · 1+ years |  | Dec 16 |
 | **Element Fleet Management** | [Capping Team Lead](https://elementfleet.wd3.myworkdayjobs.com/external_career_site/job/mexico---remote/capping-team-lead_r106106)<br>**Mexico** · 3+ years |  | Dec 16 |
 | **DBSync** | [Technical Sales Lead](https://apply.workable.com/mydbsync/j/79700036F2)<br>**Brazil** · 5+ years |  | Dec 16 |
@@ -1063,7 +1063,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **TE Connectivity** | [SUPPLY CHAIN ANALYST II (Materials Planning & Purchasing)](https://career8.successfactors.com/career?career_job_req_id=163550&career_ns=job_listing&company=TEConnect&rcm_site_locale=en_US)<br>**Mexico** · 2+ years |  | Dec 14 |
 | **The Hershey Company** | [Retirement Benefits Specialist / Especialista en Beneficios de Retiro (US and CANADA)](https://careers.thehersheycompany.com/job/Distrito-Federal-Retirement-Benefits-Specialist-Especialista-en-Beneficios-de-Retiro-%28US-and-CANADA%29-Remo/1458623000)<br>**Mexico** · 1+ years |  | Dec 14 |
 | **Oportun** | [Manager, Strategic Sourcing (R14402)](https://boards.greenhouse.io/oportun/jobs/4764513005)<br>**Mexico** · 5+ years |  | Dec 14 |
-| **Resolv.​Global** | [Remote Medical Assistant (MA)](https://www.comeet.com/jobs/resolvglobal/BA.006/remote-medical-assistant-ma/69.67D-99.602)<br>**Mexico** · Temporary |  | Dec 14 |
+| **Resolv.​Global** | [Remote Medical Assistant (MA)](https://www.comeet.com/jobs/resolvglobal/BA.006/remote-medical-assistant-ma/69.67D-99.602)<br>**Mexico** · listed in León and 20 more · Temporary |  | Dec 14 |
 | **Keppri** | [Gestor de Demanda (Experiencia en Banca)(Remoto)](https://www.careers-page.com/keppri/job/V679XWW6)<br>**Peru** · also [Colombia](https://www.careers-page.com/keppri/job/93R6VX66), [Bolivia](https://www.careers-page.com/keppri/job/93V8VYYY) · 5+ years |  | Dec 14 |
 | **Capgemini** | [Call Center & SMS RCS Platform Agile Product Manager (Remote)](https://apply.workable.com/capgemini-insurance/j/B49C1F9332)<br>**Brazil or Mexico** |  | Dec 14 |
 | **Goodway Group** | [Global Media Manager](https://boards.greenhouse.io/goodwaygroup/jobs/6292290004)<br>**Brazil** · 3+ years |  | Dec 14 |
@@ -1100,7 +1100,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **TELUS Interna­tional** | [Online Data Analyst - Spanish speakers](https://join.com/companies/telusinternational/17009874-online-data-analyst-spanish-speakers)<br>**Mexico** · Contract |  | Dec 14 |
 | **Podean** | [Media Director](https://boards.greenhouse.io/podean/jobs/4550918009)<br>**Costa Rica** · 5+ years |  | Dec 14 |
 | **InterOp** | [Analista de Infraes­trutura - Segurança Microsoft 365 \|Remoto](https://interop.inhire.app/vagas/feee439d-b5ee-40f1-9029-0d10e7bc63a1/analista-de-infraestrutura-seguranca-microsoft-365-remoto)<br>**Brazil** |  | Dec 14 |
-| **CoinPoker** | [Junior Poker Room Specialist](https://coinpoker.teamtailor.com/jobs/8880960-junior-poker-room-specialist)<br>**Belgium, Luxembourg, Netherlands and 20 more** |  | Dec 14 |
+| **CoinPoker** | [Junior Poker Room Specialist](https://coinpoker.teamtailor.com/jobs/8880960-junior-poker-room-specialist)<br>**US, UK, Belgium and 33 more** |  | Dec 14 |
 | **CrowdStrike** | [CrowdStrike Platform Resident Consultant (Remote, MEX)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/mexico---remote/crowdstrike-platform-resident-consultant--remote--mex-_r31250)<br>**Mexico** · up to 25% travel · 2+ years |  | Dec 14 |
 | **Metamorfosis Energética S.L** | [Especialista en Inteligencia Artificial](https://join.com/companies/grupo-emaxcom/17026967-especialista-en-inteligencia-artificial)<br>**Colombia** · 2+ years · Contract |  | Dec 14 |
 | **New Frontier Immigration Law** | [Integrator/​Chief of Staff](https://newfrontierlaw.bamboohr.com/careers/412)<br>**Colombia** · listed in Bogotá and 1 more | $60K to $120K | Dec 12 |
@@ -1127,7 +1127,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **SONDA** | [Agente de Service Desk](https://career8.successfactors.com/career?career_job_req_id=82244&career_ns=job_listing&company=SONDAP&rcm_site_locale=pt_BR)<br>**Brazil** · listed in São Paulo |  | Dec 11 |
 | **Kiva** | [Kiva U.S. Operations Associate](https://boards.greenhouse.io/kivaorg/jobs/8477400?gh_jid=8477400)<br>**Colombia** · 2+ years |  | Dec 11 |
 | **Thermo Fisher Scientific** | [Medical Monitor Safety Adminis­trator](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-mexico/medical-monitor-safety-administrator_r-01375153-1)<br>**Mexico** · 2+ years |  | Dec 11 |
-| **Cadex** | [3rd Party Collector Agent (Remote-Colombia)](https://www.paycomonline.net/v4/ats/web.php/portal/EC910BE695419B5826F27A55BD1290EB/jobs/145085)<br>**Colombia** · 2+ years |  | Dec 11 |
+| **Cadex** | [3rd Party Collector Agent (Remote-Colombia)](https://www.paycomonline.net/v4/ats/web.php/portal/EC910BE695419B5826F27A55BD1290EB/jobs/145085)<br>**Colombia** · listed in Medellín · 2+ years |  | Dec 11 |
 | **NextPower (formerly Nextracker)** | [Recruiter](https://nextracker.wd5.myworkdayjobs.com/nextpower_careers/job/sorocaba-sao-paulo---bra/recruiter_nx-5191)<br>**Brazil** · listed in Sorocaba · 5+ years |  | Dec 11 |
 | **Sporty Group** | [Operations Payment Specialist](https://job-boards.eu.greenhouse.io/sportygroup/jobs/5031305101)<br>**Mexico** |  | Dec 11 |
 | **DATAMARK, Inc.** | [Bilingual Recruiter](https://apply.workable.com/datamark-inc/j/7693A487BD)<br>**Mexico** · 1+ years |  | Dec 11 |
@@ -1174,7 +1174,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **Vialto Partners** | [HR Sr. People Operations Associate - Fixed Term](https://careers.vialto.com/careers/job/563602814109544)<br>**Argentina** · listed in Buenos Aires · 3+ years · Contract |  | Dec 10 |
 | **Thermo Fisher Scientific** | [Assoc Mgr Site Payments](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-mexico/assoc-mgr-site-payments_r-01379011)<br>**Mexico** |  | Dec 10 |
 | **The Launch Box** | [IT Systems & Service Desk Engineer - Remote (Guadalajara)](https://thelaunchbox.applicantpro.com/jobs/4303118)<br>**Mexico** · listed in Guadalajara · 1+ years |  | Dec 10 |
-| **Resolv.​Global** | [Bilingual Customer Support Represe­ntative](https://www.comeet.com/jobs/resolvglobal/BA.006/bilingual-customer-support-representative/6A.C67-5F.605)<br>**Mexico** · 1+ years |  | Dec 10 |
+| **Resolv.​Global** | [Bilingual Customer Support Represe­ntative](https://www.comeet.com/jobs/resolvglobal/BA.006/bilingual-customer-support-representative/6A.C67-5F.605)<br>**Mexico** · listed in Toluca and 21 more · 1+ years |  | Dec 10 |
 | **World Wide Technology Holding, LLC** | [Customer Success Manager](https://myjobs.adp.com/wwtexternalcareersite/cx/job-details?reqId=5001237156400)<br>**Costa Rica** · 4+ years |  | Dec 10 |
 | **Capgemini UK** | [Cost Engineering Chassis & Engine Systems Specialist](https://career5.successfactors.eu/career?career_job_req_id=594009&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**Mexico** · listed in Aguasca­lientes · 3+ years |  | Dec 10 |
 | **Teladoc Health** | [Accounts Payable Specialist](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/arg---any-location-remote/accounts-payable-specialist_jr21432)<br>**Argentina** · 2+ years |  | Dec 10 |

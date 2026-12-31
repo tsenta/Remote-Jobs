@@ -4,7 +4,7 @@
 
 Software engineers and developers of every kind, cloud, security, testing, architects and IT systems.
 
-**3,903 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 4 of 4.
+**3,894 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 4 of 4.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,15 +12,6 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Reddit** | [Senior Staff Engineer, Ads Formats, Catalogs and Safety](https://boards.greenhouse.io/reddit/jobs/8440092)<br>**US** · 7+ years | $279K to $391K | Dec 2 |
-| **XTIVIA, Inc.** | [SQL Server DBA (Overnight)](https://recruiting.paylocity.com/recruiting/jobs/Details/4706761/c3b544d1-6f7a-4384-ae35-4576d5f19ad8)<br>**US** · up to 25% travel · 2+ years | $85K to $110K | Dec 2 |
-| **Ruvixx** | [LATAM - Jr Solutions Developer (Argentina Listed for Platform Purposes)](https://ruvixx.breezy.hr/p/51b217d7eb04-latam-jr-solutions-developer-argentina-listed-for-platform-purposes)<br>**Latin America** · 1+ years · Temporary | $600 to $1,000 a month | Dec 2 |
-| **Mudflap** | [Staff Software Engineer, Rails Platform](https://jobs.ashbyhq.com/mudflap/36e7b9c8-e551-4953-a4f0-23e841ea9d49)<br>**US** · 8+ years | $252K to $295K | Dec 2 |
-| **IES Abroad** | [Salesforce Adminis­trator, Education Cloud](https://iesabroad.wd108.myworkdayjobs.com/ies_abroad_careers/job/chicago/salesforce-administrator--education-cloud_r-000204)<br>**US** · listed in Chicago, IL · 2+ years | $80K to $110K | Dec 2 |
-| **Ping Identity** | [Senior Site Reliability Engineer](https://boards.greenhouse.io/pingidentity/jobs/8950766002)<br>**US** · 6+ years | $120K to $160K | Dec 2 |
-| **Grace Hill** | [Director, GTM Systems](https://gracehill.applytojob.com/apply/16NbY1VaE8/Director-GTM-Systems)<br>**US** · 7+ years | $180K to $200K | Dec 2 |
-| **PTC** | [Principal Software Engineer](https://ptc.wd1.myworkdayjobs.com/ptc/job/remote-usa/principal-software-engineer_jr113130)<br>**US** · 10+ years | $130K to $190K | Dec 2 |
-| **Zapier** | [Sr. Backend Engineer](https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8)<br>**India** | ₹6,410K to ₹9,615K | Dec 2 |
 | **Freenome** | [Staff Software Engineer](https://boards.greenhouse.io/freenome/jobs/8950631002)<br>**US** · 12+ years | $188K to $270K | Dec 2 |
 | **ICF** | [Senior SharePoint Developer- Remote](https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/reston-va/senior-sharepoint-developer--remote_r2604006)<br>**US** · listed in Reston, VA · 7+ years | $99K to $203K | Dec 2 |
 | **Deckers Outdoor Corporation** | [Sr. Software Engineer - Retail Technology](https://deckers.wd5.myworkdayjobs.com/deckers/job/us---california-remote/sr-software-engineer---retail-technology_22166)<br>**US (some states)** · listed in Goleta, CA · 4+ years | $97K to $130K | Dec 2 |
@@ -49,7 +40,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **LawnStarter** | [Senior Quality Engineer](https://apply.workable.com/lawnstarter/j/FB65B0DA30)<br>**Mexico** · also [Brazil](https://apply.workable.com/lawnstarter/j/C9CA43609B), [Mexico, Peru, Colombia and 1 more](https://apply.workable.com/j/FB65B0DA30) | MXN 60K to MXN 80K | Dec 2 |
 | **Ziff Davis** | [Senior Software Engineer (Remote)](https://jobs.jobvite.com/ziffdavis/job/oGkaBfwv)<br>**US** · 5+ years | $125K to $145K | Dec 2 |
 | **Zocdoc** | [Staff Site Reliability Engineer](https://boards.greenhouse.io/zocdoc/jobs/8397026)<br>**US** · 8+ years | $210K to $270K | Dec 2 |
-| **The Home Depot** | [Software Engineer II - Tiny Homes Platform Engineering (Remote)](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/georgia---virtual---ga01/software-engineer-ii---tiny-homes-platform-engineering--remote-_req200274)<br>**US** · 2+ years | $90K to $170K | Dec 2 |
+| **The Home Depot** | [Software Engineer II - Tiny Homes Platform Engineering (Remote)](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/georgia---virtual---ga01/software-engineer-ii---tiny-homes-platform-engineering--remote-_req200274)<br>**US** · listed in Georgia · 2+ years | $90K to $170K | Dec 2 |
 | **VAE** | [Distributed Storage Architect](https://vaeit.hua.hrsmart.com/hr/ats/Posting/view/315)<br>**US** · listed in Arlington, VA | $180K to $220K | Dec 2 |
 | **Ad Hoc** | [Senior Software Engineer, Full Stack Java (Moderni­zation)](https://adhoc.clearcompany.com/careers/jobs/aba84998-f7ef-b352-7b49-f3503c1e2065?source=CJB-0)<br>**US** · listed in McLean, VA and 1 more · 4+ years | $90K to $140K | Dec 2 |
 | **Bounteous** | [AEM Full-stack Architect](https://jobs.lever.co/bounteous/4ea9e323-e08e-4442-8ab5-0f8fe3583972)<br>**US** · Contract | $200K to $230K | Dec 2 |
@@ -250,7 +241,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **TD Bank** | [Information Security Specialist - Penetration Testing](https://td.wd3.myworkdayjobs.com/td_bank_careers/job/singapore-singapore/information-security-specialist---penetration-testing_r_1523969)<br>**Singapore** · 10+ years |  | Dec 2 |
 | **Red Hat** | [Senior Specialist Solution Architect](https://redhat.wd5.myworkdayjobs.com/jobs/job/remote-us-ga/senior-specialist-solution-architect_r-060213-1)<br>**US** |  | Dec 2 |
 | **Just Appraised** | [GTM Engineer](https://ats.rippling.com/just-appraised-jobs/jobs/4d241b0d-a8c5-4909-b831-62646ad6bd25)<br>**US, near Seattle** · 1+ years |  | Dec 1 |
-| **Ajaib** | [Sr. Backend Engineer II (Team Lead) - Payment](https://apply.workable.com/ajaib/j/BB4DC52298)<br>**Georgia** · listed in Java · also [Indonesia, Thailand or Poland](https://apply.workable.com/j/BB4DC52298) · 6+ years |  | Dec 1 |
+| **Ajaib** | [Sr. Backend Engineer II (Team Lead) - Payment](https://apply.workable.com/ajaib/j/BB4DC52298)<br>**Indonesia** · listed in Jakarta · also [Indonesia, Thailand or Poland](https://apply.workable.com/j/BB4DC52298) · 6+ years |  | Dec 1 |
 | **Astra-North Infoteck Inc. \~ Conquering today’s...** | [Workday FIN & Reporting Consultant](https://astra-north.zohorecruit.ca/jobs/Careers/1695000046185239/Workday-FIN-Reporting-Consultant)<br>**Canada** · listed in Toronto · 5+ years · Contract |  | Dec 1 |
 | **Blue Rose Consulting Group** | [Application and Infrast­ructure Developer](https://blueroseconsultinggroup.clearcompany.com/careers/jobs/0f986bc5-9d8e-e197-f86d-8e68256bb02d?source=CJB-0)<br>**US** · 7+ years |  | Dec 1 |
 | **EDCi** | [Sr. Genesys CX Impleme­ntation Engineer](https://edci.applytojob.com/apply/h1GqFQBamz/Sr-Genesys-CX-Implementation-Engineer)<br>**Country not stated** · 5+ years |  | Dec 1 |
@@ -279,7 +270,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Horizon3Ai** | [Senior Application Security Engineer](https://jobs.ashbyhq.com/horizon3ai/da9f0a96-7c11-40ed-b5fd-18af58d734e9)<br>**US** · 6+ years |  | Dec 1 |
 | **GE Vernova** | [Senior Identity Management Engineer](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/bengaluru/senior-identity-management-engineer_r5059442-2)<br>**India** · listed in Bengaluru and 1 more · 5+ years |  | Dec 1 |
 | **Volaris Group** | [Senior SDET / QA Lead](https://wd3.myworkdaysite.com/recruiting/volarisgroup/assetworks/job/canada---remote-alberta/senior-sdet---qa-lead_r72956)<br>**Canada** · listed in Alberta · 5+ years |  | Dec 1 |
-| **Cart.com** | [Senior Systems Analyst](https://cart.wd1.myworkdayjobs.com/cart/job/remote---texas-central-standard-time/senior-systems-analyst_r-102626)<br>**US (Texas)** · 5+ years |  | Dec 1 |
+| **Cart.com** | [Senior Systems Analyst](https://cart.wd1.myworkdayjobs.com/cart/job/remote---texas-central-standard-time/senior-systems-analyst_r-102626)<br>**US (Texas, Arizona and 28 more)** · 5+ years |  | Dec 1 |
 | **Rockline Industries** | [IT Security Analyst II (Cyberse­curity)](https://recruiting2.ultipro.com/ROC1009RLIND/JobBoard/b676a82a-4f0f-4d70-b729-7e56d45165a4/OpportunityDetail?opportunityId=ea6325b8-0454-49ad-ae63-ae2a6ad02bf5)<br>**US** · 5+ years |  | Dec 1 |
 | **Flex** | [Staff Software Engineer, iOS](https://jobs.ashbyhq.com/flex/ebe8eff3-b65d-4b7e-b6e9-63f5b1a6c808)<br>**US** · 8+ years |  | Dec 1 |
 | **RegScale** | [Senior Software Engineer, Integrations](https://jobs.ashbyhq.com/RegScale/112e4be1-dbf6-4873-9a23-49dbaa117718)<br>**US** · 8+ years |  | Dec 1 |

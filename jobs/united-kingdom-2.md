@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the UK.
 
-**1,408 jobs** from the last 30 days, the 392 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
+**1,407 jobs** from the last 30 days, the 392 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,9 +12,10 @@ Remote jobs open to people in the UK.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
+| **Precision for Medicine** | [Senior Site Contracts Manager - FSP](https://boards.greenhouse.io/pfm/jobs/6280596004)<br>**UK** · 7+ years |  | Dec 7 |
 | **Precision Medicine Group** | [Senior Site Contracts Manager - FSP](https://boards.greenhouse.io/precisionmedicinegroup/jobs/6280595004)<br>**UK** · 7+ years |  | Dec 7 |
 | **Effective People** | [Senior SAP SucessF­actors Project Manager (Europe, remote) 1 1](https://careers.effectivepeople.com/job/Poland-Senior-SAP-SucessFactors-Project-Manager-%28Europe%2C-remote%29-1-1/1463895733)<br>**Europe** · 8+ years |  | Dec 7 |
-| **Hack The Box** | [Senior Business Development Represe­ntative (DACH)](https://apply.workable.com/hack-the-box-ltd/j/FD8D2293E7)<br>**UK** |  | Dec 7 |
+| **Hack The Box** | [Senior Business Development Represe­ntative (DACH)](https://apply.workable.com/hack-the-box-ltd/j/FD8D2293E7)<br>**UK** · listed in London |  | Dec 7 |
 | **Fiserv** | [Senior Partner Development Manager](https://fiserv.wd5.myworkdayjobs.com/ext/job/remote-uk/senior-partner-development-manager_r-10407991)<br>**UK** |  | Dec 7 |
 | **Nasstar** | [Account Director - Strategic Accounts](https://nasstar.pinpointhq.com/en/postings/97b4fb68-e0b9-4677-a2bb-0a8420d56e5c)<br>**UK** · 3+ years |  | Dec 8 |
 | **Boosta** | [Senior Creative Marketing Manager \| Brainer](https://job-boards.eu.greenhouse.io/boosta/jobs/5072167101)<br>**Anywhere** · 3+ years |  | Dec 8 |
@@ -34,7 +35,6 @@ Remote jobs open to people in the UK.
 | **Yopeso Romania SRL** | [Sales Partner - UK](https://yopeso.recruitee.com/o/sales-partner-uk-1)<br>**UK** |  | Dec 7 |
 | **Certinia** | [Regional Partner & Alliance Director-UK](https://certinia.rec.pro.ukg.net/CER1500CERC/JobBoard/ad0c6248-e7e9-43f1-b10d-5a324b9b60a6/OpportunityDetail?opportunityId=f9643151-7e33-48f6-b765-053f19ddb962)<br>**UK** · 10+ years |  | Dec 7 |
 | **Beazley Security** | [Risk & Control Officer](https://ats.rippling.com/beazleysecurity/jobs/ad5b5861-5c90-487f-9180-0937aa77dcca)<br>**UK** |  | Dec 7 |
-| **Babcock Interna­tional Group** | [Marine Growth Director](https://jobs.babcockinternational.com/Babcock/job/Remote-Worker-Marine-Growth-Director/1463872133)<br>**UK** |  | Dec 7 |
 | **AB Enzymes** | [New Business & Market Insights Director (m/f/d)](https://career2.successfactors.eu/career?career_job_req_id=681&career_ns=job_listing&company=ABE&rcm_site_locale=en_GB)<br>**Europe** · 5+ years |  | Dec 7 |
 | **Thermo Fisher Scientific** | [Contracts Specialist](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/paisley-united-kingdom/contracts-specialist_r-01377286)<br>**UK** · listed in Paisley · 3+ years |  | Dec 7 |
 | **Everway** | [People Systems Specialist (12 Month, FTC)](https://boards.greenhouse.io/everway/jobs/4734385006)<br>**UK** · 3+ years · Temporary |  | Dec 7 |
@@ -80,7 +80,6 @@ Remote jobs open to people in the UK.
 | **BCD Travel** | [Senior Travel Consultant Airbus Europe](https://career2.successfactors.eu/career?career_job_req_id=10651&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**UK, France, Germany and 2 more** | €25K to €52K | Dec 4 |
 | **Circa Lighting** | [Business Development Specialist](https://jobs.dayforcehcm.com/en-US/circa/CANDIDATEPORTAL/jobs/12004)<br>**UK** · listed in London · 2+ years | £55K to £60K | Dec 4 |
 | **Hopper** | [Senior Technical Account Manager - Travel Supply](https://jobs.ashbyhq.com/hopper/10806f01-8d4b-4d36-8824-362a87caf1ab)<br>**UK** · 3+ years | £95K to £130K | Dec 3 |
-| **Bright Horizons** | [Talent Acquisition Partner](https://brighthorizons.wd5.myworkdayjobs.com/external-unitedkingdom/job/uk-remote-home---home/talent-acquisition-partner_jr-148202-1)<br>**UK** · Temporary | £33K | Dec 3 |
 | **EY** | [US Seasonal Tax Indirect Senior Manager - State Income Tax](https://career5.successfactors.eu/career?career_job_req_id=1767031&career_ns=job_listing&company=EYHRISPRD1&rcm_site_locale=en_US)<br>**US or UK** · listed in New York, NY and 78 more · 4+ years · Contract | $120 to $150 an hour | Dec 3 |
 | **Minerva’s Virtual Academy** | [Business Studies & Economics Teacher](https://minervavirtualacademyltd.teamtailor.com/jobs/8839125-business-studies-economics-teacher)<br>**UK** · listed in London | £33K | Dec 3 |
 | **Volta** | [Senior Director Power Markets & Policy](https://jobs.ashbyhq.com/volta/49b7a74c-a559-4f6b-a40d-726b9494582d)<br>**UK** · 10+ years | £183K to £238K | Dec 3 |

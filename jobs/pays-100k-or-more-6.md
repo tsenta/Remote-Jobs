@@ -4,7 +4,7 @@
 
 Even the low end of the pay in the posting is $100,000 a year or more. Other currencies are turned into dollars.
 
-**6,160 jobs** from the last 30 days, the 2,013 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 6 of 6.
+**6,140 jobs** from the last 30 days, the 2,011 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 6 of 6.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,26 +12,6 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Capital One** | [Director of Business Development - Gift Card Partnerships - Capital One Ad Solutions (Remote)](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/richmond-va/director-of-business-development---gift-card-partnerships---capital-one-ad-solutions--remote-_r1006822-1)<br>**US** · listed in Richmond · 12+ years | $187K to $214K | Dec 2 |
-| **TopDog Law** | [Premises Pre-Suit Attorney, New York](https://ats.rippling.com/topdoglaw/jobs/183907a2-7ce0-41cb-b9f8-66c2a81014a8)<br>**US (New York)** | $125K to $175K | Dec 2 |
-| **American Institutes for Research** | [Senior Researcher, Military and Veteran Services](https://boards.greenhouse.io/americaninstitutesforresearch/jobs/5498547008)<br>**US** · 3+ years | $120K to $150K | Dec 2 |
-| **Cigna** | [Medical Director - Urology - Evicore - Remote](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/united-states-work-at-home/medical-director---urology---evicore---remote_26014762-1)<br>**US** · 3+ years | $208K to $346K | Dec 2 |
-| **Ensemble Health Partners** | [Physician Advisor](https://ensemblehp.wd5.myworkdayjobs.com/ensemblehealthpartnerscareers/job/remote---nationwide/physician-advisor_r050887)<br>**US** | $198K to $297K | Dec 2 |
-| **Dropbox** | [Senior Business Development Manager](https://jobs.dropbox.com/listing/8430013?gh_jid=8430013)<br>**US** · 8+ years | $169K to $285K | Dec 2 |
-| **Cigna** | [Medical Director - Pediatric Radiology - Evicore - Remote](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/united-states-work-at-home/medical-director---pediatric-radiology---evicore---remote_26014700)<br>**US** · 3+ years | $208K to $346K | Dec 2 |
-| **Dropbox** | [Senior Venture Capital & Private Equity Partnerships Manager](https://jobs.dropbox.com/listing/8430006?gh_jid=8430006)<br>**US** · listed in San Francisco, CA · 8+ years | $169K to $285K | Dec 2 |
-| **Cigna** | [Medical Director - Pediatric Otolary­ngology - Evicore - Remote](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/united-states-work-at-home/medical-director---pediatric-otolaryngology---evicore---remote_26014760)<br>**US** · 3+ years | $208K to $346K | Dec 2 |
-| **Cigna** | [Medical Director - Spine Surgery (Orthopedic or Neurosurgery) - Evicore - Remote](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/united-states-work-at-home/medical-director---spine-surgery--orthopedic-or-neurosurgery----evicore---remote_26014759)<br>**US** · 3+ years | $208K to $346K | Dec 2 |
-| **Cigna** | [Medical Director - Cardiology - Evicore - Remote](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/united-states-work-at-home/medical-director---cardiology---evicore---remote_26014756)<br>**US** · 3+ years | $208K to $346K | Dec 2 |
-| **Cigna** | [Medical Director - Pediatric Pulmonology - Evicore - Remote](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/united-states-work-at-home/medical-director---pediatric-pulmonology---evicore---remote_26014763)<br>**US** · 3+ years | $208K to $346K | Dec 2 |
-| **Circle Logistics** | [Senior Account Manager](https://jobs.smartrecruiters.com/CircleLogistics1/3743990017183256)<br>**US** · 3+ years | $65 to $75 an hour | Dec 2 |
-| **Appliedis** | [Senior Project Manager](https://appliedis.wd5.myworkdayjobs.com/ais_careers/job/senior-project-manager_jr2026001480)<br>**US** · 10+ years | $137K to $207K | Dec 2 |
-| **KLDiscovery** | [Project Manager](https://ekug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/2093)<br>**US** · 6+ years | $100K to $125K | Dec 2 |
-| **DuckDuckGo** | [Senior Legal Counsel, Privacy](https://jobs.ashbyhq.com/duck-duck-go/e55784bf-25e8-46fc-9d71-22bf9608d5ad)<br>**US** · 7+ years | $191K | Dec 2 |
-| **EY** | [US Seasonal Tax - Global Compliance and Reporting Manager](https://career5.successfactors.eu/career?career_job_req_id=1765695&career_ns=job_listing&company=EYHRISPRD1&rcm_site_locale=en_US)<br>**US or UK** · listed in New York, NY and 78 more · 4+ years · Contract | $90 to $120 an hour | Dec 2 |
-| **Stanford Health Care** | [Sr. Analyst - Finance Functional Systems (Remote)](https://stanfordmedicine.wd115.myworkdayjobs.com/shc_external_career_site/job/remote---usa/sr-analyst---finance-functional-systems--remote-_r2662310)<br>**US** · 5+ years | $65 to $86 an hour | Dec 2 |
-| **Scale Sales Teams** | [Remote Sales Consultant - High-Ticket \| Warm Appointments \| Fully Remote](https://scalesalesteams.applicantpro.com/jobs/4292563)<br>**US** · listed in Salt Lake City, UT | $2,500 to $3,500 a week | Dec 2 |
-| **Prosper Health** | [Remote Psychiatric Mental Health Nurse Practitioner (PMHNP) - Colorado](https://boards.greenhouse.io/prosperhealth/jobs/5314042007)<br>**US (Colorado)** · 3+ years | $140 an hour | Dec 2 |
 | **The Access Group** | [Account Executive](https://theaccessgroup.wd103.myworkdayjobs.com/access_group_external_careers/job/united-states-remote/account-executive_jr005100-1)<br>**US** | $100K to $130K | Dec 2 |
 | **Iteris** | [Sr. Business Development Manager - Transit \[REMOTE\]](https://jobs.dayforcehcm.com/en-US/iteris/CANDIDATEPORTAL/jobs/5237)<br>**US** · up to 30% travel · 5+ years | $155K to $180K | Dec 2 |
 | **Welocalize, Inc.** | [Hydrus - Session Director - Dutch (Netherlands) - V2](https://jobs.lever.co/weloglobal/17f519b0-58ac-4573-b1eb-c989325ab8b2)<br>**Netherlands** | $70 an hour | Dec 2 |

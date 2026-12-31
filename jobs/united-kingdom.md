@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the UK.
 
-**1,408 jobs** from the last 30 days, the 392 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 2.
+**1,407 jobs** from the last 30 days, the 392 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -662,6 +662,7 @@ Remote jobs open to people in the UK.
 | **Runware** | [Social Media Manager](https://apply.workable.com/j/F7CEF9F40B)<br>**US, UK, Spain and 3 more** · 3+ years |  | Dec 21 |
 | **Simply Conveyancing** | [Experienced Property Lawyer - Homebased](https://apply.careers.simplyconveyancing.co.uk/jobs/8918215-experienced-property-lawyer-homebased)<br>**UK** · listed in Daventry · 3+ years | £30K to £48K | Dec 21 |
 | **Monzo** | [Principal, Business Borrowing & Underwriting](https://boards.greenhouse.io/monzo/jobs/8498913)<br>**UK** | £125K to £170K | Dec 21 |
+| **uMotif** | [Scientific Advisor / Senior Scientific Advisor (remote-based)](https://umotif.jobs.personio.de/job/2944962)<br>**UK or Ireland** · listed in Wales | £70K to £100K | Dec 21 |
 | **MailerLite** | [Senior Product Marketing Manager](https://mailerlite.recruitee.com/o/sr-product-marketing-manager)<br>**Europe** · 4+ years | $55K to $75K | Dec 21 |
 | **BCD Travel** | [T4M Program Manager](https://career2.successfactors.eu/career?career_job_req_id=11160&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**US or UK** · listed in London | $80K to $100K | Dec 20 |
 | **Anord Mardix** | [PMS Site Works Manager](https://flextronics.wd1.myworkdayjobs.com/anord_mardix_careers/job/united-kingdom-remote/pms-site-works-manager_wd234553-1)<br>**UK** |  | Dec 21 |
@@ -1088,7 +1089,6 @@ Remote jobs open to people in the UK.
 | **Wikimedia Foundation** | [Lead HR Business Partner (Contract)](https://boards.greenhouse.io/wikimedia/jobs/8465178)<br>**US, Canada, UK and 17 more** · 8+ years · Contract | $116K to $175K | Dec 9 |
 | **PLOS** | [Publishing Operations Analyst](https://job-boards.eu.greenhouse.io/plos/jobs/5059210101)<br>**UK (some states)** | $75K to $83K | Dec 9 |
 | **Summit Therapeutics** | [Director, Clinical Scientist](https://boards.greenhouse.io/summittherapeutics/jobs/4539670009)<br>**UK or Ireland** · listed in Oxford · 5+ years | $10 to $20 an hour | Dec 9 |
-| **Walbrook Institute London** | [Social Media & Community Manager](https://workwithwalbrook.careers.hibob.com/jobs/0738c3c1-2ecf-43e9-bf71-14e4984fca3f)<br>**UK** · Temporary | £37K to £42K | Dec 9 |
 | **Amgen** | [Health Economics & Outcomes Research (HEOR) Senior Manager, Oncology](https://amgen.wd1.myworkdayjobs.com/careers/job/united-states---remote/health-economics---outcomes-research--heor--senior-manager--oncology_r-259407)<br>**US, Canada or UK** · listed in Thousand Oaks, CA and 1 more · 2+ years | $160K to $217K | Dec 9 |
 | **Interna­tional Institute for Sustainable Development** | [Consultancy: Strengthen the Analysis of Carbon Price and Tax Pass-Through](https://iisd.bamboohr.com/careers/950)<br>**UK** · Temporary | C$5,000 | Dec 9 |
 | **BCD Travel** | [Manager, Internal Communi­cations](https://career2.successfactors.eu/career?career_job_req_id=10926&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**UK, Belgium, Germany and 9 more** |  | Dec 10 |
@@ -1194,6 +1194,7 @@ Remote jobs open to people in the UK.
 | **TRM Labs** | [Customer Success Manager, Public Sector (German Speaking)](https://jobs.ashbyhq.com/trm-labs/a1dbc99f-a29b-46f5-b01e-452665b0130b)<br>**EMEA** · 5+ years |  | Dec 8 |
 | **goFLUENT** | [Corporate Flemish Trainer](https://gofluentjobs-1737148459.teamtailor.com/jobs/8853805-corporate-flemish-trainer)<br>**Europe** |  | Dec 8 |
 | **Boosta** | [Middle Creative Marketing Manager \| Brainer](https://job-boards.eu.greenhouse.io/boosta/jobs/5072195101)<br>**Anywhere** · 1+ years |  | Dec 8 |
+| **MoonPay** | [Privacy Counsel](https://jobs.lever.co/moonpay/2719469d-a6c5-40f7-a7ed-2b3ba1fd729e)<br>**UK, Netherlands or Ireland** · 6+ years |  | Dec 8 |
 | **CrowdStrike** | [Regional Sales Director UK&I](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/united-kingdom---remote/regional-sales-director-uk-i_r31162)<br>**UK** |  | Dec 8 |
 | **Precision AQ** | [Medical Writer / Sr Medical Writer](https://boards.greenhouse.io/aq-international/jobs/6279596004)<br>**UK** · 1+ years |  | Dec 8 |
 | **Confirm** | [Mid-Market Customer Value Manager](https://recruit.hirebridge.com/v3/application/AppLink.aspx?cid=8484&jid=355217)<br>**UK** |  | Dec 8 |
@@ -1211,6 +1212,5 @@ Remote jobs open to people in the UK.
 | **Bratte** | [Creative Producer](https://jobs.ashbyhq.com/bratte/84382b3a-45d4-4184-aa42-ae67b1854a8d)<br>**Europe** · 3+ years |  | Dec 7 |
 | **Allica Bank** | [Relationship Manager - Oxford](https://jobs.ashbyhq.com/allica-bank/3307bbe2-47a6-4425-ad92-11db9a231110)<br>**UK** · listed in Oxford |  | Dec 7 |
 | **Griffin** | [Operational Risk Associate](https://jobs.ashbyhq.com/griffin/4a10142f-2cf0-4d49-90ea-6597d533d6d0)<br>**UK** · listed in London |  | Dec 7 |
-| **Precision for Medicine** | [Senior Site Contracts Manager - FSP](https://boards.greenhouse.io/pfm/jobs/6280596004)<br>**UK** · 7+ years |  | Dec 7 |
 
 [Older jobs](united-kingdom-2.md)

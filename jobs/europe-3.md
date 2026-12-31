@@ -4,7 +4,7 @@
 
 Remote jobs open to people in one or more European countries. Those only for the UK have their own page.
 
-**2,686 jobs** from the last 30 days, the 739 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
+**2,686 jobs** from the last 30 days, the 738 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -167,7 +167,7 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Infront** | [Quant Risk and Valuation Sales Manager](https://job-boards.eu.greenhouse.io/infront/jobs/5058124101)<br>**Germany** · 5+ years |  | Dec 3 |
 | **ampliphi** | [Senior C# Contractor, Product Development](https://apply.workable.com/j/1A180F3FF5)<br>**UK, South Africa, Bulgaria and 1 more** · 5+ years · Contract |  | Dec 3 |
 | **Evolve Digital GmbH** | [Account Manager E-Commerce (m/w/d) · Remote](https://karriere.evolve-digital.de/o/account-manager-e-commerce-mwd-remote)<br>**Germany** |  | Dec 3 |
-| **Genpact** | [Front Line Manager - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/external_careers/job/6102-g-romania--cluj-napoca-64-teodor-mihail-str/front-line-manager---f-a---fp-a-4b_jr10038530)<br>**Romania** |  | Dec 3 |
+| **Genpact** | [Front Line Manager - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/external_careers/job/6102-g-romania--cluj-napoca-64-teodor-mihail-str/front-line-manager---f-a---fp-a-4b_jr10038530)<br>**Romania** · listed in Cluj-Napoca |  | Dec 3 |
 | **Bergbahnen Dachstein Salzkam­mergut** | [Marketing-Praktikum in der Bergwelt Dachstein Salzkam­mergut (m/w/d)](https://bergbahnkarriere.recruitee.com/o/marketing-praktikum-in-der-bergwelt-dachstein-salzkammergut-mwd)<br>**Austria** |  | Dec 3 |
 | **Johnson & Johnson** | [Summer Intern - Statistics & Decision Sciences](https://jj.wd5.myworkdayjobs.com/jj/job/prague-czechia/summer-intern---statistics---decision-sciences_r-114531-1)<br>**Czechia** · listed in Prague · also [Netherlands](https://jj.wd5.myworkdayjobs.com/jj/job/leiden-south-holland-netherlands/summer-intern---statistics---decision-sciences_r-114532), [Switzerland](https://jj.wd5.myworkdayjobs.com/jj/job/allschwil-basel-country-switzerland/summer-intern---statistics---decision-sciences_r-114530) · Internship |  | Dec 3 |
 | **Duna** | [Content Writer](https://jobs.ashbyhq.com/duna/28837fa8-5cb0-4fb2-a49c-30e0c1c8abc9)<br>**Europe** · 3+ years |  | Dec 3 |

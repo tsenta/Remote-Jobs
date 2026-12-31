@@ -4,7 +4,7 @@
 
 Remote jobs open to people in India.
 
-**697 jobs** from the last 30 days, the 278 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay.
+**696 jobs** from the last 30 days, the 278 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -553,7 +553,6 @@ Remote jobs open to people in India.
 | **Grand Circle Corporation** | [Inbound Call Center Agent](https://recruiting.ultipro.com/gra1008gcirc/JobBoard/7f0198d2-b59a-4441-9f15-79ce5a4de55b/OpportunityDetail?opportunityId=2842f4ce-19b5-4e2c-a71c-ce5a940f1835)<br>**India** · 2+ years | $18 an hour | Dec 9 |
 | **Wikimedia Foundation** | [Lead HR Business Partner (Contract)](https://boards.greenhouse.io/wikimedia/jobs/8465178)<br>**US, Canada, UK and 17 more** · 8+ years · Contract | $116K to $175K | Dec 9 |
 | **KittySpout** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1)<br>**India, Philippines, Pakistan and 3 more** · listed in Manila | $1,500 to $3,000 a month | Dec 9 |
-| **GOOD BUSINESS LAB** | [Design Consultant](https://gblhr.bamboohr.com/careers/224)<br>**India** · Contract | ₹25K a month | Dec 9 |
 | **Worldwide Clinical Trials** | [Transparency and Disclosure Specialist (Serbia/​India)](https://worldwide.wd1.myworkdayjobs.com/external/job/virtual-serbia/transparency-and-disclosure-specialist--serbia-india-_jr103430)<br>**India or Serbia** |  | Dec 10 |
 | **Premier Research** | [Invoice Specialist - FS Level 1](https://premierresearch.wd12.myworkdayjobs.com/premierresearch/job/india/invoice-specialist---fs-level-1_r7360)<br>**India** · 1+ years · Temporary |  | Dec 10 |
 | **JoVE** | [Lead Content Producer - Business Skills](https://apply.workable.com/jove/j/1CB9B6C282)<br>**India** · 10+ years |  | Dec 10 |

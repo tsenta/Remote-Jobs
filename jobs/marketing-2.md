@@ -4,7 +4,7 @@
 
 Growth, content, brand, social media and communications.
 
-**1,855 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
+**1,854 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,7 +12,6 @@ Growth, content, brand, social media and communications.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **71 Wellness** | [Senior Manager, Media Strategy & Amazon Acceleration (Remote) - 71 Wellness](https://jobdetails.nestle.com/job/Holbrook-Senior-Media-Strategy-&-Amazon-Acceleration-Manager-%28Remote%29-71-Wellness-NY-11741/1465263733)<br>**US** · listed in Holbrook, NY · 10+ years | $175K to $190K | Dec 10 |
 | **Nestle Operational Services Worldwide SA** | [Senior Media Strategy & Amazon Acceleration Manager (Remote) - 71 Wellness](https://career2.successfactors.eu/career?career_job_req_id=430747&career_ns=job_listing&company=nestleHRprdBX&rcm_site_locale=en_US)<br>**US** · 10+ years | $175K to $190K | Dec 10 |
 | **TRM Labs** | [Product Marketing Lead, Public Sector](https://jobs.ashbyhq.com/trm-labs/91d7c6cf-c119-462a-b4a6-d153fe9c26e3)<br>**US** · 5+ years | $175K to $235K | Dec 10 |
 | **Aura** | [Sr. Director, Digital Acquisition](https://boards.greenhouse.io/aura798/jobs/6262727004)<br>**Country not stated** · 12+ years | $170K to $190K | Dec 10 |
@@ -126,10 +125,10 @@ Growth, content, brand, social media and communications.
 | **Optimize Consulting LLC** | [Production Coordinator, Direct Response](https://jobs.gusto.com/postings/optimize-consulting-llc-production-coordinator-direct-response-1f266607-a9b1-4b0d-85d5-80363fd9c712)<br>**US** | $45K to $55K | Dec 9 |
 | **Prinova US LLC** | [Marketing Director](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a644cba015a6da4acb36315&id=8a7887a1a2397e2501a25c2a6dda1cca)<br>**US** · 10+ years | $180K to $210K | Dec 9 |
 | **TELCOR** | [Sr. Content & Design Specialist](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66675eed50166842b61580393&id=8a78859ea2397f1201a25c0793a95edd)<br>**US** · listed in Nebraska · 3+ years | $80K | Dec 9 |
+| **Houghton Mifflin Harcourt (HMH)** | [Marketing Dir](https://career4.successfactors.com/career?career_job_req_id=20971&career_ns=job_listing&company=houghtonmiP&rcm_site_locale=en_US)<br>**US** · 5+ years | $100K to $116K | Dec 9 |
 | **Instacart** | [Manager, Policy Communi­cations (West, Canada & Social Impact)](https://instacart.careers/job?gh_jid=8469590)<br>**Canada (some provinces)** · listed in Ontario · also [US](https://instacart.careers/job?gh_jid=8464663) · 6+ years | C$138K to C$145K | Dec 9 |
 | **Choice Hotels Interna­tional** | [Central Director of E-Commerce, Managed Hotel Division](https://choicehotels.wd5.myworkdayjobs.com/external/job/fieldremote/central-director-of-e-commerce--managed-hotel-division_r22838)<br>**US** | $100K to $118K | Dec 9 |
 | **Rally UXR** | [Field & Channel Marketing Manager](https://jobs.ashbyhq.com/rallyuxr/b730fe83-0720-49dc-93a1-3449c97e6c51)<br>**US** · listed in Boston, MA · up to 30% travel · 4+ years | $100K to $120K | Dec 9 |
-| **Walbrook Institute London** | [Social Media & Community Manager](https://workwithwalbrook.careers.hibob.com/jobs/0738c3c1-2ecf-43e9-bf71-14e4984fca3f)<br>**UK** · Temporary | £37K to £42K | Dec 9 |
 | **Effective Altruism Israel** | [Content Editors and Specialists - Multiple Roles](https://jobs.ashbyhq.com/centreforeffectivealtruism/f500ed7b-4ce1-4068-b178-2722a49555c5)<br>**US** | $118K to $152K | Dec 9 |
 | **Bluesight** | [Director of Demand Marketing](https://jobs.lever.co/bluesight/0d72d043-7b53-40f5-bb9c-0bf3e08f29cf)<br>**US** · 7+ years | $150K to $170K | Dec 9 |
 | **Engine** | [Director, Editorial](https://boards.greenhouse.io/engine/jobs/8226736003)<br>**Country not stated** · 10+ years | $225K to $265K | Dec 9 |
@@ -571,7 +570,7 @@ Growth, content, brand, social media and communications.
 | **Reach Security** | [Field Marketing Manager](https://jobs.ashbyhq.com/reach/a76aa944-80f0-49e4-bb63-60df7c84d04a)<br>**US** · up to 30% travel · 3+ years |  | Dec 2 |
 | **Stripe** | [Platform Partner Marketing Manager](https://stripe.com/jobs/search?gh_jid=8404125)<br>**US** · listed in San Francisco, CA · 7+ years |  | Dec 2 |
 | **Procurify** | [Product Marketing Manager](https://jobs.ashbyhq.com/procurify/4c439200-27b2-46d1-9f88-26e69c170440)<br>**Canada** · 4+ years |  | Dec 2 |
-| **Prime Team Agency** | [Paid Media (PPC) Manager - Amazon & TikTok Shop (eCommerce)](https://primeteamagency.na.teamtailor.com/jobs/752011-paid-media-ppc-manager-amazon-tiktok-shop-ecommerce)<br>**US or Canada** · 3+ years |  | Dec 2 |
+| **Prime Team Agency** | [Paid Media (PPC) Manager - Amazon & TikTok Shop (eCommerce)](https://primeteamagency.na.teamtailor.com/jobs/752011-paid-media-ppc-manager-amazon-tiktok-shop-ecommerce)<br>**US or Canada** · listed in Toronto, OH · 3+ years |  | Dec 2 |
 | **GHOST** | [Talent Manager](https://apply.workable.com/ghostlifestyle/j/0B8DF58668)<br>**UK** |  | Dec 2 |
 | **Join9Am** | [Senior Product Marketing Manager](https://jobs.ashbyhq.com/join9am/eabb8247-d80b-47c8-bce6-ebb484a46282)<br>**US** · 3+ years |  | Dec 2 |
 | **Woven Health Collective** | [Senior Medical Content Writer](https://apply.clearcompany.com/clinicalmind?jobId=d3e930b7-10aa-0380-de04-2757490ebfd6)<br>**US** |  | Dec 2 |
@@ -646,7 +645,7 @@ Growth, content, brand, social media and communications.
 | **Tactacam** | [Marketing Coordinator, REVEAL](https://boards.greenhouse.io/tactacam/jobs/4488306009)<br>**US** · 1+ years |  | Dec 1 |
 | **LILT (Production)** | [Website Localization Tester (Tech Marketing) - Website UAT](https://jobs.ashbyhq.com/lilt-production/b702e6ad-b28e-4c38-b943-77cff1507caf)<br>**Country not stated** · Contract |  | Dec 1 |
 | **Apex Interna­tional Education Partners, LLC ("APEX")** | [Independent Community Host Family Referral Partner](https://aiepusa.isolvedhire.com/jobs/1914680)<br>**US** · Contract |  | Dec 1 |
-| **Search Influence** | [Digital Advertising Analyst](https://search.applytojob.com/apply/AfRvcNqG6m/Digital-Advertising-Analyst)<br>**US** · listed in New Orleans, LA · 1+ years |  | Dec 1 |
+| **Search Influence** | [Digital Advertising Analyst](https://search.applytojob.com/apply/AfRvcNqG6m/Digital-Advertising-Analyst)<br>**US (Louisiana)** · listed in New Orleans, LA · 1+ years |  | Dec 1 |
 | **Interdep­endence** | [PR Account Executive, Consumer](https://boards.greenhouse.io/interdependence/jobs/5498027008)<br>**US** · 2+ years |  | Dec 1 |
 | **Experian** | [Senior Director, Customer Acquisition (Remote)](https://jobs.smartrecruiters.com/Experian/744000164631454)<br>**US** · 10+ years |  | Dec 1 |
 | **Join9Am** | [B2B Events Manager](https://jobs.ashbyhq.com/join9am/9cb77e1a-1f31-4207-a031-a97c505420ab)<br>**US** · 3+ years |  | Dec 1 |
