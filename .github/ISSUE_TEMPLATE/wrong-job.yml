@@ -1,0 +1,29 @@
+name: Report a wrong or closed job
+description: A job that is closed, not remote, or listed with a wrong country or pay
+title: "Wrong job: "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link to the job
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong?
+      options:
+        - It is closed
+        - It is not fully remote
+        - You can't live where the list says
+        - The pay is wrong
+        - It is not a real job
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else we should know?
+      description: For a job that is not remote, copy the words of the posting that say so.
