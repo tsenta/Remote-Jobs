@@ -4,7 +4,7 @@
 
 Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a state or country.
 
-**856 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
+**858 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -546,6 +546,7 @@ Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a 
 | **Random Bit** | [Governance, Risk and Compliance Manager](https://randombit.applytojob.com/apply/ESrh6K4yrE/Governance-Risk-And-Compliance-Manager)<br>**US** |  | Dec 11 |
 | **Lyft** | [Counsel, Corporate M&A](https://app.careerpuck.com/job-board/lyft/job/8984324002)<br>**US (Texas)** · 6+ years | $144K to $180K | Dec 11 |
 | **Tempus** | [Associate Director/​Director, Regulatory Affairs](https://tempus.wd5.myworkdayjobs.com/tempus_careers/job/remote---illinois/associate-director-director--regulatory-affairs_jr202601366)<br>**US (Illinois)** · 7+ years | $180K to $250K | Dec 11 |
+| **Neal R Gross and Co.** | [EOIR Legal Transcriber (Contract)](https://apply.workable.com/j/38D7F2DCE9)<br>**US** · Contract |  | Dec 11 |
 | **Liftoff Mobile** | [Corporate Counsel](https://liftoff.io/job/8472729?gh_jid=8472729)<br>**US** · 2+ years | $129K to $177K | Dec 11 |
 | **Element** | [GRC Manager (Governance, Risk and Compliance)](https://element.careers.hibob.com/jobs/8647f546-a8ae-468b-9206-7ba91985054b)<br>**Europe** | £65K to £75K | Dec 11 |
 | **Monzo** | [Compliance Oversight Manager](https://boards.greenhouse.io/monzo/jobs/8472994)<br>**UK** · listed in Cardiff | £60K to £73K | Dec 11 |
@@ -806,6 +807,7 @@ Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a 
 | **Affirm** | [Licensing Specialist I](https://boards.greenhouse.io/affirm/jobs/8215380003)<br>**US** · 2+ years | $80K to $110K | Dec 2 |
 | **Amgen** | [Senior Counsel - Biotech Patent Law](https://amgen.wd1.myworkdayjobs.com/careers/job/us---california---thousand-oaks/senior-counsel---biotech-patent-law_r-255962-1)<br>**US** · listed in Thousand Oaks, CA and 2 more · 6+ years | $250K to $339K | Dec 2 |
 | **Clover Health** | [Associate General Counsel, SEC & Corporate Governance](https://boards.greenhouse.io/cloverhealth/jobs/8406330)<br>**US** · 8+ years | $196K to $255K | Dec 2 |
+| **The Chicago School** | [Institu­tional Review Board Assistant](https://tcsedsystem.wd1.myworkdayjobs.com/tcspp/job/remote/institutional-review-board-assistant_r0013543)<br>**US** | $20 an hour | Dec 2 |
 | **Capitol Bridge** | [1099 Arbiter (60984)](https://www.paycomonline.net/v4/ats/web.php/portal/A922EC7F1CBD441B45B8150274BEEFC9/jobs/311127)<br>**US** · Temporary | $32 an hour | Dec 2 |
 | **SMA America** | [Contract Attorney, Solar and Energy, Temporary Contract Assignment](https://boards.greenhouse.io/smaamerica/jobs/5314429007)<br>**US** · 10+ years · Temporary | $140 to $160 an hour | Dec 2 |
 | **First Help Financial** | [Legal and Deficiency Recovery Manager](https://apply.workable.com/j/ACD2BD97CB)<br>**US** · listed in Needham, MA · 5+ years | $120K | Dec 2 |

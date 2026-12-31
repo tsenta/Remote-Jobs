@@ -2,7 +2,7 @@
 
 # Companies hiring remotely now
 
-Every company with a remote tech job in this list, those with the most first. **2,719 companies** from the last 30 days.
+Every company with a remote tech job in this list, those with the most first. **2,718 companies** from the last 30 days.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -2306,7 +2306,6 @@ Every company with a remote tech job in this list, those with the most first. **
 | **Salinas Valley Health**<br>1 job | [Workday Reporting & Analytics Developer - Remote](https://salinasvalleyhealth.wd5.myworkdayjobs.com/salinasvalleyhealth/job/salinas-ca/workday-reporting---analytics-developer---remote_svh-103842)<br>US |
 | **Salma Health**<br>1 job | [Data Engineer, Neuroimaging & Biomarkers](https://jobs.ashbyhq.com/salma-health/5256c59c-7e7e-42e4-a988-206fc6ad900f)<br>US (some states) |
 | **SamTech ME Group**<br>1 job | [Front-End Developer (React / Next.js) - AI-Assisted Development](https://samtech-me.betterteam.com/front-end-developer-%28react-next.js%29-ai-assisted-development)<br>Country not stated |
-| **Samsung**<br>1 job | [Implant/Thin Films Shift Engineer - Night Shift](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/1530-fm-973-taylor-tx-usa/implant-thin-films-shift-engineer---night-shift_r122981)<br>US |
 | **SandboxAQ**<br>1 job | [Principal Technical Product Manager, Agentic Science](https://jobs.ashbyhq.com/sandboxaq/faec8ed4-e26f-44ed-987b-0cf76bd49814)<br>US |
 | **Sands**<br>1 job | [Application Support Engineer - AI-First Development](https://sands.wd1.myworkdayjobs.com/sands_careers/job/remote-united-states/application-support-engineer---ai-first-development_r26_0263)<br>US |
 | **Sano Genetics**<br>1 job | [Solutions Engineer](https://sanogenetics-1700496574.teamtailor.com/jobs/8851040-solutions-engineer)<br>UK |

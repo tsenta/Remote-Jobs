@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the US. Some take only certain states.
 
-**16,438 jobs** from the last 30 days, the 3,569 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 10.
+**16,436 jobs** from the last 30 days, the 3,568 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 10.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,7 +12,6 @@ Remote jobs open to people in the US. Some take only certain states.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Aledade** | [Senior Security Engineer I - CIAM](https://jobs.lever.co/aledade/cca8c3c9-97be-457f-9a8b-f790dda655aa)<br>**US** · listed in Washington |  | Dec 10 |
 | **Taxwell** | [Manager, Software Engineering](https://taxwell.wd1.myworkdayjobs.com/taxwell/job/remote-location---all-states/manager--software-engineering_r0003982)<br>**US** · 8+ years |  | Dec 10 |
 | **Mirantis** | [Senior Software Engineer (Storage) - remote in the US](https://jobs.smartrecruiters.com/Mirantis/744000166532070)<br>**US** · 5+ years |  | Dec 10 |
 | **3DR Labs** | [Artificial Intelligence/​Machine Learning Developer](https://recruiting.paylocity.com/recruiting/jobs/Details/4719371/c8b7fb7f-4dd3-4dd6-8e3d-c4065ebdcca0)<br>**US (some states)** · 3+ years |  | Dec 10 |
@@ -1212,5 +1211,6 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Leidos** | [EPC Transmission Line Engineer](https://leidos.wd5.myworkdayjobs.com/external/job/remote-us/epc-transmission-line-engineer_r-00199588)<br>**US** · 2+ years | $61K to $110K | Dec 30 |
 | **CareAllies** | [Unit Manager Clinical Operations](https://hcsc.wd1.myworkdayjobs.com/hcsc_careallies/job/national-remote/unit-manager-clinical-operations_r0056941-1)<br>**US (some states)** · 2+ years | $77K to $139K | Dec 30 |
 | **Zillow Group** | [Remote Mortgage Loan Officer (Nevada)](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/remote-nv/remote-mortgage-loan-officer--nevada-_p749616-1)<br>**US (Nevada)** · 3+ years | $11 to $24 an hour | Dec 30 |
+| **Agilent Technologies** | [Sr Enterprise Project Manager, Global Technology](https://agilent.wd5.myworkdayjobs.com/agilent_careers/job/us-ca-remote-location/sr-enterprise-project-manager--global-technology_4041534)<br>**US** · listed in California · up to 25% travel · 8+ years | $149K to $233K | Dec 30 |
 
 [Newer jobs](united-states-2.md) · [Older jobs](united-states-4.md)

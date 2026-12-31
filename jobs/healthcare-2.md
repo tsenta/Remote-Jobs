@@ -4,7 +4,7 @@
 
 Telehealth, nursing, coding and billing, and clinical research. Most ask for a license in a state or country.
 
-**2,344 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
+**2,351 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,12 +12,15 @@ Telehealth, nursing, coding and billing, and clinical research. Most ask for a l
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
+| **Brave Health** | [Licensed Mental Health Counselor/​Marriage & Family Therapist (LMHC & LMFT) - Remote](https://jobs.ashbyhq.com/bravehealth/4ca7e506-f285-47e9-a3c5-6151cf5664ec)<br>**US (Florida)** | $68K to $74K | Dec 16 |
+| **Humana** | [Utilization Management Behavioral Health Prof (Tuesday - Saturday)](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/remote-louisiana/utilization-management-behavioral-health-prof--tuesday---saturday-_r-439676)<br>**US (Louisiana)** · 1+ years | $65K to $89K | Dec 16 |
 | **Gainwell Technologies LLC** | [Call Center Represe­ntative - Healthcare - Remote US](https://career41.sapsf.com/career?career_job_req_id=40299&career_ns=job_listing&company=gainwellte&rcm_site_locale=en_US)<br>**US** · 2+ years | $29K to $42K | Dec 16 |
 | **Healthfirst** | [Care Coordinator](https://healthfirst.wd1.myworkdayjobs.com/healthfirst/job/remote/care-coordinator_r022905)<br>**US** | $42K to $66K | Dec 16 |
 | **Prosper Health** | [Remote Clinical Psychologist - Florida](https://boards.greenhouse.io/prosperhealth/jobs/5328500007)<br>**US (Florida)** | $100K to $120K | Dec 16 |
 | **Syneos Health** | [Central Monitor II- FSP](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/aus-remote/central-monitor-ii--fsp_25115715)<br>**Australia** |  | Dec 16 |
 | **Molina Healthcare** | [Health Plan Provider Contracts Manager - Complex (Idaho Health Plan) - REMOTE](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2040558)<br>**US** · listed in Boise, ID and 4 more · 5+ years |  | Dec 16 |
 | **Covant** | [Senior Director, Head of Clinical Operations, Covant](https://boards.greenhouse.io/covant/jobs/8496786)<br>**Country not stated** · 12+ years |  | Dec 16 |
+| **TMF Health Quality Institute** | [Appeals Specialist I](https://gusea1p01.rec.pro.ukg.net/TMF1000THQI/JobBoard/de5ea727-ae1a-4f3d-9738-792c056d4128/OpportunityDetail?opportunityId=b824fe2f-7c30-4bbf-a512-835b66881eed)<br>**US** · 1+ years |  | Dec 16 |
 | **Cogstate Ltd.** | [Consulting Pediatric Neurologist - US](https://cogstate.applytojob.com/apply/k5x6Pobv83/Consulting-Pediatric-Neurologist-US)<br>**US** · 2+ years · Contract |  | Dec 16 |
 | **Northwestern Medicine** | [Remote Physical Therapist Pelvic Health-Full-time](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167481889)<br>**US** · listed in Chicago, IL |  | Dec 16 |
 | **Optum** | [Patient Support Center Represe­ntative](https://uhg.taleo.net/careersection/10070/jobdetail.ftl?job=1064232&lang=en)<br>**US (some time zones)** · listed in Maryland Heights, MO and 5 more · also [US](https://uhg.taleo.net/careersection/10070/jobdetail.ftl?job=1064187&lang=en) · 1+ years | $16 to $29 an hour | Dec 17 |
@@ -376,6 +379,7 @@ Telehealth, nursing, coding and billing, and clinical research. Most ask for a l
 | **Enable Comp** | [REMOTE DRG Reviewer](https://jobs.lever.co/enablecomp/a56b0389-3158-40d4-8187-3a410cb8d923)<br>**US** · listed in Franklin, TN · 2+ years |  | Dec 11 |
 | **Eumedical** | [General Practitioner for Telemedicine](https://apply.workable.com/j/74860A25F2)<br>**Georgia** · also [Canada](https://apply.workable.com/j/49BC77B008) · Contract |  | Dec 11 |
 | **TalkPath Live** | [Pennsylvania (remote) School-Based Psychologist](https://apply.appone.com/job/6b1c3c551871ee125cb5868c)<br>**US** · listed in Philadelphia, PA · Contract |  | Dec 11 |
+| **Parexel** | [Feasibility & Strategy Leader/ Senior Feasibility & Strategy Leader](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/united-states---remote/feasibility---strategy-leader--senior-feasibility---strategy-leader_r0000048379)<br>**US** |  | Dec 11 |
 | **MENARINI Group** | [Associate Director, Clinical Quality Assurance](https://menarini.wd103.myworkdayjobs.com/menarini_global_careers/job/united-kingdom-uk-remote/associate-director--clinical-quality-assurance_jr100445)<br>**UK** · 5+ years |  | Dec 11 |
 | **AbbVie** | [Director, Clinical Training and Development](https://jobs.smartrecruiters.com/AbbVie/3743990017397216)<br>**US** · 12+ years |  | Dec 11 |
 | **Brandon Hedgecock DDS PC** | [Nurse Practitioner (NP) or Physician Assistant (PA) - Sleep Medicine](https://recruiting.paylocity.com/recruiting/jobs/Details/4727687/a809bee4-c6c4-4e55-948b-2425de67d6fc)<br>**Country not stated** |  | Dec 11 |
@@ -557,9 +561,9 @@ Telehealth, nursing, coding and billing, and clinical research. Most ask for a l
 | **Centene** | [Care Manager](https://centene.wd5.myworkdayjobs.com/centene_external/job/remote-az/care-manager_1679385)<br>**US (Arizona or South Carolina)** · 2+ years | $56K to $101K | Dec 9 |
 | **Pomelo Care** | [Obstetric Behavioral Health Nurse - Weekend Day Shift (F 6a-3p, Sa/Su 6a-6p ET)](https://jobs.ashbyhq.com/pomelo-care/17ec15f7-084b-4cc2-b24f-36132e5c657e)<br>**US** · 4+ years | $68K | Dec 9 |
 | **Imagine360 Adminis­trators, LLC** | [Triage RN](https://imagine360.isolvedhire.com/jobs/1919284)<br>**US** · 1+ years | $78K to $82K | Dec 9 |
+| **Parexel** | [Senior Manager, Feasibility - FSP](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/mexico-remote/senior-manager--feasibility---fsp_r0000048623)<br>**Mexico** · 5+ years |  | Dec 10 |
 | **Fresenius Medical Care** | [Workforce Matron](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/huthwaite-nottinghamshire-united-kingdom/workforce-matron_r0263863)<br>**UK** · listed in Nottingh­amshire |  | Dec 10 |
 | **Boston Scientific** | [Solution Partner, HS&P (UK)](https://career4.successfactors.com/career?career_job_req_id=638404&career_ns=job_listing&company=BScientific&rcm_site_locale=en_US)<br>**UK** |  | Dec 10 |
-| **PAREXEL** | [Regulatory Affair Associate, Biologics- Annual Reports/ Renewals](https://wd1.myworkdaysite.com/recruiting/parexel/parexel_external_careers/job/india-bengaluru-remote/regulatory-affair-associate--biologics--annual-reports--renewals_r0000048205)<br>**India** · 3+ years |  | Dec 10 |
 | **Libra Solutions** | [Provider Expansion Represe­ntative](https://apply.workable.com/libra-solutions/j/D4CABCD5B7)<br>**US** · listed in White Plains, NY |  | Dec 10 |
 | **Worldwide Clinical Trials** | [Project Manager](https://worldwide.wd1.myworkdayjobs.com/external/job/virtual-australia/project-manager_jr103471)<br>**Australia** · also [Taiwan](https://worldwide.wd1.myworkdayjobs.com/external/job/virtual-taiwan/project-manager_jr103470) · 5+ years |  | Dec 10 |
 | **Healthfirst** | [Clinical UM Pharmacist- NY State Licenced Required](https://healthfirst.wd1.myworkdayjobs.com/healthfirst/job/remote---ny/clinical-um-pharmacist_r022870)<br>**US (New York)** |  | Dec 10 |
@@ -595,9 +599,9 @@ Telehealth, nursing, coding and billing, and clinical research. Most ask for a l
 | **Medimpact** | [Clinical Account Executive I](https://medimpact.wd5.myworkdayjobs.com/medimpact/job/indianapolis-in/clinical-account-executive-i_jr103076)<br>**US** · listed in Indianapolis, IN · up to 25% travel · 3+ years | $109K to $196K | Dec 9 |
 | **CVS Health** | [Care Management Associate, Engagement Hub MUST RESIDE IN FL](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/fl---work-from-home/care-management-associate--engagement-hub-must-reside-in-fl_r1118594)<br>**US (Florida)** · 2+ years | $19 to $35 an hour | Dec 9 |
 | **Pomelo Care** | [Obstetric Behavioral Health Nurse - Night Shift (Th/F/Sa 6p-6a ET)](https://jobs.ashbyhq.com/pomelo-care/7af4867d-f622-4d25-98a0-cb7398c002ec)<br>**US** · 4+ years | $85K | Dec 9 |
+| **PAREXEL** | [Regulatory Affair Associate, Biologics- Annual Reports/ Renewals](https://wd1.myworkdaysite.com/recruiting/parexel/parexel_external_careers/job/india-bengaluru-remote/regulatory-affair-associate--biologics--annual-reports--renewals_r0000048205)<br>**India** · 3+ years |  | Dec 10 |
 | **Boston Scientific** | [Field Clinical Specialist - CRM (m/w/d)](https://career4.successfactors.com/career?career_job_req_id=635124&career_ns=job_listing&company=BScientific&rcm_site_locale=en_US)<br>**Germany** |  | Dec 10 |
 | **Fortive** | [Medical Content Coder](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/11546)<br>**US** · 7+ years |  | Dec 9 |
-| **Parexel** | [Senior Patient Safety Project Lead - FSP](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/united-states---remote/senior-patient-safety-project-lead---fsp_r0000048610)<br>**US** · 7+ years |  | Dec 9 |
 | **BayCare Health System** | [Medical Records ED Coder III - Remote](https://css-baycarehs-prd.inforcloudsuite.com/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%281,188795,1%29.JobPostingDisplayNav?csk.HROrganization=1&csk.JobBoard=EXTERNAL)<br>**US (Florida, Georgia and 2 more)** · 5+ years |  | Dec 9 |
 | **Valeris** | [Program Supervisor](https://valeris.wd108.myworkdayjobs.com/valeris/job/remote-north-carolina/program-supervisor_jr1243)<br>**US (North Carolina)** · 3+ years |  | Dec 9 |
 | **University of Miami** | [Tumor Registrar - Certified (H) Remote](https://umiami.wd1.myworkdayjobs.com/umcareerstaff/job/miami-fl/tumor-registrar---certified--h--remote_r100103842)<br>**US** · listed in Miami, FL · 1+ years |  | Dec 9 |
@@ -606,6 +610,7 @@ Telehealth, nursing, coding and billing, and clinical research. Most ask for a l
 | **Medimpact** | [Trade Formulary Strategy & Consulting Vice President](https://medimpact.wd5.myworkdayjobs.com/medimpact/job/san-diego-ca/trade-formulary-strategy---consulting-vice-president_jr103064)<br>**US** · listed in San Diego, CA · 10+ years | $160K to $321K | Dec 9 |
 | **Amgen** | [Health Economics & Outcomes Research (HEOR) Senior Manager, Oncology](https://amgen.wd1.myworkdayjobs.com/careers/job/united-states---remote/health-economics---outcomes-research--heor--senior-manager--oncology_r-259407)<br>**US, Canada or UK** · listed in Thousand Oaks, CA and 1 more · 2+ years | $160K to $217K | Dec 9 |
 | **Boston Scientific** | [Field Clinical Specialist - Cardiac Rhythm Management (m/w/d)](https://career4.successfactors.com/career?career_job_req_id=636792&career_ns=job_listing&company=BScientific&rcm_site_locale=en_US)<br>**Germany** |  | Dec 10 |
+| **Parexel** | [Senior Patient Safety Project Lead - FSP](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/united-states---remote/senior-patient-safety-project-lead---fsp_r0000048610)<br>**US** · 7+ years |  | Dec 9 |
 | **Ellie Mental Health** | [Telehealth Licensed Mental Health Therapist LCSW-C](https://ellie-mental-health-022.careerplug.com/jobs/3729080)<br>**US** · listed in Columbia | $75K to $85K | Dec 9 |
 | **Optum** | [RN Case Manager - Remote in Arizona](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2404064&lang=en)<br>**US (Arizona)** · listed in Phoenix, AZ and 1 more · 4+ years | $29 to $52 an hour | Dec 9 |
 | **Boston Scientific** | [Field Clinical Specialist - Elektroph­ysiologie (m/w/d)](https://career4.successfactors.com/career?career_job_req_id=637649&career_ns=job_listing&company=BScientific&rcm_site_locale=en_US)<br>**Germany** |  | Dec 10 |
@@ -1092,7 +1097,6 @@ Telehealth, nursing, coding and billing, and clinical research. Most ask for a l
 | **Ensemble Health Partners** | [Director, Coding](https://ensemblehp.wd5.myworkdayjobs.com/ensemblehealthpartnerscareers/job/remote---nationwide/director--coding_r051908)<br>**US** · 7+ years | $100K to $150K | Dec 1 |
 | **Ascellus** | [Remote Licensed Clinical Social Worker (LCSW, Wisconsin License)](https://jobs.gem.com/ascellus/am9icG9zdDr_f8VLwzeGqtcr5MokGmL9)<br>**US** | $70K to $90K | Dec 1 |
 | **Hill Physicians Medical Group** | [Full Risk Claims Specialist (Remote) - 26-139](https://primed.wd1.myworkdayjobs.com/primed/job/remote-united-states/full-risk-claims-specialist--remote----26-139_r2497)<br>**US** · 3+ years | $29 to $32 an hour | Dec 1 |
-| **Parexel** | [Clinical Study Adminis­trator Payments- 3 days Office based - Warsaw - Poland - FSP](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/poland-remote/clinical-study-administrator-payments--3-days-office-based---warsaw---poland---fsp_r0000048384)<br>**Poland** | PLN 100K to PLN 150K | Dec 1 |
 | **Care Access** | [Senior Associate, Quality Assurance](https://boards.greenhouse.io/careaccess/jobs/4529221009)<br>**US** · 4+ years | $90K to $120K | Dec 1 |
 | **Birches Health** | [Iowa - Telehealth Therapist for Gambling Addiction](https://us-3.fountain.com/birches-health/apply/iowa-telehealth-therapist-for-gambling-addiction-7fd0172c-80bf-4e0a-99e5-282e5fe04c13)<br>**US (Iowa)** · 2+ years · Contract | $46 to $53 an hour | Dec 1 |
 | **Centene** | [Senior Care Manager (RN)](https://centene.wd5.myworkdayjobs.com/centene_external/job/remote-nh/senior-care-manager--rn-_1678102-1)<br>**US (New Hampshire)** · 4+ years | $75K to $135K | Dec 1 |
@@ -1107,6 +1111,7 @@ Telehealth, nursing, coding and billing, and clinical research. Most ask for a l
 | **Psychiatry UK** | [Patient Support Specialist](https://joinus.psychiatry-uk.com/jobs/8821865-patient-support-specialist)<br>**UK** · listed in Newcastle upon Tyne | £28K | Dec 1 |
 | **Twin Health** | [Certified Medical Assistant - Temp](https://boards.greenhouse.io/twinhealth/jobs/6275146004)<br>**US** · 3+ years · Temporary | $22 an hour | Dec 1 |
 | **Sailor Health** | [Medical Claims Billing Specialist - RCM (Philippines)](https://jobs.ashbyhq.com/sailorhealth/c47dc217-e972-4c56-a35c-93181a4fe2d6)<br>**Philippines** | $1,200 to $1,500 a month | Dec 1 |
+| **Clinisys** | [Project Engineer - Pathology](https://clinisys.teamtailor.com/jobs/8821749-project-engineer-pathology)<br>**Europe** | €68K to €103K | Dec 1 |
 | **Rightway** | [Remote Pharmacy Supervisor, Care Team (2nd Shift)](https://www.rightwayhealthcare.com/jobs?gh_jid=8220986003)<br>**Country not stated** · 3+ years | $65K to $75K | Dec 1 |
 | **Centurion Health** | [Remote Correctional Nocturnist Physician (86253)](https://www.paycomonline.net/v4/ats/web.php/portal/902B461213211E2E52703B6504151F89/jobs/1002082)<br>**US** |  | Dec 2 |
 | **HonorHealth** | [Pharmacist II - Revenue Integrity](https://honorhealth.wd12.myworkdayjobs.com/honorhealth_careers/job/virtual-arizona/pharmacist-ii---revenue-integrity_jr13776)<br>**US (Arizona)** · 2+ years |  | Dec 2 |
@@ -1114,6 +1119,7 @@ Telehealth, nursing, coding and billing, and clinical research. Most ask for a l
 | **Thermo Fisher Scientific** | [Clinical Trial coordinator II](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-argentina/clinical-trial-coordinator-ii_r-01375368)<br>**Argentina** · 2+ years |  | Dec 2 |
 | **Premier Research** | [Manager, Safety Submissions](https://premierresearch.wd12.myworkdayjobs.com/premierresearch/job/united-kingdom/manager--safety-submissions_r7307)<br>**UK** · 7+ years |  | Dec 2 |
 | **ICON plc** | [Senior Medical Coding Specialist](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/poland-warsaw/senior-medical-coding-specialist_jr165006)<br>**Poland, Ireland or South Africa** · listed in Warsaw and 2 more |  | Dec 2 |
+| **Parexel** | [Senior Precision Medicine Associate](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/india-hyderabad-remote/senior-precision-medicine-associate_r0000048155)<br>**India** · listed in Hyderabad · 6+ years |  | Dec 2 |
 | **SOTERIUS LIFE SCIENCES INDIA** | [Senior Associate - Clinical Safety and Pharmacov­igilance](https://soterius.keka.com/careers/jobdetails/172463)<br>**US** |  | Dec 2 |
 | **Skin And Cancer Institute** | [Call Center Agent (U.S. Healthcare) \| Guatemala](https://la-business-management-services-llc.gnahiring.com/job/1080046/call-center-agent-u-s-healthcare-guatemala)<br>**Guatemala** · 2+ years |  | Dec 1 |
 | **University of Miami** | [Outpatient Coder 2](https://umiami.wd1.myworkdayjobs.com/umcareerstaff/job/miami-fl/outpatient-coder-2_r100101511)<br>**US** · listed in Miami, FL · 3+ years |  | Dec 1 |
@@ -1141,6 +1147,7 @@ Telehealth, nursing, coding and billing, and clinical research. Most ask for a l
 | **Brave Health** | [Licensed Independent Social Worker (LISW) - Remote](https://jobs.ashbyhq.com/bravehealth/59b901ad-ccab-4d56-8e9e-0325f1d2e0a0)<br>**US (Ohio)** | $74K to $81K | Dec 2 |
 | **Gainwell Technologies LLC** | [Prior Authori­zation Pharmacist - Oregon Medicaid (Remote)](https://career41.sapsf.com/career?career_job_req_id=39163&career_ns=job_listing&company=gainwellte&rcm_site_locale=en_US)<br>**US (Oregon)** · 4+ years | $91K to $130K | Dec 1 |
 | **Ensemble Health Partners** | [Coder Quality Auditor](https://ensemblehp.wd5.myworkdayjobs.com/ensemblehealthpartnerscareers/job/remote---nationwide/coder-quality-auditor_r053709-1)<br>**US** · 5+ years | $63K to $88K | Dec 1 |
+| **Parexel** | [Clinical Study Adminis­trator Payments- 3 days Office based - Warsaw - Poland - FSP](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/poland-remote/clinical-study-administrator-payments--3-days-office-based---warsaw---poland---fsp_r0000048384)<br>**Poland** | PLN 100K to PLN 150K | Dec 1 |
 | **Birches Health** | [Maine - Telehealth Therapist for Gambling Addiction](https://us-3.fountain.com/birches-health/apply/maine-telehealth-therapist-for-gambling-addiction-437d4836-c5ef-4aa1-818a-8dedd0493123)<br>**US (Maine)** · 2+ years · Contract | $60 to $70 an hour | Dec 1 |
 | **Centene** | [RN Senior Transition Specialist](https://centene.wd5.myworkdayjobs.com/centene_external/job/remote-nh/rn-senior-transition-specialist_1678111)<br>**US (New Hampshire)** · 4+ years | $31 to $55 an hour | Dec 1 |
 | **Vibrant Emotional Health** | [Peer Support Specialist](https://vibrant.wd5.myworkdayjobs.com/veh_external_career_site/job/remote-usa/peer-support-specialist_jr100333-1)<br>**US** | $30 to $32 an hour | Dec 1 |

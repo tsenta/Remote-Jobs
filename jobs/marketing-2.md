@@ -4,7 +4,7 @@
 
 Growth, content, brand, social media and communications.
 
-**1,833 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
+**1,835 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -110,6 +110,7 @@ Growth, content, brand, social media and communications.
 | **Michigan State University Federal Credit Union** | [Events & Marketing Specialist - Reseda Group](https://recruiting.ultipro.com/MIC1007/JobBoard/24c0bd68-a7ff-5460-0b4e-fe75a81b0396/OpportunityDetail?opportunityId=1416c3c7-02ea-4145-a27c-bd09b0c173ea)<br>**US (Michigan)** · 1+ years | $45K to $60K | Dec 9 |
 | **Optimize Consulting LLC** | [Production Coordinator, Direct Response](https://jobs.gusto.com/postings/optimize-consulting-llc-production-coordinator-direct-response-1f266607-a9b1-4b0d-85d5-80363fd9c712)<br>**US** | $45K to $55K | Dec 9 |
 | **Prinova US LLC** | [Marketing Director](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a644cba015a6da4acb36315&id=8a7887a1a2397e2501a25c2a6dda1cca)<br>**US** · 10+ years | $180K to $210K | Dec 9 |
+| **KittySpout** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9)<br>**India, Philippines, Pakistan and 3 more** · listed in Manila | $1,500 to $3,000 a month | Dec 9 |
 | **TELCOR** | [Sr. Content & Design Specialist](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66675eed50166842b61580393&id=8a78859ea2397f1201a25c0793a95edd)<br>**US** · listed in Nebraska · 3+ years | $80K | Dec 9 |
 | **Houghton Mifflin Harcourt (HMH)** | [Marketing Dir](https://career4.successfactors.com/career?career_job_req_id=20971&career_ns=job_listing&company=houghtonmiP&rcm_site_locale=en_US)<br>**US** · 5+ years | $100K to $116K | Dec 9 |
 | **Instacart** | [Manager, Policy Communi­cations (West, Canada & Social Impact)](https://instacart.careers/job?gh_jid=8469590)<br>**Canada (some provinces)** · listed in Ontario · also [US](https://instacart.careers/job?gh_jid=8464663) · 6+ years | C$138K to C$145K | Dec 9 |
@@ -386,6 +387,7 @@ Growth, content, brand, social media and communications.
 | **Ensemble Health Partners** | [Marketing Communi­cations Program Manager](https://ensemblehp.wd5.myworkdayjobs.com/ensemblehealthpartnerscareers/job/remote---nationwide/marketing-communications-program-manager_r055334)<br>**US** · 5+ years | $89K to $134K | Dec 4 |
 | **Collisi­onRight** | [Integrated Marketing Manager](https://apply.clearcompany.com/collisionright?jobId=4987a96b-59c8-3fbb-08e1-1ed603faaea5)<br>**US** · up to 25% travel · 5+ years | $70K to $80K | Dec 4 |
 | **Vanta** | [Product Marketing Manager, Technical](https://jobs.ashbyhq.com/vanta/034d22e8-523e-4bc8-b6b4-13df39e2ea54)<br>**US** · 7+ years | $201K to $237K | Dec 4 |
+| **League of Conservation Voters** | [Regional Campaigns Director](https://apply.clearcompany.com/lcv?jobId=1bbf74fb-1101-8c24-a05c-c4c0c2a62c33)<br>**US** · 5+ years | $94K to $115K | Dec 4 |
 | **Reddit** | [Senior Manager, Growth Marketing Strategy & Analytics](https://boards.greenhouse.io/reddit/jobs/8446546)<br>**US** · 12+ years | $304K to $380K | Dec 4 |
 | **Medius** | [Digital Demand Manager](https://medius-1661844806.teamtailor.com/jobs/8844225-digital-demand-manager)<br>**North America** · 5+ years | $120K to $160K | Dec 4 |
 | **Streamside Parks** | [Regional Marketing Manager](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69cd56968019ce90e77a705de&id=8a78879ea2397f4701a243d97e021bba)<br>**US** · 2+ years |  | Dec 4 |

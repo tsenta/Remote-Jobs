@@ -4,7 +4,7 @@
 
 Operations, administrative assistants, procurement and logistics.
 
-**2,387 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 2.
+**2,390 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -243,6 +243,7 @@ Operations, administrative assistants, procurement and logistics.
 | **Bybit** | [EU Product Operations Expert - Assets & Liquidity](https://job-boards.eu.greenhouse.io/bybit/jobs/5072030101)<br>**Europe** · 3+ years |  | Dec 29 |
 | **Veralto** | [VES Leader Commercial APAC](https://veralto.wd1.myworkdayjobs.com/hachjobs/job/petaling-jaya-selangor-malaysia/ves-leader-commercial-apac_r10270413)<br>**Malaysia or Japan** · listed in Petaling Jaya and 1 more · 3+ years |  | Dec 29 |
 | **tem** | [Talent Projects Associate](https://jobs.ashbyhq.com/tem/6dc1b641-8887-4403-92d9-b90a45fd432c)<br>**UK** |  | Dec 29 |
+| **ReWorks Solutions** | [Data Entry Specialist](https://apply.workable.com/j/0C464A4993)<br>**South Africa** |  | Dec 29 |
 | **Twoconnect** | [Procurement Officer - Work from home](https://apply.workable.com/j/889B2EC763)<br>**Philippines** · 3+ years |  | Dec 29 |
 | **Virtuallyi­nCredible** | [Account Manager Virtual Assistant (Property Management) - REMOTE](https://virtuallyincredible.zohorecruit.com/jobs/Careers/765808000008398055/Account-Manager-Virtual-Assistant-Property-Management-REMOTE)<br>**Country not stated** |  | Dec 29 |
 | **Regent College London** | [ATTENDANCE OFFICER](https://regentcollegelondon.applytojob.com/apply/O7I7N8uh2v/ATTENDANCE-OFFICER)<br>**Country not stated** |  | Dec 29 |
@@ -280,7 +281,6 @@ Operations, administrative assistants, procurement and logistics.
 | **Tucuvi Care SL** | [Senior Strategy & Operations Manager](https://tucuvipeople.factorial.com/job_posting/senior-strategy-operations-manager-340553)<br>**Spain** · 5+ years |  | Dec 28 |
 | **Interna­tional Rescue Committee** | [Program Officer, Community Resources and Referrals - VIS](https://theirc.wd1.myworkdayjobs.com/external_careers/job/united-states-remote/program-officer--community-resources-and-referrals---vis_jr00006630)<br>**US** · 2+ years |  | Dec 28 |
 | **Sarah Cannon Research Institute** | [Director of Research Site Partnership](https://mckesson.wd3.myworkdayjobs.com/scri_careers/job/usa-tn-remote/director-of-research-site-partnership_jr0159184)<br>**US (Tennessee)** |  | Dec 28 |
-| **ReWorks Solutions** | [Case Coordinator](https://apply.workable.com/j/027392812E)<br>**South Africa** |  | Dec 28 |
 | **Tyson Foods** | [Managing Director Prepared Operations](https://tysonfoods.wd5.myworkdayjobs.com/tsfd/job/off-site-employees-corp-use---springdale-arkansas/managing-director-prepared-operations_r0502792)<br>**US** · listed in Springdale · 12+ years |  | Dec 28 |
 | **Trescal** | [Coordenação de Contratos Petrobrás \| Home Office](https://trescal.inhire.app/vagas/37950b89-ea98-463b-89dc-94505441e0a0/coordenacao-de-contratos-petrobras-home-office)<br>**Brazil** |  | Dec 28 |
 | **Resilia** | [Amazon Channel Operations Manager](https://boards.greenhouse.io/resilia/jobs/4567421009)<br>**US** · 5+ years |  | Dec 28 |
@@ -298,6 +298,7 @@ Operations, administrative assistants, procurement and logistics.
 | **Mass General Brigham** | [Call Center Supervisor](https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/boston-ma/call-center-supervisor_rq4090983)<br>**US** · listed in Boston, MA and 1 more · 5+ years | $71K to $103K | Dec 28 |
 | **Regent College London** | [Timetabling Officer](https://regentcollegelondon.applytojob.com/apply/MzLBCLaOQy/Timetabling-Officer)<br>**India** |  | Dec 29 |
 | **Switch, Ltd.** | [Director, Construction Cost Control](https://www.switch.com/careers/current-openings?gh_jid=4570727009&reqid=4570727009)<br>**US** · 12+ years |  | Dec 28 |
+| **ReWorks Solutions** | [Case Coordinator](https://apply.workable.com/j/027392812E)<br>**South Africa** |  | Dec 28 |
 | **Wellbeam Consumer Health** | [Director, Supply Chain](https://jobs.smartrecruiters.com/WellbeamConsumerHealth/744000169141829)<br>**US** · 10+ years |  | Dec 28 |
 | **iSTA Solutions** | [Team Lead - Purchasing \| US Healthcare \| EST Hours \| Remote](https://apply.workable.com/j/E4D9BB5D4B)<br>**South Africa** |  | Dec 28 |
 | **Karman Space & Defense** | [Senior/​Principal Enterprise Strategic Sourcing Manager - Metallics](https://boards.greenhouse.io/karmanspacedefense/jobs/4570857009)<br>**US** · up to 25% travel · 6+ years | $141K to $264K | Dec 28 |
@@ -1211,6 +1212,5 @@ Operations, administrative assistants, procurement and logistics.
 | **University of Arkansas System** | [Grateful Patient Development Associate Director](https://uasys.wd5.myworkdayjobs.com/uasys/job/little-rock/grateful-patient-development-associate-director_r0094917-1)<br>**US** · listed in Little Rock, AR · 2+ years |  | Dec 16 |
 | **Firstsource** | [Data Entry](https://career5.successfactors.eu/career?career_job_req_id=25052&career_ns=job_listing&company=firstsourc&rcm_site_locale=en_US)<br>**US** |  | Dec 16 |
 | **Brilliant Earth** | [Merchandise Planning Analyst](https://boards.greenhouse.io/brilliantearth/jobs/4556326009)<br>**US** · 3+ years |  | Dec 16 |
-| **Otis Elevator Co.** | [Commodity Manager, Service Supply Chain Management](https://otis.wd504.myworkdayjobs.com/rec_ext_gateway/job/otflh-florida-home-offices-remote-location-remote-city-fl-33408-usa/commodity-manager--service-supply-chain-management_20174289)<br>**US** · listed in Florida · 5+ years |  | Dec 16 |
 
 [Older jobs](operations-2.md)

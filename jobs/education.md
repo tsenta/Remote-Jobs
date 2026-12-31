@@ -4,7 +4,7 @@
 
 Teachers, tutors, trainers, course designers and academic advisors.
 
-**352 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
+**353 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -215,6 +215,7 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **College Board** | [Director, AP State Experience-3](https://collegeboard.wd1.myworkdayjobs.com/careers/job/remote---usa/director--ap-state-experience-3_req003077)<br>**US** · up to 40% travel · 5+ years | $80K to $130K | Dec 14 |
 | **Precise Systems** | [Remote Procurement Management Tool Knowledge Lead](https://jobs.silkroad.com/Precise/ProfessionalCareers/jobs/5120?embedded=true)<br>**US** · 3+ years | $85K to $115K | Dec 14 |
 | **ActiveP­rospect** | [Head of AI-Driven Learning & Enablement](https://activeprospect.applytojob.com/apply/fDR8a7UXwC/Head-Of-AIDriven-Learning-Enablement)<br>**US** · 10+ years |  | Dec 14 |
+| **Ascension** | [Temporary Editor, Parishes and Schools Team](https://apply.workable.com/j/BBAB8DE3F2)<br>**US** · 5+ years · Temporary |  | Dec 14 |
 | **Ethos Veterinary Health** | [Service Center - Training Mentor](https://ethosveterinaryhealth.applytojob.com/apply/yAH2lK7QMT/Service-Center-Training-Mentor)<br>**US** |  | Dec 14 |
 | **Manifest Global** | [University Enrolment Advisor, Indonesia](https://boards.greenhouse.io/manifestglobal/jobs/5280028004)<br>**Indonesia** · listed in Jakarta · 2+ years |  | Dec 14 |
 | **Kodland** | [APAC \| Roblox ( Philippines,​Indonesia,​Malaysia )](https://kodland.recruitee.com/o/apac-roblox-philippinesindonesiamalaysia)<br>**Philippines** · Contract |  | Dec 14 |

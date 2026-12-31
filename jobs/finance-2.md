@@ -4,7 +4,7 @@
 
 Accountants, analysts, payroll, tax and insurance.
 
-**1,660 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
+**1,661 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -274,6 +274,7 @@ Accountants, analysts, payroll, tax and insurance.
 | **Nearmap** | [FP&A Analyst / Business Partner](https://job-boards.anz.greenhouse.io/nearmap/jobs/4010229201)<br>**US** |  | Dec 4 |
 | **SpeedCast** | [Collection Analyst](https://speedcast.wd1.myworkdayjobs.com/speedcastcareers/job/remote---brazil/collection-analyst_jr11184-1)<br>**Brazil** |  | Dec 4 |
 | **Safe Tax LLC** | [Field Contractor - Remote Tax Preparer](https://safe-tax-llc.careerplug.com/jobs/3721646)<br>**US** |  | Dec 4 |
+| **Cutter Associates** | [Private Markets & Investment Data SMEs](https://apply.clearcompany.com/cutterassociates?jobId=c7bddfb6-15e9-d01b-3b11-aa0a10bb7c7b)<br>**Asia Pacific, EMEA, US and 1 more** |  | Dec 4 |
 | **CINC Systems** | [Impleme­ntation Consultant - Accounting](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c686c422980186cc94afce01df&id=8a78839ea2397fdc01a241cbaa8a1cc9)<br>**US** · listed in Duluth, GA · 3+ years |  | Dec 4 |
 | **Church Mutual Insurance, S.I.** | [Underwriter III - Religious Markets](https://myjobs.adp.com/churchmutual/cx/job-details?reqId=5001240339706)<br>**US** · 7+ years |  | Dec 4 |
 | **Snapscale** | [Senior Accountant ( Construction ) Remote (IN)](https://www.comeet.com/jobs/snapscale/C9.006/senior-accountant--construction--remote-in/72.67A)<br>**India** · 3+ years |  | Dec 4 |

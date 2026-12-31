@@ -4,7 +4,7 @@
 
 Operations, administrative assistants, procurement and logistics.
 
-**2,387 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
+**2,390 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,6 +12,7 @@ Operations, administrative assistants, procurement and logistics.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
+| **Otis Elevator Co.** | [Commodity Manager, Service Supply Chain Management](https://otis.wd504.myworkdayjobs.com/rec_ext_gateway/job/otflh-florida-home-offices-remote-location-remote-city-fl-33408-usa/commodity-manager--service-supply-chain-management_20174289)<br>**US** · listed in Florida · 5+ years |  | Dec 16 |
 | **Flourish Research** | [Executive Director, Process Integration, Operational Quality](https://apply.workable.com/j/FD890EF8C7)<br>**US** · up to 30% travel · 10+ years |  | Dec 16 |
 | **DEEP ESG** | [Impleme­ntation Sucess Manager (ISM)](https://deepesg.inhire.app/vagas/2534cd6a-60cf-4bb2-8c37-5f20103e6bb8/implementation-sucess-manager-ism)<br>**Country not stated** · Contract |  | Dec 16 |
 | **Stripe** | [GTM Business Operations, Manager](https://stripe.com/jobs/search?gh_jid=8486956)<br>**US** · listed in Chicago, IL · 9+ years |  | Dec 16 |
@@ -812,6 +813,7 @@ Operations, administrative assistants, procurement and logistics.
 | **Guidant Financial** | [Retirement Plan Operations Specialist](https://apply.workable.com/j/5EFA8F55B3)<br>**US (some states)** · listed in Saint Paul, MN and 32 more · 1+ years | $24 an hour | Dec 7 |
 | **DoorDash** | [Senior Associate, Enterprise New Verticals](https://boards.greenhouse.io/doordashusa/jobs/8457033)<br>**US** · 2+ years | $87K to $128K | Dec 7 |
 | **Onward** | [Dispatcher I - PST Candidates](https://ats.rippling.com/onward/jobs/ec9ff8cb-8f7d-4ca6-96f2-2c64007358f8)<br>**US** · 1+ years | $18 to $28 an hour | Dec 7 |
+| **Cybertexex** | [Quality Control Operator (Amharic speaker)](https://cybertexex.teamtailor.com/jobs/8855195-quality-control-operator-amharic-speaker)<br>**Italy** · listed in Rome |  | Dec 8 |
 | **SpeedCast** | [Project Adminis­trator](https://speedcast.wd1.myworkdayjobs.com/speedcastcareers/job/india/project-administrator_jr11181)<br>**India** · 2+ years |  | Dec 8 |
 | **Amazon** | [Investi­gation Specialist - Japanese Speaker (1 year FTC, Remote), SVR](https://www.amazon.jobs/en/jobs/10622987)<br>**Philippines** · Temporary |  | Dec 8 |
 | **Mondelēz Interna­tional** | [Purchasing Assistant](https://wd3.myworkdaysite.com/recruiting/mdlz/external/job/karachi-pakistan/purchasing-assistant_r-183580)<br>**Pakistan** · listed in Karachi |  | Dec 8 |
@@ -915,6 +917,7 @@ Operations, administrative assistants, procurement and logistics.
 | **Tyree & D'Angelo Partners** | [Strategic Sourcing Manager](https://boards.greenhouse.io/tyreeanddangelo/jobs/8971601002)<br>**Country not stated** · 5+ years |  | Dec 4 |
 | **Hirani Engineering & Land Surveying** | [Director of Operations (India - Remote)](https://hiranigroup.hua.hrsmart.com/hr/ats/Posting/view/273)<br>**US** · listed in New York, NY · 8+ years · Contract |  | Dec 4 |
 | **Tria Federal (Tria)** | [Ambulatory Workflow SME](https://triafed.com/jobs?gh_jid=5502979008)<br>**Country not stated** · 3+ years |  | Dec 4 |
+| **Integra Mission Critical** | [Estimator](https://apply.clearcompany.com/integra?jobId=74004e8a-7780-d1aa-19c9-24f4a713e652)<br>**US** · listed in Quanah TX, TX · 5+ years |  | Dec 4 |
 | **ASM Research** | [Service Readiness Mobilization Lead](https://myjobs.adp.com/asmexternalcareersite/cx/job-details?reqId=5001241490206)<br>**US** · 2+ years |  | Dec 4 |
 | **Freedom Mortgage** | [FHA Conveyance Specialist](https://archwellessentials.wd1.myworkdayjobs.com/careers/job/remote-usa/fha-conveyance-specialist_jr107708)<br>**US** · 1+ years |  | Dec 4 |
 | **homewise GmbH** | [Operative Leitung Kundenbe­treuung 2027](https://homewise.zohorecruit.com/jobs/Careers/781174000006679130/Operative-Leitung-Kundenbetreuung-2027)<br>**Country not stated** |  | Dec 4 |

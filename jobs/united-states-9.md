@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the US. Some take only certain states.
 
-**16,438 jobs** from the last 30 days, the 3,569 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 9 of 10.
+**16,436 jobs** from the last 30 days, the 3,568 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 9 of 10.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,8 +12,6 @@ Remote jobs open to people in the US. Some take only certain states.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **STERIS** | [Manager, Service Engineering](https://career4.successfactors.com/career?career_job_req_id=57569&career_ns=job_listing&company=steriscorpP&rcm_site_locale=en_US)<br>**US** · listed in Mentor, OH · up to 25% travel · 8+ years | $95K to $133K | Dec 16 |
-| **AnswerNet** | [IT Support Tech - Hourly](https://gusea1p01.rec.pro.ukg.net/ans1005answ/JobBoard/9a4f95ca-3b66-42fb-ae31-72c089787962/OpportunityDetail?opportunityId=f59ed58b-9e01-4707-b868-ad0f0419a8a4)<br>**US** | $16 an hour | Dec 16 |
 | **Wpromote** | [Influencer Marketing Manager](https://jobs.lever.co/wpromote/d27beba9-5f08-4331-87d1-70fdee0c69be)<br>**US** · 2+ years | $70K to $83K | Dec 16 |
 | **Brave Health** | [Registered Mental Health Counselor Intern (RMHCI) - Remote](https://jobs.ashbyhq.com/bravehealth/8e1ee90a-5390-4c6b-998f-3e2585cbdc58)<br>**US (Florida)** · Internship | $55K to $57K | Dec 16 |
 | **Aledade** | [Senior Director, Clinical Program Management, Remote](https://jobs.lever.co/aledade/ddd290d9-881d-4901-9db8-5742e1fcd7d1)<br>**US** · 12+ years | $196K to $265K | Dec 16 |
@@ -1212,5 +1210,7 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Blueprint Technologies** | [Senior Business Process & Documen­tation Specialist](https://boards.greenhouse.io/bpcs/jobs/8486674)<br>**US** · 5+ years | $25 to $27 an hour | Dec 14 |
 | **Divert, Inc.** | [Asset Performance Engineer](https://apply.clearcompany.com/divertinc?jobId=97d6e02c-35a6-5144-482f-f3d645d198a6)<br>**US** · 1+ years | $85K to $110K | Dec 14 |
 | **Deckers Outdoor Corporation** | [Sr. Manager, Integrated Marketing Performance - NA HOKA](https://deckers.wd5.myworkdayjobs.com/deckers/job/new-york-new-york-remote/sr-manager--integrated-marketing-performance---na-hoka_22030)<br>**US (some states)** · 8+ years | $139K to $187K | Dec 14 |
+| **Lockheed Martin** | [Financial Management Sr Stf - E5](https://lockheedmartin.eightfold.ai/careers/job/996478037329)<br>**US** · listed in Colorado · 10+ years | $99K to $255K | Dec 14 |
+| **Iterable** | [Solutions Consultant](https://jobs.ashbyhq.com/iterable/64d9398d-fbaf-4ba6-8f96-1fe578ca113b)<br>**US** · 3+ years | $194K to $274K | Dec 14 |
 
 [Newer jobs](united-states-8.md) · [Older jobs](united-states-10.md)

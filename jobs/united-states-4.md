@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the US. Some take only certain states.
 
-**16,438 jobs** from the last 30 days, the 3,569 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 4 of 10.
+**16,436 jobs** from the last 30 days, the 3,568 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 4 of 10.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,7 +12,6 @@ Remote jobs open to people in the US. Some take only certain states.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Agilent Technologies** | [Sr Enterprise Project Manager, Global Technology](https://agilent.wd5.myworkdayjobs.com/agilent_careers/job/us-ca-remote-location/sr-enterprise-project-manager--global-technology_4041534)<br>**US** · listed in California · up to 25% travel · 8+ years | $149K to $233K | Dec 30 |
 | **Conagra Brands** | [Director Supply Planning Transfo­rmation](https://conagrabrands.wd1.myworkdayjobs.com/careers_us/job/chicago-illinois/director-supply-planning-transformation_req-041763-2)<br>**US** · listed in Chicago, IL and 1 more · 10+ years | $135K to $200K | Dec 30 |
 | **InsCipher** | [Senior Customer Success Specialist](https://ats.rippling.com/inscipher-careers/jobs/c93d2dd3-df0f-46bd-bebc-d23d04a04217)<br>**US** · 2+ years | $60K to $80K | Dec 30 |
 | **Republic Services** | [Payroll Compliance Analyst I](https://republic.wd5.myworkdayjobs.com/republic/job/usa---remote/payroll-compliance-analyst-i_r-190468)<br>**US** | $58K to $80K | Dec 30 |
@@ -1212,5 +1211,6 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Gallagher & Associates** | [Payroll & Benefits Specialist](https://gallagherassociatesllc.applytojob.com/apply/EXqaOm7Twf/Payroll-Benefits-Specialist)<br>**US** · 3+ years | $40K to $65K | Dec 28 |
 | **Maximus** | [Senior Project Manager](https://maximus.avature.net/careers/FolderDetail?folderId=45799)<br>**US** · 7+ years | $150K to $170K | Dec 28 |
 | **Meduit** | [Insurance Specialist - Prior Authori­zation, Pre-Access & Follow-Up (Remote)](https://jobs.dayforcehcm.com/en-US/meduit/CANDIDATEPORTAL/jobs/174)<br>**US (some states)** · 3+ years | $18 to $21 an hour | Dec 28 |
+| **Tesseon** | [Payroll Specialist](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d09d02e49a019d2585f3f00627&id=8a7887a1a2397e2501a285c4e35b2483&lang=en)<br>**US** · listed in St. Louis, MO | $23 to $27 an hour | Dec 28 |
 
 [Newer jobs](united-states-3.md) · [Older jobs](united-states-5.md)

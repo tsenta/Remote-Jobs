@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the US. Some take only certain states.
 
-**16,438 jobs** from the last 30 days, the 3,569 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 7 of 10.
+**16,436 jobs** from the last 30 days, the 3,568 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 7 of 10.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,8 +12,6 @@ Remote jobs open to people in the US. Some take only certain states.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Lyra Health** | [Mental Health Therapist - W2 - Telehealth (Unrestricted License LICSW, LMFT, LPC - Alabama)](https://jobs.lever.co/lyrahealth/750e4049-28b1-47c3-97ed-4d8bcb1a4b08)<br>**US** | $70K | Dec 21 |
-| **AlphaSense** | [Account Manager, Life Sciences](https://boards.greenhouse.io/alphasense/jobs/8885511002)<br>**US** · 3+ years | $100K to $120K | Dec 21 |
 | **Mapbox** | [Inside Sales Represe­ntative](https://jobs.ashbyhq.com/Mapbox/3ddf3154-08f1-49c9-bb1d-36602242e4f3)<br>**US** · 3+ years | $134K to $182K | Dec 21 |
 | **GEICO** | [Associate Counsel - Queens, NY (Remote)](https://geico.wd1.myworkdayjobs.com/external/job/westbury-ny/associate-counsel---queens--ny--remote-_r0067176)<br>**US** · listed in Westbury, NY · 2+ years | $119K to $187K | Dec 21 |
 | **Brown University Health** | [Coding Specialist - Outpatient Telecommute](https://brownhealth.wd12.myworkdayjobs.com/external_careers/job/brown-university-health/coding-specialist---outpatient-telecommute_jr-117768)<br>**US** · listed in Providence, RI · 1+ years | $24 to $40 an hour | Dec 21 |
@@ -1212,5 +1210,7 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Thyme Care** | [Senior Manager, Field Marketing](https://jobs.ashbyhq.com/thyme-care/6249cb89-a106-4e79-a260-3b9996023cbd)<br>**US** · 5+ years | $153K to $180K | Dec 18 |
 | **World Wide Technology Holding, LLC** | [Contracts Manager - Commercial](https://myjobs.adp.com/wwtexternalcareersite/cx/job-details?reqId=5001243786300)<br>**US** · 5+ years | $118K to $147K | Dec 18 |
 | **Viatris** | [Associate Counsel, Intellectual Property](https://viatris.wd5.myworkdayjobs.com/external/job/united-states-remote-office/associate-counsel--intellectual-property_r5677031)<br>**US** · 6+ years | $112K to $236K | Dec 18 |
+| **Sinch** | [Program Manager - Emergency Services](https://sinchgroup.teamtailor.com/jobs/8914562-program-manager-emergency-services)<br>**Americas** · 2+ years | $75K to $94K | Dec 18 |
+| **JLL** | [Program Controls Lead](https://jll.wd1.myworkdayjobs.com/jllcareers/job/atlanta-ga/program-controls-lead_req556370)<br>**US** · listed in Atlanta, GA and 7 more · 10+ years | $150K to $190K | Dec 18 |
 
 [Newer jobs](united-states-6.md) · [Older jobs](united-states-8.md)

@@ -4,7 +4,7 @@
 
 Telehealth, nursing, coding and billing, and clinical research. Most ask for a license in a state or country.
 
-**2,344 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 2.
+**2,351 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -90,6 +90,7 @@ Telehealth, nursing, coding and billing, and clinical research. Most ask for a l
 | **Cigna** | [Pharmacy Technician Senior Represe­ntative - Freedom Fertility Pharmacy - Remote, AZ](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/phoenix-az/pharmacy-technician-senior-representative---freedom-fertility-pharmacy---remote--az_26013562)<br>**US (Arizona)** · listed in Phoenix, AZ and 2 more · 2+ years |  | Dec 30 |
 | **VON Canada** | [VON Virtual Job Fair - Ontario](https://jobs.jobvite.com/von/job/opWhBfwX)<br>**Canada** · listed in Hamilton |  | Dec 30 |
 | **Knack RCM** | [Client Success Specialist-Optometric/​Ophthalmic Billing (REMOTE)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a566003a-2462-495a-8c48-43a12acb782b&jobId=25830)<br>**US (Iowa)** · 2+ years |  | Dec 30 |
+| **Allucent** | [Principal Clinical Programmer](https://apply.workable.com/j/FC4142FF43)<br>**US** · 8+ years |  | Dec 30 |
 | **WellDyne** | [Pharmacy Technician I - Clinical Programs](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c695f8539001961685b4880ae7&id=8a78839ea2397fdc01a2c840387d1f4e)<br>**US** · listed in Lakeland, FL · 2+ years |  | Dec 30 |
 | **United Digestive** | [INFUSION COORDINATOR (71948)](https://www.paycomonline.net/v4/ats/web.php/portal/FB6611DD8A47D2FE6D537569797A1ACC/jobs/628981)<br>**US** · 2+ years |  | Dec 30 |
 | **Stormont Vail Health** | [Acute Care RN (Remote) - Virtual Nursing and Patient Safety - FT - Day](https://stormontvail.wd1.myworkdayjobs.com/svh/job/topeka-ks/acute-care-rn--remote----virtual-nursing-and-patient-safety---ft---day_req25037)<br>**US** · listed in Topeka, KS |  | Dec 30 |
@@ -653,6 +654,7 @@ Telehealth, nursing, coding and billing, and clinical research. Most ask for a l
 | **AnewHealth** | [Pharmacy Support Specialist - Pharmastar](https://exactcare.wd1.myworkdayjobs.com/anewhealth_career_site/job/us---remote/pharmacy-support-specialist---pharmastar_r-109290)<br>**US** · 3+ years |  | Dec 22 |
 | **Walgreens** | [Pharmacy Technician Front End - Remote AZ](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?jobid=1992768&PageType=JobDetails&partnerid=26336&siteid=5014)<br>**US (Arizona)** · 1+ years |  | Dec 22 |
 | **University of Miami** | [Oncology Prior Authori­zation Case Manager, Non-RN - Remote](https://umiami.wd1.myworkdayjobs.com/umcareerstaff/job/miami-fl/oncology-prior-authorization-case-manager--non-rn---remote_r100104053)<br>**US** · listed in Miami, FL · 2+ years |  | Dec 22 |
+| **Parexel** | [Senior Clinical Research Associate - Belgium (Remote) - FSP](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/belgium-remote/senior-clinical-research-associate---belgium--remote----fsp_r0000048986)<br>**Belgium** |  | Dec 22 |
 | **Community Health Plan** | [Clinical Care Coordinator LPN or BSW](https://recruiting2.ultipro.com/COM1081CHPW/JobBoard/09ff11e4-f188-4705-84a0-7b001003c7d6/OpportunityDetail?opportunityId=7d3e86e2-17c3-4484-8581-68b6dad78a50)<br>**US (Washington)** · 1+ years |  | Dec 22 |
 | **Parsley Health** | [Telemedicine Clinician (Full-Time)](https://boards.greenhouse.io/parsleyhealth/jobs/8241686003)<br>**US** · 3+ years |  | Dec 22 |
 | **Jefferson City Medical Group** | [Insurance Specialist I/II](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0620df5d50162267518264fd5&id=8a78859fa2397f4601a28a229b7f6bf1)<br>**US** · listed in Jefferson City, MO · 2+ years |  | Dec 22 |
@@ -1210,7 +1212,5 @@ Telehealth, nursing, coding and billing, and clinical research. Most ask for a l
 | **Concert Health** | [PA Licensed Bilingual (Spanish/​English) Behavioral Health Clinician - LSW, LCSW or LPC](https://boards.greenhouse.io/concerthealth/jobs/4556987009)<br>**US (Pennsylvania)** · 3+ years | $57K to $103K | Dec 16 |
 | **Vituity** | [Physician - Telerad­iology - Remote - Nationwide](https://careers.vituity.com/us/en/job/CEAMUS260000LVEXTERNALENUS)<br>**US** | $275K to $900K | Dec 16 |
 | **Receptive** | [Psychiatrist - ADHD Diagnosis and Treatment](https://receptive.pinpointhq.com/en/postings/cceae45d-762c-486b-b7a0-d4944a4b17ac)<br>**US** · Contract | $150 to $200 an hour | Dec 16 |
-| **Brave Health** | [Licensed Mental Health Counselor/​Marriage & Family Therapist (LMHC & LMFT) - Remote](https://jobs.ashbyhq.com/bravehealth/4ca7e506-f285-47e9-a3c5-6151cf5664ec)<br>**US (Florida)** | $68K to $74K | Dec 16 |
-| **Humana** | [Utilization Management Behavioral Health Prof (Tuesday - Saturday)](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/remote-louisiana/utilization-management-behavioral-health-prof--tuesday---saturday-_r-439676)<br>**US (Louisiana)** · 1+ years | $65K to $89K | Dec 16 |
 
 [Older jobs](healthcare-2.md)

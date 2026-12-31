@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the US. Some take only certain states.
 
-**16,438 jobs** from the last 30 days, the 3,569 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 6 of 10.
+**16,436 jobs** from the last 30 days, the 3,568 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 6 of 10.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,7 +12,6 @@ Remote jobs open to people in the US. Some take only certain states.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Really Great Reading** | [Customer Engagement & Lifecycle Specialist (ChurnZero)](https://boards.greenhouse.io/reallygreatreading/jobs/4567540009)<br>**US** |  | Dec 23 |
 | **DoorLoop** | [Paid ABM Manager](https://jobs.ashbyhq.com/doorloop/5d74a6a4-d8bc-45df-941a-b2fc86eedab5)<br>**US** · 3+ years |  | Dec 23 |
 | **Inspira Financial** | [Retirement & Wealth - Sales Executive - Advised (Remote)](https://myjobs.adp.com/inspiracareers/cx/job-details?reqId=5001243998506)<br>**US** · listed in Oak Brook, IL · 5+ years |  | Dec 23 |
 | **WVU Medicine** | [HB Coding Auditor-Educator](https://wvumedicine.wd1.myworkdayjobs.com/wvuh/job/remote/hb-coding-auditor-educator_jr26-52968)<br>**US** · 5+ years |  | Dec 23 |
@@ -1209,8 +1208,9 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Interna­tional Friendships** | [Staff Accountant - Remote](https://ifipartners.applicantpro.com/jobs/4314041)<br>**US** · 3+ years | $50K to $65K | Dec 21 |
 | **Oscar** | [Associate Director, Member Experience Strategy](https://oscarhealth.com/careers/jobs?gh_jid=8499009)<br>**US** · 7+ years | $151K to $220K | Dec 21 |
 | **US LBM** | [US LBM Manager of Technology Sourcing & Vendor Management](https://uslbm.wd1.myworkdayjobs.com/uslbm/job/remote---nationwide/us-lbm-manager-of-technology-sourcing---vendor-management_r15159-1)<br>**US** · 5+ years | $80K to $120K | Dec 21 |
-| **Absolute Business Solutions Corp** | [Tier II Desktop Support Technician](https://apply.clearcompany.com/absc-us?jobId=0d63bbf3-c193-8f66-b7da-8ee02bd80ce3)<br>**US** · listed in Arlington · 4+ years | $80K to $114K | Dec 21 |
 | **Blueprint Technologies** | [Field Marketing Manager](https://boards.greenhouse.io/bpcs/jobs/8506639)<br>**US** · 7+ years | $40 to $48 an hour | Dec 21 |
 | **Axios Media** | [Director, Editorial Booking](https://boards.greenhouse.io/axios/jobs/8506492)<br>**US** · 6+ years | $115K to $130K | Dec 21 |
+| **Lyra Health** | [Mental Health Therapist - W2 - Telehealth (Unrestricted License LICSW, LMFT, LPC - Alabama)](https://jobs.lever.co/lyrahealth/750e4049-28b1-47c3-97ed-4d8bcb1a4b08)<br>**US** | $70K | Dec 21 |
+| **AlphaSense** | [Account Manager, Life Sciences](https://boards.greenhouse.io/alphasense/jobs/8885511002)<br>**US** · 3+ years | $100K to $120K | Dec 21 |
 
 [Newer jobs](united-states-5.md) · [Older jobs](united-states-7.md)

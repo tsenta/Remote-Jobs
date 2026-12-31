@@ -4,7 +4,7 @@
 
 Chip design and verification, embedded software, electronics and semiconductor process.
 
-**60 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
+**59 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -45,7 +45,6 @@ Chip design and verification, embedded software, electronics and semiconductor p
 | **AI2CYBER** | [5G Embedded Software Engineer - External Consultant (B2B)](https://apply.workable.com/j/447E32588D)<br>**Greece** · listed in Athens · Contract |  | Dec 15 |
 | **Navitas Semicon­ductor** | [Principal Systems and Test Engineer](https://www.paycomonline.net/v4/ats/web.php/portal/3C27575BD9BA1C74B2DFFCCAC98E3F6D/jobs/370604)<br>**Country not stated** · 15+ years |  | Dec 15 |
 | **Navitas Semicon­ductor** | [Principal IC and System Design Engineer](https://www.paycomonline.net/v4/ats/web.php/portal/3C27575BD9BA1C74B2DFFCCAC98E3F6D/jobs/370612)<br>**Country not stated** · 15+ years |  | Dec 15 |
-| **Samsung** | [Implant/Thin Films Shift Engineer - Night Shift](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/1530-fm-973-taylor-tx-usa/implant-thin-films-shift-engineer---night-shift_r122981)<br>**US** · listed in Taylor · 2+ years | $95K to $145K | Dec 14 |
 | **Capgemini** | [PCB Design Engineer](https://career5.successfactors.eu/career?career_job_req_id=614559&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**US** · listed in Atlanta, GA · 5+ years | $69K to $162K | Dec 14 |
 | **Learnd** | [BMS Graphics & Applications Engineer - Fully Remote](https://learnd.bamboohr.com/careers/464)<br>**UK** |  | Dec 14 |
 | **Aquatech** | [Microele­ctronics Systems Integration Engineer](https://www.paycomonline.net/v4/ats/web.php/portal/B45C70C713207250801DE26150470097/jobs/294517)<br>**US** · 10+ years |  | Dec 11 |

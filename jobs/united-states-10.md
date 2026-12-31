@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the US. Some take only certain states.
 
-**16,438 jobs** from the last 30 days, the 3,569 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 10 of 10.
+**16,436 jobs** from the last 30 days, the 3,568 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 10 of 10.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,8 +12,6 @@ Remote jobs open to people in the US. Some take only certain states.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Lockheed Martin** | [Financial Management Sr Stf - E5](https://lockheedmartin.eightfold.ai/careers/job/996478037329)<br>**US** · listed in Colorado · 10+ years | $99K to $255K | Dec 14 |
-| **Iterable** | [Solutions Consultant](https://jobs.ashbyhq.com/iterable/64d9398d-fbaf-4ba6-8f96-1fe578ca113b)<br>**US** · 3+ years | $194K to $274K | Dec 14 |
 | **Danaher** | [Director, Laboratory & Health System Value Demonst­ration](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/usa---remote/director--laboratory---health-system-value-demonstration_r1322910)<br>**US** · up to 30% travel | $190K to $250K | Dec 14 |
 | **MarketStar** | [Sales Engineer - NetApp](https://wasatchproperty.wd1.myworkdayjobs.com/marketstarcareersnamer/job/marketstar---us-remote/sales-engineer---netapp_r23131)<br>**US** | $55K to $60K | Dec 14 |
 | **Propedix, Inc.** | [Marketing Manager](https://propedix-inc.careerplug.com/jobs/3734892)<br>**US** · listed in New York · 5+ years | $90K to $100K | Dec 14 |
@@ -1212,5 +1210,7 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Allstate** | [Senior Trial Attorney (San Francisco, CA)](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/usa---ca-remote/senior-trial-attorney--san-francisco--ca-_r37701)<br>**US (California, Washington and 3 more)** · 4+ years | $98K to $168K | Dec 11 |
 | **Flowers Foods** | [Sr. FP&A Analyst - DSD](https://careers.flowersfoods.com/job/REMOTE-Sr_-FP&A-Analyst-DSD-GA/1458030200)<br>**US (Alabama)** | $85K to $92K | Dec 11 |
 | **The IMA Group** | [Senior Director, Provider Network Development](https://jobs.jobvite.com/theimagroup/job/oeidBfw4)<br>**US** | $130K to $175K | Dec 11 |
+| **Life360** | [Integrated Marketing Manager Verticals](https://boards.greenhouse.io/life360/jobs/8983674002)<br>**US** · 8+ years | $128K to $180K | Dec 11 |
+| **Danaher** | [Supply Chain Integration Lead](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/usa---remote/supply-chain-integration-lead_r1319218)<br>**US** · 7+ years | $120K to $130K | Dec 11 |
 
 [Newer jobs](united-states-9.md)

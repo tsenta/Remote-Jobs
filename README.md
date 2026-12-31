@@ -4,16 +4,16 @@
 
 Remote jobs from around the world, each with where you can live and a link to the company's own page. Updated December 31, 2026. Star it to find it again.
 
-**24,788 remote jobs**, 5,870 of them in tech · **8,937 companies**
+**24,786 remote jobs**, 5,869 of them in tech · **8,935 companies**
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
 | | |
 |---|---|
-| **Most wanted** | [Work from anywhere](jobs/work-from-anywhere.md) 80 · [Pays $100K or more](jobs/pays-100k-or-more.md) 6,114 · [Entry level and internships](jobs/entry-level.md) 2,508 · [Companies hiring remotely now](jobs/companies-hiring-remotely.md) 2,719 |
-| **By place** | [United States](jobs/united-states.md) 16,438 · [Canada](jobs/canada.md) 1,494 · [United Kingdom](jobs/united-kingdom.md) 1,399 · [Europe](jobs/europe.md) 2,649 · [India](jobs/india.md) 687 · [Latin America](jobs/latin-america.md) 1,496 |
-| **Tech** | [Software engineering](jobs/software.md) 3,853 · [AI and data science](jobs/ai-and-data-science.md) 573 · [Data and analytics](jobs/data-and-analytics.md) 543 · [Product and design](jobs/product-and-design.md) 813 · [Chips and hardware](jobs/chips-and-hardware.md) 60 |
-| **Other fields** | [Customer support](jobs/customer-support.md) 903 · [Marketing](jobs/marketing.md) 1,833 · [Sales](jobs/sales.md) 4,176 · [Finance and accounting](jobs/finance.md) 1,660 · [HR and recruiting](jobs/hr-and-recruiting.md) 669 · [Healthcare](jobs/healthcare.md) 2,344 · [Project management](jobs/project-management.md) 592 · [Operations and administration](jobs/operations.md) 2,387 · [Legal and compliance](jobs/legal.md) 856 · [Teaching and training](jobs/education.md) 352 · [Everything else](jobs/everything-else.md) 2,941 |
+| **Most wanted** | [Work from anywhere](jobs/work-from-anywhere.md) 80 · [Pays $100K or more](jobs/pays-100k-or-more.md) 6,114 · [Entry level and internships](jobs/entry-level.md) 2,508 · [Companies hiring remotely now](jobs/companies-hiring-remotely.md) 2,718 |
+| **By place** | [United States](jobs/united-states.md) 16,436 · [Canada](jobs/canada.md) 1,494 · [United Kingdom](jobs/united-kingdom.md) 1,399 · [Europe](jobs/europe.md) 2,649 · [India](jobs/india.md) 687 · [Latin America](jobs/latin-america.md) 1,496 |
+| **Tech** | [Software engineering](jobs/software.md) 3,853 · [AI and data science](jobs/ai-and-data-science.md) 573 · [Data and analytics](jobs/data-and-analytics.md) 543 · [Product and design](jobs/product-and-design.md) 813 · [Chips and hardware](jobs/chips-and-hardware.md) 59 |
+| **Other fields** | [Customer support](jobs/customer-support.md) 903 · [Marketing](jobs/marketing.md) 1,835 · [Sales](jobs/sales.md) 4,176 · [Finance and accounting](jobs/finance.md) 1,661 · [HR and recruiting](jobs/hr-and-recruiting.md) 669 · [Healthcare](jobs/healthcare.md) 2,351 · [Project management](jobs/project-management.md) 592 · [Operations and administration](jobs/operations.md) 2,390 · [Legal and compliance](jobs/legal.md) 858 · [Teaching and training](jobs/education.md) 353 · [Everything else](jobs/everything-else.md) 2,924 |
 
 The newest tech jobs are below. The last 24 hours come first, and each day starts with the jobs that show their pay. [How this list works](#how-this-list-works) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

@@ -4,7 +4,7 @@
 
 IT, consulting, engineering outside software, research, writing and more.
 
-**2,941 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 3.
+**2,924 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 3.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -68,7 +68,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Xcelerate Solutions** | [Observa­bility/​Operations Analyst - Secret (Remote)](https://xceleratesolutions.ttcportals.com/jobs/18612042)<br>**US** · 5+ years |  | Dec 30 |
 | **BWH Hotels** | [AutoClerk Support Technician - Remote AZ](https://bestwestern.wd1.myworkdayjobs.com/careers/job/remote-az/autoclerk-support-technician---remote-az_r5271-1)<br>**US (Arizona)** |  | Dec 30 |
 | **Essence** | [Consultor(a) SAP MM Sênior](https://essenceit.inhire.app/vagas/e0954d42-adc1-4fad-9e4a-536724adbd8c/consultora-sap-mm-senior)<br>**Brazil** · 10+ years |  | Dec 30 |
-| **Allucent** | [Principal Clinical Programmer](https://apply.workable.com/j/FC4142FF43)<br>**US** · 8+ years |  | Dec 30 |
 | **IREN** | [Senior Manager, IOC](https://iren.careers.hibob.com/jobs/38fc15ff-78ac-495e-b57b-020eaf4de56d)<br>**Australia** · 10+ years |  | Dec 30 |
 | **Tri-City Electric Co.** | [Remote Industrial Estimator](https://tricitygroup.bamboohr.com/careers/366)<br>**US** · 5+ years |  | Dec 30 |
 | **All Set** | [Pessoa Analista de Dados Júnior](https://allset.inhire.app/vagas/340fed53-8cea-454d-bddf-103eddea9eab/pessoa-analista-de-dados-junior)<br>**Brazil** |  | Dec 30 |
@@ -249,7 +248,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Azurreo** | [QoS Specialist (Remote)](https://join.com/companies/azurreo/17080171-qos-specialist-remote)<br>**France** · 3+ years · Contract |  | Dec 29 |
 | **Ultimate Balance** | [Transfor­mational Success Consultant](https://ultimatebalance.jobsoid.com/j/138888/transformational-success-consultant)<br>**US** |  | Dec 29 |
 | **Booming Games** | [Game Producer](https://booming-games.jobs.personio.com/job/1107465)<br>**UK, Malta, Spain and 5 more** · also [US](https://join.com/companies/booming-games/14350597-game-producer) · 3+ years |  | Dec 29 |
-| **ReWorks Solutions** | [Data Entry Specialist](https://apply.workable.com/j/0C464A4993)<br>**South Africa** |  | Dec 29 |
 | **BABEL Sistemas de Información** | [IA Engineer](https://babelgroup.wd103.myworkdayjobs.com/rec_external_career_site/job/madrid/ia-engineer_jr110106)<br>**Spain** · listed in MADRID · 5+ years |  | Dec 29 |
 | **Boosta** | [Senior Security Specialist \| Head Office](https://job-boards.eu.greenhouse.io/boosta/jobs/5088565101)<br>**Anywhere** · 3+ years |  | Dec 29 |
 | **DAS Health** | [Service Desk Technician II](https://dashealth.applytojob.com/apply/bYq46OPNkn/Service-Desk-Technician-II)<br>**US** · 1+ years |  | Dec 28 |
@@ -701,7 +699,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Nimble Gravity** | [Business Analyst](https://boards.greenhouse.io/nimblegravity/jobs/4766575005)<br>**Latin America** |  | Dec 22 |
 | **Objective** | [Cientista de Dados SR - Prevenção a Fraudes (Inglês Avançado) \| Remoto](https://objective.inhire.app/vagas/cac738aa-2ecb-4353-b5c5-1459e244893f/cientista-de-dados-sr-prevencao-a-fraudes-ingles-avancado-remoto)<br>**Brazil** |  | Dec 22 |
 | **Vaya Partners** | [Chief Information Officer (Remote)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5859bf0c-e14e-48dc-ad97-98031eaf708a&jobId=595203)<br>**US (North Carolina, South Carolina and 5 more)** · listed in GASTONIA, NC · 15+ years |  | Dec 22 |
-| **Parexel** | [Senior Clinical Research Associate - Belgium (Remote) - FSP](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/belgium-remote/senior-clinical-research-associate---belgium--remote----fsp_r0000048986)<br>**Belgium** |  | Dec 22 |
 | **Systems Engineering Solutions** | [Senior Technology Moderni­zation Advisor](https://apply.workable.com/j/5970A2BEEE)<br>**US** · listed in Washington, DC · 15+ years |  | Dec 22 |
 | **Softgic** | [Laserfiche Technical Solutions Specialist - Brasil, Mexico, Peru , Argentina 2009](https://softwareestrategico.zohorecruit.com/jobs/Careers/684512000036039915/Laserfiche-Technical-Solutions-Specialist-Brasil-Mexico-Peru-Argentina-2009)<br>**Country not stated** · 3+ years |  | Dec 22 |
 | **Ehvert Engineering** | [Controls Designer (Revit)](https://ehvert-engineering-inc.breezy.hr/p/1c06a1165219-controls-designer-revit)<br>**Poland** · 2+ years |  | Dec 22 |
@@ -803,7 +800,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **National Safety Council** | [Technical Services Represe­ntative](https://nationalsafetycouncil.applytojob.com/apply/sCOM3QGuil/Technical-Services-Representative)<br>**US** · 1+ years | $19 to $20 an hour | Dec 21 |
 | **Raw Nutrition** | [Associate Creative Director - Print](https://ats.rippling.com/raw-nutrition/jobs/42d28788-dffa-4a28-832c-d59d962abd29)<br>**US** · 8+ years | $95K to $110K | Dec 21 |
 | **Allegheny Health Network** | [Strategy Analyst - Risk Adjustment Accuracy](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/pa-working-at-home---pennsylvania/strategy-analyst---risk-adjustment-accuracy_j292838)<br>**US** · listed in Colorado Springs, CO · up to 25% travel · 3+ years | $86K to $141K | Dec 21 |
-| **Absolute Business Solutions Corp** | [Tier II Desktop Support Technician](https://apply.clearcompany.com/absc-us?jobId=0d63bbf3-c193-8f66-b7da-8ee02bd80ce3)<br>**US** · listed in Arlington · 4+ years | $80K to $114K | Dec 21 |
 | **Genesys** | [AI Value Advisor](https://genesys.wd1.myworkdayjobs.com/genesys/job/california-usa/ai-value-advisor_jr113283-2)<br>**US (California, Oregon and 3 more)** · up to 30% travel · 5+ years | $136K to $239K | Dec 21 |
 | **Pace Analytical Services** | [Chemical Regulatory Coordinator (Remote)](https://pacelabs.wd108.myworkdayjobs.com/careers/job/maplewood-mn/chemical-regulatory-coordinator--remote-_jr263568)<br>**US** · listed in Maplewood | $22 an hour | Dec 21 |
 | **Celerity Consulting Group** | [Technical Analyst](https://celerityconsultinggroupinc.applytojob.com/apply/eyXG9d6Iuq/Technical-Analyst)<br>**US** · 7+ years | $125K to $150K | Dec 21 |
@@ -1212,5 +1208,9 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Allegheny Health Network** | [Change Execution Consultant](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/pa-working-at-home---pennsylvania/change-execution-consultant_j293132-1)<br>**US** · listed in Colorado Springs, CO · up to 25% travel · 5+ years | $86K to $141K | Dec 17 |
 | **University of Wisconsin-Madison** | [Reporting Team Lead](https://wisconsin.wd1.myworkdayjobs.com/uw_madison/job/madison-wi/reporting-team-lead_jr10017052)<br>**US** · listed in Madison · 5+ years | $125K to $140K | Dec 17 |
 | **GE Vernova** | [Senior Reliability Engineer](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/schenectady/senior-reliability-engineer_r5062130-1)<br>**US** · listed in Schenectady, NY and 2 more | $152K to $254K | Dec 17 |
+| **Advanced Energy United** | [Policy Principal - Political Engagement Position](https://ats.rippling.com/advanced-energy-united-career-opportunities/jobs/1bc1cdd5-52b2-4c86-a14a-c6f2a4fc14bc)<br>**US** · 4+ years | $75K | Dec 17 |
+| **Xtentio Consulting GmbH** | [MDM Consultant](https://join.com/companies/xtentio/17052217-mdm-consultant)<br>**Germany** |  | Dec 18 |
+| **PayRetailers** | [L2 Merchant Support Analyst](https://payretailers.careers.hibob.com/jobs/bfa4eb31-730c-4f61-b0fd-0494e338101d)<br>**Bulgaria** |  | Dec 18 |
+| **Voodoo** | [Publishing Manager - Eastern Europe (remote)](https://jobs.ashbyhq.com/voodoo/747259c6-ce96-45c4-9de7-95098f801e75)<br>**Europe (some time zones)** · 3+ years |  | Dec 18 |
 
 [Older jobs](everything-else-2.md)

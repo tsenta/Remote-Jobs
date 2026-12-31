@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the US. Some take only certain states.
 
-**16,438 jobs** from the last 30 days, the 3,569 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 8 of 10.
+**16,436 jobs** from the last 30 days, the 3,568 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 8 of 10.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,8 +12,6 @@ Remote jobs open to people in the US. Some take only certain states.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Sinch** | [Program Manager - Emergency Services](https://sinchgroup.teamtailor.com/jobs/8914562-program-manager-emergency-services)<br>**Americas** · 2+ years | $75K to $94K | Dec 18 |
-| **JLL** | [Program Controls Lead](https://jll.wd1.myworkdayjobs.com/jllcareers/job/atlanta-ga/program-controls-lead_req556370)<br>**US** · listed in Atlanta, GA and 7 more · 10+ years | $150K to $190K | Dec 18 |
 | **ProAmpac** | [Director - Financial Planning & Analysis](https://gusea1p01.rec.pro.ukg.net/pro1065proam/JobBoard/27744923-fcd2-4f07-9507-b2da53f47388/OpportunityDetail?opportunityId=40b4fe98-73b7-40b4-b0bb-ddb5f912cb55)<br>**US** · 10+ years | $185K to $225K | Dec 18 |
 | **Amgen** | [Quality Compliance Associate Director](https://amgen.wd1.myworkdayjobs.com/careers/job/united-states---remote/quality-compliance-associate-director_r-264627)<br>**US** · listed in Thousand Oaks, CA · 3+ years | $145K to $197K | Dec 18 |
 | **Sphera** | [Sales Director, Strategic Accounts](https://sphera.wd1.myworkdayjobs.com/careers/job/us-remote/sales-director--strategic-accounts_r106380)<br>**US** · 8+ years | $127K to $203K | Dec 18 |
@@ -1212,5 +1210,7 @@ Remote jobs open to people in the US. Some take only certain states.
 | **NowSecure** | [Director, Product Marketing](https://nowsecure.applytojob.com/apply/fIsvT5iwzk/Director-Product-Marketing)<br>**US** · 5+ years | $195K to $215K | Dec 16 |
 | **EPRI** | [Technical Leader II - Seismic Risk Engineering](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/remotehome-based/technical-leader-ii_req-4214)<br>**US** | $135K to $150K | Dec 16 |
 | **University of Nebraska Medical Center** | [Regulatory Coordinator III-Oncology](https://unmc.peopleadmin.com/postings/101672)<br>**US** · listed in Omaha, NE | $73K to $109K | Dec 16 |
+| **STERIS** | [Manager, Service Engineering](https://career4.successfactors.com/career?career_job_req_id=57569&career_ns=job_listing&company=steriscorpP&rcm_site_locale=en_US)<br>**US** · listed in Mentor, OH · up to 25% travel · 8+ years | $95K to $133K | Dec 16 |
+| **AnswerNet** | [IT Support Tech - Hourly](https://gusea1p01.rec.pro.ukg.net/ans1005answ/JobBoard/9a4f95ca-3b66-42fb-ae31-72c089787962/OpportunityDetail?opportunityId=f59ed58b-9e01-4707-b868-ad0f0419a8a4)<br>**US** | $16 an hour | Dec 16 |
 
 [Newer jobs](united-states-7.md) · [Older jobs](united-states-9.md)

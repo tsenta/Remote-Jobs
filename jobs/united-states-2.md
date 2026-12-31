@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the US. Some take only certain states.
 
-**16,438 jobs** from the last 30 days, the 3,569 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 10.
+**16,436 jobs** from the last 30 days, the 3,568 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 10.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -748,7 +748,6 @@ Remote jobs open to people in the US. Some take only certain states.
 | **McKesson** | [Software Developer](https://mckesson.wd3.myworkdayjobs.com/external_careers/job/usa-pa-remote/software-developer_jr0158693)<br>**US** · up to 25% travel · 7+ years | $120K to $200K | Dec 14 |
 | **UCHealth** | [Supervisor IT - Epic Professional Billing](https://css-uchealth-prd.inforcloudsuite.com/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%281000,455021,1%29.JobPostingDisplayNav?csk.HROrganization=1000&csk.JobBoard=EXTERNAL)<br>**US** · listed in Aurora, CO · 5+ years | $49 to $73 an hour | Dec 14 |
 | **Delinea** | [Staff.NET Software Engineer - FastPath](https://jobs.ashbyhq.com/delinea/834b9ded-6963-4595-b442-61e7c374ac41)<br>**US** · 10+ years | $160K to $182K | Dec 14 |
-| **Samsung** | [Implant/Thin Films Shift Engineer - Night Shift](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/1530-fm-973-taylor-tx-usa/implant-thin-films-shift-engineer---night-shift_r122981)<br>**US** · listed in Taylor · 2+ years | $95K to $145K | Dec 14 |
 | **Community Tech Alliance** | [Cloud Engineer, FoT](https://cta.recruitee.com/o/cloud-engineer-fot)<br>**US** | $125K to $150K | Dec 14 |
 | **Givebutter** | [Engineering Manager, Platform](https://jobs.ashbyhq.com/givebutter/2cf29ced-443a-46d0-a8b2-2e1cd1133a75)<br>**US** · 7+ years | $180K to $200K | Dec 14 |
 | **Planet Depos** | [Senior Product Manager - ERP Replacement](https://recruiting.paylocity.com/recruiting/jobs/Details/4733609/cc77082a-1115-4eff-a755-30e586eed3aa)<br>**US** · 7+ years | $120K to $150K | Dec 14 |
@@ -1212,5 +1211,6 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Runware** | [Staff Site Reliability Engineer](https://apply.workable.com/j/6698DC3B7A)<br>**US** · 10+ years |  | Dec 10 |
 | **Mark43** | [Software Engineer - RMS](https://mark43.com/list-job/8474593?gh_jid=8474593)<br>**US (some states)** · 6+ years |  | Dec 10 |
 | **Demandbase** | [Solutions Architect](https://jobs.ashbyhq.com/demandbase/302ae47f-5961-47ae-a54f-a7f2cc936576)<br>**US** · 5+ years |  | Dec 10 |
+| **Aledade** | [Senior Security Engineer I - CIAM](https://jobs.lever.co/aledade/cca8c3c9-97be-457f-9a8b-f790dda655aa)<br>**US** · listed in Washington |  | Dec 10 |
 
 [Newer jobs](united-states.md) · [Older jobs](united-states-3.md)

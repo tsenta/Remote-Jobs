@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the US. Some take only certain states.
 
-**16,438 jobs** from the last 30 days, the 3,569 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 5 of 10.
+**16,436 jobs** from the last 30 days, the 3,568 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 5 of 10.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,7 +12,6 @@ Remote jobs open to people in the US. Some take only certain states.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Tesseon** | [Payroll Specialist](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d09d02e49a019d2585f3f00627&id=8a7887a1a2397e2501a285c4e35b2483&lang=en)<br>**US** · listed in St. Louis, MO | $23 to $27 an hour | Dec 28 |
 | **InteLogix** | [Call Center Represe­ntative - Remote](https://intelogix.wd108.myworkdayjobs.com/external/job/usa-remote/call-center-representative---remote_jr101941)<br>**US** | $12 an hour | Dec 28 |
 | **Pharmac­eutical Strategies Group** | [Business Solutions Consultant, Pharmacy Benefit Management](https://boards.greenhouse.io/psgconsults/jobs/9000750002)<br>**US** · 5+ years | $130K to $150K | Dec 28 |
 | **EPIC Insurance Brokers & Consultants** | [Business Solutions Consultant, Pharmacy Benefit Management](https://boards.greenhouse.io/edgewoodpartnersinsurancecenter/jobs/8987663002)<br>**US** · 5+ years | $130K to $150K | Dec 28 |
@@ -1212,5 +1211,6 @@ Remote jobs open to people in the US. Some take only certain states.
 | **ProSource Technologies** | [Relocation Agent](https://prosourceland.clearcompany.com/careers/jobs/8dd41c15-5d63-d427-9196-8a02e50350b5?source=CJB-0)<br>**US** · listed in Minneapolis, MN |  | Dec 23 |
 | **Vertech** | [Event & Partner Marketing Specialist](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675524475901552826e45f0102&id=8a78839ea2397fdc01a2766157ad0978)<br>**US** · 3+ years |  | Dec 23 |
 | **Signature Performance** | [Medical Coder - Observation Coder](https://myjobs.adp.com/signatureperformancecareers/cx/job-details?reqId=5001244583306)<br>**US** · 2+ years |  | Dec 23 |
+| **Really Great Reading** | [Customer Engagement & Lifecycle Specialist (ChurnZero)](https://boards.greenhouse.io/reallygreatreading/jobs/4567540009)<br>**US** |  | Dec 23 |
 
 [Newer jobs](united-states-4.md) · [Older jobs](united-states-6.md)
