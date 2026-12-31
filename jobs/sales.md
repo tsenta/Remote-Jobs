@@ -4,7 +4,7 @@
 
 Account executives, sales development and partnerships. No jobs that pay only a commission, as far as we can see.
 
-**4,222 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 4.
+**4,176 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 4.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -16,7 +16,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Wisepath Financial Group** | [Enterprise Account Executive - Life Sciences](https://wisepathgroup.applytojob.com/apply/FociMhCf9Q/Enterprise-Account-Executive-Life-Sciences)<br>**US** | $130K to $150K | Dec 30 |
 | **Sunroof Express** | [Remote Sales Specialist](https://www.workstream.us/j/ee1b0ab8/sunroof-express/troy-123872/remote-sales-specialist-8165ea80)<br>**US** · listed in Troy, MI | $17 to $21 an hour | Dec 30 |
 | **Vertex** | [Partner Development Manager (Oracle/​Netsuite)](https://vertexinc.wd1.myworkdayjobs.com/vertexinc/job/remote---wa/partner-development-manager--oracle-netsuite-_jr103010-1)<br>**US (Washington)** · 7+ years | $132K to $171K | Dec 30 |
-| **VyncaCare** | [Strategic Sales Associate](https://jobs.ashbyhq.com/vynca/bdbae136-7ad8-49cd-ab48-46a2fa459a50)<br>**US** · 1+ years | $70K to $80K | Dec 30 |
+| **Vynca** | [Strategic Sales Associate](https://jobs.ashbyhq.com/vynca/bdbae136-7ad8-49cd-ab48-46a2fa459a50)<br>**US** · 1+ years | $70K to $80K | Dec 30 |
 | **Veracity Insurance Solutions, LLC** | [Partner Account Executive](https://ats.rippling.com/veracityinsurance-careers/jobs/1e3d9858-a178-46d9-8816-bf29d1fb0a86)<br>**US** · 2+ years | $70K | Dec 30 |
 | **Zones** | [Director, Proposal Management](https://jobs.jobvite.com/zones/job/oGUgBfwb)<br>**US** · listed in Dallas, TX · 10+ years | $150K to $180K | Dec 30 |
 | **Zillow Group** | [Remote Mortgage Loan Officer (Nevada)](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/remote-nv/remote-mortgage-loan-officer--nevada-_p749616-1)<br>**US (Nevada)** · 3+ years | $11 to $24 an hour | Dec 30 |
@@ -35,7 +35,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Lowe's** | [Associate Account Manager-Lowe's Media Network](https://lowes.wd5.myworkdayjobs.com/lws_external_cs/job/mooresville-nc-ssc-1999/associate-account-manager-lowe-s-media-network_jr-02735652)<br>**US** · listed in Mooresville, NC · 2+ years | $86K to $144K | Dec 30 |
 | **Postmedia Network Inc.** | [Account Executive](https://jobs.dayforcehcm.com/en-CA/postmedia/PostmediaCareers/jobs/10899)<br>**Canada** · listed in Toronto | C$61K to C$75K | Dec 30 |
 | **Kemira** | [Sales Represe­ntative, P&HS, NA Pacific NW](https://career2.successfactors.eu/career?career_job_req_id=73858&career_ns=job_listing&company=kemira&rcm_site_locale=en_GB)<br>**US, near Longview/​Vancouver** · 3+ years | $100K to $130K | Dec 30 |
-| **American Speciality Health** | [National Sales Manager-Clinical Programs (Remote)](https://jobs.jobvite.com/ashcompanies/job/o6DgBfwk)<br>**US** · 3+ years | $89K to $100K | Dec 30 |
+| **American Specialty Health** | [National Sales Manager-Clinical Programs (Remote)](https://jobs.jobvite.com/ashcompanies/job/o6DgBfwk)<br>**US** · 3+ years | $89K to $100K | Dec 30 |
 | **Human Interest** | [Manager of Client Relationship Management](https://boards.greenhouse.io/humaninterest/jobs/8521773)<br>**US** · 5+ years | $100K to $110K | Dec 30 |
 | **PingCAP** | [North America Cloud & Partner Alliances Manager](https://boards.greenhouse.io/pingcap/jobs/4566775009)<br>**US** · listed in Seattle, WA · 5+ years | $132K to $180K | Dec 30 |
 | **Anagram** | [Sales Development Represe­ntative](https://jobs.ashbyhq.com/goanagram/41e7ad9b-65f3-445a-bd48-f7ec122925af)<br>**US** | $90K to $100K | Dec 30 |
@@ -55,9 +55,8 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Tailor Brands** | [Sales Account Executive](https://www.comeet.com/jobs/tailorbrands/94.009/sales-account-executive/A9.775)<br>**US** · 3+ years | $80K | Dec 30 |
 | **Mitratech** | [Sales Development Represe­ntative, Legal Solutions](https://boards.greenhouse.io/mitratech/jobs/8507119)<br>**US** | $60K to $61K | Dec 30 |
 | **Impiricus** | [Group Account Director, Client Services](https://boards.greenhouse.io/impiricus/jobs/5510354008)<br>**US** · 8+ years | $168K to $225K | Dec 30 |
-| **Driftrock** | [Client Partner](https://apply.workable.com/driftrock/j/5E74AB77B8)<br>**UK** · listed in London | £55K to £70K | Dec 30 |
 | **Colab** | [Business Development Manager](https://colab.applytojob.com/apply/JzOb2fUJQg/Business-Development-Manager)<br>**Country not stated** · Contract | AED 10K a month | Dec 30 |
-| **HEIMPLANET** | [Business Development Manager](https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/tewksbury-massachusetts/business-development-manager_r52328)<br>**US** · listed in Tewksbury, MA and 6 more · 5+ years | $110K to $120K | Dec 30 |
+| **Xylem** | [Business Development Manager](https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/tewksbury-massachusetts/business-development-manager_r52328)<br>**US** · listed in Tewksbury, MA and 6 more · 5+ years | $110K to $120K | Dec 30 |
 | **Block** | [Enterprise Account Executive, Remote US](http://block.xyz/careers/jobs/5514110008?gh_jid=5514110008)<br>**US** · up to 40% travel · 8+ years | $224K to $395K | Dec 30 |
 | **Hilton Grand Vacations** | [In House Sales Manager - Remote HGV West](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28856)<br>**US (some states)** · listed in Las Vegas, NV | $131K to $219K | Dec 30 |
 | **6sense** | [Senior Advertising Account Executive](https://boards.greenhouse.io/6sense/jobs/8512948?gh_jid=8512948)<br>**US** · 10+ years | $120K to $176K | Dec 30 |
@@ -76,7 +75,6 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Vyne Dental** | [Account Executive - Payments](https://ats.rippling.com/vynedental/jobs/0b739af5-6a0f-46cf-863b-adb3ad0ddfe9)<br>**US** · 3+ years |  | Dec 30 |
 | **Snap Finance** | [Strategic Enterprise Sales Executive (Remote)](https://snapfinance.wd1.myworkdayjobs.com/snap_external_careers/job/snap-finance-slc-hq/large-market---enterprise-sales-executive_r-2847)<br>**US** · 6+ years |  | Dec 30 |
 | **Teleperf­ormance** | [Thrive Medical/​WAH/​1.​24.​2027/(25)](https://onetp.wd1.myworkdayjobs.com/teleperformance/job/usa-remote/thrive-medical-wah-1242027--25-_req-2026-70756)<br>**US** |  | Dec 30 |
-| **City Wide Facility Solutions** | [Director of Enterprise Sales (Southwest Region)](https://apply.workable.com/citywide/j/C13F9EBDC1)<br>**US (California, Arizona and 1 more)** · also [US (Arizona)](https://apply.workable.com/j/C13F9EBDC1) · 5+ years |  | Dec 30 |
 | **Quidax Technologies** | [Merchant Success Manager](https://quidax.factorial.com/job_posting/merchant-success-manager-340759)<br>**Country not stated** · 4+ years |  | Dec 30 |
 | **Nova Biomedical** | [Inside Sales Specialist, Biopharma](https://boards.greenhouse.io/novabiomedical/jobs/4562820009)<br>**Country not stated** · 3+ years |  | Dec 30 |
 | **Cube Care Company** | [B2B Appointment Setter/Cold Caller/Sales Represe­ntative - Full Remote](https://cubecare.bamboohr.com/careers/620)<br>**Philippines** |  | Dec 30 |
@@ -85,7 +83,6 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Buckman** | [Account Manager](https://jobs.jobvite.com/buckman-fr/job/omBrAfwI)<br>**Brazil** · listed in Goiás |  | Dec 30 |
 | **Simpli.fi** | [Head of Brand and Agency Partnerships](https://simplifi.rec.pro.ukg.net/sim1500shol/JobBoard/f58736bd-4619-4830-a487-64d5cee36558/OpportunityDetail?opportunityId=3c27848c-8378-4e6c-b5e2-d3905e9816cd)<br>**US** · 5+ years |  | Dec 30 |
 | **Lifestyle and Leadership Profess­ionals** | [Sales Consultant \| Remote](https://lifestyleandleadershipprofessionals.zohorecruit.com.au/jobs/Careers/13890000001088106/Sales-Consultant-Remote)<br>**US** · 8+ years · Contract |  | Dec 30 |
-| **Dodge Construction Network** | [Strategic Account Manager](https://apply.workable.com/dodge-construction-network/j/DA57754234)<br>**US** |  | Dec 30 |
 | **Capchase** | [Director of Sales](https://jobs.ashbyhq.com/capchase/d1d3ca9b-81ba-4410-a6d4-6612979ff1ac)<br>**US** · 8+ years |  | Dec 30 |
 | **Red Hat** | [Sales Account Executive](https://redhat.wd5.myworkdayjobs.com/jobs/job/remote-us-ar/sales-account-executive_r-060651-2)<br>**US** · 5+ years |  | Dec 30 |
 | **OneLayer** | [Senior Channel Account Manager](https://www.comeet.com/jobs/onelayer/8A.007/senior-channel-account-manager/46.779)<br>**US** · 5+ years |  | Dec 30 |
@@ -96,18 +93,18 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Pace Analytical Services** | [Commercial Growth Represe­ntative](https://pacelabs.wd108.myworkdayjobs.com/careers/job/pas---remote-nj/commercial-growth-representative_jr263539)<br>**US** · listed in PAS, NJ and 3 more · 2+ years |  | Dec 30 |
 | **ActiveP­rospect** | [Senior Enterprise Sales Director](https://activeprospect.applytojob.com/apply/YX1wPBHfZT/Senior-Enterprise-Sales-Director)<br>**US** · up to 30% travel · 8+ years |  | Dec 30 |
 | **Nuvant Consulting Group** | [Business Account Executive](https://nuvant.applytojob.com/apply/pdZ5a0Yomq/Business-Account-Executive)<br>**US** |  | Dec 30 |
+| **City Wide Facility Solutions** | [Director of Enterprise Sales (Southwest Region)](https://apply.workable.com/j/C13F9EBDC1)<br>**US (Arizona)** · 10+ years |  | Dec 30 |
 | **Five9** | [Mid-Market Account Director](https://www.five9.com/about/careers/job-detail?gh_jid=6309739004)<br>**UK** · 5+ years |  | Dec 30 |
 | **QAD** | [Solutions Consultant, Large Enterprise, EMEA](https://jobs.smartrecruiters.com/QADInc/744000169430639)<br>**UK, Netherlands, Germany and 1 more** · listed in Birmingham · 10+ years |  | Dec 30 |
 | **Fly Exclusive** | [Director of MRO Sales, Northern Region](https://www.paycomonline.net/v4/ats/web.php/portal/91989CEA70627F35DBDEA57AC03E0A2B/jobs/259098)<br>**US** · listed in Kinston, NC · up to 35% travel · 5+ years |  | Dec 30 |
 | **TD Bank** | [Mobile Mortgage Specialist](https://td.wd3.myworkdayjobs.com/td_bank_careers/job/thunder-bay-ontario/mobile-mortgage-specialist_r_1529540)<br>**Canada** · listed in Thunder Bay and 1 more |  | Dec 30 |
+| **Dodge Construction Network** | [Strategic Account Manager](https://apply.workable.com/j/DA57754234)<br>**US** · 5+ years |  | Dec 30 |
 | **Howden** | [Producer - Food & Beverage](https://hyperiongrp.wd3.myworkdayjobs.com/hyperion_external/job/remote---pennsylvania/producer---food---beverage_r0020681-1)<br>**US (Pennsylvania)** |  | Dec 30 |
-| **DUAL North America** | [Producer - Food & Beverage](https://hyperiongrp.wd3.myworkdayjobs.com/broadbean_external/job/remote---pennsylvania/producer---food---beverage_r0020681)<br>**US (Pennsylvania)** |  | Dec 30 |
 | **Cambium Learning** | [Account Executive, SaaS/New Curriculum (Inside)](https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/remote/account-executive--saas-new-curriculum--inside-_req-4766)<br>**US** · 2+ years |  | Dec 30 |
-| **Propeller Aero** | [Sales Development Represe­ntative](https://apply.workable.com/propeller/j/50775E05B6)<br>**Germany** |  | Dec 30 |
 | **Nest Veterinary** | [Account Manager](https://jobs.ashbyhq.com/nestveterinary/210a9a64-9b14-4064-b5de-31f8cd534492)<br>**US or Canada** · 2+ years |  | Dec 30 |
 | **Ametek, Inc.** | [Sales Manager](https://career4.successfactors.com/career?career_job_req_id=216456&career_ns=job_listing&company=ametekinc&rcm_site_locale=en_US)<br>**US** · up to 40% travel |  | Dec 30 |
 | **Okendo** | [Agency Partner Manager - Manchester, Remote](https://jobs.lever.co/okendo/708a7b80-b9f4-4f51-a60d-dbe817072e5f)<br>**UK** · listed in London · 3+ years |  | Dec 30 |
-| **Horizon3Ai** | [Director, Mid-Enterprise Sales, Atlanta](https://jobs.ashbyhq.com/horizon3ai/20515a36-79ef-46a6-bab8-d2caf9fff009)<br>**US (Georgia)** · 3+ years |  | Dec 30 |
+| **Horizon3.ai** | [Director, Mid-Enterprise Sales, Atlanta](https://jobs.ashbyhq.com/horizon3ai/20515a36-79ef-46a6-bab8-d2caf9fff009)<br>**US (Georgia)** · 3+ years |  | Dec 30 |
 | **Cybera** | [Sales Director - UK](https://ats.rippling.com/cybera/jobs/0bf84383-d171-41a1-a76a-cf633589080d)<br>**UK** |  | Dec 30 |
 | **BrowserStack** | [Account Executive - Inbound Sales](https://browserstack.wd3.myworkdayjobs.com/external/job/india-remote/account-executive---inbound-sales_jr103897)<br>**India** · 1+ years |  | Dec 30 |
 | **Keyfactor** | [Lead Sales Enablement Manager](https://boards.greenhouse.io/keyfactorinc/jobs/6304960004)<br>**US** |  | Dec 30 |
@@ -163,6 +160,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Zillow Group** | [Remote Mortgage Loan Officer (Indiana)](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/remote-in/remote-mortgage-loan-officer--indiana-_p749577-1)<br>**US (Indiana)** · 3+ years |  | Dec 30 |
 | **829 Studios** | [Senior Manager, Account Management](https://jobs.ashbyhq.com/829studios/3962bbf7-8c68-406d-b3fa-9bbac4c79667)<br>**US (some states)** · 6+ years | $90K to $110K | Dec 30 |
 | **Gartner** | [Client Executive, LE, GTS](https://gartner.wd5.myworkdayjobs.com/ext/job/remote---california/client-executive--le--gts_116967)<br>**US (California)** · 10+ years | $144K to $184K | Dec 30 |
+| **Driftrock** | [Client Partner](https://apply.workable.com/j/5E74AB77B8)<br>**UK** · listed in London | £55K to £70K | Dec 30 |
 | **Logical Position** | [Business Development Represe­ntative](https://www.paycomonline.net/v4/ats/web.php/portal/0ACAED9331FF9AAF9B518ED251936229/jobs/300509)<br>**US** · 1+ years | $60K | Dec 30 |
 | **Simplyright GmbH** | [100% Homeoffice - Tele Sales Manager\*in (m/w/d)](https://join.com/companies/simplyrightde/17082228-100-homeoffice-tele-sales-manager-in-m-w-d)<br>**Germany** | €2,500 a month | Dec 30 |
 | **Anchor Line Insurance** | [Remote Licensed Insurance Sales Producer](https://app.idealtraits.com/career/Anchor-Line-Insurance/385480CPG)<br>**US** · listed in Cape Coral, FL | $50K to $150K | Dec 29 |
@@ -214,6 +212,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Gymdesk** | [Sales Development Represe­ntative, APAC](https://jobs.polymer.co/gymdesk/42629)<br>**Philippines** · 2+ years |  | Dec 30 |
 | **FFG FINANZCHECK Finanzp­ortale GmbH** | [Baufinanzi­erungsexpe­rte (w/m/d) im Homeoffice](https://join.com/companies/finanzcheck/17082959-baufinanzierungsexperte-w-m-d-im-homeoffice)<br>**Germany** |  | Dec 30 |
 | **IndieFolio** | [Account Executive](https://indiefolio.keka.com/careers/jobdetails/132459)<br>**US** · 1+ years |  | Dec 30 |
+| **Propeller Aero** | [Sales Development Represe­ntative](https://apply.workable.com/j/50775E05B6)<br>**Germany** |  | Dec 30 |
 | **smava GmbH** | [Baufinanzi­erungsbera­ter (w/m/d) im Homeoffice](https://join.com/companies/smava/17082954-baufinanzierungsberater-w-m-d-im-homeoffice)<br>**Germany** |  | Dec 30 |
 | **GE Healthcare** | [Service Zone Sales Manager](https://gehc.wd5.myworkdayjobs.com/gehc_externalsite/job/remote/service-zone-sales-manager_r4051772-1)<br>**Country not stated** |  | Dec 30 |
 | **Global Payments** | [Telemar­keting Executive - Remote](https://tsys.wd1.myworkdayjobs.com/tsys/job/remote---united-kingdom/telemarketing-executive---remote_r0078485)<br>**UK** · 1+ years |  | Dec 30 |
@@ -236,13 +235,12 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **VC3** | [Sales Engineer-Cyberse­curity & Managed Services (remote)](https://vc3.pinpointhq.com/en/postings/17e8b4be-f27a-4c2f-96b3-761ba15d961c)<br>**US** · 5+ years |  | Dec 29 |
 | **Cable ONE** | [Sales Support Specialist](https://cableone.wd1.myworkdayjobs.com/cable_one_external_careers/job/remote-usa/sales-support-specialist_r-107896)<br>**US** · 2+ years |  | Dec 29 |
 | **Pipeline360** | [Account Director, Global Partner Marketing Solutions](https://ats.rippling.com/pipeline360-inc/jobs/ae2425e2-2750-4399-bb80-b3740e718b3e)<br>**US (some states)** · 5+ years |  | Dec 29 |
-| **Pinnacle Bank, a Tennessee bank, d/b/a Synovus Bank** | [Strategic Solutions Consultant](https://myjobs.adp.com/synovuscareers/cx/job-details?reqId=5001245661706)<br>**US (Florida)** · up to 35% travel · 7+ years |  | Dec 29 |
-| **Highline Warren** | [Key Account Manager - CFD](https://highlinewarren.clearcompany.com/careers/jobs/62c091df-1845-81f0-c7df-7c805e2dba20?source=CJB-0)<br>**US** · listed in Lisle, IL and 1 more · up to 25% travel |  | Dec 29 |
+| **Pinnacle Bank** | [Strategic Solutions Consultant](https://myjobs.adp.com/synovuscareers/cx/job-details?reqId=5001245661706)<br>**US (Florida)** · up to 35% travel · 7+ years |  | Dec 29 |
 | **Peak Technologies** | [Sales Manager - AIDC Sales](https://peaktech.betterteam.com/sales-manager-aidc-sales)<br>**US** · listed in Dallas, TX |  | Dec 29 |
-| **ECI Software Solutions** | [Senior Sales Executive](https://ecisolutions.clearcompany.com/careers/jobs/71c106ff-4bfe-1f4e-9be6-5d8242372776?source=CJB-0)<br>**US** · up to 40% travel · 7+ years |  | Dec 29 |
 | **Eva Travel** | [Setter Instagram / Community Manager confirmé (H/F)](https://join.com/companies/etcreations/17067283-setter-instagram-community-manager-confirme-h-f)<br>**France** · 2+ years · Contract |  | Dec 29 |
 | **Hellerma­nnTyton** | [Auto Key Accounts Manager - Tier](https://jobs.dayforcehcm.com/en-US/htna/HTNAWEBSITE/jobs/10103)<br>**US** · listed in Southfield, MI · 3+ years |  | Dec 29 |
 | **Mirantis** | [VP of Presales Solutions Architecture - AI Infrast­ructure](https://jobs.smartrecruiters.com/Mirantis/744000169286647)<br>**US** |  | Dec 29 |
+| **ECI Software Solutions** | [Senior Sales Executive](https://apply.clearcompany.com/ecisolutions?jobId=71c106ff-4bfe-1f4e-9be6-5d8242372776)<br>**US** · up to 40% travel · 7+ years |  | Dec 29 |
 | **Integrity Marketing Group** | [Broker Relations Represe­ntative](https://integritymarketing.wd1.myworkdayjobs.com/integrity/job/remote---california/broker-relations-representative_jr5206)<br>**US (California)** · 1+ years |  | Dec 29 |
 | **RxVantage** | [Strategic Account Executive (Specialty)](https://jobs.ashbyhq.com/rxvantage/2d38fb51-cdbf-43ab-adaa-c3ddcfb9f692)<br>**US** · 3+ years |  | Dec 29 |
 | **Onto Innovation** | [Principal Sales Account Manager](https://onto.wd1.myworkdayjobs.com/onto_careers/job/remote-az/principal-sales-account-manager_r-6866)<br>**US (Arizona)** · 6+ years |  | Dec 29 |
@@ -254,7 +252,6 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Trellix** | [Senior Enterprise Account Executive - Public Sector](https://trellix.wd1.myworkdayjobs.com/enterprisecareers/job/remote-mexico/senior-enterprise-account-executive---public-sector_jr0038177)<br>**Mexico** · 8+ years |  | Dec 29 |
 | **AI Acquisition** | [Telesales Specialist (Inbound & Outbound)](https://apply.workable.com/ai-acquisition/j/2E2DD69BED)<br>**US, Canada, UK and 2 more** |  | Dec 29 |
 | **Thomson Reuters** | [Sr. Client Executive - Government](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/united-states-of-america-eagan-minnesota/sr-client-executive---government_jreq207107)<br>**US** · listed in Eagan, MN · 2+ years |  | Dec 29 |
-| **Plain Concepts** | [Business Development Manager](https://apply.workable.com/plainconcepts/j/88325ABFE4)<br>**Spain** |  | Dec 29 |
 | **Motion** | [Business Development Mgr](https://genpt.wd1.myworkdayjobs.com/careers/job/baton-rouge-la-usa/business-development-mgr_r26_0000042001)<br>**US** · listed in Baton Rouge, LA · 7+ years |  | Dec 29 |
 | **Turbo Law** | [Legal Success Manager](https://jobs.ashbyhq.com/turbolaw/b1bc100e-4d1d-41a3-938b-bc1956660c93)<br>**US** · 2+ years |  | Dec 29 |
 | **ROE Dental Laboratory** | [Inside Sales Consultant (Dental)](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66c5073a7016c8bf8cc522963&id=8a78839ea2397fdc01a2c32ed1290956)<br>**US** · listed in Independence, OH |  | Dec 29 |
@@ -264,12 +261,12 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Artemis** | [VP of Global Channels](https://jobs.ashbyhq.com/artemis/e13e1104-875d-4426-a9ef-96e559db3142)<br>**Country not stated** · 12+ years |  | Dec 29 |
 | **NEOGOV** | [Enterprise Sales Represe­ntative](https://www.governmentjobs.com/careers/neogovpe/jobs/5592307/enterprise-sales-representative)<br>**US** · 3+ years |  | Dec 29 |
 | **Ikon Technologies** | [Senior Director of Account Management](https://www.paycomonline.net/v4/ats/web.php/portal/E9DB231036403C77008143603D36EBCF/jobs/626969)<br>**US** · 5+ years |  | Dec 29 |
-| **MEI Group** | [Senior Director of Account Management](https://www.paycomonline.net/v4/ats/web.php/portal/40CF33B9605BA6CDB216C0E34A213F37/jobs/626969)<br>**US** · 5+ years |  | Dec 29 |
-| **OrderMyGear** | [Director, Revenue Enablement](https://ats.rippling.com/mergeco/jobs/43e8d702-c33f-4409-ba61-42271e59ac54)<br>**US (some states)** · 3+ years |  | Dec 29 |
+| **Taivo** | [Director, Revenue Enablement](https://ats.rippling.com/mergeco/jobs/43e8d702-c33f-4409-ba61-42271e59ac54)<br>**US (some states)** · 3+ years |  | Dec 29 |
 | **Infosys** | [7B - BDM - MFG](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?jobid=2255725&PageType=JobDetails&partnerid=25633&siteid=5439)<br>**US** · 11+ years |  | Dec 29 |
 | **CONFIGURETEK** | [Inside Sales Represe­ntative](https://configuretek.careerplug.com/jobs/3752699)<br>**US** · listed in Dallas · 3+ years |  | Dec 29 |
 | **Nuvant Consulting Group** | [Client Onboarding Represe­ntative](https://nuvant.applytojob.com/apply/IsYCHugXmO/Client-Onboarding-Representative)<br>**Country not stated** · also [US](https://nuvant.applytojob.com/apply/alZ8i4dWi1/Client-Onboarding-Representative) |  | Dec 29 |
 | **Openforce** | [Senior Director of Channel](https://www.paycomonline.net/v4/ats/web.php/portal/C92948BC2A71B1CA2A73B79EF0F022D8/jobs/371793)<br>**US** · 10+ years |  | Dec 29 |
+| **Highline Warren** | [Key Account Manager - CFD](https://apply.clearcompany.com/highlineaftermarket?jobId=62c091df-1845-81f0-c7df-7c805e2dba20)<br>**US** · listed in Lisle · up to 25% travel · 3+ years |  | Dec 29 |
 | **Mike Albert Fleet Solutions** | [Business Development Manager - Colorado](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3ca1d57b-1a75-4d8b-b9be-023bfac51235&jobId=28064)<br>**US (Colorado)** · up to 40% travel · 5+ years |  | Dec 29 |
 | **Workstreet** | [Account Manager](https://ats.rippling.com/workstreet/jobs/0176f864-853a-4d9b-a7e8-a76a0a1a1865)<br>**US** · 5+ years |  | Dec 29 |
 | **TutorSpace GmbH** | [Sales Manager](https://join.com/companies/tutorspace/17081508-sales-manager)<br>**UK** |  | Dec 29 |
@@ -281,6 +278,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Abbott** | [Sales Supervisor - Upper Egypt](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/egypt---remote/sales-supervisor---upper-egypt_31170702)<br>**Egypt** · 2+ years |  | Dec 29 |
 | **Redwood Software** | [Customer Account Manager](https://boards.greenhouse.io/redwoodsoftware/jobs/4571222009)<br>**UK** · also [US](https://boards.greenhouse.io/redwoodsoftware/jobs/4553586009) · 3+ years |  | Dec 29 |
 | **Fortinet** | [Major Account Manager - Federal Authorities](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25544)<br>**Germany** |  | Dec 29 |
+| **Plain Concepts** | [Business Development Manager](https://apply.workable.com/j/88325ABFE4)<br>**Spain** · 3+ years |  | Dec 29 |
 | **Simplyright GmbH** | [Sales & Customer Consultant (m/w/d) im Homeoffice](https://join.com/companies/simplyrightde/17082230-sales-und-customer-consultant-m-w-d-im-homeoffice)<br>**Germany** | €2,500 a month | Dec 30 |
 | **Medtronic** | [Electroph­ysiology Therapies Commercial Skills Training Principal Specialist](https://medtronic.wd1.myworkdayjobs.com/medtroniccareers/job/zagreb-zagreb-croatia/electrophysiology-therapies-commercial-skills-training-principal-specialist_r81196-1)<br>**Croatia, Netherlands, Spain and 3 more** · listed in Maastricht and 3 more | €55K to €131K | Dec 29 |
 | **ABB OPTICAL GROUP** | [Senior Manager, Strategic Accounts Business Development](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882674faaeb6e014faf31dcd9011e&id=8a78839fa2397dff01a2c3a0c15d15a2)<br>**US** · up to 25% travel · 5+ years | $120K to $140K | Dec 29 |
@@ -329,7 +327,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Engel & Völkers** | [Director, Brokerage Development](https://engelvoelkers.applytojob.com/apply/RAPmqNRvST/Director-Brokerage-Development)<br>**Country not stated** · up to 25% travel · 10+ years | $100K to $115K | Dec 28 |
 | **Curri** | [Business Development Represe­ntative, Healthcare](https://jobs.ashbyhq.com/curri/43067657-d005-4c42-8de5-325ba86c39e7)<br>**US** · 1+ years | $75K | Dec 28 |
 | **Axonius** | [Strategic Account Executive](https://www.axonius.com/company/careers/open-jobs?gh_jid=8244049003)<br>**US (California)** · 7+ years | $340K to $384K | Dec 28 |
-| **Tom's Ford** | [Remote Used Car Buyer](https://careers.hireology.com/careers/2966615/application)<br>**US** · listed in Keyport, NJ | $40K to $60K | Dec 28 |
+| **Tom's Ford** | [Remote Used Car Buyer](https://careers.hireology.com/tomsford/2966615/description)<br>**US** · listed in Keyport, NJ | $40K to $60K | Dec 28 |
 | **Boston Scientific** | [Interve­ntional Oncology Consultant - Mobile/​Pensacola](https://career4.successfactors.com/career?career_job_req_id=639909&career_ns=job_listing&company=BScientific&rcm_site_locale=en_US)<br>**US** · listed in Mobile, AL and 1 more · 5+ years | $90K to $120K | Dec 28 |
 | **Digital Media Solutions** | [Senior Account Executive, Independent Agency](https://recruiting.paylocity.com/recruiting/jobs/Details/4759009/d1cf7a1d-3d07-4af8-a198-f82445afbf3a)<br>**US (some states)** · 5+ years | $80K to $120K | Dec 28 |
 | **Allstate- The Tracy Agency** | [Allstate Bilingual Licensed Insurance Sales- Remote](https://app.idealtraits.com/career/Allstate--The-Tracy-Agency/385348CPG)<br>**US** · listed in Tracy, CA · 1+ years | $75K to $90K | Dec 28 |
@@ -372,13 +370,12 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **The Resilience Movement** | [Personal Growth and Leadership Development \|Remote](https://theresiliencemovement.jobsoid.com/j/138886/personal-growth-and-leadership-development-remote)<br>**US** |  | Dec 29 |
 | **Renier Hotopp Law Offices, LLC** | [Inside Sales Closer](https://jobs.wizehire.com/job/inside-sales-closer-in-remote-e38b5e930cad44fe)<br>**Philippines** · 2+ years |  | Dec 29 |
 | **Zscaler** | [Sales Engineering Director - Emerging Markets](https://boards.greenhouse.io/zscaler/jobs/5300689007)<br>**UAE** |  | Dec 29 |
-| **Quality Group of Companies** | [Key Account Manager (gn) - LEH Österreich](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5089947101)<br>**Austria** · 3+ years |  | Dec 29 |
-| **The Quality Group** | [Key Account Manager (gn) - LEH Österreich](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5089946101)<br>**Austria** · 3+ years |  | Dec 29 |
-| **ReWorks Solutions** | [Sales & Client Services Coordinator](https://apply.workable.com/reworkssolutions/j/DB75F25E20)<br>**South Africa** · 2+ years |  | Dec 29 |
+| **The Quality Group** | [Key Account Manager (gn) - LEH Österreich](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5089947101)<br>**Austria** · 3+ years |  | Dec 29 |
 | **Palo Alto Networks** | [Enterprise Identity Account Manager - Idira](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/remote---poland/enterprise-identity-account-manager---idira_jr-025425)<br>**Poland** |  | Dec 29 |
 | **Temenos** | [New Logo Senior Sales Executive - U.S. Regional Banks](https://temenos.wd103.myworkdayjobs.com/temenoscareers/job/united-states-remote/senior-sales-executive_jr1210-1)<br>**US** |  | Dec 29 |
 | **TeamFeePay** | [Business Development Represe­ntative - Leicester](https://seemehired.com/jobs/82561)<br>**UK** |  | Dec 29 |
 | **Silver Bell Group** | [Business Development Represe­ntative - Romanian Language](https://careers.silverbellgroup.com/jobs/8951241-business-development-representative-romanian-language)<br>**Serbia** · listed in Belgrade |  | Dec 29 |
+| **ReWorks Solutions** | [Sales & Client Services Coordinator](https://apply.workable.com/j/DB75F25E20)<br>**South Africa** · 2+ years |  | Dec 29 |
 | **Proofpoint** | [Senior Sales Engineer](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/new-zealand---remote/senior-sales-engineer_r14656)<br>**New Zealand** · 5+ years |  | Dec 29 |
 | **Medtronic** | [MyanCor- Senior Technical Sales Represe­ntative-Qingdao](https://medtronic.wd1.myworkdayjobs.com/medtroniccareers/job/qingdao-shandong-china/myancor--senior-technical-sales-representative-qingdao_r84349-2)<br>**China** · listed in Qingdao · 4+ years |  | Dec 29 |
 | **CommIT** | [Cyberse­curity Sales Specialist](https://www.comeet.com/jobs/comm-it/76.008/cybersecurity-sales-specialist/D8.777-EA.607)<br>**Moldova** · 4+ years |  | Dec 29 |
@@ -398,8 +395,8 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Alivia Analytics LLC** | [Vice President Sales - Services](https://jobs.ashbyhq.com/alivia-analytics/8b7acdbb-dac5-4a64-aab2-85f6d1f8eaf4)<br>**US** · 5+ years |  | Dec 28 |
 | **Centric Software** | [Sales Executive - PXM](https://centricsoftware.wd501.myworkdayjobs.com/centric/job/zrich-switzerland/enterprise-sales-executive---plm-f-b_jr495)<br>**Switzerland** · listed in Zürich · 7+ years |  | Dec 28 |
 | **Guggenheim** | [Regional Vice President (CA, NV, WA, OR, ID, AK, and HI) UIT Sales](https://guggenheiminvestment.wd5.myworkdayjobs.com/external/job/remote/regional-vice-president--ca--nv--wa--or--id--ak--and-hi--uit-sales-_jr-2026-101371)<br>**US (California, Nevada and 5 more)** |  | Dec 28 |
-| **Toppan Packaging Service** | [National Account Manager](https://toppan.wd108.myworkdayjobs.com/toppan-packaging/job/usa---il---remote-illinois---remil/national-account-manager_jr-201191)<br>**US** · listed in Illinois · 8+ years |  | Dec 28 |
-| **Seven AI** | [Regional Vice President, Sales - Southern California](https://jobs.ashbyhq.com/sevenai/8c70380f-ddb3-45ec-b837-4cc193f62ed0)<br>**US** · 5+ years |  | Dec 28 |
+| **TOPPAN Packaging** | [National Account Manager](https://toppan.wd108.myworkdayjobs.com/toppan-packaging/job/usa---il---remote-illinois---remil/national-account-manager_jr-201191)<br>**US** · listed in Illinois · 8+ years |  | Dec 28 |
+| **7AI** | [Regional Vice President, Sales - Southern California](https://jobs.ashbyhq.com/sevenai/8c70380f-ddb3-45ec-b837-4cc193f62ed0)<br>**US** · 5+ years |  | Dec 28 |
 | **Glia** | [Account Executive (Louisville, KY)](https://jobs.ashbyhq.com/glia/18ca61c2-03bd-4f78-a22b-728adc65ab67)<br>**US (Kentucky)** · 6+ years |  | Dec 28 |
 | **Motion** | [Account Specialist - Energy Services](https://genpt.wd1.myworkdayjobs.com/careers/job/detroit-mi-usa/account-specialist---energy-services_r26_0000041680)<br>**US** · listed in Detroit, MI and 2 more |  | Dec 28 |
 | **Virtual Task Buddie** | [Remote Sales Specialist](https://virtualtaskbuddie.applytojob.com/apply/1q9wPAXEqu/Remote-Sales-Specialist)<br>**US** |  | Dec 28 |
@@ -425,8 +422,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Kennametal, Inc.** | [Sr Application Engineer](https://career4.successfactors.com/career?career_job_req_id=48938&career_ns=job_listing&company=C0000160740P&rcm_site_locale=en_US)<br>**US (Michigan, Illinois and 1 more)** |  | Dec 28 |
 | **ActiveP­rospect** | [Business Development Represe­ntative](https://activeprospect.applytojob.com/apply/MHH0c5kx6B/Business-Development-Representative)<br>**US** |  | Dec 28 |
 | **CorroHealth** | [Director, Business Development](https://corrohealth.wd1.myworkdayjobs.com/corro/job/us---remote/director--business-development_jr107185)<br>**US** · 5+ years |  | Dec 28 |
-| **QuilrAI** | [Director of Technology Alliances (OEM and Embedded Integrations)](https://ats.rippling.com/quilr-inc/jobs/ccfbce69-c93b-47ad-8fc0-7ce0cf55b427)<br>**US** · listed in Austin, TX · 8+ years |  | Dec 28 |
-| **Exoticca** | [Sales Agent (Travel Sector) - Full Remote Based in Spain](https://apply.workable.com/exoticca/j/BE8925A082)<br>**Spain** |  | Dec 28 |
+| **WhiteMatter** | [Director of Technology Alliances (OEM and Embedded Integrations)](https://ats.rippling.com/quilr-inc/jobs/ccfbce69-c93b-47ad-8fc0-7ce0cf55b427)<br>**US** · listed in Austin, TX · 8+ years |  | Dec 28 |
 | **Nagarro SE** | [Senior Sales Manager - Salesforce ecosystem & AI transfo­rmation](https://jobs.smartrecruiters.com/Nagarro1/744000169128654)<br>**France** · 10+ years |  | Dec 28 |
 | **Spieldenner Group** | [Insurance Sales Represe­ntative (Remote)](https://spieldennerfinancialgroup.applytojob.com/apply/P5wUAeU3ba/Insurance-Sales-Representative-Remote)<br>**US** · listed in Lafayette, IN and 1 more |  | Dec 28 |
 | **Teleperf­ormance** | [Healthcare Sales - Remote](https://onetp.wd1.myworkdayjobs.com/teleperformance/job/usa-remote/healthcare-sales---remote_req-2026-69826)<br>**US** |  | Dec 28 |
@@ -446,7 +442,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Simplyright GmbH** | [B2B Vertrieb (m/w/d) \| 100 % Remote \| Top-Provisionen & Fixum](https://join.com/companies/simplyrightde/17079471-b2b-vertrieb-m-w-d-oder-100-remote-oder-top-provisionen-und-fixum)<br>**Germany** · 2+ years |  | Dec 29 |
 | **Chainguard** | [Senior GSI Partner Manager - India](https://boards.greenhouse.io/chainguard/jobs/4738976006)<br>**India** · 5+ years |  | Dec 28 |
 | **Keeper Security** | [Business Development Represe­ntative, Enterprise](https://boards.greenhouse.io/keepersecurity/jobs/4570794009)<br>**US** · 2+ years |  | Dec 28 |
-| **Seven AI** | [Regional Vice President, Sales - Pacific North West](https://jobs.ashbyhq.com/sevenai/3f9bda62-90eb-4fa8-9c4a-695a4c42736b)<br>**US** · 5+ years |  | Dec 28 |
+| **7AI** | [Regional Vice President, Sales - Pacific North West](https://jobs.ashbyhq.com/sevenai/3f9bda62-90eb-4fa8-9c4a-695a4c42736b)<br>**US** · 5+ years |  | Dec 28 |
 | **Glia** | [Account Executive (Madison, WI)](https://jobs.ashbyhq.com/glia/1eef457a-fb10-4b47-9e00-a6f32d1a1093)<br>**US (Wisconsin)** · 6+ years |  | Dec 28 |
 | **Virtual Task Buddie** | [Remote Account Represe­ntative](https://virtualtaskbuddie.applytojob.com/apply/ybeZpA1SbH/Remote-Account-Representative)<br>**US** |  | Dec 28 |
 | **TeamFeePay** | [Business Development Represe­ntative (Football)](https://seemehired.com/jobs/teamfeepay/82564?company=teamfeepay)<br>**UK** | £40K | Dec 29 |
@@ -470,7 +466,8 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Extra Space Storage** | [Remote Inbound Sales Represe­ntative - $16.00 Hourly + Commission](https://extraspace.wd5.myworkdayjobs.com/ess_external/job/salt-lake-city-ut-united-states/remote-inbound-sales-representative----1600-hourly---commission_r-83682)<br>**US (Alabama, Arkansas and 17 more)** | $16 an hour | Dec 27 |
 | **Northpoint Recovery** | [Admissions Represe­ntative](https://boards.greenhouse.io/northpointrecoveryholdingsllc/jobs/5519950008)<br>**US** · listed in Meridian, ID | $22 to $28 an hour | Dec 27 |
 | **Liebl & Frank** | [Telefonist/​in (Remote)](https://lieblundfrank.recruitee.com/o/telefonistin-remote-27-12-26)<br>**Germany** | €36K to €43K | Dec 27 |
-| **Professional** | [BILINGUAL CREDIT REPRESE­NTATIVE (remote) Lvl 1](https://www.paycomonline.net/v4/ats/web.php/portal/47C8B862DDA077C8DAC9FDB179E6F99E/jobs/446602)<br>**US** · 1+ years | $16 to $17 an hour | Dec 27 |
+| **Professional Credit Service** | [BILINGUAL CREDIT REPRESE­NTATIVE (remote) Lvl 1](https://www.paycomonline.net/v4/ats/web.php/portal/47C8B862DDA077C8DAC9FDB179E6F99E/jobs/446602)<br>**US** · 1+ years | $16 to $17 an hour | Dec 27 |
+| **Exoticca** | [Sales Agent (Travel Sector) - Full Remote Based in Spain](https://apply.workable.com/j/BE8925A082)<br>**Spain** · 3+ years |  | Dec 28 |
 | **MacroHealth** | [Outbound Growth Speclialist](https://jobs.ashbyhq.com/macrohealth/bd51dbad-9b26-472c-a700-778b5d2d675b)<br>**US** · 4+ years |  | Dec 28 |
 | **Brightwheel** | [Customer Onboarding Specialist](https://jobs.ashbyhq.com/brightwheel/d0038038-9125-44c0-94c0-7793c997c4a9)<br>**Philippines or Honduras** · 2+ years |  | Dec 28 |
 | **Consultport** | [ATS Executive Relations Manager](https://consultport.recruitee.com/o/ats-executive-relations-manager)<br>**Germany** · listed in Berlin · 2+ years |  | Dec 28 |
@@ -500,25 +497,25 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Lifestyle and Leadership Profess­ionals** | [Sales & Marketing Consultant \| Remote](https://lifestyleandleadershipprofessionals.zohorecruit.com.au/jobs/Careers/13890000001070203/Sales-Marketing-Consultant-Remote)<br>**US** · 8+ years · Contract |  | Dec 27 |
 | **Genferberg Group** | [Vertrieb­spartner - Investor Relations & Private Markets (m/w/d)](https://join.com/companies/genferberg/17075777-vertriebspartner-investor-relations-und-private-markets-m-w-d)<br>**Switzerland** · Contract |  | Dec 27 |
 | **Creative Fabrica** | [B2B Sales Represe­ntative (EU Focused)](https://job-boards.eu.greenhouse.io/creativefabrica/jobs/5089392101)<br>**Country not stated** · 1+ years |  | Dec 27 |
-| **OrderMyGear** | [Account Executive](https://ats.rippling.com/mergeco/jobs/7d34229e-1791-4dee-b762-c6f76e72c108)<br>**US (some states)** · 1+ years |  | Dec 27 |
+| **Taivo** | [Account Executive](https://ats.rippling.com/mergeco/jobs/7d34229e-1791-4dee-b762-c6f76e72c108)<br>**US (some states)** · 1+ years |  | Dec 27 |
 | **Liebl & Frank** | [Vertriebsm­itarbeiter (Remote)](https://lieblundfrank.recruitee.com/o/vertriebsmitarbeiter-remote-27-12-26)<br>**Germany** | €36K to €43K | Dec 27 |
 | **LaCroix Water** | [LaCroix MerchMX Represe­ntative - Austin, TX](https://jobs.dayforcehcm.com/en-US/nationalbeverage/LACROIXSPARKLINGWATER/jobs/6023)<br>**US (Texas)** · listed in Austin, TX and 4 more |  | Dec 28 |
 | **National Beverage Properties** | [LaCroix MerchMX Represe­ntative - Austin, TX](https://jobs.dayforcehcm.com/en-US/nationalbeverage/CANDIDATEPORTAL/jobs/6022)<br>**US (Texas)** · listed in Austin, TX and 4 more |  | Dec 28 |
 | **Creative Fabrica** | [B2B Sales Represe­ntative (US Focused)](https://job-boards.eu.greenhouse.io/creativefabrica/jobs/5089393101)<br>**US** · 1+ years |  | Dec 27 |
-| **FACULDADE BRASILEIRA DE MEDICINA LTDA** | [Consultor(a) Comercial \| Educação & Negócios - Inside Sales (100% Remoto)](https://grupoeducarmais.vagas.solides.com.br/vaga/970838)<br>**Brazil** · Contract | R$3,000 a month | Dec 27 |
+| **Grupo Educar Mais** | [Consultor(a) Comercial \| Educação & Negócios - Inside Sales (100% Remoto)](https://grupoeducarmais.vagas.solides.com.br/vaga/970838)<br>**Brazil** · Contract | R$3,000 a month | Dec 27 |
 | **Kelly Family Agency** | [Licensed Insurance Sales Agent](https://app.idealtraits.com/career/Kelly-Family-Agency/385231CPG)<br>**US** · listed in Pottstown, PA | $75K to $125K | Dec 26 |
 | **Gradient** | [Business Development Represe­ntative](https://ats.rippling.com/gradientcomfort/jobs/4847b52e-4f8f-4b1e-bc13-72af1c01184f)<br>**US** · listed in Chicago, IL · 2+ years | $75K to $85K | Dec 26 |
-| **NetLaw** | [Senior Relationship Manager](https://netlawmso.bamboohr.com/careers/55)<br>**US** · listed in Austin, TX · 2+ years |  | Dec 26 |
-| **FACULDADE BRASILEIRA DE MEDICINA LTDA** | [Consultor Comercial Sênior - Educação Médica (Remoto)](https://grupoeducarmais.vagas.solides.com.br/vaga/970835)<br>**Brazil** · Contract | R$4,500 a month | Dec 27 |
+| **Hargrove Management Services Organization** | [Senior Relationship Manager](https://netlawmso.bamboohr.com/careers/55)<br>**US** · listed in Austin, TX · 2+ years |  | Dec 26 |
+| **Grupo Educar Mais** | [Consultor Comercial Sênior - Educação Médica (Remoto)](https://grupoeducarmais.vagas.solides.com.br/vaga/970835)<br>**Brazil** · Contract | R$4,500 a month | Dec 27 |
 | **Kelly Family Agency** | [Insurance Sales Leader](https://app.idealtraits.com/career/Kelly-Family-Agency/385229CPG)<br>**US** · listed in Pottstown, PA | $42K to $78K | Dec 26 |
 | **SWARM** | [Sales Account Executive (Ag/​Agrifood/​Animal Protein/​Grain)](https://jobs.gusto.com/postings/swarm-sales-account-executive-ag-agrifood-animal-protein-grain-ecf167dd-73c2-4e20-996e-4c04782edffb)<br>**US** | $140K to $160K | Dec 25 |
 | **ATI Restoration** | [Inside Sales Manager](https://myjobs.adp.com/atiexternal/cx/job-details?reqId=5001245072406)<br>**US** · 5+ years |  | Dec 26 |
-| **Ikano-Retail** | [Sales Associate (B2C and Remote Planning)](https://jobs.smartrecruiters.com/IkanoRetail/744000169000189)<br>**Thailand** · listed in Samut Prakan |  | Dec 25 |
+| **Ikano Retail** | [Sales Associate (B2C and Remote Planning)](https://jobs.smartrecruiters.com/IkanoRetail/744000169000189)<br>**Thailand** · listed in Samut Prakan |  | Dec 25 |
 | **Auslandsjob.​de** | [Lead-Generation-Agent (m/w/d) deutschs­prachig, remote in Bulgarien](https://careers.auslandsjob.de/jobs/4896948-lead-generation-agent-m-w-d-deutschsprachig-remote-in-bulgarien)<br>**Bulgaria** · listed in Sofia · Contract |  | Dec 25 |
 | **MASS Tech LLC** | [Senior Manager GTM & Business Development](https://masstechllc.zohorecruit.com/jobs/Careers/736952000002401012/Senior-Manager-GTM-Business-Development)<br>**US** · 5+ years | $150K | Dec 25 |
 | **Business Athlete Association - Ohio Division** | [Area Sales Manager](https://jobs.wizehire.com/job/area-sales-manager-in-boardman-oh-us-1ad0d76c9cabb8cb)<br>**US** | $87K to $98K | Dec 24 |
-| **Law Offices of Sabrina Li, P.C.** | [Sales Manager (Inbound - Legal)](https://apply.workable.com/lawofficesofsabrinali/j/AC83FB1A53)<br>**Colombia, Argentina or Mexico** · 5+ years · Contract | $2,000 a month | Dec 24 |
 | **UnitedHealth Group** | [Senior Strategic Account Executive - Medicare](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2405513&lang=en)<br>**US** · 5+ years | $113K to $193K | Dec 24 |
+| **Law Offices of Sabrina Li, P.C.** | [Sales Manager (Inbound - Legal)](https://apply.workable.com/j/AC83FB1A53)<br>**Colombia, Argentina or Mexico** · 5+ years | $2,000 a month | Dec 24 |
 | **Cumula 3 Group** | [NetSuite Account Executive](https://cumula3.breezy.hr/p/9cd0c39daa61-netsuite-account-executive)<br>**US** · 5+ years | $100K | Dec 24 |
 | **The Descartes** | [Business Development Represe­ntative - ANZ](https://career17.sapsf.com/career?career_job_req_id=6496&career_ns=job_listing&company=thedescart&rcm_site_locale=en_US)<br>**Australia or New Zealand** | A$60K to A$70K | Dec 24 |
 | **Vendavo** | [Senior Sales Development Represe­ntative - (Remote)](https://jobs.lever.co/vendavo/4dd20ab1-4c5b-4202-ad5c-b4cc5c26f37f)<br>**US** · listed in Atlanta, GA · 5+ years | $65K | Dec 24 |
@@ -533,7 +530,8 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Nothing** | [GM, EMEA (Audio & Wearables)](https://careers.kula.ai/nothing/71737)<br>**Country not stated** · 10+ years |  | Dec 24 |
 | **3M Company** | [Sr. Account Manager](https://3m.wd1.myworkdayjobs.com/search/job/cn-shanghai-remote/sr-account-manager_r01175199-1)<br>**China** · listed in Shanghai |  | Dec 24 |
 | **Shangri-La** | [Account Director / Director of Business Development, Sales (China)](https://career10.successfactors.com/career?career_job_req_id=176896&career_ns=job_listing&company=ShangriLa&rcm_site_locale=en_GB)<br>**China** · listed in Shanghai |  | Dec 24 |
-| **Carl Warren & Company** | [Senior Client Manager](https://venbrook.wd5.myworkdayjobs.com/careers/job/remote---california/senior-client-manager_-4)<br>**US** · 10+ years |  | Dec 24 |
+| **Craver** | [Onboarding Specialist (Remote)](https://apply.workable.com/j/5703E5981B)<br>**Canada** · 1+ years |  | Dec 24 |
+| **Venbrook** | [Senior Client Manager](https://venbrook.wd5.myworkdayjobs.com/careers/job/remote---california/senior-client-manager_-4)<br>**US** · 10+ years |  | Dec 24 |
 | **Marriott Vacations Worldwide** | [Roadshow Sales Executive (East Coast)](https://mymvw.wd5.myworkdayjobs.com/mvw/job/remote-florida/roadshow-sales-executive--east-coast-_jr97035)<br>**US (Florida)** · 2+ years |  | Dec 24 |
 | **Halma** | [Export Account Manager (APAC)](https://halma.wd3.myworkdayjobs.com/halma/job/hwm-malaysia-virtual/export-account-manager--apac-_jr26_001390)<br>**Country not stated** |  | Dec 24 |
 | **Slate Technologies** | [Senior Sales Engineer - UK](https://slatetechnologies.applytojob.com/apply/3L7TZbwBh8/Senior-Sales-Engineer-UK)<br>**US** · 7+ years |  | Dec 24 |
@@ -559,6 +557,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **The Descartes** | [Strategic Account Executive-LSP](https://career17.sapsf.com/career?career_job_req_id=6479&career_ns=job_listing&company=thedescart&rcm_site_locale=en_US)<br>**US or Canada** | $110K to $115K | Dec 24 |
 | **CorVel** | [Account Manager II](https://recruiting2.ultipro.com/cor1025cvel/JobBoard/661856a2-40b3-49f9-ab1e-9845cfac508d/OpportunityDetail?opportunityId=fcd90668-9779-47d1-901c-a4bd54277999)<br>**US** | $70K to $117K | Dec 24 |
 | **Wetravel** | [Account Manager - EMEA](https://jobs.ashbyhq.com/wetravel/3f3dba49-d7c1-4639-9f73-75bab60fd78a)<br>**Italy** · also [Portugal](https://jobs.ashbyhq.com/wetravel/46a1de33-f98e-4241-9704-7f011ba2d620), [Spain](https://jobs.ashbyhq.com/wetravel/7a1bc1a1-61e2-4675-bafa-990a0a55e82f) · 2+ years · Temporary | $43K | Dec 24 |
+| **New York Life** | [Corporate Vice President, Head of Market Consultation](https://newyorklife.eightfold.ai/careers/job/46326626)<br>**US (New York)** · also [US](https://jobs.newyorklife.com/job/Remote-Corporate-Vice-President%2C-Head-of-Market-Consultation-any/1461045200) | $140K to $190K | Dec 24 |
 | **Bayer** | [Distribution Development Manager](https://bayer.wd103.myworkdayjobs.com/bayer_external_career_site/job/remote-workforce-in-united-states-of-america-usa/distribution-development-manager_jr10004558)<br>**US** | $122K to $184K | Dec 24 |
 | **Sendcloud** | [Partner Manager France](https://jobs.sendcloud.com/jobs/8944521-partner-manager-france)<br>**France** · listed in Paris · 2+ years | €50K | Dec 24 |
 | **Cencora** | [Business Development Manager](https://myhrabc.wd5.myworkdayjobs.com/global/job/remote-usa/business-development-manager_r2620345)<br>**US** · 5+ years | $62K to $98K | Dec 24 |
@@ -585,9 +584,9 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Coface** | [Senior Business Information Solutions Consultant](https://jobs.smartrecruiters.com/Coface/744000168810109)<br>**US** · listed in Princeton, NJ · 5+ years | $100K to $120K | Dec 23 |
 | **HealthStream** | [Business Development Represe­ntative, Inbound](https://www.paycomonline.net/v4/ats/web.php/portal/4689D9AB2F6F99AD5F352379B206FD14/jobs/626473)<br>**US** | $19 an hour | Dec 23 |
 | **Oneleet** | [Renewals Account Manager](https://jobs.ashbyhq.com/oneleet/5d191625-862d-471c-b44e-396def2f53bb)<br>**US** · 2+ years | $55K to $62K | Dec 23 |
-| **Counterpart Interna­tional** | [Vice President of Business & Growth, CareerV­illage (Remote, U.S. based)](https://carringtontalentgroup.applytojob.com/apply/PPdBmOi5HR/Vice-President-Of-Business-Growth-CareerVillage-Remote-US-Based)<br>**US** | $180K to $200K | Dec 23 |
-| **Mr Porter** | [Personal Shopper @MYTHERESA](https://luxexperience.wd103.myworkdayjobs.com/luxexperience_careers/job/dallas-tx-usa/personal-shopper--mytheresa_r-17703)<br>**US** · listed in Dallas, TX and 1 more · 3+ years | $70K | Dec 23 |
-| **Nestle Operational Services Worldwide SA** | [Regional Sales Manager](https://career2.successfactors.eu/career?career_job_req_id=432017&career_ns=job_listing&company=nestleHRprdBX&rcm_site_locale=en_US)<br>**Canada** · 3+ years | C$80K to C$90K | Dec 23 |
+| **Carrington Talent Group** | [Vice President of Business & Growth, CareerV­illage (Remote, U.S. based)](https://carringtontalentgroup.applytojob.com/apply/PPdBmOi5HR/Vice-President-Of-Business-Growth-CareerVillage-Remote-US-Based)<br>**US** | $180K to $200K | Dec 23 |
+| **LuxExpe­rience** | [Personal Shopper @MYTHERESA](https://luxexperience.wd103.myworkdayjobs.com/luxexperience_careers/job/dallas-tx-usa/personal-shopper--mytheresa_r-17703)<br>**US** · listed in Dallas, TX and 1 more · 3+ years | $70K | Dec 23 |
+| **Nestlé** | [Regional Sales Manager](https://career2.successfactors.eu/career?career_job_req_id=432017&career_ns=job_listing&company=nestleHRprdBX&rcm_site_locale=en_US)<br>**Canada** · 3+ years | C$80K to C$90K | Dec 23 |
 | **Expo Home Improvement** | [Inside Sales Represe­ntative - Earn$18-$20/​hr + Uncapped Monthly Bonus](https://recruiting.paylocity.com/recruiting/jobs/Details/4754924/03056680-d2cb-404f-8198-97b673314dd2)<br>**US** · 1+ years | $18 to $20 an hour | Dec 23 |
 | **Five9** | [VP, Net New Sales](https://www.five9.com/about/careers/job-detail?gh_jid=6284466004)<br>**US** · 15+ years | $183K to $283K | Dec 23 |
 | **Jeremy Olson Agency** | [Remote Insurance Sales Producer](https://app.idealtraits.com/career/Jeremy-Olson-Agency/385181CPG)<br>**US** · listed in Bellevue, WA · 2+ years | $70K to $100K | Dec 23 |
@@ -595,12 +594,13 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **SHAZAM** | [VP, Brand Acceptance](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7ec4dd6d-8d16-4303-8c2b-a76d9376f7aa&jobId=601338)<br>**US** · 5+ years | $100K to $140K | Dec 23 |
 | **VIATechnik** | [Senior Account Executive, Electrical](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4744723)<br>**US** | $100K to $130K | Dec 23 |
 | **Human Interest** | [Account Executive - CST](https://boards.greenhouse.io/humaninterest/jobs/8382234)<br>**US (some time zones)** · 2+ years | $78K | Dec 23 |
-| **Intoxalock** | [Bilingual Digital Sales Associate (Remote) (Start Date 2/1/27) (Spanish/​English)](https://gusea1p01.rec.pro.ukg.net/CON1501CSTEC/JobBoard/081817a1-b019-42a5-9744-f4348a402e3d/OpportunityDetail?opportunityId=427ef65a-2401-4639-9a8d-07cf310d31da)<br>**US** | $30 to $50 an hour | Dec 23 |
+| **Mindr** | [Bilingual Digital Sales Associate (Remote) (Start Date 2/1/27) (Spanish/​English)](https://cstmyhr.rec.pro.ukg.net/CON1501CSTEC/JobBoard/081817a1-b019-42a5-9744-f4348a402e3d/OpportunityDetail?opportunityId=427ef65a-2401-4639-9a8d-07cf310d31da)<br>**US** | $30 to $50 an hour | Dec 23 |
 | **Maria Bailey - State Farm Agent** | [Acquisition Specialist - State Farm Agent Team Member](https://mariabailey.careerplug.com/jobs/3748197)<br>**US** · listed in Canton | $40K to $45K | Dec 23 |
 | **Locala** | [Pre-Sales Account Manager, West Coast](https://asklocala-1671530238.teamtailor.com/jobs/8943051-pre-sales-account-manager-west-coast)<br>**Americas (some states)** · 2+ years | $70K to $80K | Dec 23 |
 | **Harmonic** | [Senior Director, Intelligence/​Connectivity Software Sales](https://egmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260222)<br>**US** · up to 25% travel · 10+ years | $175K to $225K | Dec 23 |
 | **Optum** | [Business Development Rep (Healthcare) - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2406282&lang=en)<br>**US** · 2+ years | $73K to $130K | Dec 23 |
 | **Nurp** | [Relationship Manager (Remote)](https://nurp.rippling-ats.com/job/1004463/relationship-manager-remote)<br>**US** · listed in Miami, FL · 3+ years | $55K to $60K | Dec 23 |
+| **Intoxalock** | [Bilingual Inside Sales Associate - Remote (Start Date: 2/1/27) (Spanish/​English)](https://gusea1p01.rec.pro.ukg.net/CON1501CSTEC/JobBoard/081817a1-b019-42a5-9744-f4348a402e3d/OpportunityDetail?opportunityId=4e14c029-f1db-4e6f-9da3-0a708a77813d)<br>**US** | $30 to $60 an hour | Dec 23 |
 | **Mastercard** | [Director, Account Management - Digital Partnerships & Fintech](https://mastercard.wd1.myworkdayjobs.com/corporatecareers/job/remote---new-york/director--account-management---digital-partnerships---fintech_r-296475)<br>**US (New York)** | $158K to $253K | Dec 23 |
 | **Kaplan** | [Executive Director, University Partnerships](https://ghc.wd1.myworkdayjobs.com/kaplan_careers/job/remotenationwide-usa/executive-director--university-partnerships_jr260567)<br>**US** · 8+ years | $65K to $162K | Dec 23 |
 | **Marco Technologies** | [IT Sales Represe­ntative](https://myjobs.adp.com/marcocareers/cx/job-details?reqId=5001244999506)<br>**US (Minnesota)** · 4+ years | $55K to $75K | Dec 23 |
@@ -618,7 +618,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **InfluxData** | [Enterprise Account Executive](https://jobs.ashbyhq.com/Influxdata/26e48f5d-7950-4596-9acc-977e605d9b03)<br>**US** · 3+ years | $240K to $270K | Dec 23 |
 | **Revelyst** | [Inside Sales Represe­ntative, Golf Technology (Southeast)](https://revelyst.wd1.myworkdayjobs.com/external_revelyst/job/remote/inside-sales-representative--golf-technology--southeast-_r0013727)<br>**US** · 1+ years | $60K to $66K | Dec 23 |
 | **DISA Global Solutions** | [Executive III, Sales](https://disa.wd5.myworkdayjobs.com/disa_external_career_site/job/usa-remote/executive-iii--sales_r-2333)<br>**US** · 5+ years | $65K to $80K | Dec 23 |
-| **Nexar** | [Senior Enterprise Account Executive, Network](https://careers.empiricearth.com/jobs/8942866-senior-enterprise-account-executive-network)<br>**US** · up to 25% travel · 8+ years | $140K to $212K | Dec 23 |
+| **Empiric Earth** | [Senior Enterprise Account Executive, Network](https://careers.empiricearth.com/jobs/8942866-senior-enterprise-account-executive-network)<br>**US** · up to 25% travel · 8+ years | $140K to $212K | Dec 23 |
 | **Cisco** | [Field CTO - Splunk (Remote)](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/chicago-illinois-us/field-cto---splunk--remote-_2035215)<br>**US** · listed in Chicago, IL and 1 more · 15+ years | $288K to $364K | Dec 23 |
 | **Dropbox** | [Global Sales Productivity Lead](https://jobs.dropbox.com/listing/8494967?gh_jid=8494967)<br>**US (some states)** · also [Canada](https://jobs.dropbox.com/listing/8494968?gh_jid=8494968) · 8+ years | $123K to $187K | Dec 23 |
 | **INSHUR** | [Account Manager](https://jobs.ashbyhq.com/inshur/a7d878b5-21f7-456d-9f9e-82f89c098b1b)<br>**US (New York)** | $65K to $70K | Dec 23 |
@@ -660,7 +660,6 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **IDERA** | [Account Executive - BitTitan](https://idera.applytojob.com/apply/326gCNHT3U/Account-Executive-BitTitan)<br>**Country not stated** · 1+ years · Contract |  | Dec 23 |
 | **Globalli** | [Channel Sales Manager](https://boards.greenhouse.io/globalli/jobs/5336421007)<br>**US, Canada or UK** · 5+ years |  | Dec 23 |
 | **Webflow** | [Enterprise Account Executive - West](https://jobs.ashbyhq.com/webflow/83bb008e-b29e-4e2f-874f-5f2a9c31ee5d)<br>**US** · up to 25% travel · 5+ years |  | Dec 23 |
-| **Learnlight** | [Country Director, Spain](https://apply.workable.com/learnlight/j/6BF065F035)<br>**Spain** · 8+ years |  | Dec 23 |
 | **AvonRisk** | [Business Development Manager - Safety Division](https://recruiting.paylocity.com/recruiting/jobs/Details/4745529/61be8b88-d3b7-46a3-9c5c-4f40d98d89d4)<br>**US** · listed in Cincinnati, OH · 2+ years |  | Dec 23 |
 | **Red Hat** | [Senior Director, Global Learning Services Sales and Delivery (GLS, Training)](https://redhat.wd5.myworkdayjobs.com/jobs/job/remote-us-nc/senior-director--global-learning-services-sales-and-delivery--gls--training-_r-060985-1)<br>**US (Oregon)** · up to 40% travel · 10+ years |  | Dec 23 |
 | **Amynta Group** | [Director of Business Development](https://amynta.wd5.myworkdayjobs.com/global/job/ga---remote/director-of-business-development_2612-0687)<br>**US (Georgia)** |  | Dec 23 |
@@ -676,7 +675,6 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **METEOR** | [Inbound Sales Represe­ntative](https://careers.trymeteor.com/jobs/765648-inbound-sales-representative)<br>**Guatemala** · listed in Guatemala City · 2+ years |  | Dec 23 |
 | **Terracon** | [National Manager, Commercial Sector](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/4826)<br>**US** · 15+ years |  | Dec 23 |
 | **BenQ America Corp** | [Key Partner Manager- Michigan](https://apply.clearcompany.com/benq?jobId=13304812-df74-937c-d411-7c63a02ffde6)<br>**US (Michigan)** · 3+ years |  | Dec 23 |
-| **Mindr** | [Bilingual Digital Sales Associate (Remote) (Start Date 2/1/27) (Spanish/​English)](https://cstmyhr.rec.pro.ukg.net/CON1501CSTEC/JobBoard/081817a1-b019-42a5-9744-f4348a402e3d/OpportunityDetail?opportunityId=427ef65a-2401-4639-9a8d-07cf310d31da)<br>**US** |  | Dec 23 |
 | **Corestream** | [Client Relationship Manager](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6894c4dc90189694bd55509d1&id=8a78859fa2397f4601a2a4396cb6445e)<br>**US (some time zones)** · 3+ years |  | Dec 23 |
 | **INFUSE** | [Sales Development Represe­ntative (Contract, Remote within South Africa)](https://boards.greenhouse.io/infuse/jobs/4766912005)<br>**South Africa** · Contract |  | Dec 23 |
 | **Uscreen** | [Sales Development Represe­ntative (SDR)](https://uscreen.bamboohr.com/careers/169)<br>**US** · 1+ years |  | Dec 23 |
@@ -689,6 +687,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Redesul** | [VENDEDOR(A) B2C \| 100% HOME OFFICE](https://redesul.vagas.solides.com.br/vaga/970522)<br>**Brazil** |  | Dec 23 |
 | **CrowdStrike** | [Corporate Account Executive - (Remote, CHL)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/chile---remote/sr-corporate-account-executive---latam--remote-_r31222)<br>**Chile or Colombia** · 3+ years |  | Dec 23 |
 | **Hopper** | [Technical Account Manager, Partner Operations](https://jobs.ashbyhq.com/hopper/1e97ab18-6f11-4033-ad63-c77d4a79ed7f)<br>**Canada** · listed in Toronto · 3+ years |  | Dec 23 |
+| **Learnlight** | [Country Director, Spain](https://apply.workable.com/j/6BF065F035)<br>**Spain** · 8+ years |  | Dec 23 |
 | **zollsoft** | [Vertriebs­assistenz No-Q (m/w/d) - remote oder Jena](https://zollsoft.jobs.personio.de/job/2949872)<br>**Germany** · listed in Hamburg |  | Dec 23 |
 | **Blue J** | [Account Manager, Mid-Market](https://jobs.gem.com/blue-j/am9icG9zdDo9IU0tTwYDaYmjx3Rw2Mt2)<br>**US** · 5+ years |  | Dec 23 |
 | **Thermo Fisher Scientific** | [Executive Account Director, Business Development - Biotech (Nordics Territory)](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-united-kingdom/executive-account-director--business-development---biotech--nordics-territory-_r-01380470)<br>**UK, Denmark, Finland and 2 more** · listed in Cambridge and 1 more · 8+ years |  | Dec 23 |
@@ -703,17 +702,16 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Hightouch** | [Account Manager, EMEA](https://jobs.ashbyhq.com/hightouch-inc/c4ddddf1-0bcc-44aa-8da7-9092c65c5b35)<br>**Europe** · 4+ years |  | Dec 23 |
 | **Spin.AI** | [Pre-sales Solutions Engineer (Europe-based)](https://www.comeet.com/jobs/spin_ai/9B.003/pre-sales-solutions-engineer-europe-based/E7.67B)<br>**Europe** · up to 30% travel · 5+ years |  | Dec 23 |
 | **Jonas Software** | [Director of Sales](https://talentmanagementsolution.wd3.myworkdayjobs.com/jonassoftwareusa/job/remote---usa/director-of-sales_r56126-2)<br>**US** · 7+ years |  | Dec 23 |
-| **Contour Software** | [Director of Sales](https://talentmanagementsolution.wd3.myworkdayjobs.com/jonas_chorum/job/remote---usa/director-of-sales_r56126-1)<br>**US** · 7+ years |  | Dec 23 |
 | **Mimecast** | [Channel Account Manager, SMB - Territory Reseller - Houston, TX](https://mimecast.wd5.myworkdayjobs.com/mimecast-careers/job/united-states-of-america---texas---remote/channel-account-manager--smb---territory-reseller---houston--tx_r6993-1)<br>**US (Texas)** |  | Dec 23 |
 | **Climate Pros** | [Vice President, Business Development](https://myjobs.adp.com/climateproscx/cx/job-details?reqId=5001244806106)<br>**US** |  | Dec 23 |
 | **FASTR** | [Account Manager Energie & Dekarbon­isierung (m/w/d)](https://join.com/companies/egc-fmde/17066036-account-manager-bestandsmodernisierung-wohnungswirtschaft-m-w-d)<br>**Germany** |  | Dec 23 |
 | **cleversoft** | [Senior Key Account Manager - Banking & Wealth](https://cleversoft.jobs.personio.de/job/2949097)<br>**UK** · listed in London |  | Dec 23 |
 | **Buynomics** | [Customer Value Manager (m/f/d)](https://boards.greenhouse.io/buynomics/jobs/4201896101)<br>**EU** · 2+ years |  | Dec 23 |
 | **Boston Scientific** | [Interve­ntional Oncology Associate - El Paso](https://career4.successfactors.com/career?career_job_req_id=639833&career_ns=job_listing&company=BScientific&rcm_site_locale=en_US)<br>**US** · listed in El Paso, TX and 1 more · 2+ years | $60K to $90K | Dec 23 |
+| **Mindr** | [Inside Sales Associate-Remote (Start Date: 2/1/27)](https://cstmyhr.rec.pro.ukg.net/CON1501CSTEC/JobBoard/081817a1-b019-42a5-9744-f4348a402e3d/OpportunityDetail?opportunityId=686bcc6f-345c-4848-91eb-3cf46480346b)<br>**US** | $30 to $60 an hour | Dec 23 |
 | **The Descartes** | [Account Executive](https://career17.sapsf.com/career?career_job_req_id=6478&career_ns=job_listing&company=thedescart&rcm_site_locale=en_US)<br>**US or Canada** · 3+ years | $80K to $85K | Dec 23 |
-| **Intoxalock** | [Bilingual Inside Sales Associate - Remote (Start Date: 2/1/27) (Spanish/​English)](https://gusea1p01.rec.pro.ukg.net/CON1501CSTEC/JobBoard/081817a1-b019-42a5-9744-f4348a402e3d/OpportunityDetail?opportunityId=4e14c029-f1db-4e6f-9da3-0a708a77813d)<br>**US** | $30 to $60 an hour | Dec 23 |
-| **Nexar** | [Director of Partnerships & Business Development, Americas](https://careers.empiricearth.com/jobs/8942852-director-of-partnerships-business-development-americas)<br>**US** · up to 30% travel | $155K to $233K | Dec 23 |
-| **Nestle Operational Services Worldwide SA** | [Retail Sales Manager (Calgary, Alberta)](https://career2.successfactors.eu/career?career_job_req_id=431988&career_ns=job_listing&company=nestleHRprdBX&rcm_site_locale=en_US)<br>**Canada** · 5+ years | C$92K to C$113K | Dec 23 |
+| **Empiric Earth** | [Director of Partnerships & Business Development, Americas](https://careers.empiricearth.com/jobs/8942852-director-of-partnerships-business-development-americas)<br>**US** · up to 30% travel | $155K to $233K | Dec 23 |
+| **Nestlé** | [Retail Sales Manager (Calgary, Alberta)](https://career2.successfactors.eu/career?career_job_req_id=431988&career_ns=job_listing&company=nestleHRprdBX&rcm_site_locale=en_US)<br>**Canada** · 5+ years | C$92K to C$113K | Dec 23 |
 | **Kaplan** | [Regional Health Programs Sales Director](https://ghc.wd1.myworkdayjobs.com/kaplan_careers/job/remotenationwide-usa/regional-health-programs-sales-director_jr260566)<br>**US** · 2+ years | $65K to $162K | Dec 23 |
 | **VIATechnik** | [Enterprise Account Executive, Owners Vertical](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4744745)<br>**US** · 10+ years | $200K to $240K | Dec 23 |
 | **BioCatch** | [Technical Account Manager - Brazil](https://www.comeet.com/jobs/biocatch/03.00E/technical-account-manager---brazil/B6.77E)<br>**Brazil** · 3+ years |  | Dec 24 |
@@ -725,14 +723,12 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Twilio** | [Digital Sales Represe­ntative](https://jobs.twilio.com/careers/job/1099557911374)<br>**Ireland** · also [UK, Spain or Ireland](https://boards.greenhouse.io/twilio/jobs/8506509) · 5+ years |  | Dec 23 |
 | **BenQ America Corp** | [Key Partner Manager- California](https://apply.clearcompany.com/benq?jobId=dbc90e90-6e78-f9f2-d26b-cf514ceb2135)<br>**US (California)** · 3+ years |  | Dec 23 |
 | **INFUSE** | [Business Development Represe­ntative (Contract, Remote within South Africa)](https://boards.greenhouse.io/infuse/jobs/4766908005)<br>**South Africa** · Contract |  | Dec 23 |
-| **Mindr** | [Inside Sales Associate-Remote (Start Date: 2/1/27)](https://cstmyhr.rec.pro.ukg.net/CON1501CSTEC/JobBoard/081817a1-b019-42a5-9744-f4348a402e3d/OpportunityDetail?opportunityId=686bcc6f-345c-4848-91eb-3cf46480346b)<br>**US** |  | Dec 23 |
 | **Uscreen** | [Account Executive](https://uscreen.bamboohr.com/careers/168)<br>**US** · 4+ years |  | Dec 23 |
 | **Mixpanel** | [Senior Account Executive](https://boards.greenhouse.io/mixpanel/jobs/8511724)<br>**US** |  | Dec 23 |
 | **Alpaca** | [Account Executive - UK/Europe](https://boards.greenhouse.io/alpaca/jobs/6291719004)<br>**EMEA** · 5+ years |  | Dec 23 |
 | **FASTR** | [Account Manager Neubau & Projekten­twicklung (m/w/d)](https://join.com/companies/egc-fmde/17066024-account-manager-neubau-und-projektentwicklung-m-w-d)<br>**Germany** |  | Dec 23 |
 | **GitLab** | [Public Sector Strategic Account Executive, Federal Civilian](https://boards.greenhouse.io/gitlab/jobs/8987043002)<br>**US** | $122K to $205K | Dec 23 |
 | **Boston Scientific** | [Interve­ntional Oncology Associate - Philadelphia](https://career4.successfactors.com/career?career_job_req_id=639829&career_ns=job_listing&company=BScientific&rcm_site_locale=en_US)<br>**US** · listed in Pennsylvania and 1 more · 2+ years | $60K to $90K | Dec 23 |
-| **Mindr** | [Bilingual Inside Sales Associate - Remote (Start Date: 2/1/27) (Spanish/​English)](https://cstmyhr.rec.pro.ukg.net/CON1501CSTEC/JobBoard/081817a1-b019-42a5-9744-f4348a402e3d/OpportunityDetail?opportunityId=4e14c029-f1db-4e6f-9da3-0a708a77813d)<br>**US** | $30 to $60 an hour | Dec 23 |
 | **Medtronic** | [Surgical-Senior Technical Sales Represe­ntative-Lanzhou](https://medtronic.wd1.myworkdayjobs.com/medtroniccareers/job/lanzhou-gansu-china/surgical-senior-technical-sales-representative-lanzhou_r84125-1)<br>**China** · listed in Lanzhou · 4+ years |  | Dec 24 |
 | **GitLab** | [Public Sector Strategic Account Executive, FSI](https://boards.greenhouse.io/gitlab/jobs/8986983002)<br>**US** | $122K to $205K | Dec 23 |
 | **GitLab** | [Strategic Account Executive - Mid Atlantic](https://boards.greenhouse.io/gitlab/jobs/8993055002)<br>**US** |  | Dec 23 |
@@ -764,14 +760,12 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Openly** | [Inside Territory Manager - Northeast (Remote, US)](https://jobs.ashbyhq.com/openly/7682a809-8044-4745-8a5d-0ac73c68d2f3)<br>**US** · 1+ years | $65K to $75K | Dec 22 |
 | **Human Interest** | [Client Relationship Manager I](https://boards.greenhouse.io/humaninterest/jobs/8510224)<br>**US** · 1+ years | $70K to $75K | Dec 22 |
 | **Kelly Family Agency** | [Licensed Outside Insurance Sales Producer](https://app.idealtraits.com/career/Kelly-Family-Agency/385055CPG)<br>**US** · listed in Pottstown, PA | $41K to $73K | Dec 22 |
-| **Hiring at N2** | [Franchise Recruitment Sales Specialist](https://boards.greenhouse.io/n2company/jobs/5517603008)<br>**US** | $50K | Dec 22 |
-| **The N2 Company** | [Franchise Recruitment Sales Specialist](https://boards.greenhouse.io/n2co/jobs/5517601008)<br>**US** | $50K | Dec 22 |
+| **The N2 Company** | [Franchise Recruitment Sales Specialist](https://boards.greenhouse.io/n2company/jobs/5517603008)<br>**US** | $50K | Dec 22 |
 | **Turquoise** | [Director, Customer Engagement](https://jobs.ashbyhq.com/turquoise-health/aac015c1-0d97-4597-8bc1-928f70a51c0b)<br>**US** · 10+ years | $200K to $225K | Dec 22 |
-| **Convergent Energy and Power** | [Manager, Business Development](https://apply.workable.com/convergent-careers/j/729E47F16F)<br>**US** · listed in New York, NY · up to 25% travel · 5+ years | $105K to $120K | Dec 22 |
 | **Interna­tional Insurance Group** | [Trucking Retention Agent - Ukrainian & Russian Speaker](https://insuranceiig.zohorecruit.eu/jobs/Careers/46249000000401192/Trucking-Retention-Agent-Ukrainian-Russian-Speaker)<br>**US** | $40K to $55K | Dec 22 |
 | **Petauri Health** | [Account Supervisor, Market Access](https://secure6.saashr.com/ta/6200315.careers?ShowJob=772192730)<br>**Country not stated** · 3+ years | $80K to $120K | Dec 22 |
 | **Ladder** | [Direct Agent Sales](https://boards.greenhouse.io/ladder33/jobs/8505695)<br>**US** · 2+ years | $24 to $30 an hour | Dec 22 |
-| **University of Rochester Advancement** | [Physician & Retention Liaison](https://rochester.wd5.myworkdayjobs.com/ur_staff/job/remote-work---new-york/physician---retention-liaison_r277267-1)<br>**US (New York)** · 5+ years | $78K to $116K | Dec 22 |
+| **University of Rochester** | [Physician & Retention Liaison](https://rochester.wd5.myworkdayjobs.com/ur_staff/job/remote-work---new-york/physician---retention-liaison_r277267-1)<br>**US (New York)** · 5+ years | $78K to $116K | Dec 22 |
 | **QED Investors** | [Business Development Represe­ntative (Founding Team Wednesday-Sunday)](https://jobs.ashbyhq.com/collective/a092c247-d89d-4d02-8c04-a3ae62b1aac5)<br>**US** · 2+ years | $50K | Dec 22 |
 | **Turnitin** | [Account Executive - Secondary Ed. Eastern or Central Timezone (USA Remote)](https://jobs.smartrecruiters.com/TurnitinLLC/744000168616017)<br>**US** · 5+ years | $70K to $117K | Dec 22 |
 | **Better Car People** | [Bilingual Service BDC Agent (Inbound) - Remote](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752338)<br>**Country not stated** · 2+ years | $15 to $16 an hour | Dec 22 |
@@ -803,6 +797,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Reprise Financial** | [Loan Sales Specialist](https://jobs.ashbyhq.com/Reprise%20Financial/4aa96221-05ef-453c-886d-1d19e04519ec)<br>**US** · 1+ years | $19 to $20 an hour | Dec 22 |
 | **Merative** | [Commercial Account Executive, Employer](https://merative.wd12.myworkdayjobs.com/external_career_site/job/remote--united-states/commercial-account-executive--employer_jr01848)<br>**US** · 7+ years | $227K to $340K | Dec 22 |
 | **Kisimul Group** | [Business Development Business Partner](https://kisimulweb.eploy.net/vacancies/4080/business-development-business-partner.html)<br>**UK** · listed in Swinderby · Contract | £50K to £55K | Dec 22 |
+| **Convergent Energy and Power** | [Manager, Business Development](https://apply.workable.com/j/729E47F16F)<br>**US** · listed in New York, NY · up to 25% travel · 5+ years | $105K to $120K | Dec 22 |
 | **Prime Ledger** | [Head of Business Development, United States](https://jobs.deel.com/prime-ledger-inc/job-details/37b364dc-9391-4603-a91c-d3293ad14eca/overview)<br>**US** · 10+ years | $140K to $185K | Dec 22 |
 | **Syndigo** | [Senior Director, Retail](https://syndigo.com/open-positions?gh_jid=6295909004)<br>**US** · 8+ years | $150K to $200K | Dec 22 |
 | **Well Health USA** | [Director, Business Development - GI Solutions](https://secure2.saashr.com/ta/wellhealth.careers?ShowJob=922888579)<br>**Country not stated** · 3+ years | $125K | Dec 22 |
@@ -822,11 +817,11 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **IQVIA** | [Associate Director, Agency Partnerships (Remote)](https://iqvia.wd1.myworkdayjobs.com/iqvia/job/new-york-new-york-united-states-of-america/associate-director--agency-partnerships--remote-_r1584021)<br>**US** · listed in Boston, MA and 4 more · 6+ years | $90K to $250K | Dec 22 |
 | **StatLab Medical Products** | [Inside Medical and Laboratory Sales Rep - Remote- Eastern Region USA](https://recruiting2.ultipro.com/STA1041STATL/JobBoard/5dfe5a22-1f3e-471e-babd-ce19ef2aee8a/OpportunityDetail?opportunityId=1f2a2d69-2822-4462-8f6b-06f784cf450e)<br>**US** · 2+ years | $50K | Dec 22 |
 | **Own The Space** | [Artist Relationship Lead - Together For Palestine](https://ownthespace.zohorecruit.com/jobs/Careers/801746000002279059/Artist-Relationship-Lead-Together-For-Palestine)<br>**Country not stated** · Temporary | £8,522 a month | Dec 22 |
-| **Wow Bao** | [Key Account Manager](https://apply.workable.com/wow-bao/j/D91CE15160)<br>**US** · listed in Chicago, IL · up to 40% travel · 3+ years | $100K to $120K | Dec 22 |
 | **Spaulding Ridge** | [Supply Chain Client Director](https://boards.greenhouse.io/spauldingridge/jobs/6304207004)<br>**US** · 10+ years | $140K to $250K | Dec 22 |
 | **Josh Hollier State Farm** | [Multi-Line Represe­ntative - State Farm Agent Team Member](https://joshhollier.careerplug.com/jobs/3746048)<br>**US** · listed in Church Point | $60K to $80K | Dec 22 |
 | **Houzz** | [Customer Growth Manager](https://jobs.lever.co/houzz/3a1ccbd3-5db1-4d68-9b57-24cbc597be59)<br>**US (some states)** · 2+ years | $38 to $48 an hour | Dec 22 |
 | **loanDepot** | [Mortgage Loan Officer (NMLS Required)](https://jobs.jobvite.com/loandepot-review/job/o0JfBfwj)<br>**Country not stated** · 2+ years | $12 to $18 an hour | Dec 22 |
+| **Wow Bao** | [Key Account Manager](https://apply.workable.com/j/D91CE15160)<br>**US** · listed in Chicago, IL · up to 40% travel · 3+ years | $100K to $120K | Dec 22 |
 | **Kaplan** | [Director, Partnerships & Growth (High School Segment Sales)](https://ghc.wd1.myworkdayjobs.com/kaplan_careers/job/remotenationwide-usa/director--partnerships---growth--high-school-segment-sales-_jr260563)<br>**US** · 5+ years | $65K to $162K | Dec 22 |
 | **Glory Global Solutions** | [Associate Director, Commercial Accounts- Retail Markets (East)](https://gloryglobal.pinpointhq.com/en/postings/a04df51c-3800-491d-83a9-8c7a9fff02f1)<br>**US** · 3+ years | $80K to $90K | Dec 22 |
 | **Next Century Spirits Inc** | [B2B Sales and Business Development Manager](https://next-century-spirits-inc.careerplug.com/jobs/3745994)<br>**US** | $85K to $100K | Dec 22 |
@@ -836,13 +831,11 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Sarnova** | [Digital Sales Specialist - Cardio Partners - Remote](https://jobs.dayforcehcm.com/en-US/sarnova/CANDIDATEPORTAL/jobs/2112)<br>**US** · listed in Dublin, OH · 3+ years |  | Dec 23 |
 | **Exclusive Networks** | [Business Development Represe­ntative](https://exclusivenetworks.wd103.myworkdayjobs.com/broadbean_external/job/remote-spain/business-development-representative_jr2947)<br>**Spain** |  | Dec 23 |
 | **Trimble** | [Sales Executive - Dutch Speaker - Logistics/​SaaS](https://olivia.paradox.ai/co/Trimble1/Job?job_id=R57782_1)<br>**Netherlands or Belgium** · 3+ years |  | Dec 23 |
-| **Exclusive­networks** | [Business Development Represe­ntative](https://exclusivenetworks.wd103.myworkdayjobs.com/exclusive-networks-career/job/remote-spain/business-development-representative_jr2947-1)<br>**Spain** |  | Dec 23 |
 | **CloudPay** | [Regional Alliance Director - Middle East](https://cloudpay.wd3.myworkdayjobs.com/cloudpay_external/job/remote-dubai/regional-alliance-director---middle-east_jr1001446-1)<br>**UAE** · listed in Dubai |  | Dec 23 |
 | **Podero** | [Senior Advisor (f/m/d)](https://careers.podero.com/jobs/8940560-senior-advisor-f-m-d)<br>**Country not stated** |  | Dec 23 |
 | **The RepTrak Company** | [Sales Director (Americas)](https://reptrak.bamboohr.com/careers/84)<br>**US (Massach­usetts)** · 8+ years |  | Dec 23 |
 | **Avalara** | [Cross Border Product Solution Consultant](https://avalara.wd1.myworkdayjobs.com/avalara_careers/job/remotegbr/cross-border-product-solution-consultant_2026-16813)<br>**UK** · 4+ years |  | Dec 23 |
 | **Token** | [Technical Client Partner](https://token.applytojob.com/apply/FWutacgBXm/Technical-Client-Partner)<br>**US** · 5+ years |  | Dec 23 |
-| **ReWorks Solutions** | [Healthcare Sales & Intake Consultant](https://apply.workable.com/reworkssolutions/j/38529BF649)<br>**South Africa** |  | Dec 23 |
 | **Skyflow** | [Sales Strategy and Enablement Lead](https://jobs.ashbyhq.com/skyflow/d33accd0-44f9-4b23-bb36-ae4adcf5b6f0)<br>**US** · 10+ years |  | Dec 23 |
 | **Vizrt** | [Sales Development Represe­ntative (SDR) - Channel Distribution](https://jobs.smartrecruiters.com/Vizrt1/744000168716419)<br>**US** |  | Dec 23 |
 | **Parent ApS** | [Sales Development Represe­ntative-SDR - (French Speaker )](https://parentaps.recruitee.com/o/sales-development-representative-sdr-french-speaker-9)<br>**Country not stated** |  | Dec 23 |
@@ -852,6 +845,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **CrowdStrike** | [Services Sales Manager - Incident Response Triage (Remote, IND)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/india---remote/services-sales-manager---incident-response-triage--remote--ind-_r31523)<br>**India** · 5+ years |  | Dec 23 |
 | **dsm-firmenich** | [Account Manager Dairy Ingredients (M/F/D)](https://jobs.dsm-firmenich.com/careers/job/562949979183292)<br>**France** · listed in Seclin |  | Dec 23 |
 | **L'atelier des Chefs** | [UK Business Developer - CDI - Paris & Full Remote (H/F)](https://jobs.atelierdeschefs.fr/jobs/8938980-uk-business-developer-cdi-paris-full-remote-h-f)<br>**France** · listed in Paris · Contract |  | Dec 23 |
+| **ReWorks Solutions** | [Healthcare Sales & Intake Consultant](https://apply.workable.com/j/38529BF649)<br>**South Africa** |  | Dec 23 |
 | **Codekeeper BV** | [Sales Executive](https://codekeeper.applytojob.com/apply/3e2ZLai02W/Sales-Executive)<br>**Country not stated** · 1+ years |  | Dec 23 |
 | **Sprinto** | [Commercial SDR - US](https://jobs.lever.co/Sprinto/456ea4fc-3270-4dc8-8418-30b2c39f99cf)<br>**India** · listed in Bengaluru · 2+ years |  | Dec 23 |
 | **Binance** | [Affiliate BD Manager (Taiwan)](https://job-boards.eu.greenhouse.io/binance/jobs/5079287101)<br>**Taiwan** · 3+ years |  | Dec 23 |
@@ -859,9 +853,9 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **STAFFVIRTUAL** | [Lead Generation Team Leader - Day Shift (Remote)](https://www.careers-page.com/staffvirtualph/job/W39V98R6)<br>**Philippines** · 5+ years |  | Dec 22 |
 | **Medtronic** | [EPT\_​CRM\_​Technical Sales Represe­ntative\_​Wuhan](https://medtronic.wd1.myworkdayjobs.com/medtroniccareers/job/wuhan-hubei-china/ept-crm-technical-sales-representative-wuhan_r83037-1)<br>**China** · listed in Wuhan · 2+ years |  | Dec 22 |
 | **Cottingham & Butler** | [Sales Executive - Casualty Claims (Fully Remote)](https://boards.greenhouse.io/cottinghambutlerinsuranceservicesinc/jobs/4019044008)<br>**US** · listed in Dubuque, IA · Contract |  | Dec 22 |
-| **Flosum** | [Vice President of Federal Sales](https://apply.workable.com/flosum/j/CC96994E64)<br>**US** · 10+ years |  | Dec 22 |
 | **Axiom** | [Senior Strategic Partnership Manager - Remote](https://www.axiomlaw.com/careers/headquarters/available-positions?gh_jid=8998057002&job=8998057002)<br>**US** · listed in Chicago, IL · 5+ years |  | Dec 22 |
 | **Gallagher Group** | [Business Development Manager](https://careers.gallagher.com/jobs/8937702-business-development-manager)<br>**US (Texas)** · 5+ years |  | Dec 22 |
+| **Flosum** | [Vice President of Federal Sales](https://apply.workable.com/j/CC96994E64)<br>**US** · 10+ years |  | Dec 22 |
 | **Navigate360** | [Sales Development Represe­ntative](https://www.paycomonline.net/v4/ats/web.php/portal/53BD4C6F7F6EB156D8136CB9F3A53B9B/jobs/433902)<br>**US** · 2+ years |  | Dec 22 |
 | **Tutored by Teachers** | [Account Executive](https://apply.workable.com/tutoredbyteachers/j/E2A3C78A80)<br>**US (Nevada)** · up to 40% travel |  | Dec 22 |
 | **Abbott** | [Gerente de distrito / Monterrey / Nutrición](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/mexico---remote/gerente-de-distrito---monterrey---nutricin_31170525)<br>**Mexico** · up to 25% travel |  | Dec 22 |
@@ -885,7 +879,6 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Nemetschek SE2** | [Sales Engineer](https://jobs.smartrecruiters.com/NemetschekSE2/744000168611229)<br>**Canada** · listed in Vancouver · 2+ years |  | Dec 22 |
 | **Polygence** | [Partnerships Account Manager](https://app.dover.com/apply/polygence/f97cdcfb-5065-46d8-8df0-c100b8f5909a)<br>**US** · 5+ years |  | Dec 22 |
 | **Rubrik** | [Channel Sales Manager - NJ/PA](https://www.rubrik.com/company/careers/departments/job.8382781?gh_jid=8382781)<br>**US (New Jersey or Pennsylvania)** · listed in Philadelphia, PA |  | Dec 22 |
-| **PriceLabs** | [Solutions Consultant, Hotels - India (Remote)](https://apply.workable.com/pricelabs/j/B4A2CEA146)<br>**India (some time zones)** · listed in Bengaluru and 3 more · 4+ years |  | Dec 22 |
 | **Twilio** | [Presales Engineer (German speaker)](https://jobs.twilio.com/careers/job/1099557779177)<br>**UK, Ireland or Spain** · up to 35% travel · 8+ years |  | Dec 22 |
 | **Definiti** | [Internal Sales Consultant](https://recruiting.paylocity.com/recruiting/jobs/Details/4751841/d9d8c913-e8a8-467c-b31c-80cab84b5b52)<br>**US** · 3+ years |  | Dec 22 |
 | **Clariant** | [Account Manager, Industrial Lubricants](https://career2.successfactors.eu/career?career_job_req_id=42188&career_ns=job_listing&company=Clariant&rcm_site_locale=en_US)<br>**US** · 5+ years |  | Dec 22 |
@@ -899,6 +892,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Covet** | [Account Executive - NA](https://ats.rippling.com/covetcareers/jobs/a1259310-560b-4b2b-8b11-641735c30144)<br>**Canada** · listed in Calgary |  | Dec 22 |
 | **Bioventus** | [Regional Distribution Manager - Florida Region - Spine/​Orthobi­ologics](https://osv-bioventus.wd501.myworkdayjobs.com/external/job/orlando-fl/regional-distribution-manager---florida-region----spine-orthobiologics_r-2026-12-001864)<br>**US (Florida)** · listed in Orlando, FL and 4 more · 8+ years |  | Dec 22 |
 | **VEGA** | [Regional Sales Manager (TOLA)](https://www.comeet.com/jobs/vega/C9.009/regional-sales-manager-tola/C2.77D)<br>**US** · 7+ years |  | Dec 22 |
+| **PriceLabs** | [Solutions Consultant, Hotels - India (Remote)](https://apply.workable.com/j/B4A2CEA146)<br>**India (some time zones)** · listed in Delhi · 4+ years |  | Dec 22 |
 | **Reliaquest** | [Account Executive](https://reliaquest.wd5.myworkdayjobs.com/reliaquest_careers/job/remote---toronto-can/account-executive_r15360)<br>**Canada** · listed in Toronto · up to 40% travel |  | Dec 22 |
 | **Guide Book Publishing** | [Inside Sales Represe­ntative- Advertising Executive (Remote)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7736c367-2aab-4508-a6be-7c4dc0014725&jobId=702702)<br>**US** · listed in Milwaukee, WI and 3 more |  | Dec 22 |
 | **Bridger Photonics** | [Business Development Manager - LATAM](https://ats.rippling.com/bridger-photonics-inc/jobs/517b367d-367d-4c2b-b75f-d8832daa1f6e)<br>**Brazil, Colombia, Argentina and 1 more** · up to 25% travel |  | Dec 22 |
@@ -911,7 +905,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Sonoran Desert Institute** | [Senior Admissions Represe­ntative](https://recruiting.paylocity.com/recruiting/jobs/Details/4750732/010c20a1-8658-44db-86f4-c7bbe107729f)<br>**US (some states)** · 5+ years |  | Dec 22 |
 | **Zscaler** | [Specialist Account Executive - AI Security](https://boards.greenhouse.io/zscaler/jobs/5320738007)<br>**US** · 5+ years |  | Dec 22 |
 | **Achieve** | [Debt Consultant](https://jobs.smartrecruiters.com/Achieve1/3743990017587636)<br>**US** · listed in Tempe, AZ and 6 more · 2+ years |  | Dec 22 |
-| **Staples Canada** | [Regional Sales Director, Account Mgmt Print - Remote](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesRetail/job/79103)<br>**US** · listed in Atlanta, GA · up to 40% travel · 8+ years |  | Dec 22 |
+| **Staples** | [Regional Sales Director, Account Mgmt Print - Remote](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesRetail/job/79103)<br>**US** · listed in Atlanta, GA · up to 40% travel · 8+ years |  | Dec 22 |
 | **CUREosity GmbH** | [Lead - Sales Development Represe­ntative (m/w/d) - 100% remote innerhalb Deutschlands](https://join.com/companies/cureosity/17063598-lead-sales-development-representative-m-w-d-100-remote-innerhalb-deutschlands)<br>**US** · 2+ years |  | Dec 22 |
 | **Zendesk** | [Sales Manager - Italy](https://zendesk.wd1.myworkdayjobs.com/zendesk/job/remote-italy/sales-manager---italy_r36221)<br>**Italy** · 5+ years |  | Dec 22 |
 | **ProsperOps** | [Channel Account Manager](https://flexerasoftware.wd1.myworkdayjobs.com/prosperops/job/home-united-states/channel-account-manager_17682-1)<br>**US** |  | Dec 22 |
@@ -926,7 +920,6 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Tritility Limited** | [Relationship Manager - Indirect Channel](https://tritilitylimited.recruitee.com/o/relationship-manager-indirect-channel)<br>**UK** |  | Dec 22 |
 | **Red Hat** | [Corporate Account Executive](https://redhat.wd5.myworkdayjobs.com/jobs/job/remote-us-ga/corporate-account-executive_r-060028-2)<br>**US (some states)** · 10+ years |  | Dec 22 |
 | **Sage Freight** | [Mid-Market Account Manager](https://secure6.saashr.com/ta/6199120.careers?ShowJob=772192468)<br>**Country not stated** · 1+ years |  | Dec 22 |
-| **WalletC­onnect** | [BD Lead - Tokenised Markets](https://apply.workable.com/walletconnect/j/D121323B18)<br>**UK or Netherlands** · also [UK](https://apply.workable.com/j/D121323B18) |  | Dec 22 |
 | **Nuvant Consulting Group** | [Business Development Represe­ntative](https://nuvant.applytojob.com/apply/2czBLEGVRG/Business-Development-Representative)<br>**US** |  | Dec 22 |
 | **Dexter** | [Commis aux pièces- Parts Clerk](https://apply.clearcompany.com/dexkoglobal?jobId=817b7ba5-099d-6bfc-90d7-494cb1497a8b)<br>**Canada** · 2+ years |  | Dec 22 |
 | **MDCalc** | [Business Development](https://jobs.ashbyhq.com/mdcalc/ae9314bc-507e-4755-ba9f-e4ee388ad339)<br>**US** |  | Dec 22 |
@@ -937,7 +930,6 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Ryder System** | [Inside Sales Rental Account Manager](https://ryder.wd5.myworkdayjobs.com/rydercareers/job/usa---remote-ca/inside-sales-rental-account-manager_r192437)<br>**US (California)** | $50K | Dec 22 |
 | **Gartner** | [Business Development Executive, Supply Chain, LE](https://gartner.wd5.myworkdayjobs.com/ext/job/remote---georgia/business-development-executive--supply-chain--le_112949-1)<br>**US (Georgia)** · 5+ years | $102K to $147K | Dec 22 |
 | **Adswerve** | [Sr. Director, Enterprise Demand Agency](https://boards.greenhouse.io/adswerveinc/jobs/5334615007)<br>**US** · 9+ years | $160K to $180K | Dec 22 |
-| **Convergent Energy and Power** | [Director, Business Development](https://apply.workable.com/convergent-careers/j/05E14BD324)<br>**US** · listed in New York, NY · up to 25% travel | $135K to $150K | Dec 22 |
 | **Circana** | [VP II, Solutions Selling](https://recruiting2.ultipro.com/inf1019irinc/JobBoard/ae47c04c-eb00-42cb-9cb8-826f3a4b7d78/OpportunityDetail?opportunityId=8e96b5ae-0996-4432-b9f3-19f88d1c06a0)<br>**US** · 15+ years | $175K to $210K | Dec 22 |
 | **QED Investors** | [Sales Manager (Founding Team Wednesday-Sunday)](https://jobs.ashbyhq.com/collective/fb23adab-83cd-4d62-9f4c-b0947f8178c2)<br>**US** | $280K | Dec 22 |
 | **Stable Rock** | [Director, Business Development - Commercial & Private Equity Portfolio Companies](https://jobs.ashbyhq.com/stable-rock/853d9475-08b2-4216-999c-7ae29fedec80)<br>**US, near Miami** · 8+ years | $145K to $155K | Dec 22 |
@@ -945,6 +937,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Definitive Healthcare, US** | [Account Executive, Agency Partnerships](https://boards.greenhouse.io/definitivehc/jobs/6303855004)<br>**India** · 6+ years | $137K to $206K | Dec 22 |
 | **Cohesity** | [Senior Account Executive, SLED](https://cohesity.wd5.myworkdayjobs.com/cohesity_careers/job/usa---florida---remote/senior-account-executive--sled_r05502)<br>**US (Florida)** · 8+ years | $287K to $359K | Dec 22 |
 | **NICE Systems** | [Product Solution Consultant](https://boards.eu.greenhouse.io/nice/jobs/5076535101?gh_jid=5076535101)<br>**US** · 5+ years | $105K to $141K | Dec 22 |
+| **Convergent Energy and Power** | [Director, Business Development](https://apply.workable.com/j/05E14BD324)<br>**US** · listed in New York, NY · up to 25% travel · 8+ years | $135K to $150K | Dec 22 |
 | **GitLab** | [New Business Account Executive - East](https://boards.greenhouse.io/gitlab/jobs/8994171002)<br>**US** | $68K to $106K | Dec 22 |
 | **Throne Labs** | [Public Sector Account Executive (West)](https://thronelabs.breezy.hr/p/218fdd79061e-public-sector-account-executive-west)<br>**US** · listed in Los Angeles, CA · 5+ years | $80K to $110K | Dec 22 |
 | **Lowe's** | [Media Sales Manager, Lowe's Media Network](https://lowes.wd5.myworkdayjobs.com/lws_external_cs/job/mooresville-nc-ssc-1999/media-sales-manager--lowe-s-media-network_jr-02733230)<br>**US** · listed in Mooresville, NC · 5+ years | $95K to $159K | Dec 22 |
@@ -1013,7 +1006,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **River Health** | [Founding Sales Development Represe­ntative](https://ats.rippling.com/riverhealth/jobs/c800ef53-91d3-4568-bcac-e9029557e185)<br>**US** · 2+ years | $65K to $70K | Dec 21 |
 | **C-4 Analytics** | [Sales Trainer and Performance Coach (REMOTE)](https://boards.greenhouse.io/c4analytics/jobs/4562741009)<br>**US** · listed in Wakefield, MA · 5+ years | $80K to $95K | Dec 21 |
 | **Pamela De La Cruz-Farmers Insurance Agency** | [Licensed Insurance Producer](https://app.idealtraits.com/career/Pamela-De-La-Cruz-Farmers-Insurance-Agency/384930CPG)<br>**US** · listed in Denver, CO | $40K to $50K | Dec 21 |
-| **Digital Insurance LLC.** | [Business Development Executive, HRC - Remote West Region (WA, OR, CA, ID, NV, MT, WY, UT, AZ, CO, NM)](https://onedigital.wd504.myworkdayjobs.com/onedigital/job/remote/business-development-executive--hrc---remote--pst-_r9834)<br>**US (Washington, Oregon and 9 more)** · 5+ years | $120K to $170K | Dec 21 |
+| **OneDigital** | [Business Development Executive, HRC - Remote West Region (WA, OR, CA, ID, NV, MT, WY, UT, AZ, CO, NM)](https://onedigital.wd504.myworkdayjobs.com/onedigital/job/remote/business-development-executive--hrc---remote--pst-_r9834)<br>**US (Washington, Oregon and 9 more)** · 5+ years | $120K to $170K | Dec 21 |
 | **Gartner** | [Client Director, GTS](https://gartner.wd5.myworkdayjobs.com/ext/job/remote---texas/client-director--gts_117077-1)<br>**US (Texas)** · 15+ years | $158K to $199K | Dec 21 |
 | **Hyatt** | [Associate Global Sales Director - Lifestyle & Luxury (Remote Opportunity - NY)](https://hyatt.taleo.net/careersection/1/jobdetail.ftl?job=NEW015979&lang=en)<br>**US (New York)** · 6+ years | $99K to $128K | Dec 21 |
 | **Co-Active Training Institute** | [Sales Manager](https://boards.greenhouse.io/coactive/jobs/5517647008)<br>**US** · 7+ years | $92K to $115K | Dec 21 |
@@ -1027,7 +1020,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Honeywell** | [Senior Sales Manager](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163975)<br>**US** · listed in Northford, CT · up to 40% travel · 5+ years | $164K to $206K | Dec 21 |
 | **ACD Connect** | [Account Manager - NY](https://acdconnect.bamboohr.com/careers/91)<br>**US (New York)** · listed in Jamestown, NY · 1+ years | $62K to $67K | Dec 21 |
 | **Zayo** | [Senior Commercial Account Executive](https://zayo.wd1.myworkdayjobs.com/zayo_careers/job/remote---oh/senior-commercial-account-executive_r0017928)<br>**US (Ohio)** · also [US (Kentucky)](https://zayo.wd1.myworkdayjobs.com/zayo_careers/job/remote---ky/senior-commercial-account-executive_r0017916-1), [US (Nebraska)](https://zayo.wd1.myworkdayjobs.com/zayo_careers/job/remote---ne/senior-commercial-account-executive_r0017915), [US (Tennessee)](https://zayo.wd1.myworkdayjobs.com/zayo_careers/job/remote---tn/senior-commercial-account-executive_r0017587) and 1 more | $75K to $108K | Dec 21 |
-| **Al Coronado Plumbing** | [Senior Sales Development Represe­ntative (SDR)](https://yellowstone.recruitee.com/o/senior-sales-development-representative)<br>**US** | $65K to $150K | Dec 21 |
+| **Yellowstone Local** | [Senior Sales Development Represe­ntative (SDR)](https://yellowstone.recruitee.com/o/senior-sales-development-representative)<br>**US** | $65K to $150K | Dec 21 |
 | **JLL** | [Producer, Sales](https://jll.wd1.myworkdayjobs.com/jllcareers/job/boston-ma/producer--sales_req553071)<br>**US** · listed in Boston, MA · 2+ years | $65K to $85K | Dec 21 |
 | **Hilton Grand Vacations** | [Sales Executive Action Line Remote East](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HiltonGrandVacations/job/28634)<br>**US (some states)** · listed in Orlando, FL | $94K to $156K | Dec 21 |
 | **Navex** | [Senior Account Executive - Mid Market, Healthcare](https://jobs.dayforcehcm.com/en-US/navex/121384/jobs/8607)<br>**US** · 3+ years | $85K | Dec 21 |
@@ -1065,15 +1058,16 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Spinomenal** | [Business Development Manager](https://www.comeet.com/jobs/spinomenal/99.008/business-development-manager/E5.77D)<br>**Malta** · 3+ years |  | Dec 22 |
 | **Scholar­shipOwl** | [Sales Development Represe­ntative - Remote](https://careers.scholarshipowl.com/o/sales-development-representative-remote)<br>**Argentina, Armenia, Bosnia & Herzegovina and 20 more** · 1+ years |  | Dec 22 |
 | **Novee Security** | [Sales Engineer (UKI)](https://www.comeet.com/jobs/noveesecurity/AA.008/sales-engineer-uki/73.E67)<br>**EMEA** · 5+ years |  | Dec 22 |
-| **Maurten** | [Team Sales Manager- North America](https://careers.maurten.com/jobs/8936026-team-sales-manager-north-america)<br>**US** · listed in Wilmington and 1 more |  | Dec 22 |
+| **Maurten** | [Team Sales Manager- North America](https://careers.maurten.com/jobs/8936026-team-sales-manager-north-america)<br>**US** · listed in Wilmington |  | Dec 22 |
 | **Castrol** | [Global Account Manager Europe](https://job-boards.eu.greenhouse.io/castrol/jobs/5074331101)<br>**UK** |  | Dec 22 |
 | **Temenos** | [Support Services Development Manager](https://temenos.wd103.myworkdayjobs.com/temenoscareers/job/vietnam-remote/support-services-development-manager_jr2629)<br>**Vietnam** · 10+ years |  | Dec 22 |
 | **Bamboo Health** | [Optimization Manager](https://ats.rippling.com/bamboo-health-careers/jobs/38cfdea6-8c0e-420b-acf7-ad139f6bebad)<br>**US** · 5+ years |  | Dec 22 |
+| **WalletC­onnect** | [BD Lead - Tokenised Markets](https://apply.workable.com/j/D121323B18)<br>**UK** |  | Dec 22 |
 | **Logically** | [Sales Development Represe­ntative (Remote)](https://mylogically.bamboohr.com/careers/260)<br>**US** · listed in Dublin, OH |  | Dec 22 |
 | **Thales** | [Business Development Represe­ntative](https://thales.wd3.myworkdayjobs.com/careers/job/johannesburg/business-development-representative_r0351698)<br>**South Africa** · listed in Johannesburg |  | Dec 22 |
 | **Kerry** | [National Account Manager](https://career5.successfactors.eu/career?career_job_req_id=68075&career_ns=job_listing&company=kerryluxemP&rcm_site_locale=en_US)<br>**UK** |  | Dec 22 |
 | **Fortinet** | [Strategic Engagement Lead - Enterprise Germany](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/25471)<br>**Germany** |  | Dec 22 |
-| **Atlas Governance - ES** | [Business Development Represe­ntative \| Colombia](https://atlas-governance-es.gupy.io/jobs/13043476)<br>**Colombia** |  | Dec 22 |
+| **Atlas Governance** | [Business Development Represe­ntative \| Colombia](https://atlas-governance-es.gupy.io/jobs/13043476)<br>**Colombia** |  | Dec 22 |
 | **Fresenius Medical Care** | [Sales Manager](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/casablanca-morocco/sales-manager_r0280903)<br>**Morocco** · listed in Casablanca · 5+ years |  | Dec 22 |
 | **BFree Foods** | [Commercial Lead - Australia and New Zealand](https://bfreefoods.bamboohr.com/careers/40)<br>**Australia** · listed in Sydney |  | Dec 22 |
 | **bsport** | [Sales Development Represe­ntative (DACH market)-remote from Germany](https://careers.bsport.io/jobs/8934756-sales-development-representative-dach-market-remote-from-germany)<br>**Germany** · listed in Berlin |  | Dec 22 |
@@ -1089,7 +1083,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Camlin Group** | [Sales Manager](https://ats.rippling.com/camlin-careers/jobs/769333a6-eb64-4db2-860c-ef13cac8ed7d)<br>**Germany** · 2+ years |  | Dec 22 |
 | **A-Gas** | [Account Manager](https://agaseurope.recruitee.com/o/account-manager)<br>**UK** |  | Dec 22 |
 | **Infor** | [Director, Solution Consulting](https://infor.pinpointhq.com/en/postings/a081e14c-c2c9-407f-a58f-60b211c045b5)<br>**Country not stated** · 10+ years |  | Dec 22 |
-| **Cintra: The Multi-Cloud Database Architects** | [AWS Partner Manager](https://careers.cintra.com/jobs/8933992-aws-partner-manager)<br>**US** |  | Dec 22 |
+| **Cintra** | [AWS Partner Manager](https://careers.cintra.com/jobs/8933992-aws-partner-manager)<br>**US** |  | Dec 22 |
 | **Autodesk** | [Sr. Account Executive, Expansion, New Zealand](https://autodesk.eightfold.ai/careers/job/1443154791566)<br>**New Zealand** · 8+ years |  | Dec 22 |
 | **Generaxion** | [Sales Manager (d/m/w)](https://generaxion.softgarden.io/job/69558733/Sales-Manager-d-m-w-?l=de)<br>**Germany** · listed in Hamburg |  | Dec 22 |
 | **Esko** | [Strategic Account Manager](https://veralto.wd1.myworkdayjobs.com/eskojobs/job/bel---remote/strategic-account-manager_r10269629-1)<br>**Belgium** · 8+ years |  | Dec 22 |
@@ -1100,7 +1094,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Binance** | [Affiliate Relationship Manager (APAC)](https://job-boards.eu.greenhouse.io/binance/jobs/5079934101)<br>**China, Malaysia or Taiwan** |  | Dec 22 |
 | **Teikametrics** | [Account Manager](https://boards.greenhouse.io/teikametrics/jobs/4561580009)<br>**India** · listed in Bangalore · 5+ years |  | Dec 22 |
 | **GE Healthcare** | [Sales Leader](https://gehc.wd5.myworkdayjobs.com/gehc_externalsite/job/remote/sales-leader_r4051470-1)<br>**US** |  | Dec 22 |
-| **keeunit GmbH** | [Senior Account Executive (m/w/d) - B2B SaaS](https://keelearning.factorialhr.de/job_posting/senior-account-executive-m-w-d-b2b-saas-317947)<br>**Country not stated** |  | Dec 22 |
+| **keelearning** | [Senior Account Executive (m/w/d) - B2B SaaS](https://keelearning.factorialhr.de/job_posting/senior-account-executive-m-w-d-b2b-saas-317947)<br>**Country not stated** |  | Dec 22 |
 | **Reacher** | [Senior Account Executive](https://jobs.ashbyhq.com/reacher/69a3db57-8991-44bb-b1cf-f2ba999b2eb8)<br>**US, Canada or UK** · 5+ years |  | Dec 22 |
 | **STAFFVIRTUAL** | [Lead Generation Specialist - Day Shift (Remote)](https://www.careers-page.com/staffvirtualph/job/93V5XWVY)<br>**Philippines** · 3+ years |  | Dec 22 |
 | **Mondelez Interna­tional** | [Assistant Key Account Manager](https://mdlz.wd3.myworkdayjobs.com/external/job/malaysia-remote/assistant-key-account-manager_r-185225)<br>**Malaysia** · 2+ years |  | Dec 21 |
@@ -1118,26 +1112,25 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Tutored by Teachers** | [Strategic Account Manager](https://apply.workable.com/tutoredbyteachers/j/A7730D9803)<br>**US (Nevada)** · up to 40% travel |  | Dec 21 |
 | **Imprivata** | [Regional Sales Manager - Aged Care & Commercial](https://jobs.jobvite.com/imprivata/job/osxfBfwz)<br>**UK** · 10+ years |  | Dec 21 |
 | **VaVa Virtual Assistants** | [LEAD GENERATION ASSISTANT](https://vavavirtualassistants.applytojob.com/apply/yUmXesOIVW/LEAD-GENERATION-ASSISTANT)<br>**US** · 2+ years · Contract |  | Dec 21 |
-| **Gridium** | [Director, Account Management](https://apply.workable.com/gridium/j/A324463610)<br>**US** · 7+ years |  | Dec 21 |
 | **Lattice** | [Senior Manager, Sales, Mid-Market](https://lattice.com/job?gh_jid=8989553002)<br>**US** · 7+ years |  | Dec 21 |
 | **Fieldwire** | [Account Executive](https://www.fieldwire.com/job/8987658002?gh_jid=8987658002)<br>**Australia** · 3+ years |  | Dec 21 |
 | **Triglid­etravel** | [Remote Travel Lifestyle Advisor](https://www.careers-page.com/triglidetravel/job/3WW5663V)<br>**US** · listed in Miami, FL |  | Dec 21 |
 | **Spieldenner Group** | [Sales (WFH)](https://spieldennerfinancialgroup.applytojob.com/apply/N2ziJkWmUU/Sales-WFH)<br>**US** · listed in St. Louis, MO · Contract |  | Dec 21 |
 | **CMI (Central Moloney)** | [Senior Regional Sales Manager - US West](https://apply.workable.com/cmicareers/j/2684CAAFEA)<br>**US (some states)** · 5+ years |  | Dec 21 |
 | **Wella Company** | [Sr. National Account Manager, Premium Beauty](https://career55.sapsf.eu/career?career_job_req_id=6972&career_ns=job_listing&company=wellanethe&rcm_site_locale=en_US)<br>**US (Florida)** · 5+ years |  | Dec 21 |
-| **Truist Insurance Holdings** | [VP Business Development](https://tihinsurance.wd1.myworkdayjobs.com/crc_careers/job/remote---virginia/vp-business-development_r0000003620)<br>**US (Virginia)** · 5+ years |  | Dec 21 |
+| **CRC Group** | [VP Business Development](https://tihinsurance.wd1.myworkdayjobs.com/crc_careers/job/remote---virginia/vp-business-development_r0000003620)<br>**US (Virginia)** · 5+ years |  | Dec 21 |
 | **ForeFlight** | [Sales Development Represe­ntative, Government & Military Aviation](https://recruiting2.ultipro.com/FOR1029FREF/JobBoard/64ac66bb-52b9-46df-9a34-49db2308f2fe/OpportunityDetail?opportunityId=8ca5e441-f967-46da-a580-0fa3fb225870)<br>**US** · 3+ years |  | Dec 21 |
 | **Keeper Security** | [Senior Manager, MSP Sales](https://boards.greenhouse.io/keepersecurity/jobs/4562633009)<br>**US** · 5+ years |  | Dec 21 |
 | **GuidePoint Security** | [Wiz Technical Business Development Manager](https://boards.greenhouse.io/guidepointsecurity/jobs/6303041004?gh_jid=6303041004)<br>**US** · up to 40% travel · 5+ years |  | Dec 21 |
 | **Redwood Software** | [Enterprise Account Executive](https://boards.greenhouse.io/redwoodsoftware/jobs/4562591009)<br>**US** · 5+ years |  | Dec 21 |
 | **TPC Packaging Solutions** | [Account Manager-Minneapolis](https://tpcpackagingsolutions.na.teamtailor.com/jobs/763361-account-manager)<br>**US** |  | Dec 21 |
-| **FishNet Security** | [Inside Sales Represe­ntative - Federal \| Remote, USA](https://optiv.wd5.myworkdayjobs.com/optiv_careers/job/chantilly-virginia/inside-sales-representative---federal---remote--usa_2026-14275-1)<br>**US** |  | Dec 21 |
+| **Optiv** | [Inside Sales Represe­ntative - Federal \| Remote, USA](https://optiv.wd5.myworkdayjobs.com/optiv_careers/job/chantilly-virginia/inside-sales-representative---federal---remote--usa_2026-14275-1)<br>**US** |  | Dec 21 |
 | **Everpure** | [Account Director GSI, (Kyndryl)](https://boards.greenhouse.io/purestorage/jobs/8496502)<br>**Germany** |  | Dec 21 |
 | **Fortive** | [Associate Inside Sales Represe­ntative (AISR)](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8433)<br>**US** · 1+ years |  | Dec 21 |
 | **Kalamata Capital Group** | [Jr. Account Executive - MCA](https://kalamatacapitalgroupllc.applytojob.com/apply/fOdVUJdtJH/Jr-Account-Executive-MCA)<br>**US** |  | Dec 21 |
 | **ILSC Education Group** | [Sales Manager, Europe](https://ilsc.bamboohr.com/careers/751)<br>**Italy** · 3+ years |  | Dec 21 |
 | **FloresHR** | [Regional Sales Executive- New York](https://recruiting.paylocity.com/recruiting/jobs/Details/4748058/766c21d4-3903-45a8-be00-6645f88b9deb)<br>**US (New York)** · up to 40% travel · 7+ years |  | Dec 21 |
-| **Horizon3Ai** | [Senior Sales Engineer (Ohio Valley)](https://jobs.ashbyhq.com/horizon3ai/092a898f-3bb9-499b-bb91-b5eabb543e59)<br>**US** · 5+ years |  | Dec 21 |
+| **Horizon3.ai** | [Senior Sales Engineer (Ohio Valley)](https://jobs.ashbyhq.com/horizon3ai/092a898f-3bb9-499b-bb91-b5eabb543e59)<br>**US** · 5+ years |  | Dec 21 |
 | **Verified Credentials** | [Account Executive](https://verifiedcredentials.isolvedhire.com/jobs/1925752)<br>**US** · listed in Lakeville, MN · 3+ years |  | Dec 21 |
 | **Enterta­inment Benefits Group** | [Director, Carrier Partner Relations - Voluntary Benefits](https://jobs.smartrecruiters.com/EntertainmentBenefitsGroup/744000168294769)<br>**US (Oregon)** · also [US (some states)](https://jobs.smartrecruiters.com/EntertainmentBenefitsGroup/744000166076674) · 7+ years |  | Dec 21 |
 | **Agile5 Technologies** | [Business Development Associate](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=18bcd225-9065-4e78-8585-763a250b6ab5&jobId=649123)<br>**US** · 2+ years |  | Dec 21 |
@@ -1148,10 +1141,12 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Essity** | [Key Account Manager](https://essity.wd3.myworkdayjobs.com/job_opportunities/job/philadelphia-pa/key-account-manager_essity268240)<br>**US** · also [Philippines](https://essity.wd3.myworkdayjobs.com/job_opportunities/job/taguig-city--philippines/key-account-manager_essity267545-1) · up to 40% travel · 5+ years |  | Dec 21 |
 | **Swoogo** | [Enterprise Sales Manager](https://swoogo.events/careers/job-listing/4766298005?gh_jid=4766298005)<br>**US** · 2+ years |  | Dec 21 |
 | **Zippy** | [(Senior) Director of Loan Originations Sales](https://jobs.ashbyhq.com/zippymh/032b718b-41bf-4932-9887-130eec7f31ba)<br>**US (some states)** · 10+ years |  | Dec 21 |
+| **Libra Solutions** | [Vice President, Provider Expansion](https://apply.workable.com/j/84D71B125A)<br>**US** · up to 25% travel · 12+ years |  | Dec 21 |
 | **Hankook** | [OE Sales Account Analyst - Light Truck](https://hankookn.pinpointhq.com/en/postings/bceb4702-5961-428f-9fe1-f407b3fd441d)<br>**US** |  | Dec 21 |
 | **Panoptyc** | [Sales Development Represe­ntative](https://jobs.ashbyhq.com/Panoptyc/54155729-698b-4fb8-b6ea-3eb64f610502)<br>**Brazil, Lithuania, Bulgaria and 1 more** · 1+ years |  | Dec 21 |
 | **eLEND** | [Senior Strategic Account Represe­ntative- Evergreen](https://boards.greenhouse.io/elend/jobs/4375585009)<br>**US** |  | Dec 21 |
 | **Virtualite Business Process Outsourcing Services** | [WFH - Business Development Advisor](https://virtualitebusinessprocessoutsourcingservices.applytojob.com/apply/ueM20IrKg7/WFH-Business-Development-Advisor)<br>**US** |  | Dec 21 |
+| **Gridium** | [Director, Account Management](https://apply.workable.com/j/A324463610)<br>**US** · 7+ years |  | Dec 21 |
 | **Pubity Group** | [Lead Generation Executive](https://pubitygroupltd.teamtailor.com/jobs/8928674-lead-generation-executive)<br>**Philippines** · 2+ years |  | Dec 21 |
 | **Checkmarx** | [Director of Sales - Texas](https://www.comeet.com/jobs/checkmarx/C0.008/director-of-sales---texas/FD.67E)<br>**US (Texas)** · up to 40% travel · 10+ years |  | Dec 21 |
 | **Equixly** | [Alliances Manager Europe](https://equixly.factorial.com/job_posting/alliances-manager-europe-340006)<br>**Europe** · 5+ years |  | Dec 21 |
@@ -1212,5 +1207,10 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Dreamweaver** | [Inbound Sales Represe­ntative](https://careerspage.io/dreamweaver/inbound-sales-representative-dr101)<br>**US** | $20 to $25 an hour | Dec 21 |
 | **Akanni Healthcare** | [Senior Medizinpro­dukteberat­er/​in (m/w/d) und zukünftige Teamleitung - Heidelberg und Umgebung](https://akanni.recruitee.com/o/senior-medizinprodukteberaterin-mwd-und-zukunftige-teamleitung-heidelberg-und-umgebung)<br>**Germany** | €55K to €75K | Dec 21 |
 | **Thoughtworks** | [Market Maker - Strategic Sales](https://jobs.ashbyhq.com/thoughtworks/c9b84691-e612-443a-a1c9-1185340acf0e)<br>**US** · listed in Chicago, IL | $180K to $280K | Dec 21 |
+| **Optro** | [Enterprise Account Executive (West)](https://jobs.ashbyhq.com/optro/fd5fc8cb-12b9-4033-9d69-239c0a2e044e)<br>**US** · up to 30% travel · 7+ years | $120K to $150K | Dec 20 |
+| **Jonathan Kennedy State Farm** | [Account Manager - State Farm Agent Team Member](https://jonathankennedy.careerplug.com/jobs/3743636)<br>**US** | $40K to $60K | Dec 20 |
+| **Wealth Enhancement Group** | [Director, New Client Development](https://wealthenhancement.wd1.myworkdayjobs.com/weg_careers/job/remote/director--new-client-development_r-102925)<br>**US** · 7+ years | $125K to $150K | Dec 20 |
+| **JoHo Talent Network** | [Lavinia Group - Managing Director, Growth and Partnerships (Southwest)](https://www.careers-page.com/joho-talent-network/job/934347V4)<br>**US (Texas)** | $160K to $200K | Dec 20 |
+| **Muffin** | [Business Consultant - Sales Corporate - FT Remote](https://muffin.factorial.it/job_posting/business-consultant-sales-corporate-ft-remote-261046)<br>**Italy** · listed in Aldino | €25K to €40K | Dec 20 |
 
 [Older jobs](sales-2.md)

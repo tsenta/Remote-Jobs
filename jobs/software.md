@@ -4,7 +4,7 @@
 
 Software engineers and developers of every kind, cloud, security, testing, architects and IT systems.
 
-**3,894 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 4.
+**3,853 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 4.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,12 +12,12 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Br-dge** | [Customer Support Engineer (L2) - Payments \| Early Shift, 6am-2pm](https://brdge.bamboohr.com/careers/145)<br>**UK** | £45K | Dec 31 |
+| **BR-DGE** | [Customer Support Engineer (L2) - Payments \| Early Shift, 6am-2pm](https://brdge.bamboohr.com/careers/145)<br>**UK** | £45K | Dec 31 |
 | **Coleson Corp** | [Web Developer](https://colesoncorp.isolvedhire.com/jobs/1930175)<br>**US** · 3+ years | $75K to $85K | Dec 30 |
 | **Allstate** | [Senior Detection Pipeline Engineer](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/us---remote/senior-detection-pipeline-engineer_r38163)<br>**US** · 8+ years | $134K to $210K | Dec 30 |
 | **Motorola Solutions** | [IT Business System Analyst (US REMOTE)](https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/schaumburg-il/it-business-system-analyst--us-remote-_r71966)<br>**US** · 4+ years | $100K to $110K | Dec 30 |
 | **Salesforce** | [Qualified Senior Solution Engineer](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/new-york---new-york-city-metro---remote/qualified-solution-engineer_jr343815)<br>**US** · listed in New York · 5+ years | $98K to $198K | Dec 30 |
-| **Agility Technologies** | [Senior MuleSoft Developer / Technical Lead](https://agility-technologies-inc.careerplug.com/jobs/3755193)<br>**US** · 12+ years | $165K to $195K | Dec 30 |
+| **Agility Technologies** | [Senior MuleSoft Developer / Technical Lead](https://agility-technologies-inc.careerplug.com/jobs/3755193)<br>**US** · listed in Vienna · 12+ years | $165K to $195K | Dec 30 |
 | **Sherpa 6** | [Solution Architect- Mobile Device Management](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756799)<br>**Country not stated** · up to 25% travel · 8+ years | $150K to $185K | Dec 30 |
 | **Dexcom** | [Director Infrast­ructure Platform Services](https://dexcom.eightfold.ai/careers/job/46458341)<br>**US** · 12+ years | $215K to $279K | Dec 30 |
 | **DaVita** | [Epic Analyst III (Technology)](https://davita.wd1.myworkdayjobs.com/dkc_external/job/19508---kentucky-remote/epic-analyst-iii--technology-_r0492106)<br>**US** · listed in Kentucky · up to 25% travel · 3+ years | $78K to $119K | Dec 30 |
@@ -28,7 +28,6 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Resend** | [Backend Engineer, Trust and Safety](https://jobs.ashbyhq.com/resend/7d39bce5-f081-43e9-b89b-198b91e4f02a)<br>**Europe (some time zones)** · also [Americas (some time zones)](https://jobs.ashbyhq.com/resend/7da26fc5-1958-43f2-97dd-7df9a8256119) · 8+ years | $165K to $220K | Dec 30 |
 | **VivoSense, Inc.** | [DevOps Engineer](https://boards.greenhouse.io/vivosenseinc/jobs/4572835009)<br>**US (some states)** · 7+ years | $100K to $130K | Dec 30 |
 | **GoHealth Urgent Care** | [Senior Systems Analyst, SaaS Solutions](https://gohealthuc.wd12.myworkdayjobs.com/external/job/remote/senior-systems-analyst--saas-solutions_jr113800)<br>**US** · 5+ years | $93K to $128K | Dec 30 |
-| **Syssero** | [Workday Absence/​Benefits Impleme­ntation Consultant](https://wd501.myworkdaysite.com/recruiting/syssero/syssero_external/job/us---remote/workday-absence-benefits-implementation-consultant_jr100113-1)<br>**US** · 3+ years | $120K to $170K | Dec 30 |
 | **PTC** | [Senior Manager, Solutions Architecture](https://ptc.wd1.myworkdayjobs.com/ptc/job/remote-usa/senior-manager--solutions-architecture_jr113311)<br>**US** · 7+ years | $144K to $216K | Dec 30 |
 | **Infosys** | [Industry Principal SAP CLM & RE-FX consultant](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?jobid=2255824&PageType=JobDetails&partnerid=25633&siteid=5531)<br>**US** | $106K to $167K | Dec 30 |
 | **MedReview** | [Application Support Analyst](https://medreview.applytojob.com/apply/iC4VBcYdit/Application-Support-Analyst)<br>**US** · 2+ years | $80K to $90K | Dec 30 |
@@ -39,12 +38,12 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **DYOPATH** | [Systems Engineer II (Mexico)](https://boards.greenhouse.io/dyopath/jobs/4739243006)<br>**Mexico** · 5+ years | MXN 38K to MXN 42K a month | Dec 30 |
 | **CACI** | [ServiceNow Adminis­trator](https://caci.wd1.myworkdayjobs.com/external/job/remote-any-state/servicenow-administrator_336598)<br>**US** · 10+ years | $75K to $158K | Dec 30 |
 | **Aurora Cannabis** | [ERP Business Analyst - Remote](https://careers.auroramj.com/job/University-of-Alberta-ERP-Business-Analyst-Remote-Albe/609309917)<br>**Canada** · 5+ years | C$83K to C$110K | Dec 30 |
-| **WorkMotion** | [GTM Engineer (Revenue Systems & Automation)](https://apply.workable.com/workmotion/j/BEA05C1ACB)<br>**Spain, Portugal, Romania and 3 more** · 3+ years | €60K | Dec 30 |
+| **Syssero** | [Workday Absence/​Benefits Impleme­ntation Consultant](https://syssero.wd501.myworkdayjobs.com/syssero_external/job/us---remote/workday-absence-benefits-implementation-consultant_jr100113-1)<br>**US** · 3+ years | $120K to $170K | Dec 30 |
 | **AnswerNet** | [Director of IT Infrast­ructure and Security](https://gusea1p01.rec.pro.ukg.net/ans1005answ/JobBoard/9a4f95ca-3b66-42fb-ae31-72c089787962/OpportunityDetail?opportunityId=122325a0-8a30-40b0-88ef-0cfd6d1dfcee)<br>**US** · 5+ years | $125K to $150K | Dec 30 |
 | **Brick** | [Senior QA Engineer](https://getbrick.com/pages/careers-at-brick?gh_jid=4572498009)<br>**US** · 5+ years | $120K to $170K | Dec 30 |
 | **Sinch** | [Network Impleme­ntation Analyst](https://sinchgroup.teamtailor.com/jobs/8956048-network-implementation-analyst)<br>**Americas** · 10+ years | $75K to $94K | Dec 30 |
 | **Mind Computing** | [Java Developer (Remote Opportunity)](https://mind-computing.breezy.hr/p/714f6d9f4f2b-java-developer-remote-opportunity)<br>**US** · 5+ years | $105K to $115K | Dec 30 |
-| **Timebender Technologies India Private Limited** | [Engineering Practice Manager](https://icsai.bamboohr.com/careers/159)<br>**UK** | £60K to £80K | Dec 30 |
+| **ICS.AI** | [Engineering Practice Manager](https://icsai.bamboohr.com/careers/159)<br>**UK** | £60K to £80K | Dec 30 |
 | **Pantheon Data** | [Real Property Systems Adminis­trator / Analyst](https://pantheondata.isolvedhire.com/jobs/1929399)<br>**US** · 1+ years | $65K to $80K | Dec 30 |
 | **Wesco** | [Senior IBM Sterling Integrator Developer](https://eklm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/36888)<br>**US** · listed in Glenview, IL · 5+ years | $90K to $121K | Dec 30 |
 | **ProMedica** | [ServiceNow Engineer- Remote](https://promedica.wd12.myworkdayjobs.com/external_careers/job/remote---us/servicenow-engineer--remote_jr-11612)<br>**US (Ohio)** · 3+ years | $28 to $69 an hour | Dec 30 |
@@ -75,7 +74,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Active Cyber** | [Workday Certified Financials Lead Consultant with FDM & R2R](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0861fc63d01863675dee30ed8&id=8a7887a1a2397e2501a2c39198e874ea)<br>**Country not stated** · 5+ years |  | Dec 30 |
 | **Unity** | [Solutions Engineer](https://unitytech.wd1.myworkdayjobs.com/unity/job/remote-usa/solutions-engineer_jobreq-2616917)<br>**US** · 2+ years |  | Dec 30 |
 | **Capchase** | [Solutions Engineer](https://jobs.ashbyhq.com/capchase/6426bb9f-05a2-470c-8864-535471846f67)<br>**US** · 5+ years |  | Dec 30 |
-| **Capgemini UK** | [Engenheiro​(a) DevOps](https://career5.successfactors.eu/career?career_job_req_id=622064&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**Brazil** · listed in Barueri |  | Dec 30 |
+| **Capgemini** | [Engenheiro​(a) DevOps](https://career5.successfactors.eu/career?career_job_req_id=622064&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**Brazil** · listed in Barueri |  | Dec 30 |
 | **Zillow Group** | [Software Development Engineer, Fullstack](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/mexico-city/software-development-engineer--fullstack_p751530)<br>**Mexico** · listed in Mexico City · 8+ years |  | Dec 30 |
 | **BeyondTrust** | [Sr Solutions Architect](https://boards.greenhouse.io/beyondtrust/jobs/8509745)<br>**Country not stated** · up to 25% travel · 7+ years |  | Dec 30 |
 | **Xplor Technologies** | [Forward Deployed Engineer](https://ats.rippling.com/xplor-technologies/jobs/5d23e518-0efb-4c22-88e6-971880dba9a0)<br>**US** |  | Dec 30 |
@@ -108,6 +107,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Infosys** | [Principal SAP BRIM Convergent Mediation Consultant, DTE](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?jobid=2254385&PageType=JobDetails&partnerid=25633&siteid=5531)<br>**US** | $106K to $167K | Dec 30 |
 | **Infosys** | [Princcipal SAP BRIM Convergent Charging Consultant, DTE](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?jobid=2254384&PageType=JobDetails&partnerid=25633&siteid=5531)<br>**US** | $114K to $167K | Dec 30 |
 | **Lee Health** | [Systems Engineer - Infrast­ructure (Microsoft Intune / MECM)](https://css-leememorial-prd.inforcloudsuite.com/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%281000,107932,1%29.JobPostingDisplayNav?csk.HROrganization=1000&csk.JobBoard=EXTERNAL)<br>**US (Florida)** · listed in Fort Myers, FL · 3+ years | $38 to $49 an hour | Dec 30 |
+| **WorkMotion** | [GTM Engineer (Revenue Systems & Automation)](https://apply.workable.com/j/BEA05C1ACB)<br>**Spain, Portugal, Romania and 3 more** · 3+ years | €60K | Dec 30 |
 | **Insight Enterprises, Inc.** | [Senior Infrast­ructure Architect](https://career4.successfactors.com/career?career_job_req_id=107291&career_ns=job_listing&company=insight&rcm_site_locale=en_US)<br>**US** · 10+ years | $160K to $178K | Dec 30 |
 | **Chamberlain Group** | [Staff Engineer, Application Security](https://chamberlain.wd1.myworkdayjobs.com/chamberlain_group/job/remote---california/staff-engineer--application-security_jr32147)<br>**US (California)** | $134K to $228K | Dec 29 |
 | **UnitedHealth Group** | [Senior Software Engineer](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403807&lang=en)<br>**US** · 7+ years | $92K to $164K | Dec 29 |
@@ -122,7 +122,6 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Payscale** | [Software Engineer II](https://jobs.ashbyhq.com/Payscale/be974743-d293-4f64-a6fb-e5804c0201e0)<br>**US (some states)** · 3+ years | $100K to $150K | Dec 29 |
 | **Motorola Solutions** | [DevOps Engineer (US Remote)](https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/illinois-remote-work/devops-engineer--us-remote-_r71962)<br>**US** · 4+ years | $100K to $120K | Dec 29 |
 | **Cyberleaf** | [DFIR Analyst](https://app.trinethire.com/companies/22799/jobs/127679)<br>**US** · up to 25% travel · 2+ years | $90K to $125K | Dec 29 |
-| **Driftrock** | [Senior Elixir Engineer](https://apply.workable.com/driftrock/j/EDFDF3B878)<br>**UK, Germany, Spain and 3 more** | £60K to £80K | Dec 29 |
 | **Robinhood** | [Senior Security Engineer, Insider Trust](https://boards.greenhouse.io/robinhood/jobs/8521264?gh_jid=8521264&t=gh_src%3D)<br>**US** · 3+ years | $146K to $220K | Dec 29 |
 | **Cogent Security** | [Lead Offensive Security Engineer (Specular)](https://jobs.ashbyhq.com/cogent-security/f82de854-36e8-44f0-8d26-bc4abf9b2be5)<br>**US** · 7+ years | $100K to $300K | Dec 29 |
 | **NBCUniversal** | [Lead Compliance Analyst (Identity)](https://jobs.smartrecruiters.com/NBCUniversal3/744000169283000)<br>**US** · listed in New York, NY · 6+ years | $110K to $140K | Dec 29 |
@@ -133,13 +132,14 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Ncontracts** | [Cloud Engineer](https://jobs.ashbyhq.com/ncontracts/997bcb77-7f37-4bfc-9c73-8fd1e726d6a8)<br>**US** · 2+ years | $115K to $135K | Dec 29 |
 | **QualityAI** | [Power Platform Developer](https://career44.sapsf.com/career?career_job_req_id=12686&career_ns=job_listing&company=qualitesti&rcm_site_locale=en_GB)<br>**US** · listed in Santa Clara, CA | $135K to $145K | Dec 29 |
 | **Bonterra** | [Software Engineer](https://bonterra.wd1.myworkdayjobs.com/bonterratech/job/remote-united-states/software-engineer_r2026-0514)<br>**US** · 2+ years | $90K to $100K | Dec 29 |
+| **Driftrock** | [Senior Elixir Engineer](https://apply.workable.com/j/EDFDF3B878)<br>**UK, Germany, Spain and 3 more** | £60K to £80K | Dec 29 |
 | **Ardent Mills** | [Solution Architect, ERP](https://ardentmills.wd5.myworkdayjobs.com/ardent_mills_llc/job/remote-us/solution-architect--erp_r10484)<br>**US (some states)** · 8+ years | $138K to $177K | Dec 29 |
 | **Point C** | [Senior Cloud Infrast­ructure Engineer (Azure & AWS)](https://boards.greenhouse.io/pointc/jobs/5513138008)<br>**US** · 8+ years | $100K to $140K | Dec 29 |
 | **RQI Partners** | [Salesforce Technical Lead](https://careers.rqipartners.com/jobs/767861-salesforce-technical-lead)<br>**US** · 7+ years | $130K to $140K | Dec 29 |
 | **Industrial Electric Manufac­turing** | [Director of ERP Strategy and Operations](https://boards.greenhouse.io/industrialelectricmanufacturing/jobs/4571717009)<br>**US** · up to 25% travel · 10+ years | $180K to $230K | Dec 29 |
 | **SimSpace** | [Senior Software Engineer (UI)](https://jobs.ashbyhq.com/simspace-corporation/a2207a59-0130-4f86-b745-fc55efb790fc)<br>**US** · 6+ years | $170K to $235K | Dec 29 |
 | **Eventeny** | [Mobile App Engineer](https://ats.rippling.com/eventeny/jobs/bcba5835-6b3e-4e07-969e-c187e01f6e66)<br>**US** · 1+ years | $65K to $80K | Dec 29 |
-| **CONDUENT BUSINESS SERVICES INDIA LLP** | [Java Developer (MMIS - 8 years + experience)](https://careers.conduent.com/us/en/job/COJCONUS27775EXTERNALENUS)<br>**US** · 8+ years | $80K to $104K | Dec 29 |
+| **Conduent** | [Java Developer (MMIS - 8 years + experience)](https://careers.conduent.com/us/en/job/COJCONUS27775EXTERNALENUS)<br>**US** · 8+ years | $80K to $104K | Dec 29 |
 | **VivSoft Technologies** | [Application Support Analyst (Tier 1)](https://vivsofttechnologiesfa.applytojob.com/apply/h2E1g2vo9d/Application-Support-Analyst-Tier-1)<br>**US** · 2+ years | $100K to $110K | Dec 29 |
 | **Ad Hoc** | [DevOps Engingeering Lead](https://jobs.ashbyhq.com/ad-hoc/34b6b674-5c4c-4c41-823e-1e8422969102)<br>**US** · 9+ years | $125K to $180K | Dec 29 |
 | **Optum** | [Epic Beaker Sr Analyst - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403718&lang=en)<br>**US** · up to 25% travel · 3+ years | $92K to $164K | Dec 29 |
@@ -162,35 +162,34 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Nexera** | [Senior Consultant, Cloud & DevOps Architect](https://jobs.gusto.com/postings/nexera-senior-consultant-cloud-devops-architect-86a7fcb5-b8e7-4a2c-a531-240cd3e64ca0)<br>**US** | $100K to $175K | Dec 29 |
 | **Tarlogic** | [Junior Cyberse­curity Consultant](https://jobs.tarlogic.com/jobs/8952528-junior-cybersecurity-consultant)<br>**Spain** · listed in Madrid · 2+ years | €24K to €33K | Dec 29 |
 | **Ben Fatto** | [Developer Full Stack .Net - Pl.](https://benfatto.recruitee.com/o/developer-full-stack-net-pl-4)<br>**Country not stated** |  | Dec 30 |
-| **EcomIT** | [Consultant SAP SVC Sênior](https://ecommit.inhire.app/vagas/e8a10dfa-d38b-4cc6-b42d-a2c4e1de9047/consultant-sap-svc-senior)<br>**Brazil** · Contract |  | Dec 30 |
+| **EcommIT** | [Consultant SAP SVC Sênior](https://ecommit.inhire.app/vagas/e8a10dfa-d38b-4cc6-b42d-a2c4e1de9047/consultant-sap-svc-senior)<br>**Brazil** · Contract |  | Dec 30 |
 | **F5** | [Principal Solutions Engineer](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/uk-homebase/principal-solutions-engineer_rp1039774-1)<br>**UK** · 10+ years |  | Dec 30 |
 | **NationsB­enefits** | [Principal Engineer](https://nationsbenefits.breezy.hr/p/86b2202259e9-principal-engineer)<br>**US** |  | Dec 30 |
 | **BABEL Sistemas de Información** | [Desarro­llador/​a Back-end .NET Azure e IA Agéntica](https://babelgroup.wd103.myworkdayjobs.com/rec_external_career_site/job/madrid/desarrollador-a-back-end-net-azure-e-ia-agntica_jr110060)<br>**Spain** · listed in MADRID · 4+ years |  | Dec 30 |
-| **Müllers Solutions** | [Oracle E-Business Suite Financials Consultant](https://apply.workable.com/mullers-solutions-1/j/ED2ABD415A)<br>**Egypt** · listed in Cairo · 7+ years · Contract |  | Dec 30 |
 | **SuperPlay** | [Middle QA Manual Engineer](https://www.comeet.com/jobs/superplay/28.003/middle-qa-manual-engineer/69.771)<br>**Poland** |  | Dec 30 |
 | **Licitar Digital** | [Tech Lead](https://licitar-digital.factorialhr.com.br/job_posting/tech-lead-336149)<br>**Country not stated** |  | Dec 30 |
+| **Müller\`s Solutions** | [Oracle E-Business Suite HCM Consultant](https://apply.workable.com/j/8AAAA71DD4)<br>**Egypt** · listed in Cairo · 7+ years |  | Dec 30 |
 | **Alpine Specialty** | [Head of Engineering](https://jobs.gusto.com/postings/alpine-specialty-head-of-engineering-a7292ffa-9edd-4545-b66e-b7baf39856e6)<br>**US** · listed in Raleigh, NC · 8+ years |  | Dec 30 |
 | **CrowdStrike** | [Manager, Forward Deployed Engineering, Enterprise (Remote, COL)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/colombia---remote/manager--forward-deployed-engineering--enterprise--remote--col-_r31597)<br>**Colombia** · 5+ years |  | Dec 30 |
-| **Capella Global Ventures** | [QA Manual (CR Only)](https://qapot.zohorecruit.com/jobs/Careers/774297000000732001/QA-Manual-CR-Only)<br>**Country not stated** |  | Dec 30 |
+| **QAPOT** | [QA Manual (CR Only)](https://qapot.zohorecruit.com/jobs/Careers/774297000000732001/QA-Manual-CR-Only)<br>**Country not stated** |  | Dec 30 |
 | **Majesco** | [Lead Engineer](https://fa-emad-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5473)<br>**India** |  | Dec 30 |
 | **Global App Testing** | [Remote Software Tester: Live Projects, Flexible Hours](https://global-app.jobsoid.com/j/138905/remote-software-tester-live-projects-flexible-hours)<br>**US** |  | Dec 30 |
 | **PureSpectrum** | [Cloud Security Engineer](https://jobs.gem.com/purespectrum/am9icG9zdDrKGkMj0gjMn9L2xpb-cM_J)<br>**Brazil** · 4+ years |  | Dec 30 |
-| **PanAgora Assets Managment** | [Senior Engineer Automation Quality](https://empower.wd12.myworkdayjobs.com/empower/job/ka-bangalore/senior-engineer-automation-quality_r0063915-1)<br>**India** · listed in Bengaluru · 4+ years |  | Dec 30 |
+| **Empower Retirement** | [Senior Engineer Automation Quality](https://empower.wd12.myworkdayjobs.com/empower/job/ka-bangalore/senior-engineer-automation-quality_r0063915-1)<br>**India** · listed in Bengaluru · 4+ years |  | Dec 30 |
 | **Cloud Software Group** | [Lead Escalation Engineer](https://tibco.wd5.myworkdayjobs.com/cloud_software_group/job/ft-lauderdale-fl/lead-escalation-engineer_r105214-1)<br>**US** · listed in Fort Lauderdale, FL and 1 more · 6+ years |  | Dec 30 |
 | **Precision Medicine Group** | [Senior Salesforce Adminis­trator](https://boards.greenhouse.io/precisionmedicinegroup/jobs/6306523004)<br>**India** · 3+ years |  | Dec 30 |
 | **Rise Broadband** | [Engineer, Software I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025c6b1c-d982-48ca-a361-edd0625dd097&jobId=958291)<br>**US (Texas)** |  | Dec 30 |
 | **Accuity** | [Sr. Software Engineer](https://jobs.dayforcehcm.com/en-US/accuityhc/123607/jobs/715)<br>**US** · 5+ years |  | Dec 30 |
-| **Xcelerate Solutions** | [Configu­ration & Release Engineer - Secret](https://jobs.jobvite.com/xceleratesolutions/job/oGLgBfw2)<br>**US** · 2+ years |  | Dec 29 |
+| **Xcelerate Solutions** | [Software Developer Jr. - Secret](https://jobs.jobvite.com/xceleratesolutions/job/o4LgBfwq)<br>**US** · 2+ years |  | Dec 29 |
 | **STAFFVIRTUAL** | [Lead Digital Commerce Architect (Remote)](https://www.careers-page.com/staffvirtualph/job/RYW569WX)<br>**Philippines** · 8+ years |  | Dec 29 |
 | **Cyberdata Technologies, Inc.** | [Solution Architect for Proposals](https://recruit.hirebridge.com/v3/application/AppLink.aspx?cid=7990&jid=740103)<br>**US** · 10+ years · Contract |  | Dec 29 |
 | **PlanSource** | [Lead Software Engineer](https://boards.greenhouse.io/plansource/jobs/4568795009)<br>**US** |  | Dec 29 |
-| **VMD Corp** | [Software Developer Jr. - Secret](https://xceleratesolutions.ttcportals.com/jobs/18610584)<br>**US** · 2+ years |  | Dec 29 |
-| **Delaware Nation Industries.** | [Network Engineer II - 300206](https://apply.workable.com/dnigov/j/05C0C17D08)<br>**US (Oregon)** · 5+ years |  | Dec 29 |
+| **Delaware Nation Industries.** | [Network Engineer II - 300206](https://apply.workable.com/j/05C0C17D08)<br>**US (Oregon)** · 5+ years |  | Dec 29 |
 | **Jama Software** | [Vice President, Information Security & CISO](https://www.jamasoftware.com/company/careers/posting/8521348?gh_jid=8521348)<br>**US (some states)** |  | Dec 29 |
 | **Brown University Health** | [Lead Systems Security Analyst](https://brownhealth.wd12.myworkdayjobs.com/external_careers/job/remote/lead-systems-security-analyst_jr-118042)<br>**US** · 10+ years |  | Dec 29 |
-| **Luxuryp­resence** | [Sr. Product Engineer, Internal Tools - LATAM (Remote)](https://jobs.lever.co/luxurypresence/dc0d0c0b-5c0b-41e1-94c0-b7d44b88c47c)<br>**Latin America** |  | Dec 29 |
+| **Luxury Presence** | [Sr. Product Engineer, Internal Tools - LATAM (Remote)](https://jobs.lever.co/luxurypresence/dc0d0c0b-5c0b-41e1-94c0-b7d44b88c47c)<br>**Latin America** |  | Dec 29 |
 | **Dropbox** | [Senior Full Stack Product Software Engineer](https://jobs.dropbox.com/listing/7172905?gh_jid=7172905)<br>**Mexico** · 9+ years |  | Dec 29 |
-| **Athenago** | [Client IT Analyst - PH](https://athenago.wd108.myworkdayjobs.com/athena/job/quezon-city/client-it-analyst---ph_r-00591)<br>**Philippines** · listed in Quezon City · 3+ years |  | Dec 29 |
+| **Athena** | [Client IT Analyst - PH](https://athenago.wd108.myworkdayjobs.com/athena/job/quezon-city/client-it-analyst---ph_r-00591)<br>**Philippines** · listed in Quezon City · 3+ years |  | Dec 29 |
 | **cyDaptiv Solutions** | [Senior Network Engineer - Regional Network Lead](https://cydaptivsolutions.bamboohr.com/careers/77)<br>**US** · 5+ years |  | Dec 29 |
 | **Unisys** | [Senior COBOL Programmer, zOS Mainframe](https://unisys.wd5.myworkdayjobs.com/external/job/remote-pa-united-states-of-america/senior-cobol-programmer--zos-mainframe_req577795)<br>**US** · 10+ years |  | Dec 29 |
 | **Vertex** | [DevOps Engineer](https://vertexinc.wd1.myworkdayjobs.com/vertexinc/job/remote---ury/devops-engineer_jr103038)<br>**Uruguay** · 8+ years |  | Dec 29 |
@@ -201,10 +200,10 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Saint Luke's Health System** | [Epic Cadence Analyst](https://saintlukes.wd1.myworkdayjobs.com/saintlukeshealthcareers/job/system-offices------901-e-104-st------kansas-city------mo/epic-cadence-analyst_jobreq0062262)<br>**US** · 3+ years |  | Dec 29 |
 | **Spread Tecnologia** | [Especialista em Segurança e SoD (Oracle Fusion) SR - RHA4985](https://spread.gupy.io/jobs/13082881)<br>**Brazil** · Contract |  | Dec 29 |
 | **RainFocus** | [CloudOps Engineer (Remote)](https://jobs.lever.co/rainfocus/18437c65-1f98-4017-bb26-6daaff59f03d)<br>**US** |  | Dec 29 |
-| **Microdesk** | [Full Stack Developer](https://symetri.isolvedhire.com/jobs/1928809)<br>**US** · 3+ years |  | Dec 29 |
+| **Symetri** | [Full Stack Developer](https://symetri.isolvedhire.com/jobs/1928809)<br>**US** · 3+ years |  | Dec 29 |
 | **Premiersoft** | [Desenvo­lvedor Full Stack Sênior (React, React Native e Node) \| Remoto](https://premiersoft.inhire.app/vagas/51391007-0ab2-4852-8ea0-1c6bb0d1a16a/desenvolvedor-full-stack-senior-react-react-native-e-node-remoto)<br>**Brazil** · Contract |  | Dec 29 |
-| **Capgemini UK** | [Test Automation Engineer](https://career5.successfactors.eu/career?career_job_req_id=623555&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**Colombia** · listed in Bogota |  | Dec 29 |
-| **Uvcyber** | [Splunk Engineer](https://jobs.lever.co/uvcyber/e5f76a5d-74d6-4373-a562-9071e62f1402)<br>**US** · 4+ years |  | Dec 29 |
+| **Capgemini** | [Test Automation Engineer](https://career5.successfactors.eu/career?career_job_req_id=623555&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**Colombia** · listed in Bogota |  | Dec 29 |
+| **UltraViolet Cyber** | [Splunk Engineer](https://jobs.lever.co/uvcyber/e5f76a5d-74d6-4373-a562-9071e62f1402)<br>**US** · 4+ years |  | Dec 29 |
 | **Modern Campus** | [Senior DevOps Engineer](https://ats.rippling.com/moderncampus/jobs/dfd9cc78-817e-4762-8f5e-1a2671fd622a)<br>**US** · 8+ years |  | Dec 29 |
 | **SAIC** | [Information Systems Security Officer II](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2620337)<br>**US (District of Columbia), near DC** · 5+ years |  | Dec 29 |
 | **Avantpage, Inc.** | [Senior QA Engineer, Automation - Remote - LATAM](https://avantpage.bamboohr.com/careers/225)<br>**Latin America** · 5+ years · Temporary |  | Dec 29 |
@@ -216,7 +215,6 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Universe** | [Product Engineer (Backend first)](https://jobs.ashbyhq.com/universe/1315c0e8-bafe-4f4e-8eb6-8aeec21532c5)<br>**Ukraine** · 2+ years |  | Dec 29 |
 | **Everpure** | [Systems Engineering Manager, UK Government and Public Sector.](https://boards.greenhouse.io/purestorage/jobs/8508934)<br>**UK** |  | Dec 29 |
 | **United Global Technologies** | [Systems Analyst - Proofpoint Engineer](https://jobs.crelate.com/portal/unitedglobaltechnologies/job/aukim9tyzmwci39ka1n5drm47r)<br>**US** · listed in Columbia, SC · 5+ years · Contract |  | Dec 29 |
-| **SPD Technology** | [Full-Stack Engineer (Angular, AI-assisted development)](https://apply.workable.com/spd-technology/j/39226EC2A6)<br>**Spain** · 3+ years |  | Dec 29 |
 | **Diné Development Corporation** | [Sr. Database System Admin for ADABAS, IDMS, DATACOM, DB2](https://ddcdine.wd501.myworkdayjobs.com/ddc_careers/job/remote/sr-database-system-admin-for-adabas--idms--datacom--db2_jr100541)<br>**US** · 7+ years |  | Dec 29 |
 | **Tenna** | [Full Stack Software Engineer](https://jobs.lever.co/tenna/dec8e98d-b0e1-4799-b5b1-3344b2ffef3d)<br>**US** · 4+ years |  | Dec 29 |
 | **Chamberlain Group** | [Sr. Engineer, Application Security](https://chamberlain.wd1.myworkdayjobs.com/chamberlain_group/job/remote---california/sr-engineer--application-security_jr32148)<br>**US (California)** | $112K to $192K | Dec 29 |
@@ -229,11 +227,10 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **UnitedHealth Group** | [Senior Systems Management Analyst supporting Epic Resolute Professional Billing](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2402600&lang=en)<br>**US** · 5+ years | $92K to $164K | Dec 29 |
 | **VivSoft Technologies** | [QA Test Engineer](https://vivsofttechnologiesfa.applytojob.com/apply/FkTSaWbbXW/QA-Test-Engineer)<br>**US** · 3+ years | $120K to $130K | Dec 29 |
 | **Ad Hoc** | [Staff DevOps Eng](https://jobs.ashbyhq.com/ad-hoc/be90b333-c7ba-4570-b45a-c96e0c84d35d)<br>**US** · 9+ years | $110K to $165K | Dec 29 |
-| **Müllers Solutions** | [Oracle E-Business Suite Technical / Techno-Functional Consultant](https://apply.workable.com/mullers-solutions-1/j/123B115972)<br>**Egypt** · listed in Cairo · 7+ years · Contract |  | Dec 30 |
+| **Müller\`s Solutions** | [Oracle E-Business Suite Technical / Techno-Functional Consultant](https://apply.workable.com/j/123B115972)<br>**Egypt** · listed in Cairo · 7+ years |  | Dec 30 |
 | **BABEL Sistemas de Información** | [Cloud Engineer Senior Azure](https://babelgroup.wd103.myworkdayjobs.com/rec_external_career_site/job/madrid/cloud-engineer-senior-azure_jr110061)<br>**Spain** · listed in MADRID · 5+ years |  | Dec 30 |
-| **Capella Global Ventures** | [Front-End Developer (React)](https://qapot.zohorecruit.com/jobs/Careers/774297000000901001/Front-End-Developer-React)<br>**Country not stated** |  | Dec 30 |
-| **Xcelerate Solutions** | [DevSecOps Engineer - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oDLgBfwZ)<br>**US** · listed in McLean, VA · 5+ years |  | Dec 29 |
-| **VMD Corp** | [Software Developer Mid - Secret](https://xceleratesolutions.ttcportals.com/jobs/18610567)<br>**US** · 5+ years |  | Dec 29 |
+| **QAPOT** | [Front-End Developer (React)](https://qapot.zohorecruit.com/jobs/Careers/774297000000901001/Front-End-Developer-React)<br>**Country not stated** |  | Dec 30 |
+| **Xcelerate Solutions** | [Software Developer Mid - Secret](https://jobs.jobvite.com/xceleratesolutions/job/o3LgBfwp)<br>**US** · 5+ years |  | Dec 29 |
 | **Unisys** | [COBOL Programmer, zOS Mainframe](https://unisys.wd5.myworkdayjobs.com/external/job/remote-pa-united-states-of-america/cobol-programmer--zos-mainframe_req577796)<br>**US** · 4+ years |  | Dec 29 |
 | **Telnyx** | [Network Platform Engineer (Remote)](https://boards.greenhouse.io/telnyx54/jobs/8244967003)<br>**US** |  | Dec 29 |
 | **Spread Tecnologia** | [Arquiteto Oracle Fusion Cloud SR - RHA4981](https://spread.gupy.io/jobs/13082835)<br>**Brazil** · 2+ years · Contract |  | Dec 29 |
@@ -245,26 +242,18 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **EverCommerce** | [EverPro - Senior Software Engineer - Lifecycle Growth](https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/remote-canada/invoice-simple---senior-software-engineer---lifecycle-growth_r-106639)<br>**Canada** · 7+ years | C$130K to C$150K | Dec 29 |
 | **Point C** | [Cloud Infrast­ructure & Telephony Engineer](https://boards.greenhouse.io/pointc/jobs/5513129008)<br>**US** · 5+ years | $100K to $120K | Dec 29 |
 | **VivSoft Technologies** | [Junior Salesforce Developer](https://vivsofttechnologiesfa.applytojob.com/apply/IgB6hQwXsr/Junior-Salesforce-Developer)<br>**US** · 1+ years | $90K to $110K | Dec 29 |
-| **Müllers Solutions** | [Oracle E-Business Suite SCM Consultant](https://apply.workable.com/mullers-solutions-1/j/5545719F19)<br>**Egypt** · listed in Cairo · 7+ years · Contract |  | Dec 30 |
-| **Capella Global Ventures** | [Performance Tester Engineer (C# required) (only CR)](https://qapot.zohorecruit.com/jobs/Careers/774297000000685007/Performance-Tester-Engineer-C-required-only-CR)<br>**Country not stated** |  | Dec 30 |
-| **Xcelerate Solutions** | [Information Systems Security Officer (ISSO)- Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oLLgBfw7)<br>**US** · listed in McLean, VA · 2+ years |  | Dec 29 |
-| **VMD Corp** | [Database Engineer/​Performance Specialist - Secret (Remote)](https://xceleratesolutions.ttcportals.com/jobs/18610565)<br>**US** · 5+ years |  | Dec 29 |
-| **VivSoft Technologies** | [Salesforce Adminis­trator](https://vivsofttechnologiesfa.applytojob.com/apply/rXmvglYSkI/Salesforce-Administrator)<br>**US** | $110K to $120K | Dec 29 |
-| **Müllers Solutions** | [Oracle E-Business Suite HCM Consultant](https://apply.workable.com/mullers-solutions-1/j/8AAAA71DD4)<br>**Egypt** · listed in Cairo · 7+ years · Contract |  | Dec 30 |
-| **Xcelerate Solutions** | [Performance & Security Test Engineer - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oQLgBfwc)<br>**US** · listed in McLean, VA · 5+ years |  | Dec 29 |
-| **VMD Corp** | [Quality Assurance/​Test Engineer - Secret (Remote)](https://xceleratesolutions.ttcportals.com/jobs/18610564)<br>**US** · 5+ years |  | Dec 29 |
+| **Müller\`s Solutions** | [Oracle E-Business Suite Financials Consultant](https://apply.workable.com/j/ED2ABD415A)<br>**Egypt** · listed in Cairo · 7+ years |  | Dec 30 |
+| **QAPOT** | [Performance Tester Engineer (C# required) (only CR)](https://qapot.zohorecruit.com/jobs/Careers/774297000000685007/Performance-Tester-Engineer-C-required-only-CR)<br>**Country not stated** |  | Dec 30 |
 | **Xcelerate Solutions** | [Database Engineer/​Performance Specialist - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/o0LgBfwm)<br>**US** · listed in McLean, VA · 5+ years |  | Dec 29 |
-| **VMD Corp** | [Performance & Security Test Engineer - Secret (Remote)](https://xceleratesolutions.ttcportals.com/jobs/18610535)<br>**US** · 5+ years |  | Dec 29 |
-| **Xcelerate Solutions** | [Senior Cyberse­curity/ RMF Lead - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oJLgBfw5)<br>**US** · listed in McLean, VA · 2+ years |  | Dec 29 |
-| **VMD Corp** | [Test Automation Engineer - Secret (Remote)](https://xceleratesolutions.ttcportals.com/jobs/18610534)<br>**US** · 5+ years |  | Dec 29 |
-| **Xcelerate Solutions** | [Software Developer Jr. - Secret](https://jobs.jobvite.com/xceleratesolutions/job/o4LgBfwq)<br>**US** · 2+ years |  | Dec 29 |
-| **VMD Corp** | [Information Systems Security Officer (ISSO)- Secret (Remote)](https://xceleratesolutions.ttcportals.com/jobs/18610533)<br>**US** · 2+ years |  | Dec 29 |
-| **Xcelerate Solutions** | [Software Developer Mid - Secret](https://jobs.jobvite.com/xceleratesolutions/job/o3LgBfwp)<br>**US** · 5+ years |  | Dec 29 |
-| **VMD Corp** | [Senior Cyberse­curity/ RMF Lead - Secret (Remote)](https://xceleratesolutions.ttcportals.com/jobs/18610532)<br>**US** · 2+ years |  | Dec 29 |
+| **VivSoft Technologies** | [Salesforce Adminis­trator](https://vivsofttechnologiesfa.applytojob.com/apply/rXmvglYSkI/Salesforce-Administrator)<br>**US** | $110K to $120K | Dec 29 |
+| **Müller\`s Solutions** | [Oracle E-Business Suite SCM Consultant](https://apply.workable.com/j/5545719F19)<br>**Egypt** · listed in Cairo · 7+ years |  | Dec 30 |
+| **Xcelerate Solutions** | [Quality Assurance/​Test Engineer - Secret (Remote)](https://xceleratesolutions.ttcportals.com/jobs/18610564)<br>**US** · 5+ years |  | Dec 29 |
 | **Xcelerate Solutions** | [Test Automation Engineer - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oOLgBfwa)<br>**US** · listed in McLean, VA · 5+ years |  | Dec 29 |
-| **VMD Corp** | [Configu­ration & Release Engineer - Secret](https://xceleratesolutions.ttcportals.com/jobs/18610530)<br>**US** · 2+ years |  | Dec 29 |
-| **Xcelerate Solutions** | [Quality Assurance/​Test Engineer - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oULgBfwg)<br>**US** · listed in McLean, VA · 5+ years |  | Dec 29 |
-| **VMD Corp** | [DevSecOps Engineer - Secret (Remote)](https://xceleratesolutions.ttcportals.com/jobs/18610489)<br>**US** · 5+ years |  | Dec 29 |
+| **Xcelerate Solutions** | [Senior Cyberse­curity/ RMF Lead - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oJLgBfw5)<br>**US** · listed in McLean, VA · 2+ years |  | Dec 29 |
+| **Xcelerate Solutions** | [Performance & Security Test Engineer - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oQLgBfwc)<br>**US** · listed in McLean, VA · 5+ years |  | Dec 29 |
+| **Xcelerate Solutions** | [DevSecOps Engineer - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oDLgBfwZ)<br>**US** · listed in McLean, VA · 5+ years |  | Dec 29 |
+| **Xcelerate Solutions** | [Configu­ration & Release Engineer - Secret](https://jobs.jobvite.com/xceleratesolutions/job/oGLgBfw2)<br>**US** · 2+ years |  | Dec 29 |
+| **Xcelerate Solutions** | [Information Systems Security Officer (ISSO)- Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oLLgBfw7)<br>**US** · listed in McLean, VA · 2+ years |  | Dec 29 |
 | **VivSoft Technologies** | [Senior Cyberse­curity Engineer](https://vivsofttechnologiesfa.applytojob.com/apply/y4idkhPrmV/Senior-Cybersecurity-Engineer)<br>**US** | $150K to $160K | Dec 29 |
 | **Allegheny Health Network** | [Senior Information Security Engineer - Secure SDLC](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/pa-working-at-home---pennsylvania/senior-information-security-engineer---secure-sdlc_j291251-1)<br>**US** · up to 25% travel · 7+ years | $103K to $168K | Dec 29 |
 | **Sprout Social, Inc.** | [Staff Software Engineer, Platform (Scala)](https://sproutsocial.com/careers/open-positions/8456379?gh_jid=8456379)<br>**Poland** · 7+ years | PLN 30K to PLN 37K a month | Dec 29 |
@@ -299,19 +288,20 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Avantor** | [Senior Technical Architect (AEP, Adobe Experience Platform Lead)](https://olivia.paradox.ai/co/Avantor1/Job?job_id=R-176822_1)<br>**US** · listed in Pennsylvania · 7+ years | $98K to $157K | Dec 28 |
 | **Zillow Group** | [Senior Manager, Software Development Engineering](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/remote-usa/senior-manager--software-development-engineering_p751672)<br>**US** · 10+ years | $201K to $338K | Dec 28 |
 | **Vultr** | [Strategic Accounts Storage Engineer](https://jobs.ashbyhq.com/Vultr/d2f35517-fa6d-473b-a52f-b017aa78a6ed)<br>**US** · 8+ years | $130K to $150K | Dec 28 |
-| **Switchfast Technologies** | [Senior Network Engineer](https://teamascend.applytojob.com/apply/9X9NHJl0VD/Senior-Network-Engineer)<br>**US** · 5+ years | $100K | Dec 28 |
+| **Ascend Technologies** | [Senior Network Engineer](https://teamascend.applytojob.com/apply/9X9NHJl0VD/Senior-Network-Engineer)<br>**US** · 5+ years | $100K | Dec 28 |
 | **CVS Health** | [Senior Software Development Engineer (SRE & Production Support)](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/il---work-from-home/senior-software-development-engineer--sre---production-support--engineer_r1138601)<br>**US (Illinois)** · 5+ years | $102K to $204K | Dec 28 |
 | **Optum** | [Senior Director Software Engineering - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2381850&lang=en)<br>**US** · 8+ years | $159K to $273K | Dec 28 |
 | **Cherry Bekaert** | [Director, Enterprise Apps and Data Management](https://cbh.wd12.myworkdayjobs.com/cherrybekaert/job/remote---united-states/director--enterprise-apps-and-data-management_jr101527-1)<br>**US** · 15+ years | $240K to $275K | Dec 28 |
-| **AdventHealth Colorado** | [Epic Cupid Clinical Team Supervisor](https://adventhealth.wd12.myworkdayjobs.com/ah_external_career_site/job/adventhealth-headquarters/epic-cupid-clinical-team-supervisor_r-0423760)<br>**US** · 5+ years | $85K to $157K | Dec 28 |
+| **AdventHealth** | [Epic Cupid Clinical Team Supervisor](https://adventhealth.wd12.myworkdayjobs.com/ah_external_career_site/job/adventhealth-headquarters/epic-cupid-clinical-team-supervisor_r-0423760)<br>**US** · 5+ years | $85K to $157K | Dec 28 |
 | **Infosys** | [Q4 FY27 - NAMORC - Oracle HCM/OTL - SCON - L3H - Remote](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?jobid=2255651&PageType=JobDetails&partnerid=25633&siteid=5531)<br>**US** · 4+ years | $67K to $102K | Dec 28 |
 | **Allstate** | [Lead Consultant - Exposure & Vulnera­bility Mgmt. Platform](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/us---remote/lead-consultant---exposure---vulnerability-mgmt-platform_r38230-1)<br>**US** · 3+ years | $100K to $171K | Dec 28 |
 | **Posh** | [Impleme­ntation Engineer](https://jobs.ashbyhq.com/posh-ai/855f9428-7125-4f4b-af2b-b782fcf91573)<br>**US** · 5+ years | $185K to $215K | Dec 28 |
-| **Horizon3Ai** | [SOC Analyst](https://jobs.ashbyhq.com/horizon3ai/35524a29-ff79-45ee-b0cc-459a20f1cdcc)<br>**US** · 3+ years | $123K to $144K | Dec 28 |
+| **Horizon3.ai** | [SOC Analyst](https://jobs.ashbyhq.com/horizon3ai/35524a29-ff79-45ee-b0cc-459a20f1cdcc)<br>**US** · 3+ years | $123K to $144K | Dec 28 |
 | **Cera Care** | [Senior Product Engineer (Data)](https://jobs.smartrecruiters.com/CeraCare/744000169227688)<br>**UK** · 5+ years |  | Dec 29 |
 | **Zallpy Digital** | [Senior Software Developer Progress OpenEdge](https://zallpy.inhire.app/vagas/af878e31-9279-4e36-8c39-8d6744d5e354/senior-software-developer-progress-openedge)<br>**Country not stated** |  | Dec 29 |
 | **Embrace Software Inc.** | [CRM Impleme­ntation Specialist (Salesforce)](https://embracesoftwareinc.zohorecruit.com/jobs/Careers/720166000056196350/CRM-Implementation-Specialist-Salesforce)<br>**Country not stated** · 2+ years |  | Dec 29 |
 | **Accenture** | [Consultor(a) Sênior - SAP SD](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/pernambuco---recife/analistas-e-consultores-sap-sd_r00253066)<br>**Brazil** · listed in Recife |  | Dec 29 |
+| **SPD Technology** | [Full-Stack Engineer (Angular, AI-assisted development)](https://apply.workable.com/j/39226EC2A6)<br>**Spain** · 3+ years |  | Dec 29 |
 | **BeyondTrust** | [VP, Solutions Engineering](https://boards.greenhouse.io/beyondtrust/jobs/8506162)<br>**UK** · 10+ years |  | Dec 29 |
 | **TECDATA ENGINEERING** | [Senior Developer Oracle / Shell Scripting (Unix)](https://job.tecdata.es/jobs/8951271-senior-developer-oracle-shell-scripting-unix)<br>**Country not stated** |  | Dec 29 |
 | **Alma** | [Engineering Manager - Risk Monitoring](https://jobs.ashbyhq.com/alma/e7cc1d48-617a-4715-a2f1-5a66ac7d0ab7)<br>**France** · listed in Paris · 1+ years |  | Dec 29 |
@@ -325,7 +315,6 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **InPost** | [Senior JAVA Engineer - remote (m/f/n)](https://jobs.smartrecruiters.com/InPost/744000169196339)<br>**Poland** · listed in Warszawa · 7+ years · Contract |  | Dec 29 |
 | **Majesco** | [Lead Engineer, Testing](https://fa-emad-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5501)<br>**India** · 6+ years |  | Dec 29 |
 | **Centific Inc** | [Software Development Engineer - Azure CLI / Azure PowerShell-4](https://centific.wd1.myworkdayjobs.com/centific_global/job/remote-work-malaysia-penang/software-development-engineer---azure-cli---azure-powershell-4_jr108806)<br>**Malaysia** · 2+ years |  | Dec 28 |
-| **Inviso** | [Cloud Engineer](https://inviso.clearcompany.com/careers/jobs/16663650-9ac3-ce9e-5408-c1d9ef62888e?source=CJB-0)<br>**Mexico** · also [India](https://inviso.clearcompany.com/careers/jobs/7bae1f8c-85a6-e972-2f90-4ef62006301e?source=CJB-0) |  | Dec 28 |
 | **Koniag Government Services** | [Sr DevOps Engineer (Remote)](https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17676)<br>**US** · listed in Chantilly, VA · 7+ years |  | Dec 28 |
 | **Auguste Escoffier School of Culinary Arts** | [Cloud Engineer](https://recruiting.paylocity.com/recruiting/jobs/Details/4759106/3837aaa9-e344-4c38-a9cc-c5013bbe0c94)<br>**US** · listed in SCHAUMBURG, IL · 3+ years |  | Dec 28 |
 | **Porter** | [Senior Software Engineer](https://jobs.lever.co/porter/1312309d-f5f7-4c7a-a292-ee8dd538bd26)<br>**US** · 8+ years |  | Dec 28 |
@@ -335,11 +324,12 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **LCMC Health** | [Epic Systems Analyst - Willow (Inpatient Pharmacy)](https://lcmchealth.wd1.myworkdayjobs.com/lcmchealth/job/louisiana-childrens-medical-center---remote/epic-systems-analyst---willow--inpatient-pharmacy-_jr0044562)<br>**US (Louisiana)** · 2+ years |  | Dec 28 |
 | **LIMRA AND LOMA** | [Enterprise Architect](https://limra-loma.applicantstack.com/x/detail/a2gkybzoxfjp)<br>**Country not stated** · 10+ years |  | Dec 28 |
 | **CovertSwarm** | [Offensive Security Manager (Hive Leader) - UK / Europe](https://covertswarm.bamboohr.com/careers/106)<br>**Europe** |  | Dec 28 |
+| **Inviso** | [Cloud Engineer](https://apply.clearcompany.com/inviso?jobId=16663650-9ac3-ce9e-5408-c1d9ef62888e)<br>**Mexico** · also [India](https://apply.clearcompany.com/inviso?jobId=7bae1f8c-85a6-e972-2f90-4ef62006301e) · 3+ years |  | Dec 28 |
 | **Workstreet** | [GRC Engineer - GOV (FedRAMP 20x)](https://ats.rippling.com/workstreet/jobs/09ac3a64-bb3f-4819-bec5-570648696478)<br>**US** · 2+ years |  | Dec 28 |
 | **i3 Verticals** | [Principal Software Engineer](https://recruiting2.ultipro.com/ive1000ivec/JobBoard/ec3e4530-b925-46c7-8da5-602b6abf81e7/OpportunityDetail?opportunityId=c40cdda3-d783-4938-8900-d7ab04229848)<br>**US** · 10+ years |  | Dec 28 |
 | **Diné Development Corporation** | [IBM z/OS Systems Programmer](https://ddcdine.wd501.myworkdayjobs.com/ddc_careers/job/remote/ibm-z-os-systems-programmer_jr100540)<br>**US** · 3+ years |  | Dec 28 |
-| **Integris** | [Security Consultant](https://integris.clearcompany.com/careers/jobs/c569551f-ced7-ca69-b805-4ab0842a6a4a?source=CJB-0)<br>**US** · 3+ years |  | Dec 28 |
 | **Programmers** | [Desenvo­lvedor .NET C# Pleno com Inglês (Home Office/​Brasil)](https://programmers.inhire.app/vagas/d46f423b-c8be-4442-9c48-3fbfe96cecb2/desenvolvedor-net-c-pleno-com-ingles-home-officebrasil)<br>**Brazil** |  | Dec 28 |
+| **Integris** | [Security Consultant](https://apply.clearcompany.com/integris?jobId=c569551f-ced7-ca69-b805-4ab0842a6a4a)<br>**US** · 3+ years |  | Dec 28 |
 | **Revecore** | [Senior Production Support Engineer](https://jobs.ashbyhq.com/Revecore/b9f9bf6c-7637-43fa-a64a-bb19b440babd)<br>**US (some states)** · 5+ years |  | Dec 28 |
 | **Atos** | [Salesforce Developer with AI](https://career5.successfactors.eu/career?career_job_req_id=554112&career_ns=job_listing&company=Atos&rcm_site_locale=en_US)<br>**Mexico or Spain** · listed in Aguasca­lientes and 7 more |  | Dec 28 |
 | **Way2** | [Pessoa Desenvo­lvedora Fullstack (.NET) Pleno](https://way2.inhire.app/vagas/2cf95523-05ea-4416-956d-d0ccabb7a2f7/pessoa-desenvolvedora-fullstack-net-pleno)<br>**Brazil** |  | Dec 28 |
@@ -347,14 +337,13 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **GR8 Tech** | [Middle QA Engineer (with Payment/​Fintech experience)](https://jobs.ashbyhq.com/GR8-TECH/7ab402f2-d7ce-4d2e-a5fa-be920dd5723a)<br>**Europe** · 3+ years |  | Dec 28 |
 | **D-Wave Quantum** | [Senior DevOps Developer \[679\]](https://ats.rippling.com/d-wave-quantum/jobs/81ecd4d9-9a6d-4309-a993-20583598926e)<br>**US** · 5+ years |  | Dec 28 |
 | **Cheesecake Labs** | [\[Contractor\] Forward Deployed Engineer](https://cheesecakelabs.hire.trakstar.com/jobs/fk0zgs4)<br>**Brazil** · Contract |  | Dec 28 |
-| **EcomIT** | [Consultor Senior SAP ABAP/BTP](https://ecomit.inhire.app/vagas/993f8d89-1475-48a0-b92c-fa26e90da4de/consultor-senior-sap-abapbtp)<br>**Brazil** · Contract |  | Dec 28 |
+| **EcommIT** | [Consultor Senior SAP ABAP/BTP](https://ecomit.inhire.app/vagas/993f8d89-1475-48a0-b92c-fa26e90da4de/consultor-senior-sap-abapbtp)<br>**Brazil** · Contract |  | Dec 28 |
 | **Mutt Data** | [#22 Airflow Solutions Engineer Specialist](https://jobs.lever.co/muttdata/80386ab7-daa6-4632-a450-07941b1950d2)<br>**Latin America** · Contract |  | Dec 28 |
 | **Saint Francis Health System** | [Epic Application Analyst - HIM](https://saintfrancis.wd115.myworkdayjobs.com/external/job/remote---ok/epic-application-analyst---him_jr34667)<br>**US (Oklahoma)** · 1+ years |  | Dec 28 |
 | **Filigran** | [Senior Infrast­ructure Security Engineer](https://jobs.ashbyhq.com/filigran/3b0ab24a-0827-4a93-936b-1ccd5c0c6059)<br>**France** · 8+ years |  | Dec 28 |
 | **Estrada Consulting, Inc** | [Drupal Architect (Acquia Certified or Equivalent) (Ref #: 1153517)](https://estradaci.betterteam.com/drupal-architect-%28acquia-certified-or-equivalent%29-%28ref-1153517%29)<br>**US** · Contract |  | Dec 28 |
-| **Scale Virtually** | [Full Stack Engineer](https://apply.workable.com/scale-virtually/j/FE55628F98)<br>**India, Philippines or Mexico** |  | Dec 28 |
 | **Phelps Health** | [Systems Analyst \| 1.0 FT - Remote](https://phelpshealth.wd5.myworkdayjobs.com/phelps/job/missouri---remote/systems-analyst---10-ft---remote_jr104576)<br>**US (Missouri)** · 2+ years |  | Dec 28 |
-| **Reversi­ngLabs** | [Product Engineer](https://apply.workable.com/reversinglabs/j/4005FFF162)<br>**UK, Croatia, Germany and 1 more** · 7+ years |  | Dec 28 |
+| **Scale Virtually** | [Full Stack Engineer](https://apply.workable.com/j/FE55628F98)<br>**India, Philippines or Mexico** |  | Dec 28 |
 | **Hobbs \| Madison** | [Quality Assurance - Manual Tester](https://hobbsmadison.applytojob.com/apply/iaqfzurBYW/Quality-Assurance-Manual-Tester)<br>**US** · 3+ years |  | Dec 28 |
 | **CommandLink** | [Principal Software Engineer](https://ats.rippling.com/commandlink/jobs/610b56ad-54ea-444b-ac3c-140f106226ff)<br>**UK** · also [Argentina](https://ats.rippling.com/commandlink/jobs/6b4d6b6e-3888-4dd8-9ac0-647294e70868), [US](https://ats.rippling.com/commandlink/jobs/a4d812e8-5fb4-48a0-9a46-c9020b9c651e) |  | Dec 28 |
 | **Smile Train** | [Senior Full Stack Engineer, Java and Angular, Lead Developer](https://ats.rippling.com/smiletrain/jobs/6983b32f-543f-4fea-8609-4bf9fad7fc42)<br>**Mexico** · 6+ years · Contract |  | Dec 28 |
@@ -363,7 +352,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Visa** | [Sr. Engineering Manager, Revolving Credit Services](https://visa.wd5.myworkdayjobs.com/visa/job/br---remote---brazil/sr-engineering-manager--revolving-credit-services_ref091530w)<br>**Brazil** · 8+ years |  | Dec 28 |
 | **Knexus** | [A.I Software Engineer](https://knexus.applicantpool.com/jobs/1348037)<br>**US** · 6+ years |  | Dec 28 |
 | **OXG Glasfaser** | [Senior Cloud Solution Engineer (m/w/d)](https://oxg.jobs.personio.de/job/2954105)<br>**Germany** · listed in Düsseldorf |  | Dec 28 |
-| **Capgemini UK** | [Transport Network Operations Engineer](https://career5.successfactors.eu/career?career_job_req_id=622899&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**Colombia** · listed in Bogota |  | Dec 28 |
+| **Capgemini** | [Transport Network Operations Engineer](https://career5.successfactors.eu/career?career_job_req_id=622899&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**Colombia** · listed in Bogota |  | Dec 28 |
 | **Radity** | [Senior Fullstack Engineer (Golang + React )](https://www.careers-page.com/radity/job/3W593Y4V)<br>**Country not stated** |  | Dec 28 |
 | **Sprout Social, Inc.** | [Senior Software Engineer, Web](https://sproutsocial.com/careers/open-positions/8511670?gh_jid=8511670)<br>**Poland** · 5+ years | PLN 22K to PLN 28K a month | Dec 29 |
 | **tem** | [Deputy Platform Architect](https://jobs.ashbyhq.com/tem/be80be71-a06b-494a-ab1d-1e74600d2f75)<br>**UK** | £132K | Dec 29 |
@@ -416,6 +405,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Indra Group** | [Senior Incident Handler \| Remoto (España)](https://career55.sapsf.eu/career?career_job_req_id=29689&career_ns=job_listing&company=indrasiste&rcm_site_locale=es_ES)<br>**Spain** · listed in Madrid |  | Dec 28 |
 | **Meazure Learning** | [Principal Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=80476592-d857-4207-83c6-fe66444a7e3b&jobId=589285)<br>**India** · 10+ years |  | Dec 28 |
 | **Helppi** | [DevOps e TI - Sênior](https://helppi.gupy.io/jobs/13036879)<br>**Brazil** · Contract |  | Dec 28 |
+| **Reversi­ngLabs** | [Product Engineer](https://apply.workable.com/j/4005FFF162)<br>**UK, Croatia, Germany and 1 more** · 7+ years |  | Dec 28 |
 | **Jonas Software** | [Senior Manager, Security Engineering and Operations](https://talentmanagementsolution.wd3.myworkdayjobs.com/jonassoftwarecanada/job/remote-malaysiakl/senior-manager--security-engineering-and-operations_r56100)<br>**Malaysia** · 12+ years |  | Dec 28 |
 | **Trimble** | [Software Engineer (JavaScript, Node.js)](https://olivia.paradox.ai/co/Trimble1/Job?job_id=R58040_1)<br>**Portugal, Hungary or Spain** |  | Dec 28 |
 | **TRG Research and Development** | [Forward Deployed Engineer (Intelligence, Public Sector)](https://trgintelligencerdsrl.applytojob.com/apply/9icN2A5L9y/Forward-Deployed-Engineer-Intelligence-Public-Sector)<br>**Country not stated** |  | Dec 28 |
@@ -438,11 +428,11 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **REIZ TECH UAB** | [GERMAN-SPEAKING SERVER & INFRAST­RUCTURE SPECIALIST (EU ONLY)](https://reiztech.recruitee.com/o/german-speaking-server-infrastructure-specialist-eu-only)<br>**EU** · 3+ years | €3,200 a month | Dec 28 |
 | **REIZ TECH UAB** | [GERMAN-SPEAKING IT DATABASE ADMINIS­TRATOR (EU ONLY)](https://reiztech.recruitee.com/o/german-speaking-it-database-administrator-eu-only)<br>**EU** · 3+ years | €3,500 a month | Dec 28 |
 | **Naviant** | [Senior Forward Deployed Engineer](https://careers.naviant.com/jobs/766163-senior-forward-deployed-engineer)<br>**US** · listed in Verona · 5+ years |  | Dec 26 |
-| **CALNET** | [Senior Database/ETL Specialist- Remote position for a U.S Citizen with Public Trust](https://jobs.jobvite.com/calnet/job/oKhgBfwC)<br>**US** · listed in Reston, VA |  | Dec 25 |
 | **99brigh­tminds** | [Senior Dynamics 365 Developers / Technical Consultants](https://apply.workable.com/99brightminds/j/2D626EB5DD)<br>**Jordan or Egypt** · 5+ years |  | Dec 25 |
+| **CALNET** | [Senior DevOps/​OpenShift Engineer- Remote position for a U.S Citizen with Public Trust](https://jobs.jobvite.com/calnet/job/oLhgBfwD)<br>**US** · listed in North Capital Region, VA |  | Dec 25 |
 | **SWARM** | [Head of Engineering](https://jobs.gusto.com/postings/swarm-head-of-engineering-edb9309c-f732-44db-99de-2f28e9ac46ee)<br>**US** · 10+ years |  | Dec 25 |
-| **CALNET** | [Senior DevOps/​OpenShift Engineer- Remote position for a U.S Citizen with Public Trust](https://jobs.jobvite.com/calnet/job/oLhgBfwD)<br>**US** · listed in Reston, VA and 2 more |  | Dec 25 |
-| **CALNET** | [Senior SAS Adminis­trator - Remote position for a U.S Citizen with Public Trust](https://jobs.jobvite.com/calnet/job/oJhgBfwB)<br>**US** · listed in Reston, VA and 1 more |  | Dec 25 |
+| **CALNET** | [Senior Database/ETL Specialist- Remote position for a U.S Citizen with Public Trust](https://jobs.jobvite.com/calnet/job/oKhgBfwC)<br>**US** |  | Dec 25 |
+| **CALNET** | [Senior SAS Adminis­trator - Remote position for a U.S Citizen with Public Trust](https://jobs.jobvite.com/calnet/job/oJhgBfwB)<br>**US** · listed in North Capital Region, VA |  | Dec 25 |
 | **MASS Tech LLC** | [Full Stack Engineer (FDE)](https://masstechllc.zohorecruit.com/jobs/Careers/736952000002387003/Full-Stack-Engineer-FDE)<br>**US** · 5+ years | $120K | Dec 25 |
 | **Leidos** | [Storage & Virtual­ization Engineer (Senior)](https://leidos.wd5.myworkdayjobs.com/external/job/6314-remoteteleworker-us/storage---virtualization-engineer--senior-_r-00199941)<br>**US** · 6+ years | $76K to $136K | Dec 24 |
 | **Cherokee Federal** | [Senior Cloud Security Engineer](https://ibtcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/44800)<br>**US** · 8+ years | $160K to $165K | Dec 24 |
@@ -472,7 +462,6 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **CALIBRE Systems** | [Lead Security Engineer](https://jobs.silkroad.com/CalibreSys/httpscalibresyscareerssilkroadcom/jobs/5604?embedded=true)<br>**US** · 15+ years |  | Dec 24 |
 | **Conduent** | [Infrast­ructure Systems Engineer II](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/27961)<br>**Guatemala** |  | Dec 24 |
 | **Accenture** | [Software Development Engineer](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/dalian/software-development-engineer_14958138)<br>**China** · listed in Dalian |  | Dec 24 |
-| **PriceLabs** | [GTM Engineer (Sales Ops)](https://apply.workable.com/pricelabs/j/87C512509B)<br>**India** · 2+ years |  | Dec 24 |
 | **Skyborn Renewables** | [Network & OT Security Engineer - Offshore Wind (all genders)](https://job-boards.eu.greenhouse.io/skybornrenewablesgmbh/jobs/5088702101)<br>**Germany or Denmark** · up to 30% travel · 5+ years |  | Dec 24 |
 | **Leidos** | [Middleware Integration & Test Engineer](https://leidos.wd5.myworkdayjobs.com/external/job/6314-remoteteleworker-us/middleware-integration---test-engineer_r-00199936-1)<br>**US** · 6+ years | $90K to $162K | Dec 24 |
 | **General Dynamics Information Technology** | [Cloud Engineer](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/cloud-engineer_rq234431)<br>**US** · 5+ years | $97K to $131K | Dec 24 |
@@ -506,13 +495,12 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Langchain** | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3)<br>**US** · listed in San Francisco, CA | $185K to $250K | Dec 24 |
 | **General Dynamics Information Technology** | [ERP Analyst Principal - Oracle EHR](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/erp-analyst-principal---oracle-ehr_rq234067-1)<br>**US** · up to 25% travel · 8+ years | $116K to $158K | Dec 24 |
 | **Future Group** | [Information Security Analyst](https://futuregroup.pinpointhq.com/en/postings/42ac1442-350f-406c-a128-d0c211a5825e)<br>**Australia** | A$100K to A$180K | Dec 23 |
-| **Volaris Group** | [Software Developer](https://wd3.myworkdaysite.com/recruiting/volarisgroup/helmoperations/job/canada---ontario/software-developer_r74448-1)<br>**US or Canada** · listed in Ontario, CA · 7+ years | $90K | Dec 23 |
+| **Helm Operations** | [Software Developer](https://wd3.myworkdaysite.com/recruiting/volarisgroup/helmoperations/job/canada---ontario/software-developer_r74448-1)<br>**US or Canada** · listed in Ontario, CA · 7+ years | $90K | Dec 23 |
 | **Tailscale** | [Software Engineer, Infrast­ructure & Tooling](https://boards.greenhouse.io/tailscale/jobs/4766957005)<br>**US** · also [Canada](https://boards.greenhouse.io/tailscale/jobs/4766948005) | $163K to $204K | Dec 23 |
 | **Optum** | [Epic Beaker Analyst CP/AP](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2391135&lang=en)<br>**US** · 2+ years | $73K to $130K | Dec 23 |
-| **Fortanix** | [Solutions Architect (Washington DC area)](https://apply.workable.com/fortanix/j/CA64C5DBD2)<br>**US, near Washington** | $240K to $300K | Dec 23 |
 | **Invoca** | [Senior Software Engineer I/II, Data Platform](https://careers.kula.ai/invoca/71652)<br>**US** · listed in California and 5 more · 5+ years | $161K to $218K | Dec 23 |
 | **Latacora** | [Software Engineer](https://jobs.ashbyhq.com/latacora/2d269c49-86f2-48cc-ad71-bf2e1ed110a5)<br>**US** | $160K to $190K | Dec 23 |
-| **Phoenix Oversight Group LLC** | [Federal Cyberse­curity Lead (RMF & Incident Response)](https://recruiting.paylocity.com/recruiting/jobs/Details/4755512/20687ad0-2fa2-4254-8387-3362e5f0726a)<br>**US** · 5+ years | $150K to $190K | Dec 23 |
+| **PhoenixTeam** | [Federal Cyberse­curity Lead (RMF & Incident Response)](https://recruiting.paylocity.com/recruiting/jobs/Details/4755512/20687ad0-2fa2-4254-8387-3362e5f0726a)<br>**US** · 5+ years | $150K to $190K | Dec 23 |
 | **CVS Health** | [Software Development Engineer](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/il---work-from-home/software-development-engineer_r1133985)<br>**US (Illinois)** · 3+ years | $65K to $173K | Dec 23 |
 | **Subzero Labs** | [Senior Site Reliability Engineer](https://jobs.ashbyhq.com/subzero/5416f240-8ff8-4bd9-9b1a-720d7f6959f0)<br>**US** · 7+ years | $195K to $235K | Dec 23 |
 | **Arrow Electronics** | [Solutions Enablement Architect](https://arrow.wd1.myworkdayjobs.com/ac/job/us-co-colorado-remote-employees/solutions-enablement-architect_r249360)<br>**US (Oregon)** · 12+ years | $139K to $185K | Dec 23 |
@@ -520,13 +508,14 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Censys** | [Senior Networking Systems Engineer- Scanning](https://boards.greenhouse.io/censys/jobs/8999230002)<br>**US or Canada** | $125K to $175K | Dec 23 |
 | **RedLegg** | [Information Security Analyst II](https://jobs.gusto.com/postings/redlegg-information-security-analyst-ii-1aac0ef7-30f9-45f5-8d6a-8fedbc5707d5)<br>**Country not stated** · 3+ years · Contract | $55 to $60 an hour | Dec 23 |
 | **Aledade** | [Senior Software Engineer II- Full Stack](https://jobs.lever.co/aledade/459b9045-d802-4aec-8e39-df93c9984671)<br>**US** | $153K to $207K | Dec 23 |
+| **Fortanix** | [Solutions Architect - Federal (Washington DC area)](https://apply.workable.com/j/CA64C5DBD2)<br>**US, near Washington** | $240K to $300K | Dec 23 |
 | **Mohawk Valley Health System** | [Systems Engineer III](https://career4.successfactors.com/career?career_job_req_id=99493&career_ns=job_listing&company=mohawkvall&rcm_site_locale=en_US)<br>**Fiji** · listed in Nadi · 5+ years | $90K to $129K | Dec 23 |
 | **Alkami** | [Sr. Impleme­ntation Engineer (MANTL)](https://alkami.wd12.myworkdayjobs.com/alkami/job/us-remote/sr-implementation-engineer--mantl-_jr-000980)<br>**US (some states)** · 3+ years | $96K to $118K | Dec 23 |
-| **The TJX Companies** | [Senior Staff Cyberse­curity Threat Analyst - Threat Actor Emulation](https://wd1.myworkdaysite.com/recruiting/tjx/tjx_external/job/framingham-ma-01701/senior-staff-cybersecurity-threat-analyst---threat-actor-emulation_req177090)<br>**US** · listed in Framingham, MA | $129K to $167K | Dec 23 |
 | **360Dialog** | [Junior Software Engineer \| Remote](https://apply.workable.com/j/55BE37F8A7)<br>**Poland, Brazil, Vietnam and 3 more (some time zones)** · Contract | €3,000 to €6,000 a month | Dec 23 |
 | **QualityAI** | [Calpine Automation Architect](https://career44.sapsf.com/career?career_job_req_id=12677&career_ns=job_listing&company=qualitesti&rcm_site_locale=en_GB)<br>**US** · listed in Santa Clara, CA | $110K to $115K | Dec 23 |
 | **Thyme Care** | [VP, Engineering](https://jobs.ashbyhq.com/thyme-care/1dd9ee76-3c10-40b6-8957-9f19110b1067)<br>**US** | $281K to $330K | Dec 23 |
 | **Gainwell Technologies LLC** | [Advisor .NET Full Stack Developer (C#, ASP.NET, SQL)](https://career41.sapsf.com/career?career_job_req_id=40255&career_ns=job_listing&company=gainwellte&rcm_site_locale=en_US)<br>**US** · 9+ years | $85K to $121K | Dec 23 |
+| **The TJX Companies, Inc.** | [Senior Staff Cyberse­curity Threat Analyst - Threat Actor Emulation](https://tjx.wd1.myworkdayjobs.com/tjx_external/job/framingham-ma-01701/senior-staff-cybersecurity-threat-analyst---threat-actor-emulation_req177090)<br>**US** · listed in Framingham, MA · 5+ years | $129K to $167K | Dec 23 |
 | **Diverge Health** | [Cloud Engineer](http://divergehealth.org/jobs/5328532007?gh_jid=5328532007)<br>**US (some states)** · 6+ years | $140K to $155K | Dec 23 |
 | **Miovision** | [Impleme­ntation Engineer - Adaptive Intelligent Traffic Signal Control](https://jobs.ashbyhq.com/miovision/d499dfb5-a74a-4d1e-ab10-c24c941a7962)<br>**Canada** · listed in British Columbia · 5+ years | C$80K to C$110K | Dec 23 |
 | **Stardog** | [Solution Architect - US](https://jobs.lever.co/stardog/0d41418a-a791-4444-b416-e95d2fba166d)<br>**US** · 7+ years | $150K to $170K | Dec 23 |
@@ -561,6 +550,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Atos** | [Industry Chief Technology Officer](https://jobs.atos.net/job/Remote-Home-Industry-Chief-Technology-Officer/1469274733)<br>**UK** |  | Dec 24 |
 | **Firstsource** | [Systems Integration Developer](https://careers.firstsource.com/job/Remote-Systems-Integration-Developer-Remo/47645944)<br>**US** · 7+ years |  | Dec 24 |
 | **Pygio** | [Platform & Security Engineer](https://pygio.factorial.com/job_posting/platform-security-engineer-340450)<br>**South Africa** · 6+ years |  | Dec 24 |
+| **PriceLabs** | [GTM Engineer (Sales Ops)](https://apply.workable.com/j/87C512509B)<br>**India** · listed in Delhi · 2+ years |  | Dec 24 |
 | **Yopeso** | [SAP Finance Consultant - General Ledger & Process Automation](https://careers.yopeso.com/o/sap-finance-consultant-general-ledger-process-automation)<br>**Europe** · Contract |  | Dec 24 |
 | **Eurofins** | [Infrast­ructure Windows IT System Engineer](https://jobs.smartrecruiters.com/Eurofins/744000168864130)<br>**India** · listed in Bengaluru · 10+ years |  | Dec 24 |
 | **Actionet** | [Mid-Level SharePoint Developer](https://jobs.jobvite.com/actionet/job/oC4gBfwh)<br>**US** · 5+ years |  | Dec 24 |
@@ -571,19 +561,17 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Chess.com** | [VP, Privacy & Security Engineering](https://ats.rippling.com/chess/jobs/bbb1a101-75a3-4f80-984d-078e4ba128df)<br>**US** |  | Dec 23 |
 | **Vertex** | [AI Security Engineer Information Security](https://vertexinc.wd1.myworkdayjobs.com/vertexinc/job/remote---ind/ai-security-engineer-information-security_jr103002-1)<br>**India** · 4+ years |  | Dec 23 |
 | **SEON Technologies** | [Vice President, Solutions Engineering & Growth](https://jobs.ashbyhq.com/seon/6e847be2-df86-4f44-97e8-f541f961f58c)<br>**US** · 10+ years |  | Dec 23 |
-| **Smeetz** | [Senior Node.js Backend Engineer](https://apply.workable.com/smeetz/j/4D40D7705E)<br>**Kosovo or Albania** · 5+ years |  | Dec 23 |
 | **BetterUp** | [Software Engineer, Automation and Integrations (Legal Technology)](https://jobs.ashbyhq.com/betterup/919df0ae-b219-4025-bc81-4a25812e53e7)<br>**Canada** · listed in Toronto · 4+ years |  | Dec 23 |
 | **Presidio** | [ServiceNow Business Analyst, Managed Services](https://recruiting.ultipro.com/pre1019prsd/JobBoard/4c05f321-903e-43d5-a4c0-5d9dd55dc34d/OpportunityDetail?opportunityId=38d75bf5-53ca-46ed-ba9f-f7117097b1f6)<br>**US** · 1+ years |  | Dec 23 |
+| **Smeetz** | [Senior Node.js Backend Engineer](https://apply.workable.com/j/4D40D7705E)<br>**Kosovo or Albania** · 5+ years |  | Dec 23 |
 | **Ben Fatto** | [Senior Java Developer (Spring Boot)](https://benfatto.recruitee.com/o/senior-java-developer-spring-boot-3)<br>**Country not stated** |  | Dec 23 |
 | **Brivia** | [CONSULTOR(a) SAP ARIBA \| ESPECIALISTA EM SLP](https://brivia.inhire.app/vagas/5a062fe9-0a09-4052-8833-018c108ab963/consultora-sap-ariba-especialista-em-slp)<br>**Brazil** · Contract |  | Dec 23 |
 | **Allwyn Corporation** | [Dynatrace Adminis­tration & Solution Architecture](https://jobs.ashbyhq.com/allwyn-corp/892b7820-24a9-4d83-baee-c19e99f75ffe)<br>**US** · Contract |  | Dec 23 |
 | **OpenLoop Health** | [Formulary & Systems Analyst II](https://jobs.ashbyhq.com/openloophealth/49f604d0-e799-4b01-b12c-d95672a64de1)<br>**US** · 3+ years |  | Dec 23 |
 | **LTS** | [Cyber Security Analyst](https://boards.greenhouse.io/lts/jobs/4555411009)<br>**US** · 15+ years |  | Dec 23 |
-| **Prominence Advisors** | [Senior AI Cloud Engineer](https://apply.workable.com/prominence-advisors/j/245751F91A)<br>**US** · 5+ years |  | Dec 23 |
-| **Methods** | [SharePoint Developer - outside IR35](https://apply.workable.com/methods/j/A8471BEC63)<br>**UK** · Contract |  | Dec 23 |
 | **Coconut Software** | [Director, Engineering Enablement](https://boards.greenhouse.io/coconutsoftware/jobs/6306258004)<br>**Canada** · 8+ years |  | Dec 23 |
 | **ProjectD­iscovery** | [Security Researcher](https://jobs.ashbyhq.com/projectdiscovery/2982302e-db62-44df-a958-2fbf152f04be)<br>**US or India** |  | Dec 23 |
-| **PanAgora Assets Managment** | [Architect Security](https://empower.wd12.myworkdayjobs.com/empower/job/ka-bangalore/architect-security_r0064346)<br>**India** · listed in Bengaluru |  | Dec 23 |
+| **Empower Retirement** | [Architect Security](https://empower.wd12.myworkdayjobs.com/empower/job/ka-bangalore/architect-security_r0064346)<br>**India** · listed in Bengaluru |  | Dec 23 |
 | **Louisiana-Pacific Corporation** | [IT Manufac­turing Architect](https://career8.successfactors.com/career?career_job_req_id=13001&career_ns=job_listing&company=louisianap&rcm_site_locale=en_US)<br>**US** · up to 40% travel · 7+ years |  | Dec 23 |
 | **MinIO** | [Field Architect](https://boards.greenhouse.io/minio/jobs/5511991008)<br>**US (some states)** · 10+ years |  | Dec 23 |
 | **Plusgrade** | [Senior Operations Applications Developer](https://plusgrade.wd10.myworkdayjobs.com/plusgrade_external_site/job/remote---malaysia/senior-operations-applications-developer_jr100279)<br>**Malaysia** |  | Dec 23 |
@@ -591,7 +579,6 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **UNLEASH** | [Senior Security Engineer](https://unleash-amby.teamtailor.com/jobs/8943059-senior-security-engineer)<br>**Country not stated** · 5+ years |  | Dec 23 |
 | **Venon Solutions** | [#1056 - Cloud Engineer (Hyperscaler: AWS / Google Cloud)](https://www.careers-page.com/venon-solutions/job/W39VY54W)<br>**Latin America** · 4+ years · Temporary |  | Dec 23 |
 | **HCLTech** | [Senior Technical Lead](https://career55.sapsf.eu/career?career_job_req_id=209039&career_ns=job_listing&company=HCLPRD&rcm_site_locale=en_US)<br>**US** · listed in King, NC |  | Dec 23 |
-| **G MASS Consulting** | [Solution Architect](https://apply.workable.com/g-mass/j/71F4782DF6)<br>**US** · Contract |  | Dec 23 |
 | **EPI-USE** | [SAP FI/CO Consultant (m/w/d)](https://epi-use.jobs.personio.de/job/802794)<br>**Germany** · listed in Walldorf |  | Dec 23 |
 | **Arista Networks** | [IT Business Analyst II](https://jobs.smartrecruiters.com/AristaNetworks/744000168790995)<br>**India** · listed in Bengaluru · 7+ years |  | Dec 23 |
 | **Roadie** | [Senior Information Security Engineer](https://boards.greenhouse.io/roadie/jobs/8998836002)<br>**US** · 6+ years |  | Dec 23 |
@@ -600,19 +587,21 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Lodgify** | [Automation QA Engineer](https://jobs.lever.co/lodgify/c6d5d0f1-0b8c-44a5-8ff9-213a672138ac)<br>**Spain** · 3+ years |  | Dec 23 |
 | **BeyondTrust** | [Cyber Defense Engineer](https://boards.greenhouse.io/beyondtrust/jobs/8509698)<br>**US or Canada** · 4+ years |  | Dec 23 |
 | **PawaPay** | [Senior Site Reliability Platform Engineer](https://job-boards.eu.greenhouse.io/pawapay/jobs/5088215101)<br>**Europe** |  | Dec 23 |
-| **FishNet Security** | [Threat Analyst \| Remote, USA](https://optiv.wd5.myworkdayjobs.com/optiv_careers/job/overland-park-kansas/threat-analyst---remote--usa_2026-14246)<br>**US** · 2+ years |  | Dec 23 |
+| **G MASS Consulting** | [Origami Technical Consultant](https://apply.workable.com/j/64D2243FB9)<br>**US** · Temporary |  | Dec 23 |
+| **Optiv** | [Threat Analyst \| Remote, USA](https://optiv.wd5.myworkdayjobs.com/optiv_careers/job/overland-park-kansas/threat-analyst---remote--usa_2026-14246)<br>**US** · 2+ years |  | Dec 23 |
 | **Koniag Government Services** | [Power Platform Developer (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17611)<br>**US** · 2+ years |  | Dec 23 |
+| **Methods** | [SharePoint Developer - outside IR35](https://apply.workable.com/j/A8471BEC63)<br>**UK** · Temporary |  | Dec 23 |
 | **GitLab** | [Staff Backend Engineer (Go), Async](https://boards.greenhouse.io/gitlab/jobs/8978037002)<br>**UK** |  | Dec 23 |
 | **Natuvion** | [SAP Consultant (m/w/d) SD/MM](https://natuvion.recruitee.com/o/sap-logistik-consultant-mwd-sdmm)<br>**Germany** |  | Dec 23 |
 | **Global Information Technology** | [Senior Google Workspace Software Engineer](https://globalinformation.applicantpro.com/jobs/4316679)<br>**US** · listed in Southfield, MI · Contract |  | Dec 23 |
-| **Brightli** | [Senior Financial Systems Analyst](https://brightli.wd5.myworkdayjobs.com/brightlitalent/job/springfield-missouri/senior-financial-systems-analyst_r-27450)<br>**US** · listed in Springfield, MO · 5+ years |  | Dec 23 |
+| **Centerstone** | [Senior Financial Systems Analyst](https://brightli.wd5.myworkdayjobs.com/brightlitalent/job/springfield-missouri/senior-financial-systems-analyst_r-27450)<br>**US** · listed in Springfield, MO · 5+ years |  | Dec 23 |
 | **Assyst** | [Java Application Security Engineer](https://boards.greenhouse.io/assystinc/jobs/4566948009)<br>**US (District of Columbia)** · 7+ years · Contract |  | Dec 23 |
+| **Prominence Advisors** | [Senior AI Cloud Engineer](https://apply.workable.com/j/245751F91A)<br>**US** · 5+ years |  | Dec 23 |
 | **tbi bank** | [Python Developer](https://tbibank.recruitee.com/o/senior-python-developer)<br>**Country not stated** |  | Dec 23 |
 | **Thomson Reuters** | [Desenvo­lvedor​(a) Sênior Full Stack](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/brazil-so-paulo-so-paulo/desenvolvedor-a--snior-full-stack_jreq206654)<br>**Brazil** · listed in São Paulo · 5+ years |  | Dec 23 |
 | **HSO** | [HSO Interna­tional - Solution Architect -Dynamics 365 F/O](https://job-boards.eu.greenhouse.io/hsogroupbv/jobs/4729516101)<br>**Europe** · 7+ years |  | Dec 23 |
 | **CVS Health** | [Senior Software Development Engineer](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/il---work-from-home/senior-software-development-engineer_r1133978)<br>**US (Illinois)** · also [US](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/il---work-from-home/senior-software-development-engineer_r1108181) · 5+ years | $102K to $204K | Dec 23 |
 | **Censys** | [Security Researcher - Rapid Response](https://boards.greenhouse.io/censys/jobs/8999326002)<br>**EMEA** | $95K to $150K | Dec 23 |
-| **Fortanix** | [Solutions Architect - Federal (Washington DC area)](https://apply.workable.com/j/CA64C5DBD2)<br>**US, near Washington** | $240K to $300K | Dec 23 |
 | **Aledade** | [Senior Software Engineer II- Backend/Data](https://jobs.lever.co/aledade/3e39ec09-0e0f-4a77-b2aa-bdb8696b101d)<br>**US** | $153K to $207K | Dec 23 |
 | **360Dialog** | [Senior AI-Native Engineer \| Remote](https://apply.workable.com/j/625EEA839D)<br>**Anywhere** · Contract | €4,000 to €10K a month | Dec 23 |
 | **Optum** | [Sr Platform DevOps Engr, SRE - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2387963&lang=en)<br>**US** · 5+ years | $92K to $164K | Dec 23 |
@@ -628,9 +617,9 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Applaudo Studios** | [Mobile Application Architect (Temporary)](https://jobs.smartrecruiters.com/ApplaudoStudios/744000168816328)<br>**Latin America** · 5+ years · Temporary |  | Dec 23 |
 | **Tailscale** | [Senior Solutions Engineer, Enterprise](https://boards.greenhouse.io/tailscale/jobs/4766955005)<br>**UK** · 5+ years |  | Dec 23 |
 | **Brivia** | [CONSULTOR(A) ORACLE FUSION PTP SÊNIOR](https://brivia.inhire.app/vagas/9e6a408f-19a5-4d1b-a1a5-6fd47355af5d/consultora-oracle-fusion-ptp-senior)<br>**Brazil** · Contract |  | Dec 23 |
-| **G MASS Consulting** | [Origami Technical Consultant](https://apply.workable.com/g-mass/j/64D2243FB9)<br>**US** · Contract |  | Dec 23 |
 | **Allwyn Corporation** | [Full Stack Engineer](https://jobs.ashbyhq.com/allwyn-corp/2e684096-0742-450a-9c9e-2b58c498532b)<br>**US** · 8+ years · Contract |  | Dec 23 |
 | **Wambi** | [DevOps Engineer - Contract, Remote](https://wambi.bamboohr.com/careers/91)<br>**Country not stated** · 3+ years · Contract |  | Dec 23 |
+| **G MASS Consulting** | [Solution Architect](https://apply.workable.com/j/71F4782DF6)<br>**US** · Temporary |  | Dec 23 |
 | **GitLab** | [Engineering Manager, Trigger and Catalogue](https://boards.greenhouse.io/gitlab/jobs/8976312002)<br>**UK** |  | Dec 23 |
 | **Global Information Technology** | [Google Gemini Enterprise & GCP Cloud Engineer](https://globalinformation.applicantpro.com/jobs/4316599)<br>**US** · listed in Southfield, MI · Contract |  | Dec 23 |
 | **CVS Health** | [Staff Software Development Engineer](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/il---work-from-home/staff-software-development-engineer_r1133951)<br>**US (Illinois)** · also [US](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/ma---work-from-home/staff-software-development-engineer_r1112516) · 8+ years | $107K to $284K | Dec 23 |
@@ -658,17 +647,17 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Makersite** | [Senior Product Engineer (m/f/x)](https://makersitegmbh.recruitee.com/o/senior-product-engineer-mfx)<br>**EU** · 3+ years | €70K to €100K | Dec 23 |
 | **Twilio** | [Software Engineer (L3)](https://jobs.twilio.com/careers/job/1099557675236)<br>**US** · 5+ years | $145K to $163K | Dec 23 |
 | **Censys** | [Director of Offensive Security](https://boards.greenhouse.io/censys/jobs/8891490002)<br>**US** | $225K to $297K | Dec 23 |
-| **Shameless Foods** | [Tech Lead](https://apply.workable.com/shameless-foods/j/CBB391A178)<br>**Latin America** · 5+ years · Contract | $7,000 to $8,500 a month | Dec 22 |
-| **Claritas Rx** | [Impleme­ntation Engineering Manager](https://apply.workable.com/claritasrx/j/14161F1200)<br>**US** · 10+ years | $180K to $210K | Dec 22 |
 | **Runn** | [Senior Security & DevOps Engineer](https://runn.breezy.hr/p/6e6722ca2acf-senior-security-devops-engineer)<br>**New Zealand** | NZ$181K to NZ$213K | Dec 22 |
 | **Tomorrow** | [Cloud Forensic Investigator - Digital Forensics & Incident Response (DFIR)](https://apply.workable.com/j/4E8C5849DA)<br>**US** · 5+ years · Temporary | $60 to $80 an hour | Dec 22 |
 | **One Call** | [Senior Network Engineer](https://onecall.avature.net/careers/JobDetail/Network-Engineer-Sr/6157)<br>**US** · 5+ years | $86K to $138K | Dec 22 |
+| **Shameless Foods** | [Tech Lead](https://apply.workable.com/j/CBB391A178)<br>**Latin America** · 5+ years · Contract | $7,000 to $8,500 a month | Dec 22 |
 | **State of Colorado** | [Senior Backend Developer (myColorado) Remote From Anywhere In CO](https://www.governmentjobs.com/careers/colorado/jobs/5589497/senior-backend-developer-mycolorado-remote-from-anywhere-in-co)<br>**US (Colorado)** · 5+ years | $100K to $115K | Dec 22 |
+| **Claritas Rx** | [Impleme­ntation Engineering Manager](https://apply.workable.com/j/14161F1200)<br>**US** · 10+ years | $180K to $210K | Dec 22 |
 | **Trace3** | [Enterprise Platform Developer \| PSA platforms - Remote (US based)](https://boards.greenhouse.io/trace3/jobs/8510362?gh_jid=8510362)<br>**US** · 5+ years | $130K to $160K | Dec 22 |
 | **Farmlink Project** | [Business Systems Engineer](https://jobs.gusto.com/postings/farmlink-project-business-systems-engineer-4299e1e0-b204-4112-8693-a5e5128b4b62)<br>**US** · 5+ years | $100K to $110K | Dec 22 |
 | **Pluralsight** | [Principal Enterprise Architect](https://pluralsight.wd1.myworkdayjobs.com/careers/job/remote---usa/principal-enterprise-architect_r0014516)<br>**US** · up to 40% travel · 12+ years | $167K to $220K | Dec 22 |
 | **CDW** | [Principal Solutions Engineer, Amazon Connect](https://cdw.wd5.myworkdayjobs.com/careers/job/remote--usa/principal-solutions-engineer--amazon-connect_r26_00003778-1)<br>**US** · 3+ years | $164K to $231K | Dec 22 |
-| **Capgemini UK** | [Senior ESM Consultant - ServiceNow Lead](https://career5.successfactors.eu/career?career_job_req_id=614601&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**US** · listed in Atlanta, GA | $99K to $160K | Dec 22 |
+| **Capgemini** | [Senior ESM Consultant - ServiceNow Lead](https://career5.successfactors.eu/career?career_job_req_id=614601&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**US** · listed in Atlanta, GA | $99K to $160K | Dec 22 |
 | **CareMessage** | [Director of Engineering](https://jobs.ashbyhq.com/caremessage/b4059e26-b35f-4296-86bf-75a0a1c38623)<br>**US** | $229K | Dec 22 |
 | **Acuity** | [Senior Software Engineer - Frontend Platform](https://recruiting2.ultipro.com/HER1001ACFIN/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=e29b1496-107d-4d8b-a0bf-a962879f9dae)<br>**US** · 5+ years | $110K to $140K | Dec 22 |
 | **MOBIS Parts America** | [AS400 COBOL Programmer (Contract/​Remote)](https://mobis.csod.com/ux/ats/careersite/2/home/requisition/1832?c=mobis)<br>**US** · 5+ years · Temporary | $90K to $134K | Dec 22 |
@@ -703,14 +692,13 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Kaplan** | [Manager, Threat Intelligence & IR](https://ghc.wd1.myworkdayjobs.com/kaplan_careers/job/remotenationwide-usa/manager--threat-intelligence---ir_jr260591)<br>**US** · 8+ years | $65K to $162K | Dec 22 |
 | **Innovative Solutions** | [Cloud Engineer- Machine Learning](https://jobs.lever.co/innovativesol-2/c09f9483-be39-4a99-92b3-7a1d44256e8c)<br>**US** · 3+ years | $140K to $150K | Dec 22 |
 | **Stayd Collective** | [Full-Stack Engineer (Remote, São Paulo, Brazil)](https://www.careers-page.com/stayd-collective/job/V67R7WRR)<br>**Latin America** | $2,000 to $2,500 a month | Dec 22 |
-| **Appliedis** | [Cloud Architect](https://appliedis.wd5.myworkdayjobs.com/ais_careers/job/usa-remote/cloud-architect_jr2026001554)<br>**US** · 10+ years | $154K to $232K | Dec 22 |
+| **Applied Information Sciences** | [Cloud Architect](https://appliedis.wd5.myworkdayjobs.com/ais_careers/job/usa-remote/cloud-architect_jr2026001554)<br>**US** · 10+ years | $154K to $232K | Dec 22 |
 | **Deckers Outdoor Corporation** | [Sr. Solutions Engineer](https://deckers.wd5.myworkdayjobs.com/deckers/job/us---california-remote/sr-solutions-engineer_22334)<br>**US (California)** · 5+ years | $182K | Dec 22 |
 | **Gainwell Technologies LLC** | [Senior .NET C# Application Developer](https://career41.sapsf.com/career?career_job_req_id=40326&career_ns=job_listing&company=gainwellte&rcm_site_locale=en_US)<br>**US** · 12+ years | $91K to $130K | Dec 22 |
-| **University of Rochester Advancement** | [Application Admin II](https://rochester.wd5.myworkdayjobs.com/ur_staff/job/120-corporate-woods/application-admin-ii_r277256)<br>**US** · 3+ years | $64K to $96K | Dec 22 |
+| **University of Rochester** | [Application Admin II](https://rochester.wd5.myworkdayjobs.com/ur_staff/job/120-corporate-woods/application-admin-ii_r277256)<br>**US** · 3+ years | $64K to $96K | Dec 22 |
 | **CONMED** | [Senior Director, Enterprise Applications](https://wd5.myworkdaysite.com/recruiting/conmed/conmed/job/largo-fl/senior-director--enterprise-applications_r10917)<br>**US** · listed in Largo, FL · 12+ years | $199K to $250K | Dec 22 |
 | **Bitwarden** | [Senior Software Engineer (Billing)](https://bitwarden.com/careers/8238555003?gh_jid=8238555003)<br>**US** | $180K to $215K | Dec 22 |
 | **Agent** | [Solutions Engineer](https://jobs.ashbyhq.com/Agent/1222e4e4-0441-4906-b6d2-41004cbe9d7f)<br>**Latin America** · 3+ years | $3,000 to $3,800 a month | Dec 22 |
-| **Valsoft Corporation** | [Head of Engineering](https://apply.workable.com/valsoft-corp/j/84EEF0720C)<br>**Canada** · also [US (some states)](https://apply.workable.com/valsoft-corp/j/B1C9A96008) | C$120K to C$140K | Dec 22 |
 | **GitLab** | [Senior Automation Engineer, IT](https://boards.greenhouse.io/gitlab/jobs/8974523002)<br>**US** | $105K to $176K | Dec 22 |
 | **Industrial Electric Manufac­turing** | [Systems Adminis­trator](https://boards.greenhouse.io/industrialelectricmanufacturing/jobs/4565994009)<br>**US** · 3+ years | $85K to $120K | Dec 22 |
 | **Zillow Group** | [Senior Software Development Engineer](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/remote-usa/senior-software-development-engineer_p752286-1)<br>**US** · 7+ years | $156K to $263K | Dec 22 |
@@ -721,8 +709,8 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Velera** | [Information Security Architect - REMOTE](https://velera.wd5.myworkdayjobs.com/veleracareers/job/remote-usa/information-security-architect---remote_9927-1)<br>**US** · 5+ years | $96K to $153K | Dec 22 |
 | **Bridgepoint Consulting** | [NetSuite Consultant, Managed Services](https://jobs.ashbyhq.com/bridgepoint-consulting/deb0f81f-ec05-477f-acd4-2ecc76fa48e1)<br>**US** · 2+ years | $90K to $110K | Dec 22 |
 | **Xactus** | [Cloud Engineer](https://xactus.rec.pro.ukg.net/XAC1500XACS/JobBoard/c34514f0-649f-4130-97f6-c62b5b03a088/OpportunityDetail?opportunityId=4706f920-4cf9-44b3-8b6f-7f80a44e08a2)<br>**US** · 5+ years | $145K to $155K | Dec 22 |
-| **ampliphi** | [Head of Engineering](https://apply.workable.com/j/84EEF0720C)<br>**Canada** · also [US (some states)](https://apply.workable.com/j/B1C9A96008) | C$120K to C$140K | Dec 22 |
-| **Capella Education Company** | [Senior Engineer - SaaS Applications](https://strayer.wd1.myworkdayjobs.com/sei/job/remote/senior-engineer---saas-applications_r31786)<br>**US** · 5+ years | $107K to $160K | Dec 22 |
+| **Valsoft Corporation** | [Head of Engineering](https://apply.workable.com/j/84EEF0720C)<br>**Canada** · also [US (some states)](https://apply.workable.com/j/B1C9A96008) | C$120K to C$140K | Dec 22 |
+| **Strategic Education** | [Senior Engineer - SaaS Applications](https://strayer.wd1.myworkdayjobs.com/sei/job/remote/senior-engineer---saas-applications_r31786)<br>**US** · 5+ years | $107K to $160K | Dec 22 |
 | **CACI** | [Lead Tenable Engineer, Engineering Resolution](https://caci.eightfold.ai/careers/job/1443155329814)<br>**US** · 15+ years | $105K to $231K | Dec 22 |
 | **Snowflake** | [Senior Solution Engineer](https://jobs.ashbyhq.com/snowflake/a8d42eba-34cf-4188-a5fb-0d73ea1df2cf)<br>**US (Colorado)** · also [Canada](https://jobs.ashbyhq.com/snowflake/ee20dfe7-8ef1-4a5b-81fc-61c1d0cc8cce), [Brazil](https://jobs.ashbyhq.com/snowflake/149bb5c8-3281-4a6e-9924-2218038c9070), [Argentina](https://jobs.ashbyhq.com/snowflake/e5e35ae2-ecbb-4e6d-bc62-2731381abaaf) · up to 30% travel · 6+ years | $165K to $217K | Dec 22 |
 | **ev** | [Senior Product Engineer (full-stack)](https://evenergy.careers.hibob.com/jobs/74abf09e-0010-4066-9515-ff032eb00d6c)<br>**UK** · 5+ years | £69K to £85K | Dec 22 |
@@ -764,9 +752,9 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Codekeeper BV** | [Back End Engineer](https://codekeeper.applytojob.com/apply/WiHlZkjT2T/Back-End-Engineer)<br>**Country not stated** |  | Dec 23 |
 | **Docplanner** | [Senior Detection & Response Engineer (SecOps) (100% Remote within Poland)](https://jobs.ashbyhq.com/docplanner/6ed854d2-6e44-48c5-b28a-26a15fc72bd0)<br>**Poland or Spain** · listed in Warsaw · 5+ years |  | Dec 23 |
 | **Time Doctor** | [QA lead (AI-first)](https://timedoctor.recruitee.com/o/qa-lead-ai-first)<br>**Germany** |  | Dec 23 |
-| **Action1 Corporation** | [Engineering Team Lead](https://apply.workable.com/action1/j/5728772AD0)<br>**Spain, Portugal, Poland and 2 more** · also [Ireland](https://apply.workable.com/action1/j/81DE23B637) |  | Dec 22 |
 | **Artemis** | [Incident Response Lead](https://jobs.ashbyhq.com/artemis/3073ad54-7ea9-4ec1-aeb4-521c3ec54687)<br>**Country not stated** · 5+ years |  | Dec 22 |
 | **Dataside** | [Desenvo­lvedor Full Stack Sênior - (Remoto)](https://dataside.inhire.app/vagas/77e630f4-c294-458f-bac6-1666c22d857c/desenvolvedor-full-stack-senior-remoto)<br>**Brazil** · Contract |  | Dec 22 |
+| **Action1 Corporation** | [Senior Software Engineer](https://apply.workable.com/j/F299CF3751)<br>**Portugal, Poland, Czechia and 2 more** · also [Ireland](https://apply.workable.com/j/E925B2F85A) · 5+ years |  | Dec 22 |
 | **Oportun** | [Staff Software Engineer (R14423)](https://boards.greenhouse.io/oportun/jobs/4766685005)<br>**Mexico** · 10+ years |  | Dec 22 |
 | **OfficeSpace Software** | [Technical Lead, Strategic Accounts](https://boards.greenhouse.io/officespacesoftware/jobs/5518829008)<br>**US** · 5+ years |  | Dec 22 |
 | **Baylor Genetics** | [Sr Director, Bioinfo­rmatics Software Engineer, Genomic Technology](https://recruiting2.ultipro.com/BAY1006BML/JobBoard/0669eed3-5441-4f8e-a7b1-c5df596a4dfe/OpportunityDetail?opportunityId=0eca558d-800f-46ad-89b8-268bdd19b9fe)<br>**US** · 12+ years |  | Dec 22 |
@@ -802,12 +790,11 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **WVU Medicine** | [Pharmacy Systems Analyst](https://wvumedicine.wd1.myworkdayjobs.com/wvuh/job/remote/pharmacy-systems-analyst_jr26-52791)<br>**US** · 2+ years |  | Dec 22 |
 | **InPost** | [Senior Software Engineer (Java) - Carrier Enablers](https://jobs.smartrecruiters.com/InPost/744000168562419)<br>**Poland** · listed in Kraków · 7+ years |  | Dec 22 |
 | **Armadin** | [Senior Red Team Operator, Applications (CREST Certified)](https://jobs.ashbyhq.com/armadin/dfe86429-d578-414e-b04c-97f25a8ae1a5)<br>**US or UK** |  | Dec 22 |
-| **Hilo by Aktiia** | [Platform Lead Infrast­ructure & Security (m/f/d)](https://apply.workable.com/hilobyaktiia/j/CAC96C777A)<br>**Germany, Serbia, Spain and 3 more** · 10+ years |  | Dec 22 |
-| **Booksy** | [Design Engineer (m/f/d)](https://apply.workable.com/booksy-1/j/5B8880FE85)<br>**UK or Poland** |  | Dec 22 |
 | **FaithOnline** | [QA Engineer for Mobile App (Manual + Automation)](https://jobs.deel.com/faithonline/job-details/358d0aa4-c0a3-43cb-b8b5-c688639051c4/overview)<br>**Country not stated** · Contract |  | Dec 22 |
 | **Azapi Solutions** | [Senior SAP PI/PO Integration Consultant (Workato)](https://jobs.quickin.io/azapi/jobs/6b2a947a2e1a4600122d2704)<br>**Portugal** |  | Dec 22 |
 | **Pythian** | [Senior Database Consultant ( Postgres )](https://ats.rippling.com/pythian/jobs/019d2656-764d-48e3-8bb0-70e99be1be43)<br>**Mexico** |  | Dec 22 |
 | **SysEleven** | [Network Engineer Backbone & Data Center Fabrics (m/w/d)](https://syseleven.jobs.personio.de/job/2947866)<br>**Germany** · listed in Berlin |  | Dec 22 |
+| **Hilo by Aktiia** | [Platform Lead Infrast­ructure & Security (m/f/d)](https://apply.workable.com/j/CAC96C777A)<br>**Germany, Serbia, Spain and 3 more** · 10+ years |  | Dec 22 |
 | **The TJX Companies** | [Integrations - Senior Engineer](https://wd1.myworkdaysite.com/recruiting/tjx/tjx_external/job/hyderabad-ts-500081/integrations---senior-engineer_req183349)<br>**India** · listed in Hyderabad · 3+ years |  | Dec 22 |
 | **sustaind GmbH** | [Senior Product Engineer](https://join.com/companies/sustaindde/17063001-senior-product-engineer)<br>**Germany** · 5+ years |  | Dec 22 |
 | **Embrace Software Inc.** | [Lead Engineer/ Architect (.NET) - Finance Group](https://embracesoftwareinc.zohorecruit.com/jobs/careers/720166000055641151/Lead-Engineer-Architect-NET-Finance-Group)<br>**Country not stated** · 5+ years |  | Dec 22 |
@@ -819,15 +806,15 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **State of Colorado** | [Principal Engineer (Google Cloud) - Remote From Anywhere In Colorado](https://www.governmentjobs.com/careers/colorado/jobs/5589619/principal-engineer-google-cloud-remote-from-anywhere-in-colorado)<br>**US (Colorado)** · 7+ years | $115K to $135K | Dec 22 |
 | **Octane** | [Senior Software Engineer - Compliance Engineering](https://octane.co/o/who-we-are/careers/jobs-open?gh_jid=8242044003)<br>**US** · 5+ years | $145K to $160K | Dec 22 |
 | **Packetlabs** | [Penetration Tester (Texas/​Florida)](https://ats.rippling.com/packetlabs/jobs/d9de01b0-389a-44dd-81df-dd37810cff16)<br>**US (Florida or Texas)** · 2+ years | $90K to $130K | Dec 22 |
-| **Capgemini UK** | [Cognite Data Fusion (CDF) Technical Lead](https://career5.successfactors.eu/career?career_job_req_id=618938&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**US** · listed in Atlanta, GA · 8+ years | $82K to $216K | Dec 22 |
+| **Capgemini** | [Cognite Data Fusion (CDF) Technical Lead](https://career5.successfactors.eu/career?career_job_req_id=618938&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**US** · listed in Atlanta, GA · 8+ years | $82K to $216K | Dec 22 |
 | **ECS FEDERAL LLC** | [ServiceNow Mid-Level Developer](https://myjobs.adp.com/ecsfederal/cx/job-details?reqId=5001244361200)<br>**Country not stated** · 3+ years | $130K to $150K | Dec 22 |
 | **Leidos** | [CMDB Adminis­trator](https://leidos.wd5.myworkdayjobs.com/external/job/6314-remoteteleworker-us/cmdb-administrator_r-00199756)<br>**US** · 2+ years | $61K to $110K | Dec 22 |
 | **Oddball** | [Database Developer](https://boards.greenhouse.io/oddball/jobs/8241891003)<br>**US** | $90K to $130K | Dec 22 |
 | **Applied Information Sciences** | [Azure/M365 O&M Engineer](https://appliedis.wd5.myworkdayjobs.com/featuredjobs/job/usa-remote/azure-m365-o-m-engineer_jr2026001553)<br>**US** · 4+ years | $90K to $137K | Dec 22 |
 | **General Dynamics Information Technology** | [Test Automation Engineer - Mid](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/test-automation-engineer---mid_rq234509-1)<br>**US** · 8+ years | $113K to $153K | Dec 22 |
-| **University of Rochester Advancement** | [Sr EHR App Analyst A](https://rochester.wd5.myworkdayjobs.com/ur_staff/job/30-corporate-woods/sr-ehr-app-analyst-a_r277069)<br>**US** · 3+ years | $78K to $116K | Dec 22 |
+| **University of Rochester** | [Sr EHR App Analyst A](https://rochester.wd5.myworkdayjobs.com/ur_staff/job/30-corporate-woods/sr-ehr-app-analyst-a_r277069)<br>**US** · 3+ years | $78K to $116K | Dec 22 |
 | **Vultr** | [Senior Network Engineer - 3rd Shift](https://jobs.ashbyhq.com/Vultr/cf232119-75cb-4748-9b15-5ddc57e23e67)<br>**US** · 7+ years | $125K to $135K | Dec 22 |
-| **Capella Education Company** | [Senior Software Engineer - SaaS Applications](https://strayer.wd1.myworkdayjobs.com/sei/job/remote/senior-software-engineer---saas-applications_r31778)<br>**US** · 5+ years | $107K to $160K | Dec 22 |
+| **Strategic Education** | [Senior Software Engineer - SaaS Applications](https://strayer.wd1.myworkdayjobs.com/sei/job/remote/senior-software-engineer---saas-applications_r31778)<br>**US** · 5+ years | $107K to $160K | Dec 22 |
 | **Coinbase** | [Senior Software Engineer, Native Mobile](https://www.coinbase.com/careers/positions/8509053?gh_jid=8509053)<br>**Brazil** · 5+ years | R$477K | Dec 22 |
 | **Tailscale** | [Software Engineer, Backend](https://boards.greenhouse.io/tailscale/jobs/4766389005)<br>**US** · also [Canada](https://boards.greenhouse.io/tailscale/jobs/4766345005) | $163K to $226K | Dec 22 |
 | **Form3** | [Senior Software Engineer (Go) - US Instant Payments](https://boards.greenhouse.io/541/jobs/8998748002)<br>**Canada** · listed in Ontario |  | Dec 23 |
@@ -835,16 +822,16 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Dynanet** | [Senior Azure Enablement Engineer & Team Lead](https://recruiting.paylocity.com/recruiting/jobs/Details/4753048/c2f21434-f60a-4917-9735-c03323384f87)<br>**US (Maryland)** · 6+ years |  | Dec 23 |
 | **M-KOPA** | [Senior Backend Engineer II (.NET)](https://jobs.ashbyhq.com/M-KOPA/d8fdd175-0396-40ca-80eb-eceace24ca96)<br>**Kenya, South Africa, Nigeria and 2 more** · listed in Nairobi · also [UK, Spain, Netherlands and 2 more](https://jobs.ashbyhq.com/M-KOPA/ccbafd70-ddbd-4edf-92da-21599d09ae31) |  | Dec 23 |
 | **Docplanner** | [Senior Detection & Response Engineer (SecOps) (100% Remote within Spain)](https://jobs.ashbyhq.com/docplanner/0b9235f4-9786-47a8-9186-1e4f22f147c7)<br>**Spain or Poland** · listed in Barcelona · 5+ years |  | Dec 23 |
-| **Action1 Corporation** | [Senior Software Engineer](https://apply.workable.com/action1/j/F299CF3751)<br>**Portugal, Poland, Czechia and 2 more** · also [Ireland](https://apply.workable.com/action1/j/E925B2F85A) · 5+ years |  | Dec 22 |
+| **Action1 Corporation** | [Engineering Team Lead](https://apply.workable.com/j/81DE23B637)<br>**Ireland** · also [Spain, Portugal, Poland and 2 more](https://apply.workable.com/j/5728772AD0) |  | Dec 22 |
 | **Oportun** | [Software Engineer, Incident Management (R14422)](https://boards.greenhouse.io/oportun/jobs/4766693005)<br>**Mexico** |  | Dec 22 |
 | **eSkillz** | [Cornerstone Adminis­trator/​Managed Services Consultant](https://ats.rippling.com/eskillz/jobs/1071f454-d906-45ff-b310-bd17030f28fc)<br>**US** · 2+ years |  | Dec 22 |
 | **Unisys** | [Associate Systems Admin](https://unisys.wd5.myworkdayjobs.com/external/job/remote-pa-united-states-of-america/associate-systems-admin_req577620)<br>**US (Pennsylvania)** |  | Dec 22 |
 | **Mimica** | [Senior/Lead Platform Engineer - Remote (UK)](https://jobs.ashbyhq.com/mimica/e06f51d4-2054-4164-a010-62cbeeab9006)<br>**Europe** |  | Dec 22 |
 | **Zallpy Digital** | [SR FullStack Node.​js/​React](https://zallpy.inhire.app/vagas/5efe463e-be70-4700-86ac-d2c3974545b7/sr-fullstack-nodejsreact)<br>**Country not stated** |  | Dec 22 |
 | **LOGS Legal Group** | [Senior Software Engineer](https://recruiting2.ultipro.com/LOG1004LOGS/JobBoard/c905e19a-a594-489f-a81b-60c63bf63919/OpportunityDetail?opportunityId=c368d7fe-350c-4665-9a0e-f1b688ae0692)<br>**US** · 20+ years |  | Dec 22 |
-| **Hilo by Aktiia** | [Senior Backend Engineer Architecture (m/f/d)](https://apply.workable.com/hilobyaktiia/j/D83DC2942F)<br>**Germany, Serbia, Spain and 3 more** |  | Dec 22 |
 | **BeyondTrust** | [Security Researcher](https://boards.greenhouse.io/beyondtrust/jobs/8507063)<br>**Canada** |  | Dec 22 |
 | **sustaind GmbH** | [Senior DevOps Engineer](https://join.com/companies/sustaindde/17062997-senior-devops-engineer)<br>**Germany** · 5+ years |  | Dec 22 |
+| **Hilo by Aktiia** | [Senior Backend Engineer Architecture (m/f/d)](https://apply.workable.com/j/D83DC2942F)<br>**Germany, Serbia, Spain and 3 more** · 10+ years |  | Dec 22 |
 | **MillTech** | [Junior Platform Engineer](https://milltech.bamboohr.com/careers/202)<br>**UK** | £45K to £55K | Dec 23 |
 | **Tomorrow** | [Cloud Forensic Analyst - Incident Response (AWS / Azure / GCP)](https://apply.workable.com/j/0FB7D32FF5)<br>**US** · 5+ years · Contract | $55 to $75 an hour | Dec 22 |
 | **Packetlabs** | [Penetration Tester (Canada)](https://ats.rippling.com/packetlabs/jobs/3d8f0c3b-c109-498e-9bf7-694fbf5499e0)<br>**Canada** · 2+ years | C$90K to C$120K | Dec 22 |
@@ -853,27 +840,27 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Vultr** | [Manager, Forward Deployed Engineering Operations](https://jobs.ashbyhq.com/Vultr/188704b3-be5c-49d1-a027-8296e9f67295)<br>**US** · 7+ years | $155K to $165K | Dec 22 |
 | **Oddball** | [Full Stack Engineer](https://boards.greenhouse.io/oddball/jobs/8241644003)<br>**US** | $100K to $135K | Dec 22 |
 | **Coinbase** | [Engineering Manager, TRUST & Travel Rule](https://www.coinbase.com/careers/positions/8507335?gh_jid=8507335)<br>**US** | $218K to $257K | Dec 22 |
-| **Action1 Corporation** | [Full-Stack Team Lead](https://apply.workable.com/action1/j/EB7FC67B4B)<br>**Spain, Portugal, Poland and 2 more** · also [Ireland](https://apply.workable.com/action1/j/77A8CE9689) |  | Dec 22 |
 | **Oportun** | [Senior Staff Software Engineer (R14418)](https://boards.greenhouse.io/oportun/jobs/4766683005)<br>**India** · 13+ years |  | Dec 22 |
-| **Capgemini UK** | [Design & Integration Engineer](https://career5.successfactors.eu/career?career_job_req_id=621683&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**Colombia** · listed in Bogota |  | Dec 22 |
+| **Action1 Corporation** | [Full-Stack Team Lead](https://apply.workable.com/j/77A8CE9689)<br>**Ireland** · also [Spain, Portugal, Poland and 2 more](https://apply.workable.com/j/EB7FC67B4B) |  | Dec 22 |
+| **Capgemini** | [Design & Integration Engineer](https://career5.successfactors.eu/career?career_job_req_id=621683&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**Colombia** · listed in Bogota |  | Dec 22 |
 | **Unisys** | [Monitoring and observa­bility - US region - Software Engineer](https://unisys.wd5.myworkdayjobs.com/external/job/remote-pa-united-states-of-america/monitoring-and-observability---us-region---software-engineer_req577688-1)<br>**US (Pennsylvania)** |  | Dec 22 |
 | **ECS FEDERAL LLC** | [Non-Human Identity (NHI) Security Engineer](https://myjobs.adp.com/ecsfederal/cx/job-details?reqId=5001243704806)<br>**Country not stated** · 5+ years |  | Dec 22 |
 | **LOGS Legal Group** | [Senior Platform Engineer](https://recruiting2.ultipro.com/LOG1004LOGS/JobBoard/c905e19a-a594-489f-a81b-60c63bf63919/OpportunityDetail?opportunityId=e05f5dd4-fdad-40d3-8b43-35d0854ea753)<br>**US** · 10+ years |  | Dec 22 |
-| **Hilo by Aktiia** | [Senior Mobile Engineer iOS & Android (m/f/d)](https://apply.workable.com/hilobyaktiia/j/A3981964F7)<br>**Germany, Spain, Portugal and 3 more** · 8+ years |  | Dec 22 |
+| **Hilo by Aktiia** | [Senior Mobile Engineer iOS & Android (m/f/d)](https://apply.workable.com/j/A3981964F7)<br>**Germany, Spain, Portugal and 3 more** · 8+ years |  | Dec 22 |
 | **MillTech** | [Full Stack Engineer (FX)](https://milltech.bamboohr.com/careers/198)<br>**Country not stated** | £60K to £75K | Dec 23 |
 | **Packetlabs** | [Penetration Tester - Hardware (Texas/​Florida)](https://ats.rippling.com/packetlabs/jobs/2da74b17-da7f-454a-bb62-25b459f8d389)<br>**US (Texas or Florida)** | $90K to $130K | Dec 22 |
 | **Vultr** | [Forward Deployed Engineer](https://jobs.ashbyhq.com/Vultr/69e91180-0af9-42ad-91a1-cbb401a30180)<br>**US** · 3+ years | $135K to $160K | Dec 22 |
 | **Leidos** | [Senior Threat Hunter](https://leidos.wd5.myworkdayjobs.com/external/job/6314-remoteteleworker-us/senior-threat-hunter_r-00198505-1)<br>**US** · 8+ years | $111K to $201K | Dec 22 |
 | **Coinbase** | [Senior Engineering Manager, Coinbase Business](https://www.coinbase.com/careers/positions/8507347?gh_jid=8507347)<br>**US** | $254K to $299K | Dec 22 |
-| **Capgemini UK** | [Packet Core Network Desing Engineer](https://career5.successfactors.eu/career?career_job_req_id=621675&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**Colombia** · listed in Bogota |  | Dec 22 |
+| **Capgemini** | [Packet Core Network Desing Engineer](https://career5.successfactors.eu/career?career_job_req_id=621675&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**Colombia** · listed in Bogota |  | Dec 22 |
 | **LOGS Legal Group** | [Staff Platform Engineer](https://recruiting2.ultipro.com/log1004logs/JobBoard/c905e19a-a594-489f-a81b-60c63bf63919/OpportunityDetail?opportunityId=5a781487-db17-44dc-a972-6e1436ac7a9d)<br>**US** · 15+ years |  | Dec 22 |
 | **Packetlabs** | [Penetration Tester - Hardware (Canada)](https://ats.rippling.com/packetlabs/jobs/b7300aa8-8ed3-4664-9ca5-7d706bf3516a)<br>**Canada** | C$90K to C$140K | Dec 22 |
 | **Leidos** | [DEVSECOPS Infrast­ructure Automation Engineer - Senior](https://leidos.wd5.myworkdayjobs.com/external/job/6314-remoteteleworker-us/devsecops-infrastructure-automation-engineer---senior_r-00197797)<br>**US** · 8+ years | $111K to $201K | Dec 22 |
 | **MillTech** | [Senior .NET Cloud Migration Engineer (Azure to AWS)](https://milltech.bamboohr.com/careers/203)<br>**UK** · Contract |  | Dec 23 |
-| **Capgemini UK** | [Full Stack Engineer](https://career5.successfactors.eu/career?career_job_req_id=621297&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**Argentina** · listed in Buenos Aires · 5+ years |  | Dec 22 |
+| **Capgemini** | [Full Stack Engineer](https://career5.successfactors.eu/career?career_job_req_id=621297&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**Argentina** · listed in Buenos Aires · 5+ years |  | Dec 22 |
 | **MillTech** | [Full Stack Engineer](https://milltech.bamboohr.com/careers/197)<br>**Country not stated** | £60K to £75K | Dec 23 |
 | **Packetlabs** | [Penetration Tester - Infrast­ructure & Red Team (Texas/​Florida)](https://ats.rippling.com/packetlabs/jobs/d5c5b211-3be8-45a6-8dba-b4019d5b7aef)<br>**US (Texas or Florida)** · 3+ years | $90K to $130K | Dec 22 |
-| **Capgemini UK** | [Lead Network Product Engineer](https://career5.successfactors.eu/career?career_job_req_id=621275&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**Colombia** · listed in Bogota · 12+ years |  | Dec 22 |
+| **Capgemini** | [Lead Network Product Engineer](https://career5.successfactors.eu/career?career_job_req_id=621275&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**Colombia** · listed in Bogota · 12+ years |  | Dec 22 |
 | **MillTech** | [Enterprise Security Engineer](https://milltech.bamboohr.com/careers/200)<br>**UK** | £60K to £65K | Dec 23 |
 | **Packetlabs** | [Penetration Tester - Infrast­ructure & Red Team (Canada)](https://ats.rippling.com/packetlabs/jobs/04a9a452-3354-4ec1-baff-6aafd2b5ab85)<br>**Canada** · 3+ years | C$90K to C$120K | Dec 22 |
 | **Packetlabs** | [Penetration Tester - Cloud Security (Texas/​Florida)](https://ats.rippling.com/packetlabs/jobs/7545ba91-62af-402b-bfcc-b7f54d58565f)<br>**US (Texas or Florida)** · 2+ years | C$90K to C$130K | Dec 22 |
@@ -881,7 +868,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **MillTech** | [Platform Engineer](https://milltech.bamboohr.com/careers/201)<br>**UK** · 2+ years | £65K to £75K | Dec 23 |
 | **Packetlabs** | [Penetration Tester - Cloud Security (Canada)](https://ats.rippling.com/packetlabs/jobs/7364e8a2-6f7a-4db1-8409-6445714e4213)<br>**Canada** · 2+ years | C$90K to C$120K | Dec 22 |
 | **MillTech** | [Software Developer in Test](https://milltech.bamboohr.com/careers/204)<br>**UK** | £60K to £75K | Dec 23 |
-| **KOMBO medical solutions UG** | [Senior DevOps Engineer](https://dentaltwin.jobs.personio.de/job/2945756)<br>**Country not stated** · 5+ years | €6,200 to €7,000 a month | Dec 22 |
+| **DentalTwin** | [Senior DevOps Engineer](https://dentaltwin.jobs.personio.de/job/2945756)<br>**Country not stated** · 5+ years | €6,200 to €7,000 a month | Dec 22 |
 | **Accenture** | [AI Security Manager / Senior Manager \| Generative AI & Cyberse­curity](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/madrid-torre-chamartin/ai-security-manager---senior-manager---generative-ai---cybersecurity_r00383457)<br>**Spain** · listed in Madrid · 8+ years | €68K to €110K | Dec 22 |
 | **knowmad mood** | [Technical Lead fullstack (Java/​Angular) + IA (Remoto)](https://knowmadmood.teamtailor.com/jobs/8934856-technical-lead-fullstack-java-angular-ia-remoto)<br>**Spain** · listed in Madrid | €49K to €59K | Dec 22 |
 | **Nexus Mods** | [VP of Engineering](https://nexusmods.careers.hibob.com/jobs/5f2b2fb9-3acb-436f-a216-942f9aa5e487)<br>**UK** | £150K to £200K | Dec 22 |
@@ -890,15 +877,15 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Alteryx** | [Senior Salesforce & Certina Adminis­trator](https://alteryx.wd108.myworkdayjobs.com/alteryxcareers/job/us---remote/senior-salesforce---certina-administrator_r12717)<br>**US** · 5+ years | $121K to $132K | Dec 22 |
 | **Pellera Technologies** | [Application Security Consultant](https://jobs.dayforcehcm.com/en-US/converge/CANDIDATEPORTAL/jobs/3575)<br>**US** | $100K to $135K | Dec 22 |
 | **Optum** | [Principal Exadata Platform Engineer - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2404098&lang=en)<br>**US** · 10+ years | $113K to $193K | Dec 21 |
-| **Corcentric** | [Engineering Manager](https://apply.workable.com/corcentric/j/70F1C9C068)<br>**US** · 7+ years | $145K to $170K | Dec 21 |
 | **EP Wealth Advisors** | [Director, Cyberse­curity Risk & Governance](https://jobs.lever.co/epwealth/e5402e2e-32e1-4f54-aed1-3cfe87de842e)<br>**US** · 8+ years | $177K to $210K | Dec 21 |
 | **Zillow Group** | [Software Development Engineer, Full Stack](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/remote-usa/software-development-engineer--full-stack_p752252-1)<br>**US** · 5+ years | $132K to $223K | Dec 21 |
 | **Avantor** | [Principal, Cyber & IT Audit](https://olivia.paradox.ai/co/Avantor1/Job?job_id=R-176948_1)<br>**US** · listed in Pennsylvania and 33 more · 8+ years | $98K to $157K | Dec 21 |
 | **Vena Solutions** | [Staff Software Developer, C#](https://vena.pinpointhq.com/en/postings/33da48c2-713c-4f8d-8873-1eed934c4a23)<br>**Canada** · 7+ years | C$129K to C$175K | Dec 21 |
 | **Coinbase** | [Senior Threat Intelligence Platform Engineer](https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296)<br>**US** · 5+ years | $180K to $212K | Dec 21 |
+| **Corcentric** | [Engineering Manager](https://apply.workable.com/j/70F1C9C068)<br>**US** · 7+ years | $145K to $170K | Dec 21 |
 | **Overclock Labs** | [Member of Technical Staff, Core Engineering](https://jobs.ashbyhq.com/ovrclk/05da57fe-75bd-4ec8-9ebd-1c7c976e15ca)<br>**US** | $140K to $250K | Dec 21 |
 | **T-Rex Solutions** | [IBM webMethods Integration Developer](https://www.trexsolutionsllc.com/current-opportunities-at-trex?gh_jid=8996232002)<br>**US** · 2+ years | $90K to $114K | Dec 21 |
-| **Capella Education Company** | [QA Analyst Lead](https://strayer.wd1.myworkdayjobs.com/sei/job/remote/qa-analyst-lead_r31799)<br>**US** · 7+ years | $119K to $179K | Dec 21 |
+| **Strategic Education** | [QA Analyst Lead](https://strayer.wd1.myworkdayjobs.com/sei/job/remote/qa-analyst-lead_r31799)<br>**US** · 7+ years | $119K to $179K | Dec 21 |
 | **CVS Health** | [Engineering Manager, (Devops & Developer Experience)](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/tx---work-from-home/engineering-manager---devops---developer-experience-_r1131778)<br>**US (Texas)** · 7+ years | $83K to $204K | Dec 21 |
 | **Gainwell Technologies LLC** | [Senior Application Developer](https://career41.sapsf.com/career?career_job_req_id=39878&career_ns=job_listing&company=gainwellte&rcm_site_locale=en_US)<br>**US** | $78K to $111K | Dec 21 |
 | **CACI** | [SAP Integration Suite Senior Developer](https://caci.eightfold.ai/careers/job/1443155299640)<br>**US** · 15+ years | $99K to $207K | Dec 21 |
@@ -912,14 +899,13 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **L3Harris Technologies** | [Lead, UDL Application Support Analyst](https://career-hcm20.ns2cloud.com/career?career_job_req_id=49642&career_ns=job_listing&company=L3HHCM20&rcm_site_locale=en_US)<br>**US (Florida)** · 9+ years | $130K to $241K | Dec 21 |
 | **Alltrails** | [Quality Engineer II](https://jobs.lever.co/alltrails/901de36d-de81-48ee-afd3-c5791edd6f2d)<br>**US** · 4+ years | $110K to $135K | Dec 21 |
 | **Horizon Industries** | [Application Programmer (EBS) - DLA](https://boards.greenhouse.io/horizonindustrieslimited/jobs/5517617008)<br>**Country not stated** · 8+ years | $115K to $125K | Dec 21 |
-| **Bertelsmann** | [SAP BTP Senior Developer - (Open to remote)](https://jobsearch.createyourowncareer.com/job/New-York-SAP-BTP-Senior-Developer-%28Open-to-remote%29/1468414933)<br>**US** · listed in New York · 5+ years | $125K to $140K | Dec 21 |
+| **Bertelsmann** | [SAP BTP Senior Developer - (Open to remote)](https://jobsearch.createyourowncareer.com/job/New-York-SAP-BTP-Senior-Developer-%28Open-to-remote%29/1468414933)<br>**US** · listed in New York and 1 more · 5+ years | $125K to $140K | Dec 21 |
 | **Nutrafol** | [Email Developer, Associate](https://boards.greenhouse.io/nutrafol/jobs/4765774005)<br>**US** · 1+ years | $70K to $80K | Dec 21 |
 | **Fox** | [Software Developer](https://fox.wd1.myworkdayjobs.com/domestic/job/los-angeles-california-usa/software-developer_r50034738)<br>**US** · listed in Los Angeles, CA · 5+ years | $221K to $243K | Dec 21 |
 | **ForeFlight** | [Sr Software Engineer, Connectivity](https://recruiting2.ultipro.com/FOR1029FREF/JobBoard/64ac66bb-52b9-46df-9a34-49db2308f2fe/OpportunityDetail?opportunityId=3128bbbf-aa40-4a5b-be14-3b4b2622a700)<br>**US** · 8+ years | $163K to $200K | Dec 21 |
-| **Bertelsmann-Jobs** | [SAP BTP Senior Developer - (Open to remote)](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168303557)<br>**US** · listed in New York, NY · 5+ years | $125K to $140K | Dec 21 |
 | **College Board** | [Senior Product Security Engineer](https://collegeboard.wd1.myworkdayjobs.com/careers/job/remote---usa/senior-product-security-engineer_req003104)<br>**US** · 5+ years | $153K to $166K | Dec 21 |
 | **Washington University in St. Louis** | [Application Security Architect (Remote) - WashU IT](https://wustl.wd1.myworkdayjobs.com/external/job/washington-university-medical-campus/application-security-architect--remote----washu-it_jr99266)<br>**US** · listed in Washington · 5+ years | $84K to $149K | Dec 21 |
-| **CONDUENT BUSINESS SERVICES INDIA LLP** | [IT Testing Engineer II (MMIS)](https://careers.conduent.com/us/en/job/COJCONUS27807EXTERNALENUS)<br>**US** · 5+ years | $69K to $90K | Dec 21 |
+| **Conduent** | [IT Testing Engineer II (MMIS)](https://careers.conduent.com/us/en/job/COJCONUS27807EXTERNALENUS)<br>**US** · 5+ years | $69K to $90K | Dec 21 |
 | **Gorgias** | [Senior FullStack Engineer](https://jobs.ashbyhq.com/gorgias/96ae23c6-1285-451d-8235-2fb74336818e)<br>**Poland** · also [Romania](https://jobs.ashbyhq.com/gorgias/6da89509-a8be-429b-96f6-4a96d73386c0), [UK](https://jobs.ashbyhq.com/gorgias/34a0b2ea-76e1-4f61-93bb-f6dd79b2ab69), [Italy](https://jobs.ashbyhq.com/gorgias/d8c3a53f-9678-4d37-ac41-6ee085cffcd4) · 4+ years | €86K to €95K | Dec 21 |
 | **Carbon60 Networks** | [Principal Architect](https://carbon60.bamboohr.com/careers/160)<br>**Canada** · listed in Ontario · 12+ years | C$220K | Dec 21 |
 | **Arctic Wolf** | [Incident Response Forensics Analyst (all genders)](https://arcticwolf.wd1.myworkdayjobs.com/external/job/remote-germany/incident-response-forensics-analyst--all-genders-_r26_1379-1)<br>**Germany** | €65K to €122K | Dec 21 |
@@ -938,7 +924,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Inspectiv** | [Continuous Testing Security Consultant](https://jobs.ashbyhq.com/Inspectiv/2333386e-0183-4d95-a847-1933d8725499)<br>**Bulgaria** · 3+ years | $100K to $130K | Dec 21 |
 | **Sentara Healthcare** | [Lead IT Specialty Analyst - Revenue Systems and Epic Reporting](https://sentara.wd1.myworkdayjobs.com/scs/job/virginia-beach-va/lead-it-specialty-analyst---revenue-systems-and-epic-reporting_jr-111008)<br>**US (some states)** · listed in Virginia Beach, VA · 5+ years | $99K to $160K | Dec 21 |
 | **OneSpan** | [Technical Consultant CyberSe­curity](https://www.onespan.com/about/careers/job/8500806?gh_jid=8500806)<br>**US** · up to 30% travel · 5+ years | $130K to $145K | Dec 21 |
-| **Rsli** | [Lead DevOps Engineer](https://rsli.wd503.myworkdayjobs.com/rslijobs/job/united-states/lead-platform-engineer_r7025)<br>**US** · 8+ years | $118K to $170K | Dec 21 |
+| **Reliance Matrix** | [Lead DevOps Engineer](https://rsli.wd503.myworkdayjobs.com/rslijobs/job/united-states/lead-platform-engineer_r7025)<br>**US** · 8+ years | $118K to $170K | Dec 21 |
 | **Lumen Technologies** | [SOFTWARE ENGINEER II - AI-Native Development & Rapid Prototyping](https://careers.lumen.com/careers/job/1133917583857)<br>**US (some states)** | $66K to $90K | Dec 21 |
 | **Siemens Healthineers** | [Senior Consultant SAP FICO](https://onehealthineers.wd3.myworkdayjobs.com/shsjb/job/mlv-gv/senior-consultant-sap-fico_r-32585-1)<br>**US** | $146K to $200K | Dec 21 |
 | **Farber Debt Solutions** | [Quality Control Analyst & Tester](https://afarber.catsone.com/careers/33050/jobs/16881738)<br>**Canada** · listed in North York · 3+ years | C$80K to C$90K | Dec 21 |
@@ -955,7 +941,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Alpaca** | [Senior Site Reliability Engineer](https://boards.greenhouse.io/alpaca/jobs/6132132004)<br>**EMEA** · 4+ years |  | Dec 22 |
 | **Cisco** | [Senior Software Engineer, Content Experience (DITA/XML, Python, TypeScript) - Splunk](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/krakow-poland/senior-software-engineer--content-experience--dita-xml--python--typescript----splunk_2034065)<br>**Poland** · 1+ years |  | Dec 22 |
 | **Proliance GmbH** | [Junior Information Security Manager (m/w/d)](https://proliance.jobs.personio.de/job/2947487)<br>**Germany** · listed in München |  | Dec 22 |
-| **Insiderone** | [Staff Software Engineer](https://jobs.lever.co/insiderone/3bebb2cd-4b22-4ac1-a75c-8cb640ee9d03)<br>**Turkey** · listed in Istanbul · 8+ years |  | Dec 22 |
+| **Insider One** | [Staff Software Engineer](https://jobs.lever.co/insiderone/3bebb2cd-4b22-4ac1-a75c-8cb640ee9d03)<br>**Turkey** · listed in Istanbul · 8+ years |  | Dec 22 |
 | **Finanzen.net** | [Team Lead Software Engineering (m/w/d)](https://jobs.smartrecruiters.com/FinanzennetGmbH/744000168507693)<br>**Germany** · listed in Karlsruhe |  | Dec 22 |
 | **GRUPO H&W PUBLISHING** | [Cyberse­curity Engineer](https://hwpublishing.vagas.solides.com.br/vaga/969609)<br>**Brazil** · Contract |  | Dec 22 |
 | **Fenix24** | [Customer Solutions Architect](https://apply.workable.com/j/E6B0989CA1)<br>**US** · 5+ years |  | Dec 22 |
@@ -966,17 +952,17 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **10decoders** | [Architect-ServiceNow ITOM and ITSM](https://10decoders.keka.com/careers/jobdetails/150877)<br>**Country not stated** · 12+ years |  | Dec 22 |
 | **Productsup** | [Delivery Consultant](https://productsup.careers.hibob.com/jobs/574fdb29-ddab-4343-bd27-12f848bd876f)<br>**US** |  | Dec 22 |
 | **Boosta** | [Middle DevOps \| TechCore](https://job-boards.eu.greenhouse.io/boosta/jobs/5082470101)<br>**Europe** |  | Dec 22 |
+| **Booksy** | [Design Engineer (m/f/d)](https://apply.workable.com/j/5B8880FE85)<br>**UK or Poland** |  | Dec 22 |
 | **Redcare Pharmacy** | [Senior ERP Engineer - Microsoft Dynamics 365 Finance (m/f/d)](https://jobs.smartrecruiters.com/Redcare-Pharmacy/744000168489155)<br>**Germany** · listed in Cologne |  | Dec 22 |
 | **Midnite** | [Head of Engineering - Games](https://jobs.ashbyhq.com/midnite/24f93f05-a3d9-495d-8620-73a21e08bb60)<br>**UK** |  | Dec 22 |
 | **Digital Forms** | [iOS Developer (Mid)](https://digitalforms.recruitee.com/o/ios-developer-mid)<br>**Country not stated** · Contract |  | Dec 22 |
 | **BABEL Sistemas de Información** | [Analista Senior microse­rvicios Java / Spring Boot](https://babelgroup.wd103.myworkdayjobs.com/rec_external_career_site/job/madrid/analista-senior-microservicios-java---spring-boot_jr110041)<br>**Spain** · listed in MADRID · 8+ years |  | Dec 22 |
 | **Genpact** | [Lead Consultant, SAP 4C](https://genpact.wd108.myworkdayjobs.com/external_careers/job/1401-g-india--gf11-pritech-park-bangalore/lead-consultant--sap-4c_jr10036427)<br>**India** · listed in Bengaluru |  | Dec 22 |
-| **Quality Group of Companies** | [Senior Flutter Engineer (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5086800101)<br>**Germany** |  | Dec 22 |
+| **The Quality Group** | [Senior Flutter Engineer (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5086800101)<br>**Germany** |  | Dec 22 |
 | **Pythian** | [Site Reliability Engineer](https://ats.rippling.com/pythian/jobs/bdbb5f26-bee9-4dc2-86b0-0ae8ebcc517a)<br>**India** |  | Dec 22 |
-| **The Quality Group** | [Senior Flutter Engineer (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5086799101)<br>**Germany** |  | Dec 22 |
-| **CoverGo** | [Senior Cloud Infrast­ructure Engineer - Fully Remote](https://apply.workable.com/covergo/j/BEF254F518)<br>**Brazil** · also [Argentina](https://apply.workable.com/covergo/j/89C35E2FDD) |  | Dec 22 |
 | **Codekeeper BV** | [Frontend Developer (React)](https://codekeeper.applytojob.com/apply/XeK34owGnI/Frontend-Developer-React)<br>**Country not stated** · 5+ years |  | Dec 22 |
-| **Epiqsystems** | [Associate Cyber Review Manager](https://epiqsystems.wd503.myworkdayjobs.com/epiq_careers/job/ind-hyderabad-sohini-tech-park-3rd-floor-financial-district/associate-cyber-review-manager_r0035498)<br>**India** · listed in Hyderabad · 5+ years |  | Dec 22 |
+| **Epiq** | [Associate Cyber Review Manager](https://epiqsystems.wd503.myworkdayjobs.com/epiq_careers/job/ind-hyderabad-sohini-tech-park-3rd-floor-financial-district/associate-cyber-review-manager_r0035498)<br>**India** · listed in Hyderabad · 5+ years |  | Dec 22 |
+| **CoverGo** | [Senior Cloud Infrast­ructure Engineer - Fully Remote](https://apply.workable.com/j/BEF254F518)<br>**Brazil** · also [Argentina](https://apply.workable.com/j/89C35E2FDD) |  | Dec 22 |
 | **Coinscope** | [Full Stack Developer (React/​Nodejs, Remote)](https://jobs.smartrecruiters.com/Coinscope/743999975746823-full-stack-developer-react-nodejs-remote-)<br>**Greece** · listed in Rhodes · 3+ years |  | Dec 22 |
 | **hotelbird GmbH** | [(Senior) Integration Developer (m/w/d)](https://hotelbird.zohorecruit.eu/jobs/Careers/3732000010222001/Senior-Integration-Developer-mwd)<br>**Country not stated** |  | Dec 22 |
 | **Everbridge** | [Senior Full Stack Developer](https://jobs.lever.co/everbridge/e410e98c-b05c-4d80-b0c5-5dfb39d04b29)<br>**India** · listed in Bengaluru · 12+ years |  | Dec 22 |
@@ -989,7 +975,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Twilio** | [DevOps Engineer (Observa­bility)](https://jobs.twilio.com/careers/job/1099557914591)<br>**UK** |  | Dec 21 |
 | **Cone Health** | [Application Analyst Intermediate - Cadence](https://conehealth.wd12.myworkdayjobs.com/cone_health-careers/job/market-street---4411/application-analyst-intermediate---cadence_jr159132)<br>**US** · 2+ years |  | Dec 21 |
 | **GAMA-1 Technologies** | [VP of Technology Strategy and Architecture](https://secure5.saashr.com/ta/payserv214003.careers?ShowJob=554028101)<br>**US** · 10+ years |  | Dec 21 |
-| **Signal Energy Constructors** | [Modern Workplace Adminis­trator](https://recruiting.ultipro.com/sig1007sgen/JobBoard/1d63bc67-2233-4c90-b4e5-2ebdcffb3021/OpportunityDetail?opportunityId=ad6873ad-fe62-4a37-b5a7-696573dfb5d6)<br>**US** · 5+ years |  | Dec 21 |
+| **CoVolt Power** | [Modern Workplace Adminis­trator](https://recruiting.ultipro.com/sig1007sgen/JobBoard/1d63bc67-2233-4c90-b4e5-2ebdcffb3021/OpportunityDetail?opportunityId=ad6873ad-fe62-4a37-b5a7-696573dfb5d6)<br>**US** · 5+ years |  | Dec 21 |
 | **ECS FEDERAL LLC** | [Cyber-Threat Analyst](https://myjobs.adp.com/ecsfederal/cx/job-details?reqId=5001242987406)<br>**Country not stated** · 4+ years |  | Dec 21 |
 | **Ameris Bank** | [Senior Cyber Vulnera­bility Analyst](https://amerisbank.wd108.myworkdayjobs.com/ameris_bank_careers/job/ga-atlanta-3500piedmontrd/senior-cyber-vulnerability-analyst_jr101364)<br>**US** · listed in Atlanta · 8+ years |  | Dec 21 |
 | **SkyCell AG** | [Full-Stack Software Engineer](https://skycellag.recruitee.com/o/full-stack-software-engineer)<br>**Poland, Spain or Romania** |  | Dec 21 |
@@ -1005,11 +991,11 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Mimica** | [Senior/Lead Python Engineer - Remote (LATAM)](https://jobs.ashbyhq.com/mimica/25479acf-84a1-477b-9bf9-13d6974755dc)<br>**Europe or Americas (some time zones)** · 8+ years |  | Dec 21 |
 | **Xentity Corporation** | [React Web Application Developer](https://xentity.bamboohr.com/careers/82)<br>**US** · listed in Golden, CO · 3+ years |  | Dec 21 |
 | **Nava Tech for Business** | [Desenvo­lvedor Fullstack .NET/Angular Pleno](https://www.geekhunter.com/pt/nava-technology-for-business-1/jobs/desenvolvedor-fullstack--net-angular-pleno-1)<br>**Country not stated** · 4+ years |  | Dec 21 |
-| **CANHEALTH ANALYTICS PRIVATE LIMITED** | [Technical Solutions Engineer (Remote)](https://candorhealth.keka.com/careers/jobdetails/125592)<br>**US** · 3+ years |  | Dec 21 |
+| **Candor Health** | [Technical Solutions Engineer (Remote)](https://candorhealth.keka.com/careers/jobdetails/125592)<br>**US** · 3+ years |  | Dec 21 |
 | **Beazley Security** | [Platform Security Engineer](https://ats.rippling.com/beazleysecurity/jobs/bae75833-2b33-43fa-8a08-97922a21462a)<br>**US** · 4+ years |  | Dec 21 |
 | **Digital Envoy** | [Forward Deployed Engineer (Solutions Architect), StillPoint Analytics](https://recruiting.paylocity.com/recruiting/jobs/Details/4748383/3bc8af62-e5d3-4e23-bb4e-f72ca0178d99)<br>**US (some states)** · 10+ years |  | Dec 21 |
 | **Fortrea** | [Senior Programmer Analyst](https://fortrea.wd1.myworkdayjobs.com/fortrea/job/mexico-city/senior-programmer-analyst_267424)<br>**Mexico** · listed in Mexico City · 5+ years |  | Dec 21 |
-| **Exol** | [Senior Cloud Infrast­ructure Engineer](https://symbotic.wd504.myworkdayjobs.com/symbotic/job/uk-remote--travel/senior-cloud-infrastructure-engineer_r8813)<br>**UK** · 7+ years |  | Dec 21 |
+| **Symbotic** | [Senior Cloud Infrast­ructure Engineer](https://symbotic.wd504.myworkdayjobs.com/symbotic/job/uk-remote--travel/senior-cloud-infrastructure-engineer_r8813)<br>**UK** · 7+ years |  | Dec 21 |
 | **Kinsta** | [Support Engineer](https://jobs.lever.co/kinsta/1131121f-95b2-41d8-ac04-5774ce5b901d)<br>**Czechia** · listed in Prague · Contract |  | Dec 21 |
 | **cargill** | [Software Engineer \| Remoto](https://career2.successfactors.eu/career?career_job_req_id=339578&career_ns=job_listing&company=cargill&rcm_site_locale=en_US)<br>**Brazil** · listed in São Paulo |  | Dec 21 |
 | **Koniag Government Services** | [Palantir Foundry/​Vantage Developer (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17578)<br>**US** · listed in Huntsville, AL · 3+ years |  | Dec 21 |
@@ -1021,11 +1007,10 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Zendesk** | [Senior IT Engineer, Identity and Access Management](https://zendesk.wd1.myworkdayjobs.com/zendesk/job/remote-mexico-city-mexico/senior-it-engineer--identity-and-access-management_r36171)<br>**Mexico** · 4+ years |  | Dec 21 |
 | **Precise Software Solutions** | [Full Stack Engineer / API Specialist](https://recruiting.paylocity.com/recruiting/jobs/Details/4747807/b1074347-c2f7-4a0d-b01f-9c2d89b8a00d)<br>**US** · 5+ years |  | Dec 21 |
 | **Gaiia** | [Migration Solutions Engineer](https://ats.rippling.com/gaiias-open-positions/jobs/cea1810a-0825-451d-bab2-c07c97e67d2f)<br>**Canada** · 4+ years |  | Dec 21 |
-| **KOPE AI** | [Full Stack Developer](https://apply.workable.com/kope-dot-a-i/j/EFF5686053)<br>**UK** |  | Dec 21 |
 | **TECDATA ENGINEERING** | [Senior GRC & Cyberse­curity Consultant - 100% Remoto](https://job.tecdata.es/jobs/8929026-senior-grc-cybersecurity-consultant-100-remoto)<br>**Spain** · listed in Madrid · 4+ years |  | Dec 21 |
 | **Element Critical** | [Senior Systems Adminis­trator](https://boards.greenhouse.io/elementcritical/jobs/4766277005)<br>**US** · 10+ years |  | Dec 21 |
 | **IXOPAY** | [Jr. Software Engineer](https://app.dover.com/apply/424f610a-102d-47e0-a237-361b4d3b7c72/7226faa9-d1c6-40c1-962f-dcced66b1f6a)<br>**US** · 1+ years |  | Dec 21 |
-| **Mazehq** | [Security Solutions Engineer](https://jobs.ashbyhq.com/mazehq/32c34494-6ba2-4ff7-a5e1-62f7b0cbd554)<br>**UK** · 3+ years |  | Dec 21 |
+| **Maze** | [Security Solutions Engineer](https://jobs.ashbyhq.com/mazehq/32c34494-6ba2-4ff7-a5e1-62f7b0cbd554)<br>**UK** · 3+ years |  | Dec 21 |
 | **Ciklum** | [Senior Kinaxis Engineer](https://ialmme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5444)<br>**Poland** |  | Dec 21 |
 | **Miratech** | [Site Reliability Engineer - AWS & Observa­bility](https://jobs.smartrecruiters.com/Miratech1/744000168271128)<br>**Canada** · also [US](https://jobs.smartrecruiters.com/Miratech1/744000168205238) · 5+ years |  | Dec 21 |
 | **Insight Enterprises** | [Field Architect Sr](https://jobsearch.insight.com/job/Remote-Field-Architect-Sr-78701/1460316000)<br>**US (Oregon)** · also [US](https://insight.eightfold.ai/careers/job/171844875046), [US (Texas)](https://career4.successfactors.com/career?career_job_req_id=107270&career_ns=job_listing&company=insight&rcm_site_locale=en_US) |  | Dec 21 |
@@ -1056,8 +1041,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Cisco** | [Senior Software Engineer, Content Experience - (Python, React) - Splunk](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/krakow-poland/software-engineer--content-experience----python--react----splunk_2034066)<br>**Poland** · 6+ years |  | Dec 22 |
 | **Midnite** | [Engineering Lead - MarTech](https://jobs.ashbyhq.com/midnite/8884fb9f-291d-4b42-a2f4-e72284ce33e7)<br>**UK** · 6+ years |  | Dec 22 |
 | **Digital Forms** | [iOS Developer (Senior)](https://digitalforms.recruitee.com/o/ios-developer-senior)<br>**Country not stated** · Contract |  | Dec 22 |
-| **Quality Group of Companies** | [PHP Engineer (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5036921101)<br>**Germany** · 3+ years |  | Dec 22 |
-| **The Quality Group** | [PHP Engineer (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5036920101)<br>**Germany** · 3+ years |  | Dec 22 |
+| **The Quality Group** | [PHP Engineer (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5036921101)<br>**Germany** · 3+ years |  | Dec 22 |
 | **Codekeeper BV** | [Full Stack Developer (Javascript)](https://codekeeper.applytojob.com/apply/EJh0g6IilJ/Full-Stack-Developer-Javascript)<br>**Country not stated** · 5+ years |  | Dec 22 |
 | **Unified Tech Group Inc** | [Oracle Warehouse Management Cloud Techno-Functional Consultant (Remote)](https://utg.bamboohr.com/careers/62)<br>**US** |  | Dec 21 |
 | **Broadcom** | [Solutions Engineer Management (India, Bangalore, Remote)](https://broadcom.wd1.myworkdayjobs.com/external_career/job/india-bangalore-remote-location/solutions-engineer-management--india--bangalore--remote-_r028411)<br>**India** · listed in Bengaluru · 10+ years |  | Dec 21 |
@@ -1086,7 +1070,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Codekeeper BV** | [QA & Verific­ations Specialist](https://codekeeper.applytojob.com/apply/kwxb8750Q9/QA-Verifications-Specialist)<br>**Country not stated** · 2+ years |  | Dec 22 |
 | **PUNCH Cyber Analytics Group** | [Senior Software Engineer](https://punch-cyber-analytics-group.breezy.hr/p/54b87864a027-senior-software-engineer)<br>**US** · listed in Reston, VA · 5+ years |  | Dec 21 |
 | **Erlanger** | [Application Analyst III Ancillary/​OpTime Team - Remote](https://erlanger.taleo.net/careersection/ehs_external/jobdetail.ftl?job=49092&lang=en)<br>**US (Tennessee)** · 5+ years |  | Dec 21 |
-| **knowmad mood** | [Java Software Engineer + Inglés (100% teletrabajo)](https://knowmadmood.teamtailor.com/jobs/8934589-java-software-engineer-ingles-100-teletrabajo)<br>**Spain** · listed in Seville and 4 more | €40K to €49K | Dec 22 |
+| **knowmad mood** | [Java Software Engineer + Inglés (100% teletrabajo)](https://knowmadmood.teamtailor.com/jobs/8934589-java-software-engineer-ingles-100-teletrabajo)<br>**Spain** · listed in Sevilla and 2 more | €40K to €49K | Dec 22 |
 | **CACI** | [Senior Azure Network Engineer - Palo Alto SME](https://caci.wd1.myworkdayjobs.com/external/job/remote-any-state/senior-azure-network-engineer---palo-alto-sme_336350)<br>**US** · 15+ years | $105K to $231K | Dec 21 |
 | **Cisco** | [Staff Site Reliability Engineer (Remote)](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/austin-texas-us/staff-site-reliability-engineer--remote-_2034196)<br>**US** · listed in Austin, TX and 5 more · 8+ years | $152K to $222K | Dec 21 |
 | **Digital Forms** | [Android Developer (Senior)](https://digitalforms.recruitee.com/o/android-developer-senior)<br>**Country not stated** · Contract |  | Dec 22 |
@@ -1109,26 +1093,25 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **knowmad mood** | [Java Developer - Sector textil (Remoto)](https://knowmadmood.teamtailor.com/jobs/8918862-java-developer-sector-textil-remoto)<br>**Spain** · listed in A Coruña | €25K to €28K | Dec 21 |
 | **Sweet Security** | [Solution Architect](https://job-boards.eu.greenhouse.io/sweetsecurity/jobs/5085386101)<br>**US** · 5+ years | $160K to $185K | Dec 21 |
 | **Teleport** | [Senior Product Security Engineer](https://jobs.ashbyhq.com/goteleport/6c1b98cd-e867-4b8e-a46c-d3ef09c64e24)<br>**US** | $189K to $278K | Dec 21 |
-| **Capgemini UK** | [Senior PLM Solution Architect](https://career5.successfactors.eu/career?career_job_req_id=615486&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**US** · listed in Atlanta, GA | $89K to $166K | Dec 21 |
+| **Capgemini** | [Senior PLM Solution Architect](https://career5.successfactors.eu/career?career_job_req_id=615486&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**US** · listed in Atlanta, GA | $89K to $166K | Dec 21 |
 | **CrowdStrike** | [Threat Emulation & Exposure Management Manager (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/threat-emulation---exposure-management-manager--remote-_r31423)<br>**US** · 6+ years | $140K to $200K | Dec 21 |
 | **Defense Unicorns** | [Cyberse­curity Engineer](https://jobs.ashbyhq.com/defenseunicorns/a91c06db-3d38-43ed-9206-d164f183b084)<br>**US** | $123K to $167K | Dec 21 |
 | **EarlyStage Partners** | [Mpathic \| (Frontend) Senior Software Engineer](https://recruiterflow.com/earlystagehq/jobs/253)<br>**Country not stated** · 5+ years | $100K to $135K | Dec 20 |
-| **WorkMotion** | [Staff Security Engineer](https://apply.workable.com/workmotion/j/DB87146F04)<br>**Romania, Bulgaria, Croatia and 3 more** · 7+ years | €50K | Dec 20 |
 | **NTT DATA** | [Desenvo­lvedor Java+​Kotlin+​IA](https://www.geekhunter.com/pt/ntt-data/jobs/desenvolvedor-java-kotlin-ia-1)<br>**Brazil** · 5+ years |  | Dec 21 |
 | **aedifion GmbH** | [Senior Salesforce Developer (f/m/d)](https://aedifion.recruitee.com/o/senior-salesforce-developer-fmd-1)<br>**Germany** |  | Dec 21 |
 | **Rackspace Technology** | [Network Security Architect - IN](https://rackspace.wd1.myworkdayjobs.com/external/job/ind-work-from-home-remote/network-security-architect---in_r-24247)<br>**India** · listed in Gurgaon · 10+ years |  | Dec 21 |
 | **8 West Consulting** | [Senior .Net Developer](https://8westconsulting.recruitee.com/o/senior-net-developer)<br>**Country not stated** · Contract |  | Dec 21 |
 | **XTIUM** | [Cloud Engineer](https://atsg.wd108.myworkdayjobs.com/xtiumcareers/job/islamabad-pakistan---office/cloud-engineer_jr100316)<br>**Pakistan** · listed in Islamabad |  | Dec 21 |
 | **Grafana Labs** | [Senior Solutions Engineer \| France \| Remote](https://boards.greenhouse.io/grafanalabs/jobs/6302324004)<br>**France** · 5+ years |  | Dec 21 |
-| **Tomia** | [Research & Development Engineer - QA](https://luminegrp.wd3.myworkdayjobs.com/motive/job/remote-bengaluru-india/research---development-engineer---qa_jr108465)<br>**India** · listed in Bengaluru · 7+ years |  | Dec 21 |
+| **Motive (Lumine Group)** | [Research & Development Engineer - QA](https://luminegrp.wd3.myworkdayjobs.com/motive/job/remote-bengaluru-india/research---development-engineer---qa_jr108465)<br>**India** · listed in Bengaluru · 7+ years |  | Dec 21 |
 | **Aspire IT Services Partner** | [Backend Software Engineer - Billing & Account Management (BAM)](https://aspire.zohorecruit.com/jobs/Careers/503306000044203005/Backend-Software-Engineer-Billing-Account-Management-BAM)<br>**Country not stated** · 5+ years |  | Dec 21 |
 | **FCamara Consulting & Training** | [Arquiteto(a) de Software - Security by Design e DevSecOps (IA)](https://fcamara.gupy.io/jobs/13055498)<br>**Brazil** |  | Dec 21 |
 | **mmmake** | [Consultant Recruiting & Onboarding - SAP Success­Factors / SmartRec­ruiters (m/w/d)](https://jobs.mmmake.com/job/Heilbronn-Consultant-Recruiting-&-Onboarding-SAP-SuccessFactors-SmartRecruiters-%28mwd%29-74080/1441008933)<br>**Germany** · listed in Heilbronn · 1+ years |  | Dec 21 |
 | **Suntech Innovation** | [Junior Backend Engineer (Java), Clio](https://suntechinnovation.bamboohr.com/careers/253)<br>**Ukraine** |  | Dec 21 |
-| **KOPE AI** | [Software Engineer - Computa­tional](https://apply.workable.com/kope-dot-a-i/j/B8C9A1F0A9)<br>**UK** |  | Dec 21 |
 | **Sprinto** | [Forward Deployment Engineer](https://jobs.lever.co/Sprinto/83ef80b1-c6ef-40fa-960c-0939fbab72de)<br>**India** · listed in Bengaluru |  | Dec 21 |
 | **Mirion Technologies** | [Identity & Access Management Analyst](https://jobs.dayforcehcm.com/en-GB/mirion/CANDIDATEPORTAL/jobs/2528)<br>**Europe** · 3+ years |  | Dec 21 |
 | **d.velop AG** | [(Senior) DevOps Engineer / SRE - d.velop postbox (w/m/d)](https://d-velop.jobs.personio.de/job/2945285)<br>**Germany** · listed in Schöppingen |  | Dec 21 |
+| **KOPE AI** | [Full Stack Developer](https://apply.workable.com/j/EFF5686053)<br>**UK** |  | Dec 21 |
 | **Dotmatics** | [Software Engineer \| Luma](https://www.dotmatics.com/jobs/apply?gh_jid=4766172005)<br>**Brazil** · listed in São Paulo · 10+ years |  | Dec 21 |
 | **Future Media** | [Senior Full-Stack Engineer](https://jobs.ashbyhq.com/futuremedia/97cc7d56-816c-4ae2-84bc-fd27ea1924a6)<br>**Europe** · 5+ years |  | Dec 21 |
 | **Kleos** | [Information Security Lead](https://careers.kleos.io/jobs/8918875-information-security-lead)<br>**UK (some time zones)** · listed in London · 10+ years |  | Dec 21 |
@@ -1154,7 +1137,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **onfleekQ** | [Mobile Developer (iOS/​Android)](https://onfleekq.zohorecruit.com/jobs/Careers/726529000001660005/Mobile-Developer-iOSAndroid)<br>**Country not stated** · Contract |  | Dec 20 |
 | **Shutterfly** | [Senior Security Operations Center Analyst I (2nd Shift)](https://jobs.jobvite.com/shutterfly-fr/job/o0jaBfwO)<br>**US (some states)** | $102K to $154K | Dec 20 |
 | **NTT DATA Services** | [Oracle EBS Technical Consultant - Remote](https://careers-inc.nttdata.com/job/Jacksonville-Oracle-EBS-Technical-Consultant-Remote-FL-32099/1423387100)<br>**US** · listed in Jacksonville, FL · 8+ years |  | Dec 21 |
-| **KOPE AI** | [Lead Software Engineer](https://apply.workable.com/kope-dot-a-i/j/EB08F58718)<br>**UK** |  | Dec 21 |
+| **KOPE AI** | [Lead Software Engineer](https://apply.workable.com/j/EB08F58718)<br>**UK** |  | Dec 21 |
 | **TECDATA ENGINEERING** | [Fullstack Developer (Python + Vue.Js)](https://job.tecdata.es/jobs/8917435-fullstack-developer-python-vue-js)<br>**Spain** · listed in Madrid |  | Dec 21 |
 | **Sport Alliance** | [Senior Backend Software Engineer - PayPal Integration (m/f/d)](https://jobs.eu.lever.co/sportalliance/c87d4549-c5cb-427f-b7f0-76a5e8e58b3e)<br>**UK** · also [Poland](https://jobs.eu.lever.co/sportalliance/95c86658-fd8e-4899-92ef-08ef7f80b69f) · Contract |  | Dec 21 |
 | **EarlyStage Partners** | [Hone \| Engineering Manager](https://recruiterflow.com/earlystagehq/jobs/264)<br>**Country not stated** · 5+ years |  | Dec 20 |
@@ -1162,55 +1145,72 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **TECDATA ENGINEERING** | [Fullstack Python + Vue.js + GCP (Remoto 100%)](https://job.tecdata.es/jobs/8916841-fullstack-python-vue-js-gcp-remoto-100)<br>**Country not stated** | €32K | Dec 21 |
 | **Shutterfly** | [Senior Application Security Engineer](https://jobs.jobvite.com/shutterfly-fr/job/o51bBfwC)<br>**US (some states)** | $128K to $181K | Dec 20 |
 | **EarlyStage Partners** | [Altimate Al \| Staff Software Engineer](https://recruiterflow.com/earlystagehq/jobs/256)<br>**US** · listed in Sunnyvale, CA · 10+ years | $60K to $120K | Dec 20 |
+| **KOPE AI** | [Software Engineer - Computa­tional](https://apply.workable.com/j/B8C9A1F0A9)<br>**UK** |  | Dec 21 |
 | **Versant** | [Senior Software Engineer, Mobile (React Native)](https://versant.wd115.myworkdayjobs.com/careers-versantmedia/job/7580-golf-channel-drive-orlando-fl-32819-united-states-of-america/senior-software-engineer--mobile--react-native-_jr51403346)<br>**US** · listed in Orlando, FL · 5+ years |  | Dec 20 |
 | **Shutterfly** | [Senior Software Engineer II](https://jobs.jobvite.com/shutterfly-fr/job/os4QAfwG)<br>**US (some states)** · 10+ years | $111K to $166K | Dec 20 |
 | **Shutterfly** | [Senior Software Engineer II (Full Stack)](https://jobs.jobvite.com/shutterfly-fr/job/ocD2Afwb)<br>**US (some states)** · 7+ years | $111K to $166K | Dec 20 |
 | **NTT DATA Services** | [IoT / Edge Software Engineer](https://careers-inc.nttdata.com/job/Bethesda-%28REMOTE%29-IoT-Edge-Software-Engineer-MD-20810/1442851300)<br>**US** · listed in Bethesda, MD · 6+ years | $87K to $182K | Dec 20 |
 | **Arthrex** | [Engineer Sr I - Product Security (AI Platform Engineer) -remote](https://careers.arthrex.com/NorthAmerica/job/Engineer-Sr-I-Product-Security-%28AI-Platform-Engineer%29-remote-Remote/1373203357)<br>**US** · 5+ years | $89K to $160K | Dec 20 |
+| **WorkMotion** | [Staff Security Engineer](https://apply.workable.com/j/DB87146F04)<br>**Romania, Bulgaria, Croatia and 3 more** · 7+ years | €50K | Dec 20 |
 | **Dexcom** | [Sr Manager, Enterprise Cyber Defense](https://dexcom.eightfold.ai/careers/job/46215277)<br>**US** · 13+ years | $205K to $265K | Dec 19 |
 | **Userflow** | [Senior Site Reliability Engineer (SRE / DevOps)](https://jobs.ashbyhq.com/userflow/ce9cdb76-d11e-4e7c-a1c0-836b4a39ab30)<br>**Canada** · 7+ years | C$140K to C$170K | Dec 19 |
 | **Leidos** | [Sr Network Engineer](https://leidos.wd5.myworkdayjobs.com/external/job/6314-remoteteleworker-us/sr-network-engineer_r-00199606)<br>**US** · 8+ years | $111K to $201K | Dec 19 |
-| **NVIDIA** | [Senior Software Engineer, Fault Tolerant Quantum Computing](https://jobs.nvidia.com/careers/job/893399415894)<br>**US (California)** · 8+ years | $173K to $338K | Dec 19 |
 | **CrowdStrike** | [Sr. Manager, Incident Response (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/singapore---remote/sr-manager--incident-response--remote-_r31192)<br>**Singapore** |  | Dec 20 |
 | **Allot** | [Real-Time Software Engineer](https://www.comeet.com/jobs/allot/C4.009/real-time-software-engineer/E1.77A)<br>**Spain** · 3+ years |  | Dec 20 |
 | **GMI Cloud** | [AI Infrast­ructure Security Engineer - US Remote](https://jobs.ashbyhq.com/gmi-cloud/6dba8984-f46a-4625-bd30-9c2c835bf23d)<br>**US** |  | Dec 20 |
 | **Sprinto** | [Full-Stack Engineer - Remote](https://jobs.lever.co/Sprinto/87917894-f1b7-4921-93aa-d28129783a63)<br>**India** · listed in Bengaluru · 2+ years |  | Dec 20 |
 | **Gorin Systems** | [Full-Stack Developer (React / Node.js)](https://gorin-systems-2.careers-page.com/jobs/5febe00d-6e2a-46f0-af08-04a0135cfca8)<br>**US** · listed in Jacksonville, FL · 3+ years · Contract |  | Dec 19 |
 | **Allot** | [Software Engineer - Linux Systems & Cloud Platform](https://www.comeet.com/jobs/allot/C4.009/linux-systems--platform-engineering/E1.778)<br>**Spain** |  | Dec 20 |
-| **Sur Global** | [Product Engineer](https://apply.workable.com/surglobal/j/A3745A7D9F)<br>**Mexico, Brazil, Costa Rica and 3 more** · 3+ years | $4,000 to $4,500 a month | Dec 19 |
 | **Rush University Medical Center** | [Sr Epic Application Analyst - Charge Integrity (HB or Charge Router)](https://rush.wd501.myworkdayjobs.com/joinrush/job/chicago-triangle-office-building-tob/sr-epic-application-analyst_30675)<br>**US** · listed in Chicago · 5+ years | $87K to $146K | Dec 19 |
 | **New York Life** | [Senior Associate - Full Stack Engineer](https://newyorklife.eightfold.ai/careers/job/45898015)<br>**US (New York)** · 9+ years | $124K to $177K | Dec 19 |
 | **MAJUS consulting** | [Drupal Developer](https://majusconsulting.bamboohr.com/careers/39)<br>**US** · 5+ years | $110K to $140K | Dec 19 |
+| **Sur Global** | [Product Engineer](https://apply.workable.com/j/A3745A7D9F)<br>**Mexico, Brazil, Costa Rica and 3 more** · 3+ years | $4,000 to $4,500 a month | Dec 19 |
 | **Invoca** | [Architect, Developer Platform](https://careers.kula.ai/invoca/71196)<br>**US** · listed in California and 5 more · 10+ years | $280K to $430K | Dec 19 |
 | **General Dynamics Information Technology** | [Cyberse­curity Engineer Principal (Splunk / EDR)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/cybersecurity-engineer-principal--splunk---edr-_rq234056-1)<br>**US** · 10+ years | $123K to $167K | Dec 19 |
 | **Optum** | [Lead Software Engineer Remote Nationwide or Office-Based in MN/DC](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2405314&lang=en)<br>**US** · 5+ years | $113K to $193K | Dec 19 |
 | **Cisco** | [Software QA Engineer](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/rtp-north-carolina-us/software-qa-engineer_2030612-1)<br>**US** · 8+ years | $149K to $282K | Dec 18 |
-| **Netflix** | [Software Engineer 4 - Data Foundations](https://explore.jobs.netflix.net/careers/job/790320199894?microsite=netflix.com)<br>**US** · 4+ years | $250K to $413K | Dec 18 |
-| **Mazda Motor** | [Mgr, Application Development](https://wd5.myworkdaysite.com/recruiting/mazdausa/mazda/job/united-states/mgr--application-development_r1299-1)<br>**US (some states)** · 7+ years | $124K to $189K | Dec 18 |
 | **CD PROJEKT RED** | [Senior Gameplay Programmer (Camera)](https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167992309)<br>**Canada** · listed in Vancouver · 5+ years | C$127K to C$210K | Dec 18 |
 | **EverCommerce** | [EverHealth - Lead Application Security Engineer (Remote, US)](https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/remote--us/everhealth---lead-application-security-engineer--remote--us-_r-106800)<br>**US** · 8+ years | $180K to $220K | Dec 18 |
 | **Zillow Group** | [Engineering Manager, Usage and Delivery](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/remote-usa/software-development-manager--usage-and-delivery_p752196-2)<br>**US** | $169K to $284K | Dec 18 |
 | **Karman** | [Senior Product Security Engineer](https://karman.applytojob.com/apply/Jl4wV8SzCM/Senior-Product-Security-Engineer)<br>**US** | $165K to $195K | Dec 18 |
 | **Yale University** | [Business Systems Analyst 3, Financial Planning Systems](https://yale.wd1.myworkdayjobs.com/external_career_site/job/science-park-bldg-25/business-systems-analyst-3--financial-planning-systems_140191wd-1)<br>**US** · 4+ years | $86K to $129K | Dec 18 |
-| **Coursedog** | [Member of Technical Staff, Product Engineering](https://apply.workable.com/coursedog-1/j/7678D04A5A)<br>**US** · 10+ years | $150K to $170K | Dec 18 |
 | **T-Rex Solutions** | [API Gateway Engineer](https://www.trexsolutionsllc.com/current-opportunities-at-trex?gh_jid=8994283002)<br>**US** · 5+ years | $100K to $135K | Dec 18 |
 | **Sutter Health** | [Epic Application Analyst III, Willow](https://sutterhealth.wd1.myworkdayjobs.com/sh/job/sacramento/epic-application-analyst-iii--willow_r-149883)<br>**US** · listed in Colorado Springs, CO · 3+ years | $117K to $176K | Dec 18 |
+| **Netflix** | [Site Reliability Engineer 5, Edge Security & Reliability - Open Connect](https://netflix.eightfold.ai/careers/job/790320201066)<br>**US** | $388K to $558K | Dec 18 |
 | **Teleport** | [Staff Solutions Engineer, Public Sector](https://jobs.ashbyhq.com/goteleport/8a35ea1e-cf4d-4f1a-a1c9-04605d8210d3)<br>**US (some time zones)** · 8+ years | $276K to $307K | Dec 18 |
-| **Identity Digital** | [Staff Solutions Engineer](https://identitydigital.clearcompany.com/careers/jobs/5411dd25-3cde-59ea-2c74-c2a01b323519?source=CJB-0)<br>**US (some states)** · 10+ years | $175K to $225K | Dec 18 |
 | **Crescendo** | [Solutions Engineer (Canada)](https://crescendoai.applytojob.com/apply/vViCi012O2/Solutions-Engineer-Canada)<br>**Canada** · 3+ years | C$125K to C$160K | Dec 18 |
+| **Coursedog** | [Member of Technical Staff, Product Engineering](https://apply.workable.com/j/7678D04A5A)<br>**US** · 10+ years | $150K to $170K | Dec 18 |
 | **Jeppesen ForeFlight** | [Software Engineer II, AI-Enabled Product Moderni­zation](https://recruiting2.ultipro.com/for1029fref/JobBoard/64ac66bb-52b9-46df-9a34-49db2308f2fe/OpportunityDetail?opportunityId=59ea0462-a938-40ae-863c-0a4d5fda6b78)<br>**US** · 3+ years | $110K to $135K | Dec 18 |
 | **Twilio** | [Software Engineer (L2) Supernetwork](https://jobs.twilio.com/careers/job/1099557779224)<br>**Estonia** · 2+ years | €48K to €60K | Dec 18 |
 | **Fieldwire** | [Security Engineer](https://www.fieldwire.com/job/8989352002?gh_jid=8989352002)<br>**US** · 4+ years | $145K to $170K | Dec 18 |
 | **Catalyst Education** | [Software Engineer](https://catalysteducation.applytojob.com/apply/tsasfWMW23/Software-Engineer)<br>**US** · 3+ years | $135K | Dec 18 |
+| **Nvidia** | [Senior Software Engineer, Fault Tolerant Quantum Computing](https://nvidia.eightfold.ai/careers/job/893399415894)<br>**US (California)** · 8+ years | $173K to $338K | Dec 18 |
 | **Eudia** | [Security Operations & Architecture Lead](https://boards.greenhouse.io/eudia/jobs/4459889009)<br>**US** · 8+ years | $175K to $210K | Dec 18 |
 | **LaunchDarkly** | [Senior Partner Solutions Engineer](https://boards.greenhouse.io/launchdarkly/jobs/8239249003)<br>**US (some states)** · 5+ years | $198K to $272K | Dec 18 |
 | **Motorola Solutions** | [Business System Analyst - Oracle EBS/ Cloud Finance](https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/illinois-remote-work/business-system-analyst---oracle-ebs--cloud-finance_r71172)<br>**US (Illinois)** · 5+ years | $115K to $125K | Dec 18 |
 | **Seven Starling** | [Staff Engineer](https://jobs.lever.co/seven-starling/bb32cd63-ab1a-4727-b765-235abb877fff)<br>**US** · 7+ years | $170K to $190K | Dec 18 |
 | **Veeva** | [Product Solutions Architect - Events Management](https://jobs.lever.co/veeva/1bf64173-4961-4ab9-a422-c6f14f9bddac)<br>**US** · listed in New York, NY and 2 more · 7+ years | $150K to $225K | Dec 18 |
+| **Identity Digital Inc.** | [Staff Solutions Engineer](https://apply.clearcompany.com/donuts?jobId=5411dd25-3cde-59ea-2c74-c2a01b323519)<br>**US (some states)** · 10+ years | $175K to $225K | Dec 18 |
 | **Guidehouse** | [Sr Full Stack Cloud Application AWS Developer](https://guidehouse.wd1.myworkdayjobs.com/external/job/us---remote-any-location/sr-full-stack-cloud-application-aws-developer_47163)<br>**US** · 6+ years | $113K to $188K | Dec 18 |
 | **Nexcess** | [Engineer Manager, Experience Services](https://ats.rippling.com/nexcess/jobs/c883bbf9-afa4-4011-b995-26a962bd6c0d)<br>**US** · 7+ years | $150K to $190K | Dec 18 |
 | **Texas Sports Academy** | [VR Sports Game Tester](https://apply.workable.com/texas-sports-academy-main/j/EEC10DEB26)<br>**US or Canada** · Contract | $25 an hour | Dec 18 |
 | **Upstart** | [Infrast­ructure Security Engineer](https://careers.upstart.com/jobs?gh_jid=8397860)<br>**US** · 3+ years | $159K to $176K | Dec 18 |
 | **Snappt** | [Engineering Manager, Integrations & Platform](https://snapptinc.applytojob.com/apply/wTF6Uh7f3a/Engineering-Manager-Integrations-Platform)<br>**US** · 1+ years | $200K to $250K | Dec 18 |
+| **Education Analytics** | [Senior Software Engineer](https://recruiting.paylocity.com/recruiting/jobs/Details/4640949/24d27239-8377-4685-b30a-dbfc094b147e)<br>**US** · listed in Madison, WI | $100K to $130K | Dec 18 |
+| **Mazda North American Operations** | [Mgr, Application Development](https://mazdausa.wd5.myworkdayjobs.com/mazda/job/united-states/mgr--application-development_r1299-1)<br>**US (some states)** · 7+ years | $124K to $189K | Dec 18 |
+| **Willow** | [Senior Application Security Engineer](https://ats.rippling.com/willow/jobs/bded611c-4d5f-4582-95f1-fc0fb8f7831c)<br>**US (Washington)** · 5+ years | $140K to $170K | Dec 18 |
+| **Covius** | [Applications Support Analyst](https://covius.wd1.myworkdayjobs.com/coviuscareers/job/usa-remote/applications-support-analyst_jr101988)<br>**US** | $24 to $30 an hour | Dec 18 |
+| **Neo4j** | [Solutions Engineer](https://boards.greenhouse.io/neo4j/jobs/4737575006?gh_jid=4737575006)<br>**US (some states)** · 5+ years | $200K to $225K | Dec 18 |
+| **ecoATM** | [Anaplan Adminis­trator](https://boards.greenhouse.io/ecoatmgazelle/jobs/5511685008)<br>**Country not stated** · 7+ years | $120K to $150K | Dec 18 |
+| **Walker & Dunlop** | [Senior Security Engineer, I](https://walkerdunlop.wd1.myworkdayjobs.com/wd/job/remote---usa/senior-security-engineer--i_req-2039-1)<br>**US** · 5+ years | $140K to $160K | Dec 18 |
+| **First Due** | [Senior Cloud & Infrast­ructure Security Engineer](https://boards.greenhouse.io/localitymediallcdbafirstdue/jobs/4556174009)<br>**US** · 7+ years | $170K | Dec 18 |
+| **The Nature Conservancy** | [Sr. Application Development and Support Engineer](https://nature.wd108.myworkdayjobs.com/externalcareers/job/remote-usa/sr-application-development-and-support-engineer_jr104594)<br>**US** · 3+ years | $81K to $129K | Dec 18 |
+| **Affirm** | [Senior Software Engineer, Backend (Code Standards)](https://boards.greenhouse.io/affirm/jobs/8230080003)<br>**Canada (some provinces)** · also [US](https://boards.greenhouse.io/affirm/jobs/8230078003) | C$153K to C$213K | Dec 18 |
+| **Optiv** | [Cyber Operations Manager - SIEM & SOAR Engineering \| Remote, USA](https://optiv.wd5.myworkdayjobs.com/optiv_careers/job/tampa-florida/cyber-operations-manager---siem---soar-engineering---remote--usa_2026-14270-1)<br>**US** · 4+ years | $139K to $191K | Dec 18 |
+| **DoorDash** | [Senior Security Engineer, Proactive Security - Platform](https://boards.greenhouse.io/doordashusa/jobs/8502159)<br>**US** · 6+ years | $160K to $235K | Dec 18 |
+| **CVS Health** | [Senior Software Development Engineer (.Net , C#)](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/tx---work-from-home/senior-software-development-engineer--net---c--_r1131854)<br>**US (Texas)** · 5+ years | $93K to $185K | Dec 18 |
+| **Community Health Center, Inc.** | [Workday Analyst](https://osv-chc.wd5.myworkdayjobs.com/careers-at-chc/job/remote---connecticut/workday-analyst_jreq-015212)<br>**US (Connecticut)** · 5+ years | $100K to $130K | Dec 18 |
+| **Cedars Sinai** | [Senior Epic Clarity Developer (Inpatient Clinical) - Remote](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18891)<br>**US** · listed in Los Angeles, CA · 5+ years | $119K to $172K | Dec 18 |
+| **Chainguard** | [Red Team Manager](https://boards.greenhouse.io/chainguard/jobs/4737502006)<br>**US** · 8+ years | $205K to $231K | Dec 18 |
 
 [Older jobs](software-2.md)

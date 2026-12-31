@@ -4,7 +4,7 @@
 
 Growth, content, brand, social media and communications.
 
-**1,854 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 2.
+**1,833 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -34,7 +34,7 @@ Growth, content, brand, social media and communications.
 | **Superpower** | [Affiliate Growth](https://jobs.ashbyhq.com/superpower/e4cb4ff3-84f5-4451-a3a6-5b825486fd8d)<br>**US** |  | Dec 31 |
 | **PostHog** | [Content Marketer (AEO & SEO)](https://jobs.ashbyhq.com/PostHog/c4103ffb-e322-469a-9672-bb4587474bfd)<br>**Country not stated** |  | Dec 30 |
 | **ORR Protection** | [Marketing Automation & Sales Operations Adminis­trator](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605ad4e6f0015ad932f2c3562b&id=8a78859fa2397f4601a2c85b5ec75b8f)<br>**US (some time zones)** · listed in Louisville, KY · 3+ years |  | Dec 30 |
-| **OrderMyGear** | [Director, Demand Strategy & Generation](https://ats.rippling.com/mergeco/jobs/f08433fc-c0d3-4688-a130-718359dbb966)<br>**US (some states)** · 5+ years |  | Dec 30 |
+| **Taivo** | [Director, Demand Strategy & Generation](https://ats.rippling.com/mergeco/jobs/f08433fc-c0d3-4688-a130-718359dbb966)<br>**US (some states)** · 5+ years |  | Dec 30 |
 | **QAD** | [Director of Revenue Marketing](https://jobs.smartrecruiters.com/QADInc/744000169429364)<br>**US** · listed in Chicago, IL · 10+ years |  | Dec 30 |
 | **Hook & Ladder** | [Community Manager](https://hldigital.bamboohr.com/careers/65)<br>**Country not stated** · 1+ years · Contract |  | Dec 30 |
 | **Alzheimer's Society** | [Direct Response Marketing Officer](https://alzheimerssocietyweb.eploy.net/vacancies/4356/direct-response-marketing-officer.html)<br>**UK** · Temporary |  | Dec 30 |
@@ -44,8 +44,8 @@ Growth, content, brand, social media and communications.
 | **Superpower** | [Head of Performance](https://jobs.ashbyhq.com/superpower/007bba84-fb30-44a6-bbf4-a57bcc35269f)<br>**US** |  | Dec 31 |
 | **Hook & Ladder** | [Mid-Senior SEO Specialist](https://hldigital.bamboohr.com/careers/64)<br>**Country not stated** · 3+ years · Contract |  | Dec 30 |
 | **Hook & Ladder** | [Head of SEO](https://hldigital.bamboohr.com/careers/63)<br>**Country not stated** · 7+ years · Contract |  | Dec 30 |
-| **Digital Reach Agency** | [Marketing Operations Technician - Contract](https://apply.workable.com/digital-reach-agency/j/923875AD52)<br>**US** · Contract | $35 to $50 an hour | Dec 30 |
 | **ECI Development** | [Marketing Operations Assistant](https://ecidevelopment.factorial.com/job_posting/marketing-operations-assistant-306950)<br>**Latin America** · 1+ years · Contract | $950 to $1,150 a month | Dec 30 |
+| **Digital Reach Agency** | [Marketing Operations Technician - Contract](https://apply.workable.com/j/923875AD52)<br>**US** · Contract | $35 to $50 an hour | Dec 30 |
 | **PlanetArt** | [Amazon PPC Specialist](https://planetart.applytojob.com/apply/P0Ph94Mw0V/Amazon-PPC-Specialist)<br>**Philippines** · 2+ years | ₱70K to ₱85K a month | Dec 29 |
 | **Pharos** | [Senior Marketing Engineer (AI and Automation)](https://pharossystems.applytojob.com/apply/MIUBCyn5x6/Senior-Marketing-Engineer-AI-And-Automation)<br>**US** | $140K to $145K | Dec 29 |
 | **Threshold Enterprises** | [eCommerce Repleni­shment Specialist](https://www.paycomonline.net/v4/ats/web.php/portal/2BFC326CCF5ED3B345BDBBC28D7D2FE4/jobs/184578)<br>**US** | $20 to $25 an hour | Dec 29 |
@@ -58,7 +58,7 @@ Growth, content, brand, social media and communications.
 | **Comfrt** | [Director, Retail Marketing](https://boards.greenhouse.io/comfrt/jobs/4571664009)<br>**US** · 8+ years | $150K to $180K | Dec 29 |
 | **Talkiatry** | [Copywriter](https://jobs.ashbyhq.com/talkiatry/45629bd4-a170-4bf9-be3d-1fe8e76fc0e3)<br>**US** · 2+ years | $85K to $105K | Dec 29 |
 | **Underdog** | [Retention and CRM Associate](https://boards.greenhouse.io/underdog/jobs/4767416005)<br>**US** · 1+ years | $63K to $70K | Dec 29 |
-| **Leadtech** | [Performance Marketing Specialist](https://leadtech.teamtailor.com/jobs/8952908-performance-marketing-specialist)<br>**Spain** · listed in Barcelona · 5+ years | €36K | Dec 29 |
+| **leadtech** | [Performance Marketing Specialist](https://leadtech.teamtailor.com/jobs/8952908-performance-marketing-specialist)<br>**Spain** · listed in Barcelona · 5+ years | €36K | Dec 29 |
 | **EventLink Group** | [Account Director Spirits](https://www.paycomonline.net/v4/ats/web.php/portal/15CE091AFD651D7A885C4F604296EA9F/jobs/464659)<br>**US** · 10+ years | $100K to $110K | Dec 29 |
 | **Lumin Digital** | [VP, Strategic Communi­cations](https://jobs.ashbyhq.com/lumin-digital/1959a136-4316-434c-bea7-3ab5544e74c8)<br>**US** · 12+ years | $255K to $275K | Dec 29 |
 | **Riipen** | [Director, Academic Marketing - US Remote](https://riipen.pinpointhq.com/en/postings/098b639d-4349-431a-a469-c5a23ad08d7b)<br>**US or Canada** · 8+ years | $135K to $165K | Dec 29 |
@@ -75,9 +75,8 @@ Growth, content, brand, social media and communications.
 | **Improvado** | [Marketing Science Lead](https://improvado.applytojob.com/apply/NaHbcTJnYJ/Marketing-Science-Lead)<br>**Country not stated** · 4+ years |  | Dec 29 |
 | **List25** | [YouTube Channel Manager](https://list25.applytojob.com/apply/7CTvGmmxSP/YouTube-Channel-Manager)<br>**US** |  | Dec 29 |
 | **Q2** | [Marketing Specialist](https://q2ebanking.wd5.myworkdayjobs.com/q2/job/remote-mexico/marketing-technologist_req-13278)<br>**Mexico** · 2+ years |  | Dec 29 |
-| **The Claiborne - Corporate** | [Digital Marketing & Project Manager](https://careers.hireology.com/theclaiborne-corporate/2967639/description)<br>**Country not stated** · 4+ years |  | Dec 29 |
+| **Claiborne Senior Living** | [Digital Marketing & Project Manager](https://careers.hireology.com/theclaiborne-corporate/2967639/description)<br>**Country not stated** · 4+ years |  | Dec 29 |
 | **WEKA** | [Senior Analyst Relations Manager](https://www.weka.io/company/careers?gh_jid=5338557007)<br>**North America** · up to 25% travel · 5+ years |  | Dec 29 |
-| **We Are Social** | [Bilingual Creative Copywriter (Remote)](https://apply.workable.com/we-are-social-1/j/BEFEBFFC78)<br>**Country not stated** · also [Oman, Lebanon, Jordan and 2 more](https://apply.workable.com/j/BEFEBFFC78) · Contract |  | Dec 29 |
 | **Revalize** | [Partner Acceleration Manager](https://jobs.smartrecruiters.com/Revalize/744000169271529)<br>**US** · 5+ years |  | Dec 29 |
 | **BodyFokus GmbH** | [Performance Marketing Manager (m/w/d)](https://join.com/companies/bodyfokusde/17081381-performance-marketing-manager-m-w-d)<br>**Germany** |  | Dec 29 |
 | **Keeper Security** | [Community Manager](https://boards.greenhouse.io/keepersecurity/jobs/4571475009)<br>**US** · 5+ years |  | Dec 29 |
@@ -88,7 +87,7 @@ Growth, content, brand, social media and communications.
 | **Golden Path Global** | [Online Marketing & Leadership Development](https://golden-path.jobsoid.com/j/138887/online-marketing-leadership-development)<br>**US** |  | Dec 29 |
 | **Newfold Digital** | [Lifecycle Marketing Manager , SMS, Account Manager & In-Product](https://web.wd1.myworkdayjobs.com/externalcareersite/job/united-states---remote/lifecycle-marketing-manager---sms--account-manager---in-product_r15703)<br>**US** · 5+ years |  | Dec 29 |
 | **Grupo RBS** | [Analista de CRM I \| Salesforce Marketing Cloud](https://gruporbs.gupy.io/jobs/13072131)<br>**Brazil** |  | Dec 29 |
-| **Inspired Thinking Group (ITG)** | [Senior Marketing Automation Specialist](https://apply.workable.com/itg/j/D8D86AE2F4)<br>**UK** · 2+ years |  | Dec 29 |
+| **Inspired Thinking Group (ITG)** | [Senior Marketing Automation Specialist](https://apply.workable.com/j/D8D86AE2F4)<br>**UK** · 2+ years |  | Dec 29 |
 | **Click Here Digital** | [Senior Paid Search Analyst](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194cca40c3904d6&id=8a78859ea2397f1201a2c23052e0514e)<br>**Country not stated** · 3+ years |  | Dec 29 |
 | **BrowserStack** | [Manager- Demand Generation](https://browserstack.wd3.myworkdayjobs.com/external/job/mumbai-remote/manager--demand-generation_jr103874)<br>**India** · listed in Mumbai · 6+ years |  | Dec 29 |
 | **Freiheit Media GmbH** | [Account Manager im Online Marketing in Vollzeit (m/w/d)](https://freiheitmedia.recruitee.com/o/account-manager-im-online-marketing-in-vollzeit-mwd-18)<br>**Germany** |  | Dec 30 |
@@ -111,7 +110,6 @@ Growth, content, brand, social media and communications.
 | **Humana** | [Senior Digital Marketing Analytics Professional](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/remote-nationwide/senior-digital-marketing-analytics-professional_r-437484)<br>**US** · 2+ years | $86K to $119K | Dec 28 |
 | **Education­Dynamics** | [Digital Marketing Strategist](https://recruiting.paylocity.com/recruiting/jobs/Details/4757428/691c52f0-2dd5-4c45-a11b-9f1fb2caa72b)<br>**Country not stated** · 1+ years | $60K to $75K | Dec 28 |
 | **Blueland** | [Senior Manager, Influencer & Partnerships](https://boards.greenhouse.io/blueland/jobs/4562552009)<br>**US** · 5+ years | $120K to $130K | Dec 28 |
-| **Rainstorm Direct (Formerly Known as MMSI)** | [Project Manager](https://rainagency.clearcompany.com/careers/jobs/5aa23956-7ab1-a6fe-296b-6fdb01746a74?source=CJB-0)<br>**Country not stated** · 3+ years | $71K to $87K | Dec 28 |
 | **EverCommerce** | [EverPro - Senior Growth Marketing Manager - Fieldpoint Marketing Leader (ABM)(Remote, Canada)](https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/remote-canada/everpro---senior-growth-marketing-manager---fieldpoint-marketing-leader--abm--remote--canada-_r-106837)<br>**Canada** · 7+ years | C$150K to C$190K | Dec 28 |
 | **Interna­tional Rescue Committee** | [Senior Officer, Portfolio & Advancement Strategy](https://theirc.wd1.myworkdayjobs.com/external_careers/job/new-york-ny-hq-usa/senior-officer--portfolio---advancement-strategy_jr00006629)<br>**US** · 6+ years | $88K to $102K | Dec 28 |
 | **Henry Schein** | [Marketing Specialist, Corporate Brand](https://henryschein.wd1.myworkdayjobs.com/external_careers/job/united-states---remote/marketing-specialist--corporate-brand_r136312)<br>**US** · 2+ years | $57K to $88K | Dec 28 |
@@ -125,18 +123,19 @@ Growth, content, brand, social media and communications.
 | **Sprinto** | [Performance Marketing Analyst](https://jobs.lever.co/Sprinto/c9624fc4-261f-40db-875a-4f5623e9f08b)<br>**India** · listed in Bengaluru |  | Dec 29 |
 | **Calo Inc.** | [Paid Ads Manager](https://careers.calo.app/jobs/8952248-paid-ads-manager)<br>**UAE** · listed in Dubai · 5+ years |  | Dec 29 |
 | **Newfold Digital** | [Senior Lifecycle Marketing Manager, Campaigns](https://web.wd1.myworkdayjobs.com/externalcareersite/job/united-states---remote/senior-lifecycle-marketing-manager--campaigns_r15702)<br>**US** · 7+ years |  | Dec 29 |
+| **We Are Social** | [Bilingual Creative Copywriter (Remote)](https://apply.workable.com/j/BEFEBFFC78)<br>**Oman, Lebanon, Jordan and 2 more** |  | Dec 29 |
 | **ARRISE** | [Streamer Relationship Manager](https://jobs.jobvite.com/pragmaticplay/job/oSwgBfwZ)<br>**Canada** |  | Dec 29 |
 | **refurbed** | [Senior Lifecycle & Decisioning Manager (f/m/x) - remote](https://www.refurbed.de/jobs?gh_jid=5089912101)<br>**Country not stated** · 5+ years |  | Dec 29 |
 | **Associated Nerd Global** | [Social Media Manager \| iGaming](https://jobs.quickin.io/anerd/jobs/6b3377315e660b00139b96c3)<br>**Australia** · Contract |  | Dec 29 |
 | **WebIndia Inc.** | [Jr. Performance Marketer](https://webindiainc.zohorecruit.in/jobs/Careers/194361000003710001/Jr-Performance-Marketer)<br>**Country not stated** · Temporary |  | Dec 29 |
 | **Doing Things Media** | [Creative Producer, Overheard Happy Hour](https://doingthings.applytojob.com/apply/3Wo9CPVkX6/Creative-Producer-Overheard-Happy-Hour)<br>**US** · 3+ years · Contract |  | Dec 29 |
-| **Rythm** | [AI SEO Specialist](https://apply.workable.com/rythm/j/7383D4A7A0)<br>**US** · 3+ years |  | Dec 28 |
 | **Homestead Studio** | [Copywriter, Commerce](https://ats.rippling.com/digital-experience-holdings-llc/jobs/0d07194e-3c3b-4179-9375-7230613fa159)<br>**US (some time zones)** · 3+ years |  | Dec 28 |
 | **FundThrough** | [Marketing Director (Remote US)](https://fundthrough.bamboohr.com/careers/32)<br>**US or Canada** · 8+ years |  | Dec 28 |
 | **Clicksign** | [Especialista de Mídia de Performance](https://clicksign.gupy.io/jobs/13080736)<br>**Brazil** · 3+ years |  | Dec 28 |
 | **Little Palm Island Resort & Spa, a Noble House Res** | [Director of Marketing - Remote](https://recruiting.paylocity.com/recruiting/jobs/Details/4758744/fca0c6d8-c939-4fa6-af5c-ed51d5afd861)<br>**US** · listed in Little Torch Key, FL · 7+ years |  | Dec 28 |
 | **Linear** | [Growth Marketing Manager, Programs](https://jobs.ashbyhq.com/linear/ea0f12b2-5f8c-475f-9e26-c66014d5a714)<br>**North America** |  | Dec 28 |
-| **PAWS** | [Creative Strategist (Brand Manager)](https://join.com/companies/doctor-pawscom/17079137-creative-strategist-brand-manager)<br>**Malaysia** · 3+ years |  | Dec 28 |
+| **Rythm** | [AI SEO Specialist](https://apply.workable.com/j/7383D4A7A0)<br>**US** · 3+ years |  | Dec 28 |
+| **Doctor Paws** | [Creative Strategist (Brand Manager)](https://join.com/companies/doctor-pawscom/17079137-creative-strategist-brand-manager)<br>**Malaysia** · 3+ years |  | Dec 28 |
 | **CARV Group** | [HEAD DE MARKETING \| DIRETOR DE MARKETING \| 100% REMOTO](https://carv.vagas.solides.com.br/vaga/971209)<br>**US** |  | Dec 28 |
 | **Stocktwits** | [Head of Growth](https://ats.rippling.com/stocktwits/jobs/db85b485-1a64-4776-bd30-ffab0dcb335b)<br>**US** · 8+ years |  | Dec 28 |
 | **Quavo Fraud & Disputes** | [Revenue Operations Specialist (Marketing Operations)](https://ats.rippling.com/quavo-inc/jobs/0dfcec59-128d-47d0-824f-9bb816c462ab)<br>**US** · 3+ years |  | Dec 28 |
@@ -156,7 +155,7 @@ Growth, content, brand, social media and communications.
 | **WIN Reality** | [VP of Growth](https://jobs.gusto.com/postings/win-reality-llc-vp-of-growth-9b5924f6-8aa0-4193-9378-33ae12682ee6)<br>**Country not stated** · 8+ years | $175K to $250K | Dec 28 |
 | **Cosuno** | [Senior CRM & Lifecycle Manager](https://jobs.ashbyhq.com/cosuno/d20c292b-ec7e-4f3c-9b1e-5ba70b025472)<br>**Germany** · listed in Berlin | €65K to €85K | Dec 28 |
 | **EverCommerce** | [EverHealth - Senior Product Marketing Manager (Remote, US)](https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/remote--us/everhealth---senior-product-marketing-manager--remote--us-_r-106790)<br>**US** · 5+ years | $135K to $145K | Dec 28 |
-| **Fictiv** | [Performance Marketing Specialist, Activation](https://boards.greenhouse.io/fictiv/jobs/9000421002)<br>**US** · 3+ years | $70K to $85K | Dec 27 |
+| **MISUMI Americas** | [Performance Marketing Specialist, Activation](https://boards.greenhouse.io/fictiv/jobs/9000421002)<br>**US** · 3+ years | $70K to $85K | Dec 27 |
 | **Quartile** | [Strategist, SEM](https://ats.rippling.com/careers-quartile/jobs/27da07cd-9b57-4dff-ae0a-d69778a72e60)<br>**Brazil** · Contract |  | Dec 28 |
 | **Gamdom** | [CRM Campaign Specialist](https://www.gamdomcareers.com/jobs/8948529-crm-campaign-specialist)<br>**Bulgaria or Gibraltar** · listed in Sofia |  | Dec 28 |
 | **Mawave Marketing** | [Creative Strategist (d/w/m)](https://mawave-marketing-gmbh.jobs.personio.de/job/2953818)<br>**Germany** · listed in Hamburg · 2+ years |  | Dec 28 |
@@ -176,17 +175,15 @@ Growth, content, brand, social media and communications.
 | **BluSky Restoration Contractors** | [Senior Content Writer](https://myjobs.adp.com/bluskycareers/cx/job-details?reqId=5001245101306)<br>**US** · 5+ years | $95K to $105K | Dec 24 |
 | **SKELAR** | [Marketing Project Manager](https://jobs.ashbyhq.com/skelar/19603459-b876-4ff9-a8cd-eb4484227b42)<br>**Ukraine** · 2+ years |  | Dec 25 |
 | **TENTENS Tech** | [Marketing Project Manager](https://jobs.ashbyhq.com/tentens-tech/9c1cacf7-cd75-4f57-ad34-255e8d00dbcf)<br>**Ukraine** · 2+ years |  | Dec 25 |
-| **Law Offices of Sabrina Li, P.C.** | [Marketing Head (Law Firm)](https://apply.workable.com/lawofficesofsabrinali/j/7CFABCF7F5)<br>**Latin America** · 5+ years |  | Dec 24 |
+| **Law Offices of Sabrina Li, P.C.** | [Marketing Head (U. S. Law Firm)](https://apply.workable.com/j/7CFABCF7F5)<br>**Latin America** · 5+ years · Temporary |  | Dec 24 |
 | **Crogl** | [Marketing Operations Lead](https://jobs.ashbyhq.com/crogl/5f1a685d-b3d7-4fcb-88c0-5d93cabc9c77)<br>**US** · 5+ years |  | Dec 24 |
 | **Berkadia** | [Marketing Project Manager](https://berkadia.wd1.myworkdayjobs.com/berkadia/job/ambler-pa/marketing-project-manager_r-00450)<br>**US** · listed in Ambler, PA |  | Dec 24 |
 | **doola** | [Social Media Manager](https://jobs.lever.co/doola/bb4647a5-f2f6-47cc-b8d1-3a043e701800)<br>**Argentina, Paraguay, Philippines and 4 more** · 7+ years |  | Dec 24 |
 | **Exclusive Networks** | [Regional Vendor Marketing Manager](https://exclusivenetworks.wd103.myworkdayjobs.com/broadbean_external/job/alton/regional-vendor-marketing-manager_jr2959)<br>**UK** · listed in Alton |  | Dec 24 |
 | **Cube Care Company** | [Marketing Director - Full Remote](https://cubecare.bamboohr.com/careers/611)<br>**Philippines** · 5+ years |  | Dec 24 |
 | **OfficeSpace Software** | [Event Manager, Webinars and Conferences](https://boards.greenhouse.io/officespacesoftware/jobs/5519781008)<br>**US** · up to 40% travel · 3+ years |  | Dec 24 |
-| **Exclusive­networks** | [Regional Vendor Marketing Manager](https://exclusivenetworks.wd103.myworkdayjobs.com/exclusive-networks-career/job/alton/regional-vendor-marketing-manager_jr2959-1)<br>**UK** · listed in Alton |  | Dec 24 |
 | **Boosta** | [User Acquisition Team Lead (Google Ads) \| Traffic7](https://job-boards.eu.greenhouse.io/boosta/jobs/5084858101)<br>**Anywhere** · 3+ years |  | Dec 24 |
 | **TENTENS Tech** | [SMM Growh Manager](https://jobs.ashbyhq.com/tentens-tech/69ab142e-8234-4b60-aac7-b15c6b5fe6bc)<br>**Anywhere** |  | Dec 24 |
-| **Law Offices of Sabrina Li, P.C.** | [Marketing Head (U. S. Law Firm)](https://apply.workable.com/j/7CFABCF7F5)<br>**Latin America** · 5+ years · Temporary |  | Dec 24 |
 | **Berkadia** | [Senior Marketing Project Manager](https://berkadia.wd1.myworkdayjobs.com/berkadia/job/ambler-pa/senior-marketing-project-manager_r-00451)<br>**US** · listed in Ambler, PA |  | Dec 24 |
 | **OfficeSpace Software** | [ABX Manager, Mid-Market and Experiences](https://boards.greenhouse.io/officespacesoftware/jobs/5519755008)<br>**US** · up to 25% travel · 5+ years |  | Dec 24 |
 | **Raka** | [Senior Marketing Producer](https://raka.bamboohr.com/careers/44)<br>**US** · listed in Portsmouth, NH · 3+ years | $50K to $65K | Dec 24 |
@@ -197,7 +194,7 @@ Growth, content, brand, social media and communications.
 | **Medical Teams Interna­tional** | [Director, Advancement](https://www.paycomonline.net/v4/ats/web.php/portal/BE1660BE3D0630C7C609C2764DD1B065/jobs/245184)<br>**US** · listed in Portland Metro Area, OR · 8+ years | $119K to $163K | Dec 23 |
 | **KLN Family Brands** | [E-Commerce Strategist (REMOTE)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=30cdc264-7074-48b0-88c5-bd7a0b3ad061&jobId=607046)<br>**US** · listed in Perham, MN · 5+ years | $115K to $150K | Dec 23 |
 | **Nexcess** | [Product Marketing Manager II](https://ats.rippling.com/nexcess/jobs/948cd7c5-3778-4f90-ae12-5023b4071239)<br>**US** · 6+ years | $120K to $150K | Dec 23 |
-| **CX Marketing, LLC** | [Sr. Marketing Strategist](https://secure4.saashr.com/ta/6167768.careers?ShowJob=1074066124)<br>**US** · 10+ years | $85K to $105K | Dec 23 |
+| **Moore** | [Sr. Marketing Strategist](https://secure4.saashr.com/ta/6167768.careers?ShowJob=1074066124)<br>**US** · 10+ years | $85K to $105K | Dec 23 |
 | **DEPT** | [Account Lead, Paid Search](https://boards.greenhouse.io/dept/jobs/8512096)<br>**US (some time zones)** · 5+ years | $96K to $120K | Dec 23 |
 | **Lattice** | [Head of Revenue Marketing](https://lattice.com/job?gh_jid=8995387002)<br>**US** · 10+ years | $175K to $219K | Dec 23 |
 | **T3 Services Group** | [Lifecycle Marketing Specialist](https://t3-services-group.breezy.hr/p/5e6d00c6362a-lifecycle-marketing-specialist)<br>**US** · 3+ years | $70K to $75K | Dec 23 |
@@ -205,7 +202,7 @@ Growth, content, brand, social media and communications.
 | **BoreDM** | [Marketing Manager](https://jobs.ashbyhq.com/boredm/9de68dbf-e50f-431a-a84f-34560260cc78)<br>**US** · 5+ years | $100K to $130K | Dec 23 |
 | **THINKINK** | [Senior Loyalty Copywriter (Remote)](https://join.com/companies/thinkinkprcom/17067191-senior-loyalty-copywriter-remote)<br>**US** · 5+ years | $75K to $85K | Dec 23 |
 | **People Inc.** | [Home Group Content Update Editor](https://jobs.jobvite.com/dotdash/job/oT3gBfwx)<br>**US** · 3+ years · Contract | $25 to $28 an hour | Dec 23 |
-| **Leadpages** | [Marketing Manager, Digital & Growth](https://rdbrck.pinpointhq.com/en/postings/6fe4e5fa-4d64-47fb-9ba3-6d8ccd4a033c)<br>**Canada** · listed in British Columbia | C$105K to C$125K | Dec 23 |
+| **Redbrick** | [Marketing Manager, Digital & Growth](https://rdbrck.pinpointhq.com/en/postings/6fe4e5fa-4d64-47fb-9ba3-6d8ccd4a033c)<br>**Canada** · listed in British Columbia | C$105K to C$125K | Dec 23 |
 | **Affirm** | [Product Marketing Lead](https://boards.greenhouse.io/affirm/jobs/8236615003)<br>**US** · 5+ years | $128K to $205K | Dec 23 |
 | **Honor Technology** | [Senior Manager, Digital and Performance Marketing](https://boards.greenhouse.io/honor/jobs/8999162002?gh_jid=8999162002)<br>**Country not stated** · 7+ years | $153K to $170K | Dec 23 |
 | **Code and Theory** | [Director, Content Strategy](https://www.codeandtheory.com/careers/8999194002?gh_jid=8999194002)<br>**US** | $160K to $190K | Dec 23 |
@@ -226,9 +223,8 @@ Growth, content, brand, social media and communications.
 | **Current** | [Associate Director, Brand & Campaign Strategy (Temp to Perm)](https://boards.greenhouse.io/current/jobs/8998808002)<br>**US** · 6+ years · Temporary | $67 to $77 an hour | Dec 23 |
 | **Axios Media** | [Senior Manager, Axios Live Marketing](https://boards.greenhouse.io/axios/jobs/8510182)<br>**US** · 6+ years | $105K to $125K | Dec 23 |
 | **Zealand Pharma** | [Director, Market Access & Payer Strategy](https://zealandpharma.wd3.myworkdayjobs.com/externalcareer/job/remote-us/director--market-access---payer-strategy_jr483-2)<br>**US** · 8+ years | $220K to $270K | Dec 23 |
-| **Accelerated Digital Media** | [Paid Media Strategist](https://www.comeet.com/jobs/outerbox/49.00D/paid-media-strategist/D6.771)<br>**US** · 2+ years | $65K to $75K | Dec 23 |
+| **OuterBox** | [Paid Media Strategist](https://www.comeet.com/jobs/outerbox/49.00D/paid-media-strategist/D6.771)<br>**US** · 2+ years | $65K to $75K | Dec 23 |
 | **Exclusive Networks** | [Regional Marketing Funding Specialist](https://exclusivenetworks.wd103.myworkdayjobs.com/broadbean_external/job/alton/regional-marketing-funding-specialist_jr2956)<br>**UK** · listed in Alton |  | Dec 24 |
-| **Exclusive­networks** | [Regional Marketing Funding Specialist](https://exclusivenetworks.wd103.myworkdayjobs.com/exclusive-networks-career/job/alton/regional-marketing-funding-specialist_jr2956-1)<br>**UK** · listed in Alton |  | Dec 24 |
 | **Transport & Environment** | [Senior Campaign Lead- Sustainable Shipping Fuels](https://transportenvironment.recruitee.com/o/senior-campaign-lead-sustainable-shipping-fuels)<br>**South Korea** · 7+ years · Temporary |  | Dec 24 |
 | **Welocalize, Inc.** | [French Creative UI and Marketing Linguist (US-based)](https://jobs.lever.co/weloglobal/1f8e04a0-b468-4159-b35c-e007db37ad8e)<br>**North America** · 5+ years · Contract |  | Dec 24 |
 | **Newfold Digital** | [Sr. Director, Integrated Media Planning & Buying](https://web.wd1.myworkdayjobs.com/externalcareersite/job/united-states---remote/sr-director--integrated-media-planning---buying_r15693)<br>**US** · 12+ years |  | Dec 24 |
@@ -240,7 +236,7 @@ Growth, content, brand, social media and communications.
 | **World Food Programme** | [IG Regular Giving Coordinator](https://wfp.wd3.myworkdayjobs.com/job_openings/job/rome-italy/ig-regular-giving-coordinator_jr129569)<br>**Italy** · listed in Rome · 3+ years · Temporary |  | Dec 24 |
 | **Reacher** | [Senior Marketing Manager](https://jobs.ashbyhq.com/reacher/48073bcf-884f-4f74-8951-ebabd8b21f04)<br>**US** |  | Dec 24 |
 | **Nemetschek SE2** | [Marketing Automation Strategist](https://jobs.smartrecruiters.com/NemetschekSE2/744000168850819)<br>**US** · listed in Dallas, TX · 5+ years |  | Dec 23 |
-| **Biffa** | [Website Executive](https://apply.workable.com/biffa/j/54C951E11E)<br>**UK** · listed in High Wycombe and 2 more · 1+ years |  | Dec 23 |
+| **NewRich Network** | [Community Manager](https://apply.workable.com/j/02F47495F6)<br>**US** · 2+ years |  | Dec 23 |
 | **GitLab** | [Senior Regional Marketing Manager](https://boards.greenhouse.io/gitlab/jobs/8995010002)<br>**South Korea** · up to 25% travel |  | Dec 23 |
 | **SPREAD GmbH** | [Senior Product Marketing Manager (f/m/d)](https://join.com/companies/spread/17067201-senior-product-marketing-manager-f-m-d)<br>**Germany** · 5+ years |  | Dec 23 |
 | **Render** | [Global Marketing Events Lead](https://jobs.ashbyhq.com/render/239a1561-ed38-41e5-ad21-75fff43b1d58)<br>**US** · 8+ years |  | Dec 23 |
@@ -253,6 +249,7 @@ Growth, content, brand, social media and communications.
 | **nudge** | [Senior Marketing Manager](https://careers.nudge-global.com/jobs/8943129-senior-marketing-manager)<br>**US** · listed in Broomall, PA · 6+ years |  | Dec 23 |
 | **DoorLoop** | [Affiliate Manager](https://jobs.ashbyhq.com/doorloop/7a2cb9ed-804d-4be5-a931-07255d8d3ab0)<br>**US** · 3+ years |  | Dec 23 |
 | **Power Digital** | [Lifecycle Marketing Account Director](https://boards.greenhouse.io/powerdigitalmarketing/jobs/5335674007)<br>**Colombia** · also [Argentina, Brazil, Chile and 6 more](https://boards.greenhouse.io/powerdigitalmarketing/jobs/5335671007) · 5+ years |  | Dec 23 |
+| **Biffa** | [Website Executive](https://apply.workable.com/j/54C951E11E)<br>**UK** · listed in Birmingham · 1+ years |  | Dec 23 |
 | **Partner­Centric** | [Account Manager or Sr. Account Manager, Performance Marketing](https://partnercentric.com/careers?gh_jid=5519510008)<br>**US** · 3+ years |  | Dec 23 |
 | **Amplity** | [Sales and Marketing Coordinator - Mountain/​Pacific Time Zones](https://amplity.wd1.myworkdayjobs.com/amplityhealth/job/remote---us/sales-and-marketing-coordinator---mountain-pacific-time-zones_r6345)<br>**US** · 2+ years |  | Dec 23 |
 | **Clarium** | [Product Marketing Manager](https://jobs.ashbyhq.com/clarium/47d1ba75-fede-4782-900b-096f60862be5)<br>**US** · 5+ years |  | Dec 23 |
@@ -285,21 +282,17 @@ Growth, content, brand, social media and communications.
 | **Tomorrow Together Action** | [Chief Communi­cations Officer](https://jobs.gusto.com/postings/tomorrow-together-action-chief-communications-officer-f9e46efe-8b99-415a-8bec-8f0fe65d254c)<br>**US** · 10+ years | $200K to $240K | Dec 23 |
 | **Digital Reach Agency** | [Senior Paid Media Strategist](https://apply.workable.com/digital-reach-agency/j/07EA02AE7E)<br>**US** · 5+ years | $110K to $115K | Dec 23 |
 | **Optum** | [Director, Social Media and Content Strategy - MN Market - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2397210&lang=en)<br>**US** · 10+ years | $135K to $231K | Dec 23 |
-| **Shameless Foods** | [Sr. CRO Specialist](https://apply.workable.com/shameless-foods/j/0E413D2EA9)<br>**Latin America** · 5+ years · Contract | $4,000 to $5,500 a month | Dec 22 |
 | **Calbright College** | [Director of Communi­cations](https://calbright.bamboohr.com/careers/268)<br>**US (California)** · 4+ years | $152K to $167K | Dec 22 |
 | **b.well** | [Senior Product Marketing Manager (Sales Focus)](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d077592447017763c3f0f91146&id=8a78839fa2397dff01a2a0d13d940240&lang=en)<br>**US** · 7+ years | $130K to $155K | Dec 22 |
-| **Mercy Corps** | [Director, Digital Content & Engagement - US remote](https://jobs.jobvite.com/mercycorps/job/ofUfBfwJ)<br>**US** · 8+ years | $110K to $120K | Dec 22 |
-| **Immigrants Rising** | [The Deputy Director, External Affairs & Advancement](https://apply.workable.com/immigrants-rising/j/BB89A01B98)<br>**US (California)** · up to 25% travel · 8+ years | $165K to $180K | Dec 22 |
+| **Shameless Foods** | [Sr. CRO Specialist](https://apply.workable.com/j/0E413D2EA9)<br>**Latin America** · 5+ years · Contract | $4,000 to $5,500 a month | Dec 22 |
 | **BeOne** | [Executive Director, GPC3 Marketing Brand Lead](https://beigene.wd5.myworkdayjobs.com/beigene/job/remote-us/executive-director--gpc3-marketing-brand-lead_r38718)<br>**US** · 12+ years | $269K to $349K | Dec 22 |
 | **Comfrt** | [Senior Manager Lifecycle Marketing & CRM](https://boards.greenhouse.io/comfrt/jobs/4566655009)<br>**US** · 5+ years | $110K to $140K | Dec 22 |
 | **Lattice** | [Senior Marketing Engineer](https://lattice.com/job?gh_jid=8984081002)<br>**US** · 5+ years | $127K to $159K | Dec 22 |
-| **Prosper Global** | [Director, Digital Content & Engagement - US remote](https://jobs.jobvite.com/prosperglobal/job/ofUfBfwJ)<br>**US** · 8+ years | $110K to $120K | Dec 22 |
-| **Service­Master Twin Cities** | [Franchise Development Marketing Manager](https://iicrc-careers.careerplug.com/jobs/3735134)<br>**US** · 5+ years | $65K to $75K | Dec 22 |
 | **Patriot Growth Insurance Services, LLC** | [Director, Internal Communi­cations](https://boards.greenhouse.io/patriotgrowthinsuranceservicesllc/jobs/4566314009)<br>**US** · 10+ years | $150K to $175K | Dec 22 |
 | **Exemplis** | [Mgr, Channel Marketing](https://career4.successfactors.com/career?career_job_req_id=13400&career_ns=job_listing&company=Exemplis&rcm_site_locale=en_US)<br>**US** · up to 30% travel · 4+ years | $94K to $117K | Dec 22 |
+| **Prosper Global** | [Director, Digital Content & Engagement - US remote](https://jobs.jobvite.com/prosperglobal/job/ofUfBfwJ)<br>**US** · 8+ years | $110K to $120K | Dec 22 |
 | **Market My Market** | [PPC Specialist (Contract)](https://marketmymarket.applytojob.com/apply/j83Pb8yAN3/PPC-Specialist-Contract)<br>**US (some states)** · 1+ years · Temporary | $19 an hour | Dec 22 |
-| **Fort Lewis College Career Services** | [Communi­cation Specialist](https://fortlewiscollege.wd1.myworkdayjobs.com/flc/job/remote-usa/communication-specialist_jr2444-1)<br>**US** · Temporary | $46K to $51K | Dec 22 |
-| **From Day One** | [Director of Content](https://apply.workable.com/fromdayone/j/F22DCCDAB7)<br>**US** · listed in Dallas, TX and 2 more · also [Canada](https://apply.workable.com/fromdayone/j/FA11C5964D) · 5+ years | $65K | Dec 22 |
+| **Fort Lewis College** | [Communi­cation Specialist](https://fortlewiscollege.wd1.myworkdayjobs.com/flc/job/remote-usa/communication-specialist_jr2444-1)<br>**US** · Temporary | $46K to $51K | Dec 22 |
 | **SmithRx** | [Vice President, Marketing](https://boards.greenhouse.io/smithrx/jobs/8997833002)<br>**US** · 12+ years | $250K to $300K | Dec 22 |
 | **RVO Health** | [Sr Associate, Performance and Audience Activation (NYC)](https://boards.greenhouse.io/rvohealth/jobs/4765461005)<br>**US** · 3+ years | $75K to $90K | Dec 22 |
 | **Super Dispatch** | [Sr. Product Marketing Manager](https://superdispatch.breezy.hr/p/0f9ff5beb631-sr-product-marketing-manager)<br>**US** · 5+ years | $110K to $125K | Dec 22 |
@@ -311,13 +304,14 @@ Growth, content, brand, social media and communications.
 | **Playlist** | [Lead AEO & SEO Marketing Manager](https://jobs.ashbyhq.com/ff9aed0a-282f-436c-9e4b-9dfb235f822c/f64f624a-3bac-4cdf-91cc-053228c4d98b)<br>**US** · 6+ years | $114K to $153K | Dec 22 |
 | **PlanetScale** | [Community and Conferences Manager](https://boards.greenhouse.io/planetscale/jobs/4563152009)<br>**US** · 4+ years | $140K to $180K | Dec 22 |
 | **Jazz Pharmace­uticals** | [Senior Manager, HCP Marketing, EMD Franchise](https://vhr-jazz.wd1.myworkdayjobs.com/jazzpharmaceuticals/job/san-diego-california/xmlname---senior-manager--hcp-marketing---emd-franchise_r040428)<br>**US** · listed in San Diego, CA and 5 more · up to 40% travel · 6+ years | $140K to $210K | Dec 22 |
+| **From Day One** | [Director of Content](https://apply.workable.com/j/F22DCCDAB7)<br>**US** · listed in Dallas, TX and 2 more · also [Canada](https://apply.workable.com/j/FA11C5964D) · 5+ years | $65K | Dec 22 |
 | **CVS Health** | [AEM Web Content Author](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/ma---work-from-home/aem-web-content-author_r1128113)<br>**US** · listed in Northbrook, IL and 3 more · 3+ years | $60K to $146K | Dec 22 |
 | **RTX** | [Manager, Integrated Brand Marketing Communi­cations (Remote)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/us-ma-remote/manager--integrated-brand-marketing-communications--remote-_01895978)<br>**US (Massach­usetts)** · 5+ years | $108K to $205K | Dec 22 |
 | **Jewish Federation Los Angeles** | [Director, Content Creation](https://apply.clearcompany.com/jfedla?jobId=48c58b87-05aa-af38-c726-6b5d96687c5c)<br>**US** · 5+ years | $95K to $105K | Dec 22 |
 | **829 Studios** | [VP, Programmatic & TV](https://jobs.ashbyhq.com/829studios/ac69cf18-18c6-41fb-8aa6-f0df23aff781)<br>**US (some states)** · 12+ years | $180K to $215K | Dec 22 |
 | **Flodesk** | [Senior Writer, Content Marketing](https://boards.greenhouse.io/flodesk/jobs/5518710008)<br>**US or Vietnam** · 5+ years | $130K to $150K | Dec 22 |
 | **Enchanted Parks OpCo, LLC** | [DIRECTOR OF DIGITAL MARKETING](https://enchantedparksopco.isolvedhire.com/jobs/1926607)<br>**US** · listed in Windermere, FL · 8+ years | $120K to $135K | Dec 22 |
-| **Hearts & Science** | [Associate Integrated Producer](https://interpublic.wd5.myworkdayjobs.com/omc/job/st-louis-missouri-united-states-of-america/associate-integrated-producer_r20829)<br>**US** · 1+ years | $50K to $58K | Dec 22 |
+| **Omnicom** | [Associate Integrated Producer](https://interpublic.wd5.myworkdayjobs.com/omc/job/st-louis-missouri-united-states-of-america/associate-integrated-producer_r20829)<br>**US** · 1+ years | $50K to $58K | Dec 22 |
 | **2U** | [Partner Marketing Lead, Degree](https://boards.greenhouse.io/2u/jobs/8988453002)<br>**US** · 3+ years | $85K to $95K | Dec 22 |
 | **Amgen** | [Marketing Senior Manager, Media (Obesity & Related Conditions)](https://amgen.wd1.myworkdayjobs.com/careers/job/united-states---remote/marketing-media--senior-manager--obesity---related-conditions-_r-265304)<br>**US** · 2+ years | $149K to $202K | Dec 22 |
 | **Anheuser-Busch InBev** | [Manager, Category Space](https://abinbev.wd1.myworkdayjobs.com/usa/job/remote---ca/manager--category-space_30107354)<br>**US (California)** · 3+ years | $85K to $101K | Dec 22 |
@@ -350,20 +344,18 @@ Growth, content, brand, social media and communications.
 | **Launch Potato** | [Head of User Acquisition, Affiliate Marketing](https://launchpotato.com/careers-list?gh_jid=6305500004)<br>**US** |  | Dec 23 |
 | **Codekeeper BV** | [Go-to-Market Project Manager \| Marketing Strategy & Execution](https://codekeeper.applytojob.com/apply/4FiPSl9iQa/GotoMarket-Project-Manager-Marketing-Strategy-Execution)<br>**Country not stated** · 3+ years |  | Dec 23 |
 | **All Points North Lodge** | [Community Relations Represe­ntative- Colorado](https://portal.brightmove.com/jb.do?companyGK=55594&portalGK=46815&reqGK=27770385)<br>**US (Colorado)** · listed in Denver, CO · 5+ years |  | Dec 23 |
-| **Launch PotatoのLead Data Enginee­rの求人応募** | [Content Syndication Specialist](https://boards.greenhouse.io/launch2/jobs/6304978004)<br>**Canada or Australia** · also [US](https://boards.greenhouse.io/launch2/jobs/6304971004) · 3+ years |  | Dec 22 |
 | **Kitsch** | [Director of Product Marketing](https://kitsch.applytojob.com/apply/Kl7VFBiqTe/Director-Of-Product-Marketing)<br>**US** |  | Dec 22 |
 | **TrendyMinds** | [Digital Media Director](https://trendyminds.bamboohr.com/careers/162)<br>**US** · listed in Indianapolis, IN · 7+ years |  | Dec 22 |
-| **M-Files Corporation** | [Marketing Project Manager (UK Based)](https://apply.workable.com/m-files/j/BA5B7DB1A1)<br>**UK or Ireland** |  | Dec 22 |
 | **Smalls** | [Senior Copywriter](https://jobs.ashbyhq.com/smalls/bcb234c6-98b0-44ec-a877-d42a83aafd07)<br>**US** · 4+ years |  | Dec 22 |
-| **Voltai** | [Demand Generation & Events Manager](https://jobs.lever.co/voltai/b0c02d3d-84d3-4a6b-92d6-e19cdfc62014)<br>**US (some time zones)** · up to 30% travel · 4+ years |  | Dec 22 |
+| **VOLT AI** | [Demand Generation & Events Manager](https://jobs.lever.co/voltai/b0c02d3d-84d3-4a6b-92d6-e19cdfc62014)<br>**US (some time zones)** · up to 30% travel · 4+ years |  | Dec 22 |
 | **Renewed Vision** | [Product Marketing Manager](https://boards.greenhouse.io/renewedvision/jobs/5515869008)<br>**US (some states)** · 4+ years |  | Dec 22 |
 | **Southwire** | [Specialist II, Channel Marketing (Utilities)](https://careers.southwire.com/job/RemoteOther-Specialist-II%2C-Channel-Marketing-%28Utilities%29-Remo-RemoteOth/1460863100)<br>**US** · 2+ years |  | Dec 22 |
 | **Demandbase** | [Market Insights, Senior Manager](https://jobs.ashbyhq.com/demandbase/4a889632-9234-4062-812e-399788e0d306)<br>**US** · 7+ years |  | Dec 22 |
 | **StoreForce** | [VP of Marketing (B2B SaaS)](https://storeforce.bamboohr.com/careers/82)<br>**Canada** · listed in Toronto · 10+ years |  | Dec 22 |
 | **Caseware** | [Product Marketing Manager](https://jobs.lever.co/caseware/803c42ec-0685-44df-98e2-a6c4dc685c26)<br>**US** · listed in Atlanta, GA · 3+ years |  | Dec 22 |
 | **Northweather** | [Digital Content and Social Media Coordinator](https://apply.workable.com/j/453E27C531)<br>**Canada** |  | Dec 22 |
+| **M-Files Corporation** | [Marketing Project Manager (UK Based)](https://apply.workable.com/j/BA5B7DB1A1)<br>**UK or Ireland** · 3+ years |  | Dec 22 |
 | **MEI Industrial Solutions** | [Marketing Operations Manager (Remote)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=70410376-3018-4e61-a9e7-d6794946516c&jobId=607788)<br>**US** · listed in Albany · 7+ years |  | Dec 22 |
-| **SEO Sherpa** | [Senior SEO Content Writer & Editor (SEO/GEO Niche)](https://apply.workable.com/seosherpa/j/3A6A1CA6D8)<br>**UK, South Africa, Lebanon and 2 more** |  | Dec 22 |
 | **List25** | [Script Editor for YouTube Channels](https://list25.applytojob.com/apply/8EXNkGpd6L/Script-Editor-For-YouTube-Channels)<br>**US** |  | Dec 22 |
 | **The Nielsen Company** | [Senior Product Marketing Manager](https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017592831)<br>**US (New York)** · 7+ years |  | Dec 22 |
 | **Genpact** | [Lead - Marketing Operations & Effecti­veness 3](https://genpact.wd108.myworkdayjobs.com/external_careers/job/tirana/lead---marketing-operations---effectiveness-3_jr10042573)<br>**Albania** · listed in Tirana |  | Dec 22 |
@@ -371,6 +363,7 @@ Growth, content, brand, social media and communications.
 | **eHouse Studio** | [Senior Manager, Retention Marketing](https://ats.rippling.com/ehouse-studio-llc/jobs/d24b4a70-4d35-4886-ba05-b5ac70496ca8)<br>**US or Canada** · 5+ years |  | Dec 22 |
 | **Zwift** | [Partnership Marketing Manager](https://zwift.com/careers?gh_jid=8997530002)<br>**UK** · also [US](https://zwift.com/careers?gh_jid=8996230002) · 6+ years |  | Dec 22 |
 | **Finom** | [SEO/AIO Content Manager](https://job-boards.eu.greenhouse.io/finom/jobs/5087425101)<br>**EU** · 3+ years |  | Dec 22 |
+| **SEO Sherpa** | [Senior SEO Content Writer & Editor (SEO/GEO Niche)](https://apply.workable.com/j/3A6A1CA6D8)<br>**UK, South Africa, Lebanon and 2 more** |  | Dec 22 |
 | **TeamSnap** | [Senior Product Marketing Manager](https://jobs.lever.co/teamsnap/c3692471-f2c4-4359-b943-28c3c83e4ea5)<br>**US (some states)** · 7+ years |  | Dec 22 |
 | **Dominion Financial Services** | [Marketing Operations Coordinator (Trainee) - Remote](https://dominionfinancialservices.applytojob.com/apply/SrJUPu8INY/Marketing-Operations-Coordinator-Trainee)<br>**US** |  | Dec 22 |
 | **Moose Toys** | [Senior Director, Marketing & Retail Execution - Canada (12-Month Contract) (Remote)](https://moosetoys.taleo.net/careersection/1_xxa_external_career_portal/jobdetail.ftl?job=SAL00000430&lang=en)<br>**Canada** · 10+ years · Temporary |  | Dec 22 |
@@ -391,25 +384,23 @@ Growth, content, brand, social media and communications.
 | **Amgen** | [Senior Associate, Medical Marketing - TEPEZZA](https://amgen.wd1.myworkdayjobs.com/careers/job/us---california---thousand-oaks/senior-associate--medical-marketing---tepezza_r-264712)<br>**US** · listed in Thousand Oaks, CA · 2+ years | $77K to $104K | Dec 22 |
 | **Codekeeper BV** | [Growth Specialist](https://codekeeper.applytojob.com/apply/WeYB17598K/Growth-Specialist)<br>**Country not stated** · 3+ years |  | Dec 23 |
 | **All Points North Lodge** | [Community Relations Represe­ntative- Dallas Metro](https://portal.brightmove.com/jb.do?companyGK=55594&portalGK=46815&reqGK=27759272)<br>**US** · listed in Dallas, TX · 5+ years |  | Dec 23 |
-| **Launch Potato** | [Content Syndication Specialist](https://launchpotato.com/careers-list?gh_jid=6292472004)<br>**US** · 3+ years |  | Dec 22 |
+| **Launch Potato** | [Content Syndication Specialist](https://boards.greenhouse.io/launch2/jobs/6304978004)<br>**Canada or Australia** · also [US](https://boards.greenhouse.io/launch2/jobs/6304971004) · 3+ years |  | Dec 22 |
 | **SKELAR** | [Scriptwriter switch to Creative Marketing Manager](https://jobs.ashbyhq.com/skelar/93876ff9-d34f-4aae-9e5b-83137da31842)<br>**Ukraine** · 2+ years |  | Dec 22 |
 | **ahead GmbH** | [Country Manager Poland](https://ahead-gmbh.jobs.personio.de/job/2947566)<br>**Germany or Poland** · 4+ years |  | Dec 22 |
-| **Faccelove** | [Trybe Creator Manager](https://jobs.gohire.io/Sbtujz4q/310707)<br>**US** | $5,000 to $6,000 a month | Dec 22 |
+| **Facelove** | [Trybe Creator Manager](https://jobs.gohire.io/Sbtujz4q/310707)<br>**US** | $5,000 to $6,000 a month | Dec 22 |
 | **Deltek** | [Sr Marketing Manager](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?jobid=623832&PageType=JobDetails&partnerid=25397&siteid=5259)<br>**US** · 7+ years | $93K to $150K | Dec 22 |
 | **Flodesk** | [Growth Lead, Social Ads](https://boards.greenhouse.io/flodesk/jobs/5518202008)<br>**US or Vietnam** | $140K to $180K | Dec 22 |
 | **The Magnum Ice Cream Company** | [Praktikant\*in Brand Management Langnese (d/w/m)](https://tmicc.wd502.myworkdayjobs.com/magnum_external_career_site/job/remote-germany---hamburg/praktikant-in-brand-management-langnese--d-w-m-_r-2063-1)<br>**Germany** · listed in Hamburg · Temporary | €1,300 to €2,409 a month | Dec 22 |
 | **SCAN Group** | [Digital Marketing Coordinator](https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/home-office---california/digital-marketing-coordinator_jr4010-1)<br>**US (California)** · 2+ years | $92K to $132K | Dec 22 |
-| **Prosper Global** | [Director, Mass Market Retention & Loyalty - US remote](https://jobs.jobvite.com/prosperglobal/job/ojFfBfwy)<br>**US** · 8+ years | $90K to $114K | Dec 22 |
 | **Sola Wood Flowers** | [Content Creator, Short-Form Video](https://sola-wood-flowers.breezy.hr/p/5824e8e694e8-content-creator-short-form-video)<br>**US (some states)** · Contract | $6,700 to $8,300 a month | Dec 21 |
 | **The Rise Collective** | [Social Media & Brand Partnerships Manager](https://rise-collective.pinpointhq.com/en/postings/2eea2b57-68c7-4f7b-a029-0bd9d3564394)<br>**US** · 4+ years | $60K | Dec 21 |
 | **AllWork Inc.** | [Senior Specialist, Social Media & Content](https://allwork.hiringthing.com/job/1085296/senior-specialist-social-media-content)<br>**US** · listed in Woodbridge Township, NJ | $70K to $80K | Dec 21 |
-| **Autodesk** | [Senior Manager, Existing Growth](https://jobs.autodesk.com/careers/job/1443155229235)<br>**US (Massach­usetts, Colorado and 1 more)** · also [US (Massach­usetts)](https://autodesk.eightfold.ai/careers/job/1443155229235) · 8+ years | $124K to $221K | Dec 21 |
 | **Cloud Software Group** | [Principal Performance Marketing Manager](https://tibco.wd5.myworkdayjobs.com/cloud_software_group/job/ft-lauderdale-fl/principal-performance-marketing-manager_r105171-1)<br>**US** · 7+ years | $148K to $222K | Dec 21 |
 | **PlanetScale** | [Growth Marketer](https://boards.greenhouse.io/planetscale/jobs/4563115009)<br>**US** · 3+ years | $150K to $200K | Dec 21 |
-| **Mercy Corps** | [Director, Mass Market Retention & Loyalty - US remote](https://jobs.jobvite.com/mercycorps/job/ojFfBfwy)<br>**US** · 8+ years | $90K to $114K | Dec 21 |
 | **OB Hospitalist Group** | [Market Intel & Campaign Specialist](https://recruiting.ultipro.com/obh1000obhg/JobBoard/434f99b5-885e-4000-86de-54a3292c6c1d/OpportunityDetail?opportunityId=c502e66b-de74-41d3-ab3a-670047e4873f)<br>**US** · 1+ years | $28 to $31 an hour | Dec 21 |
 | **Movement Strategy** | [Senior Content and Engagement Manager](https://boards.greenhouse.io/movementstrategy/jobs/6303944004)<br>**US** · 5+ years | $85K to $90K | Dec 21 |
 | **Stryker Digital** | [Meta Ads Account Manager](https://jobs.ashbyhq.com/stryker-digital/baf18c32-986f-426e-8ac4-418817b60bbb)<br>**US** · 2+ years | $70K to $90K | Dec 21 |
+| **Prosper Global** | [Director, Mass Market Retention & Loyalty - US remote](https://jobs.jobvite.com/prosperglobal/job/ojFfBfwy)<br>**US** · 8+ years | $90K to $114K | Dec 21 |
 | **Genesys** | [Sr. Global Brand Manager](https://genesys.wd1.myworkdayjobs.com/genesys/job/new-york-usa/sr-global-brand-manager_jr113539-1)<br>**US (New York, Indiana and 3 more)** · 10+ years | $131K to $230K | Dec 21 |
 | **Comfrt** | [SEO Director](https://boards.greenhouse.io/comfrt/jobs/4562986009)<br>**US** · 8+ years | $150K to $180K | Dec 21 |
 | **Integral Consulting** | [Proposal Coordinator](https://recruiting.paylocity.com/recruiting/jobs/Details/4749570/fdac257b-1d6e-43df-8ae5-f6d2224b382f)<br>**US** · 3+ years | $65K to $80K | Dec 21 |
@@ -419,6 +410,7 @@ Growth, content, brand, social media and communications.
 | **Jane Software** | [Senior Manager, Growth Marketing (SMB & Self Serve)](https://jobs.ashbyhq.com/jane/d7ec4945-6840-4042-8b8a-4ca7f7d931f3)<br>**US or Canada** · 5+ years | C$148K to C$241K | Dec 21 |
 | **CrowdStrike** | [Sr. Intel Public Relations Specialist (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote-ca/sr-intel-public-relations-specialist--remote-_r31313)<br>**US (California)** · 7+ years | $110K to $170K | Dec 21 |
 | **Chomps** | [Learner, Media](https://boards.greenhouse.io/chompscareers/jobs/5333624007)<br>**US** · Temporary | $20 to $25 an hour | Dec 21 |
+| **Autodesk** | [Lifecycle Marketing Manager](https://autodesk.eightfold.ai/careers/job/1443155229234)<br>**US (Massach­usetts)** · 5+ years | $78K to $139K | Dec 21 |
 | **Nutanix** | [Executive Communi­cations Manager](https://jobs.jobvite.com/nutanix/job/oBMcBfwU)<br>**US** · 5+ years | $131K to $263K | Dec 21 |
 | **Tanium** | [Field Marketing Manager, SLED](https://boards.greenhouse.io/tanium/jobs/8507072)<br>**US** · 5+ years | $131K to $201K | Dec 21 |
 | **Life360** | [Channel Marketing Manager, BLE/Tile, Device Sales](https://boards.greenhouse.io/life360/jobs/8996092002)<br>**US** · 6+ years | $106K to $148K | Dec 21 |
@@ -447,7 +439,6 @@ Growth, content, brand, social media and communications.
 | **SplitMetrics** | [Content Lead](https://jobs.ashbyhq.com/splitmetrics/677d6ac2-9d06-4460-8af7-5d2540ae808c)<br>**Europe (some time zones)** · 3+ years |  | Dec 22 |
 | **SAMY** | [Influencer Marketing Senior Specialist - USA](https://samy1.recruitee.com/o/influencer-marketing-senior-specialist-usa)<br>**US** |  | Dec 22 |
 | **HomeOff­iceClub.​ch** | [Remote Job / Home Office Job als Social Media und Online Promotor/in](https://join.com/companies/homeofficeclub/17062412-remote-job-home-office-job-als-social-media-und-online-promotor-in)<br>**Switzerland** |  | Dec 22 |
-| **Chemin AI** | [Content & SEO Executive](https://apply.workable.com/chemin/j/3AEF2A9106)<br>**Indonesia, Nepal or Malaysia** |  | Dec 22 |
 | **Dexcom** | [CRM & Marketing Automation COE Lead - United Kingdom](https://dexcom.eightfold.ai/careers/job/46170365)<br>**UK** · 8+ years |  | Dec 22 |
 | **EasySof­tGroup** | [Marketing Manager](https://jobs.ashbyhq.com/easysoft/dd57f1fc-c247-4b42-a3dc-1d181d0709d8)<br>**Latin America or Europe** · Temporary |  | Dec 22 |
 | **Amey** | [Marketing Campaigns Manager](https://careers.amey.co.uk/job/Remote-Marketing-Campaigns-Manager-REMOTE/1382004755)<br>**UK** |  | Dec 22 |
@@ -457,6 +448,7 @@ Growth, content, brand, social media and communications.
 | **FORUM MEDIA GROUP GMBH** | [Online-Redakteur & Content Manager (m/w/d)](https://forum-media-group.jobs.personio.de/job/2947106)<br>**Germany** · listed in Merching |  | Dec 22 |
 | **NTT Ltd** | [Head of Offshore Presales, Cloud & Security](https://nttlimited.wd3.myworkdayjobs.com/ntt_careers/job/hyderabad/head-of-offshore-presales--cloud---security_r-153678-1)<br>**India** · listed in hyderabad |  | Dec 22 |
 | **Codekeeper BV** | [Marketing Operations Specialist](https://codekeeper.applytojob.com/apply/NSBCJhgXPl/Marketing-Operations-Specialist)<br>**Country not stated** · 3+ years |  | Dec 22 |
+| **Chemin AI** | [Content & SEO Executive](https://apply.workable.com/j/3AEF2A9106)<br>**Indonesia, Nepal or Malaysia** |  | Dec 22 |
 | **Tenna** | [Demand Generation Director](https://jobs.lever.co/tenna/b5aacee1-f78f-4616-8c77-6eee3679b452)<br>**US** · 10+ years |  | Dec 21 |
 | **Cascadia Healthcare** | [Admissions & Marketing Resource](https://cascadiahc.wd503.myworkdayjobs.com/cascadiahc/job/oregon-pacific-time-remote/admissions---marketing-resource_jr100164)<br>**US (Oregon)** · 2+ years |  | Dec 21 |
 | **Unybrands** | [TikTok Shop Affiliate Coordinator (Sparkpod)](https://boards.greenhouse.io/unybrands/jobs/6303918004)<br>**US** · 1+ years |  | Dec 21 |
@@ -467,10 +459,9 @@ Growth, content, brand, social media and communications.
 | **Dominion Financial Services** | [Marketing Operations Coordinator (Trainee)](https://dominionfinancialservices.applytojob.com/apply/oJXzhT2KyM/Marketing-Operations-Coordinator-Trainee)<br>**US** |  | Dec 21 |
 | **General Mills** | [Digital Shelf Manager](https://genmills.wd1.myworkdayjobs.com/gmi_external_careers/job/minneapolis-mn/digital-shelf-manager_10132731)<br>**US** · listed in Minneapolis, MN and 1 more · 7+ years |  | Dec 21 |
 | **Cuattro Live & Digital** | [Analista de Channel Marketing Sênior I HP I Remoto I São Paulo - SP](https://cuattro.gupy.io/jobs/13056365)<br>**Brazil** |  | Dec 21 |
-| **Runware** | [Content Marketing Manager (SEO)](https://apply.workable.com/runware/j/3076B6D1ED)<br>**UK, Poland, Spain and 2 more** · 5+ years |  | Dec 21 |
 | **Collectivus, LLC** | [TCG Category Specialist - Lorcana](https://secure7.saashr.com/ta/6207834.careers?ShowJob=654827462)<br>**US or Portugal** |  | Dec 21 |
-| **doyouconvert.​com** | [Local SEO Specialist (Contract)](https://doyouconvert.hire.trakstar.com/jobs/fk0zgfd)<br>**US** · 1+ years · Contract |  | Dec 21 |
-| **IDB LLC** | [Enterprise Product Marketing Manager](https://ipinfo.applytojob.com/apply/eANCzK3uUP/Enterprise-Product-Marketing-Manager)<br>**US** · 7+ years |  | Dec 21 |
+| **Do You Convert** | [Local SEO Specialist (Contract)](https://doyouconvert.hire.trakstar.com/jobs/fk0zgfd)<br>**US** · 1+ years · Contract |  | Dec 21 |
+| **IPinfo** | [Enterprise Product Marketing Manager](https://ipinfo.applytojob.com/apply/eANCzK3uUP/Enterprise-Product-Marketing-Manager)<br>**US** · 7+ years |  | Dec 21 |
 | **Levanta** | [Manager, Affiliate Marketing](https://boards.greenhouse.io/levanta/jobs/5517293008)<br>**US (New York, Washington and 11 more)** |  | Dec 21 |
 | **Lesaffre Yeast** | [Marketing Manager (Go-to-market & Demand Generation)](https://recruiting.ultipro.com/les1000/JobBoard/87d55ea6-bafc-28a6-4e3d-01bba711f8aa/OpportunityDetail?opportunityId=983e930f-2a5b-44be-a7f4-b75757c0f992)<br>**US** · up to 25% travel · 5+ years |  | Dec 21 |
 | **WellHive** | [Senior Marketing Manager, VA Program](https://wellhive.applytojob.com/apply/rQhCMgiUon/Senior-Marketing-Manager-VA-Program)<br>**Country not stated** |  | Dec 21 |
@@ -479,18 +470,18 @@ Growth, content, brand, social media and communications.
 | **Genpact** | [Associate - S&M - Digital Marketing 5A](https://genpact.wd108.myworkdayjobs.com/external_careers/job/6102-g-romania-ubc-5-lazar-street-iasi-romania/associate---s-m---digital-marketing-5a_jr10042263-1)<br>**Romania** |  | Dec 21 |
 | **INFUSE** | [B2B Content Writer (Remote, Contract)](https://boards.greenhouse.io/infuse/jobs/4766255005)<br>**Colombia** · also [Costa Rica](https://boards.greenhouse.io/infuse/jobs/4766254005), [Brazil](https://boards.greenhouse.io/infuse/jobs/4766253005), [Chile](https://boards.greenhouse.io/infuse/jobs/4766250005) and 31 more · 2+ years · Contract |  | Dec 21 |
 | **FM** | [Copy Writer](https://fm.recruitee.com/o/copy-writer)<br>**US** |  | Dec 21 |
+| **Runware** | [Head of PR & Communi­cations](https://apply.workable.com/j/1608406639)<br>**US, UK, Poland and 3 more** · 8+ years |  | Dec 21 |
 | **E. Breuninger GmbH & Co.** | [CRM Market Activation Manager:in Interna­tional // remote möglich](https://jobs.smartrecruiters.com/EBreuningerGmbHCo/744000168242019)<br>**Germany** · listed in Stuttgart · 5+ years |  | Dec 21 |
-| **Autodesk** | [Lifecycle Marketing Manager](https://jobs.autodesk.com/careers/job/1443155229234)<br>**US (Massach­usetts or Colorado)** · also [US (Massach­usetts)](https://autodesk.eightfold.ai/careers/job/1443155229234) · 5+ years | $78K to $139K | Dec 21 |
 | **Cloud Software Group** | [Lead Programs Manager](https://tibco.wd5.myworkdayjobs.com/cloud_software_group/job/ft-lauderdale-fl/lead-programs-manager_r105169-1)<br>**US** · 7+ years | $116K to $174K | Dec 21 |
+| **Autodesk** | [Senior Manager, Existing Growth](https://autodesk.eightfold.ai/careers/job/1443155229235)<br>**US (Massach­usetts)** · 8+ years | $124K to $221K | Dec 21 |
 | **Hims & Hers Health** | [Lead Copywriter, Performance TV](https://jobs.ashbyhq.com/hims-and-hers/76017361-4a82-450e-bdda-5bd9351e0ce4)<br>**US** · 10+ years | $160K to $185K | Dec 21 |
 | **General Mills** | [Agentic Commerce Strategist](https://genmills.wd1.myworkdayjobs.com/gmi_external_careers/job/minneapolis-mn/agentic-commerce-strategist_10132449)<br>**US** · listed in Minneapolis, MN and 1 more · 8+ years | $111K to $166K | Dec 21 |
 | **Life360** | [Senior Manager, Ad Monetization](https://boards.greenhouse.io/life360/jobs/8996021002)<br>**US** · 7+ years | $167K to $233K | Dec 21 |
 | **RTX** | [Senior Analyst, Social Media (Remote)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/us-nc-remote/senior-analyst--social-media--remote-_01895768)<br>**US (North Carolina)** · 2+ years | $69K to $131K | Dec 21 |
 | **Codekeeper BV** | [Marketing Copywriter](https://codekeeper.applytojob.com/apply/UN0hQ7cTtY/Marketing-Copywriter)<br>**Country not stated** · 3+ years |  | Dec 22 |
 | **Unybrands** | [Senior Creator Partnerships Specialist](https://boards.greenhouse.io/unybrands/jobs/6303880004)<br>**US** · 3+ years |  | Dec 21 |
-| **Runware** | [Growth Marketing Manager](https://apply.workable.com/runware/j/1AFEF37964)<br>**UK, Poland, Sweden and 2 more** · 3+ years |  | Dec 21 |
 | **FM** | [Senior Copy Writer](https://fm.recruitee.com/o/senior-copy-writer)<br>**US** |  | Dec 21 |
-| **Runware** | [Head of PR & Communi­cations](https://apply.workable.com/j/1608406639)<br>**US, UK, Poland and 3 more** · 8+ years |  | Dec 21 |
+| **Runware** | [Content Marketing Manager (SEO)](https://apply.workable.com/j/3076B6D1ED)<br>**UK, Poland, Spain and 2 more** · 5+ years |  | Dec 21 |
 | **Runware** | [Social Media Manager](https://apply.workable.com/j/F7CEF9F40B)<br>**US, UK, Spain and 3 more** · 3+ years |  | Dec 21 |
 | **eMoney Advisor** | [Manager, Events](https://boards.greenhouse.io/emoneyadvisor/jobs/4548363009)<br>**Country not stated** · 5+ years | $90K to $122K | Dec 21 |
 | **Discovered Labs** | [SEO Strategist (Pod Lead)](https://app.dover.com/apply/a4044564-83b1-4700-9726-e9020da4f44e/e4963d23-6b9f-4f9d-a5f4-3b7e8a248594)<br>**Country not stated** | $45K to $70K | Dec 21 |
@@ -501,9 +492,10 @@ Growth, content, brand, social media and communications.
 | **MailerLite** | [Senior Product Marketing Manager](https://mailerlite.recruitee.com/o/sr-product-marketing-manager)<br>**Europe** · 4+ years | $55K to $75K | Dec 21 |
 | **Profitroom SA** | [SEO Specialist](https://profitroom.traffit.com/public/an/f4942e7b405f0772ffcb5c229ec443a77946593d)<br>**Poland** · 2+ years | PLN 7,400 to PLN 11K a month | Dec 21 |
 | **71 Wellness** | [Omni-Channel Marketing Manager - Walmart & Sam's Club (Remote) - 71 Wellness](https://jobdetails.nestle.com/job/Holbrook-Omni-Channel-Marketing-Manager-Walmart-&-Sam&amp;apos;s-Club-%28Remote%29-71-Wellness-NY-11741/1468066433)<br>**US** · listed in Holbrook, NY · 6+ years | $125K to $145K | Dec 21 |
-| **Nestle Operational Services Worldwide SA** | [Omni-Channel Marketing Manager - Walmart & Sam's Club (Remote) - 71 Wellness](https://career2.successfactors.eu/career?career_job_req_id=431907&career_ns=job_listing&company=nestleHRprdBX&rcm_site_locale=en_US)<br>**US** · 6+ years | $125K to $145K | Dec 21 |
+| **Nestlé** | [Omni-Channel Marketing Manager - Walmart & Sam's Club (Remote) - 71 Wellness](https://career2.successfactors.eu/career?career_job_req_id=431907&career_ns=job_listing&company=nestleHRprdBX&rcm_site_locale=en_US)<br>**US** · 6+ years | $125K to $145K | Dec 21 |
 | **Keyfactor** | [Customer Marketing Manager](https://boards.greenhouse.io/keyfactorinc/jobs/6298924004)<br>**US** · 4+ years |  | Dec 21 |
 | **MOVESELL GmbH** | [AI-First Marketing Lead (m/w/d) \| Remote möglich \| Vollzeit](https://join.com/companies/movesell/17059750-ai-first-marketing-lead-m-w-d-oder-remote-moeglich-oder-vollzeit)<br>**Germany** |  | Dec 21 |
+| **Runware** | [Growth Marketing Manager](https://apply.workable.com/j/1AFEF37964)<br>**UK, Poland, Sweden and 2 more** · 3+ years |  | Dec 21 |
 | **Paintgun** | [Brazilian Copywriter - (UGC & Social-First)](https://join.com/companies/paintgun/17059110-brazilian-copywriter-ugc-and-social-first)<br>**Germany** |  | Dec 21 |
 | **Codekeeper BV** | [Content Marketing Strategist](https://codekeeper.applytojob.com/apply/oMAsGja9yJ/Content-Marketing-Strategist)<br>**Country not stated** · 3+ years |  | Dec 21 |
 | **Massive Rocket** | [CRM Manager](https://jobs.lever.co/massive-rocket/095ba806-dc97-408c-a5eb-95d78f026708)<br>**UK** · Contract |  | Dec 21 |
@@ -524,7 +516,7 @@ Growth, content, brand, social media and communications.
 | **Paintgun** | [Mexican Copywriter - (UGC & Social-First)](https://join.com/companies/paintgun/17059109-mexican-copywriter-ugc-and-social-first)<br>**Germany** |  | Dec 21 |
 | **Halo Collar** | [Copywriter](https://halocollar.applytojob.com/apply/QRPfIBSPEe/Copywriter)<br>**US** · 3+ years | $92K to $115K | Dec 19 |
 | **Cloud Software Group** | [Principal Demand Generation Manager](https://tibco.wd5.myworkdayjobs.com/cloud_software_group/job/ft-lauderdale-fl/principal-demand-generation-manager_r105179)<br>**US** · 8+ years | $139K to $208K | Dec 19 |
-| **Virtual Internships** | [Student Marketing Executive (Fully Remote)](https://career.virtualinternships.com/jobs/8915669-student-marketing-executive-fully-remote)<br>**Asia Pacific or Argentina** · 2+ years · Contract |  | Dec 20 |
+| **Virtual Internships** | [Student Marketing Executive (Fully Remote)](https://career.virtualinternships.com/jobs/8915669-student-marketing-executive-fully-remote)<br>**Asia Pacific** · 2+ years · Contract |  | Dec 20 |
 | **Cube Care Company** | [Email & Social Media Marketing Specialist - Full-Time Remote](https://cubecare.bamboohr.com/careers/602)<br>**Philippines** |  | Dec 19 |
 | **Inviso** | [Marketing Project Manager](https://apply.clearcompany.com/inviso?jobId=a6966642-fe38-39e7-ef52-bb72ee9a7746)<br>**US** · 2+ years | $80K to $90K | Dec 18 |
 | **Net Health** | [Revenue Marketing Manager (Growth Marketing Mgr II) - REMOTE](https://recruiting.ultipro.com/net1005/JobBoard/b22acd37-08dd-cbc0-295a-dc154ea3fb93/OpportunityDetail?opportunityId=c1c95417-7bcc-4ecb-ab85-f95b5f5a2bd7)<br>**US** · listed in Pittsburgh, PA · 4+ years | $76K to $95K | Dec 18 |
@@ -554,10 +546,10 @@ Growth, content, brand, social media and communications.
 | **HiBob** | [Senior Global Technology Partner Marketing Manager - EST](https://hibob-e360.careers.hibob.com/jobs/a80fdba8-2ac0-4fa2-a3cd-30e9bc31e553)<br>**US (some states)** · 7+ years | $150K to $190K | Dec 18 |
 | **Rei da Abundancia Mentorias** | [Social Media](https://jobs.recrutei.com.br/rei-da-abundancia-mentorias/vacancy/171250-social-media)<br>**Brazil** · Contract | R$3,000 to R$4,000 a month | Dec 18 |
 | **Exante360, Inc.** | [Marketing Director](https://www.paycomonline.net/v4/ats/web.php/portal/287C459C28BBAFB69ED671B619F5AD56/jobs/149311)<br>**US** · 10+ years | $160K to $190K | Dec 18 |
-| **Digital Insurance LLC.** | [Vice President, Demand Marketing & Intelligence - Remote](https://onedigital.wd504.myworkdayjobs.com/onedigital/job/remote/vice-president--demand-marketing---intelligence---remote_r9743-1)<br>**US** · 12+ years | $200K to $250K | Dec 18 |
+| **OneDigital** | [Vice President, Demand Marketing & Intelligence - Remote](https://onedigital.wd504.myworkdayjobs.com/onedigital/job/remote/vice-president--demand-marketing---intelligence---remote_r9743-1)<br>**US** · 12+ years | $200K to $250K | Dec 18 |
 | **Inductive Automation** | [Marketing Automation Specialist (Remote)](https://jobs.ashbyhq.com/inductive-automation-llc/4d7c84fb-8894-4b2d-9863-aabd4227dba6)<br>**US** · 3+ years | $78K to $87K | Dec 18 |
 | **Definium Therapeutics** | [Director, Corporate Digital & Social Communi­cations](https://boards.greenhouse.io/definiumtherapeutics/jobs/6293837004)<br>**US** · 8+ years | $174K to $236K | Dec 18 |
-| **Evolve Media Group, LLC** | [Senior Media Planner](https://secure2.saashr.com/ta/burrellcg.careers?ShowJob=922887489)<br>**US** · 3+ years | $63K to $73K | Dec 18 |
+| **Burrell Communi­cations Group** | [Senior Media Planner](https://secure2.saashr.com/ta/burrellcg.careers?ShowJob=922887489)<br>**US** · 3+ years | $63K to $73K | Dec 18 |
 | **Kin Insurance** | [Social Media & Community Coordinator](https://jobs.ashbyhq.com/kin/2174eaa1-705b-4def-bd52-5194cf864daa)<br>**US (some states)** | $60K to $68K | Dec 18 |
 | **Lumen Technologies** | [Senior Journey Marketing Manager, Network Infrast­ructure Portfolio](https://careers.lumen.com/careers/job/1133917281895)<br>**US (some states)** · 5+ years | $106K to $141K | Dec 18 |
 | **Servier** | [Executive Director, Head of Marketing (US Oncology)](https://jobs.servier.com/job/Remote-Executive-Director%2C-Head-of-Marketing-%28US-Oncology%29/1381593955)<br>**US** · up to 30% travel · 15+ years | $267K to $333K | Dec 18 |
@@ -567,8 +559,6 @@ Growth, content, brand, social media and communications.
 | **Ognomy** | [Marketing Coordinator](https://jobs.lever.co/ognomy-sleep/f425f115-e551-4e94-ba66-d98b0444f9c5)<br>**US** · listed in Raleigh, NC · 2+ years | $60K to $70K | Dec 18 |
 | **Living Proof** | [Manager, Influencer & Stylist Relations (Remote; NYC or Boston-based preferred)](https://recruiting.paylocity.com/recruiting/jobs/Details/4743924/36524b03-6b49-4c04-a701-7ebb84f1d796)<br>**Country not stated** · 4+ years | $100K to $115K | Dec 18 |
 | **Silverback Strategies** | [SEO Manager (Remote)](https://jobs.lever.co/silverbackstrategies/3d7fe5e7-ad20-4f02-b1da-9998d6c5a7e4)<br>**US** · 3+ years | $75K to $90K | Dec 18 |
-| **Workana** | [Paid Media Specialist (Performance Marketing)](https://apply.workable.com/workana-premium/j/CA6B1DA4FC)<br>**Argentina, Brazil, Peru and 3 more** · 3+ years · Contract |  | Dec 18 |
-| **SEO Sherpa** | [Off-Page SEO & AI Partnerships Manager](https://apply.workable.com/seosherpa/j/B0AC0D6C25)<br>**Philippines, South Africa, Egypt and 3 more** |  | Dec 18 |
 | **AegisAI** | [Head of Product Marketing](https://jobs.ashbyhq.com/aegis-ai/54b01bc0-34bf-4a8d-9f9a-8a8ee67efc8d)<br>**Country not stated** · 8+ years |  | Dec 18 |
 | **Voyageur Group** | [Digital Media Manager](https://ats.rippling.com/voyageur-group/jobs/93e3d6c4-62bc-4120-b5a1-ab635ec2d314)<br>**US** · 1+ years |  | Dec 18 |
 | **Netrix Global** | [Marketing Manager](https://netrix-global.breezy.hr/p/1f91ce7dd135-marketing-manager)<br>**Country not stated** · 5+ years |  | Dec 18 |
@@ -577,6 +567,7 @@ Growth, content, brand, social media and communications.
 | **Turnitin** | [Product Marketing Manager, Adoption Programs (UK Remote)](https://jobs.smartrecruiters.com/TurnitinLLC/744000167970299)<br>**UK** · listed in Manchester and 3 more · 5+ years |  | Dec 18 |
 | **Scale Media** | [Sr. Manager, CRO & Site Experience](https://scalemedia.applytojob.com/apply/JJAcBxKFVT/Sr-Manager-CRO-Site-Experience)<br>**Country not stated** · 4+ years |  | Dec 18 |
 | **Grupo RBS** | [Especialista em Monetização Digital](https://gruporbs.gupy.io/jobs/13042404)<br>**Brazil** |  | Dec 18 |
+| **Workana** | [Paid Media Specialist (Performance Marketing)](https://apply.workable.com/j/CA6B1DA4FC)<br>**Argentina, Brazil, Peru and 3 more** · 3+ years · Contract |  | Dec 18 |
 | **Tiger Data (creators of TimescaleDB)** | [Staff Product Marketing Manager](https://jobs.ashbyhq.com/TigerData/e21be11e-75b2-4b5e-bab7-9df3af1abc47)<br>**US** · 8+ years |  | Dec 18 |
 | **Equality Fund** | [Advisor, Content & Engagement](https://equalityfund.bamboohr.com/careers/122)<br>**Country not stated** · 3+ years |  | Dec 18 |
 | **Overstory** | [Events Manager](https://jobs.ashbyhq.com/overstory/127365dc-0b6c-4ca9-9764-39a276f22bed)<br>**US** · 3+ years |  | Dec 18 |
@@ -584,6 +575,7 @@ Growth, content, brand, social media and communications.
 | **AvantStay** | [Creative Director, Social Media](https://careers.kula.ai/avantstay/71168)<br>**US, UK, Mexico and 5 more** |  | Dec 18 |
 | **Neighbor** | [Performance Marketing Lead](https://jobs.lever.co/neighbor/72a6c2b5-3fab-4a96-ba4e-02911d1c105c)<br>**US (Utah)** · 5+ years |  | Dec 18 |
 | **Aeroflow Health** | [Partnerships Marketing Manager - Remote Opportunity](https://recruiting.ultipro.com/aer1003arfl/JobBoard/8ac052e6-225b-46cd-8508-eb54bfdc4f3c/OpportunityDetail?opportunityId=13db7f9f-415b-46fa-aec9-8828ba83346c)<br>**US** · listed in Asheville, NC · 6+ years |  | Dec 18 |
+| **SEO Sherpa** | [Off-Page SEO & AI Partnerships Manager](https://apply.workable.com/j/B0AC0D6C25)<br>**Philippines, South Africa, Egypt and 3 more** |  | Dec 18 |
 | **Doximity** | [Director, Campaign Management, Auction](https://boards.greenhouse.io/doximity/jobs/8486597)<br>**US** · 5+ years |  | Dec 18 |
 | **Adfix** | [Lead Media Buyer, Meta (Senior)](https://apply.workable.com/j/3749EBA5EE)<br>**Romania, Ukraine, Poland and 3 more** · 5+ years |  | Dec 18 |
 | **EKWA MARKETING.** | [Marketing Success Manager: Sri Lanka (Remote)](https://ekwamarketinginc.applytojob.com/apply/k9sJXsI9S7/Marketing-Success-Manager-Sri-Lanka-Remote)<br>**Sri Lanka** · 1+ years |  | Dec 18 |
@@ -612,13 +604,12 @@ Growth, content, brand, social media and communications.
 | **HH Global** | [Brand Partnership and Seeding Manager](https://jobs.dayforcehcm.com/en-US/hhglobal/CANDIDATEPORTAL/jobs/28033)<br>**US** · 5+ years | $125K to $135K | Dec 18 |
 | **WK Kellogg Co** | [Senior Manager Pureplay - TikTok Shop](https://career4.successfactors.com/career?career_job_req_id=18581&career_ns=job_listing&company=CCProd&rcm_site_locale=en_US)<br>**US** · listed in Battle Creek, MI · 6+ years | $144K to $180K | Dec 18 |
 | **Foxelli Group** | [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://jobs.ashbyhq.com/foxelligroup/09618593-b543-42bb-99e3-82950af88ec8)<br>**EU** | €1,600 a month | Dec 18 |
-| **MATOLUX GMBH** | [Creative Strategist im E-Commerce (m/w/d)](https://join.com/companies/mato-lighting/17051260-creative-strategist-im-e-commerce-m-w-d)<br>**Germany** | €45K | Dec 18 |
-| **Kooth** | [Director, Public and Partner Marketing](https://apply.workable.com/koothjobs/j/A6297B3C65)<br>**US** · 7+ years | $150K | Dec 18 |
+| **MATO** | [Creative Strategist im E-Commerce (m/w/d)](https://join.com/companies/mato-lighting/17051260-creative-strategist-im-e-commerce-m-w-d)<br>**Germany** | €45K | Dec 18 |
 | **Wpromote** | [Associate Director, Performance Creative](https://jobs.lever.co/wpromote/5bf275e8-72ff-450a-b6db-ed34431ed663)<br>**US** · 5+ years | $93K to $105K | Dec 18 |
 | **Avalon Consulting Group** | [Digital Account Director](https://recruiting.paylocity.com/recruiting/jobs/Details/4743634/297ee17a-7b48-4599-b8ac-6edf736a4853)<br>**US** · listed in Washington · 5+ years | $90K to $110K | Dec 18 |
 | **Monks** | [Associate Director, Media Strategy (Remote)](https://www.monks.com/careers/6293803004/job?gh_jid=6293803004)<br>**US** · 7+ years | $105K to $125K | Dec 17 |
 | **Sophos** | [Global Events Manager](https://jobs.ashbyhq.com/sophos/75c4e59d-22e9-4739-904a-ae28ec41339e)<br>**US** · up to 40% travel · 3+ years | $101K to $169K | Dec 17 |
-| **Race Communi­cation** | [Demand Generation Manager](https://apply.workable.com/racecommunications/j/59BC401825)<br>**US (some states)** | $80K to $90K | Dec 17 |
+| **Kooth** | [Director, Public and Partner Marketing](https://apply.workable.com/j/A6297B3C65)<br>**US** · 7+ years | $150K | Dec 17 |
 | **OLIPOP** | [Director, Integrated Media](https://boards.greenhouse.io/olipop/jobs/8238352003)<br>**Country not stated** · 12+ years | $160K to $185K | Dec 17 |
 | **Stryker** | [Sr. Product Marketing Manager - Remote](https://stryker.wd1.myworkdayjobs.com/strykercareers/job/fremont-california/sr-product-marketing-manager---remote_r578307)<br>**US** · listed in Fremont, CA and 3 more · up to 30% travel · 6+ years | $103K to $222K | Dec 17 |
 | **Movement Strategy** | [Account Manager](https://boards.greenhouse.io/movementstrategy/jobs/6264784004)<br>**US** · 2+ years | $80K to $85K | Dec 17 |
@@ -629,7 +620,8 @@ Growth, content, brand, social media and communications.
 | **Remarcable** | [Marketing Operations Manager](https://jobs.ashbyhq.com/remarcable-inc/0a9dd62d-4e65-4976-85c7-2fc49653ed1b)<br>**US** · 4+ years | $105K to $125K | Dec 17 |
 | **Bonterra** | [Digital Journey Designer](https://bonterra.wd1.myworkdayjobs.com/bonterratech/job/remote-united-states/digital-journey-designer_r2026-0521)<br>**US** | $79K to $90K | Dec 17 |
 | **Revolution Medicines** | [Senior Director, Corporate Affairs, Canada](https://www.revmed.com/careers-list?gh_jid=8238193003)<br>**Canada** · 10+ years | C$218K to C$273K | Dec 17 |
-| **HEIMPLANET** | [Sr. Strategic Marketing Manager](https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/morton-grove-illinois/sr-strategic-marketing-manager_r51935)<br>**US** · listed in Morton Grove, IL and 1 more · 10+ years | $145K to $165K | Dec 17 |
+| **Xylem** | [Sr. Strategic Marketing Manager](https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/morton-grove-illinois/sr-strategic-marketing-manager_r51935)<br>**US** · listed in Morton Grove, IL and 1 more · 10+ years | $145K to $165K | Dec 17 |
+| **Race Communi­cation** | [Demand Generation Manager](https://apply.workable.com/j/59BC401825)<br>**US (some states)** · 4+ years | $80K to $90K | Dec 17 |
 | **Tinuiti** | [Senior Manager, TV, Video, Audio & Display](https://tinuiti.wd12.myworkdayjobs.com/tinuiti/job/usa---remote/senior-manager--tv--video--audio---display_r26_1022)<br>**US** · 7+ years | $120K to $140K | Dec 17 |
 | **Guardant Health** | [Senior Director, Advocacy and Alliance Development](https://gh.wd1.myworkdayjobs.com/gh/job/remote---open-position-usa/senior-director--advocacy-and-alliance-development_r-101669)<br>**US** · listed in Palo Alto, CA · 12+ years | $208K to $286K | Dec 17 |
 | **Blueland** | [Senior Manager of Product Marketing](https://boards.greenhouse.io/blueland/jobs/4558147009)<br>**US** · 5+ years · Temporary | $63 an hour | Dec 17 |
@@ -638,7 +630,7 @@ Growth, content, brand, social media and communications.
 | **Encoura** | [Product Marketing Manager](https://boards.greenhouse.io/encoura/jobs/4544592009)<br>**US** · 5+ years | $100K to $120K | Dec 17 |
 | **Helium 10** | [Senior Content Strategist](https://boards.greenhouse.io/helium10/jobs/6299194004)<br>**US** · 5+ years | $90K to $105K | Dec 17 |
 | **Alkami Technology** | [Director, Demand Generation](https://alkami.wd12.myworkdayjobs.com/alkami/job/us-remote/director--demand-generation_jr-000979)<br>**US (some states)** · 7+ years | $180K to $200K | Dec 17 |
-| **Talkspace Corporate** | [Manager, Provider Directory Growth](https://www.talkspace.com/careers/job?gh_jid=6298892004)<br>**US** · listed in New York, NY · 5+ years | $125K to $140K | Dec 17 |
+| **Talkspace** | [Manager, Provider Directory Growth](https://www.talkspace.com/careers/job?gh_jid=6298892004)<br>**US** · listed in New York, NY · 5+ years | $125K to $140K | Dec 17 |
 | **Elite Technology** | [Senior Manager, Marketing Automation and Revenue Activation](https://boards.greenhouse.io/elitetechnology/jobs/5514184008)<br>**US (some provinces)** · 10+ years | $144K to $160K | Dec 17 |
 | **Technolo­gyAdvice** | [AI Content Creator](https://technologyadvice.com/careers/opportunities/6295987004?gh_jid=6295987004)<br>**US** | $75K to $100K | Dec 17 |
 | **Blueprint Test Prep** | [Product Marketing Associate](https://boards.greenhouse.io/blueprinttestprep/jobs/5320817007)<br>**US** · 2+ years | $75K to $85K | Dec 17 |
@@ -701,13 +693,13 @@ Growth, content, brand, social media and communications.
 | **Genpact** | [Sr. Manager - Brand 4D](https://genpact.wd108.myworkdayjobs.com/external_careers/job/1401-g-india-14-45-uppal-stpi-hyderabad/sr-manager---brand-4d_jr10041698)<br>**India** · listed in Hyderabad |  | Dec 17 |
 | **Apheris** | [Senior Scientific & Product Marketing Manager](https://apheris.jobs.personio.de/job/2941570)<br>**Country not stated** · 3+ years |  | Dec 17 |
 | **Big Sea** | [Project Manager (Marketing)](https://apply.workable.com/j/CE66E846F9)<br>**US** · 3+ years |  | Dec 17 |
-| **IDB LLC** | [Head of Demand Generation & Customer Growth](https://ipinfo.applytojob.com/apply/ZiHuZcN08n/Head-Of-Demand-Generation-Customer-Growth)<br>**US** · 10+ years |  | Dec 17 |
+| **IPinfo** | [Head of Demand Generation & Customer Growth](https://ipinfo.applytojob.com/apply/ZiHuZcN08n/Head-Of-Demand-Generation-Customer-Growth)<br>**US** · 10+ years |  | Dec 17 |
 | **O3 Solutions** | [Marketing Director](https://ats.rippling.com/o3-solutions/jobs/40075530-36d5-48fb-a164-6e1a6fa38839)<br>**US** |  | Dec 17 |
 | **Silverback Strategies** | [Senior Paid Media Manager (Remote)](https://jobs.lever.co/silverbackstrategies/15bfbcb7-22a2-4ac7-b945-ea50818cd90f)<br>**US** · 5+ years | $90K to $115K | Dec 18 |
-| **MATOLUX GMBH** | [Influencer & Social Media Manager im E-Commerce (m/w/d)](https://join.com/companies/mato-lighting/17051264-influencer-und-social-media-manager-im-e-commerce-m-w-d)<br>**Germany** · 2+ years | €45K | Dec 18 |
+| **MATO** | [Influencer & Social Media Manager im E-Commerce (m/w/d)](https://join.com/companies/mato-lighting/17051264-influencer-und-social-media-manager-im-e-commerce-m-w-d)<br>**Germany** · 2+ years | €45K | Dec 18 |
 | **Liftoff Campaigns** | [Advertising Associate](https://ats.rippling.com/liftoff-campaigns-llc/jobs/5af3da32-22b4-4aa3-9852-0a1855e4bc19)<br>**US** · 1+ years | $65K to $70K | Dec 17 |
-| **Kooth** | [VP, Public and Partner Marketing](https://apply.workable.com/koothjobs/j/C9E3CD84D6)<br>**US** · 10+ years | $200K | Dec 17 |
 | **Remarcable** | [Demand Generation Manager](https://jobs.ashbyhq.com/remarcable-inc/93a64d55-d935-4b97-8a67-8f78f45d8abb)<br>**US** · 4+ years | $115K to $135K | Dec 17 |
+| **Kooth** | [Marketing Operations Manager, Web & MarTech](https://apply.workable.com/j/A5A034D991)<br>**US** · 5+ years | $110K to $125K | Dec 17 |
 | **Tinuiti** | [Manager, TV, Video, Audio & Display](https://tinuiti.wd12.myworkdayjobs.com/tinuiti/job/usa---remote/manager--tv--video--audio---display_r26_1001)<br>**US** · 5+ years | $100K to $120K | Dec 17 |
 | **Monks** | [Associate Director, SEM (Remote)](https://www.monks.com/careers/6296625004/job?gh_jid=6296625004)<br>**US** · 5+ years | $105K to $125K | Dec 17 |
 | **Sophos** | [Sr. Channel Marketing Manager, North America](https://jobs.ashbyhq.com/sophos/540f5eda-1ffb-401b-ac3c-f25193a84924)<br>**US** · 6+ years | $113K to $189K | Dec 17 |
@@ -721,12 +713,11 @@ Growth, content, brand, social media and communications.
 | **350.org** | [Communi­cations Specialist-Indonesia](https://350.bamboohr.com/careers/73)<br>**Indonesia** · 5+ years |  | Dec 17 |
 | **Silverback Strategies** | [Paid Media Manager (Remote)](https://jobs.lever.co/silverbackstrategies/7169b707-d459-4a11-bad9-05a0bf8432e7)<br>**US** · 3+ years | $80K to $90K | Dec 18 |
 | **Liftoff Campaigns** | [Advertising Manager](https://ats.rippling.com/liftoff-campaigns-llc/jobs/2ac0bdee-4986-4a20-ac5e-41c05da01c92)<br>**US** · 5+ years | $90K to $100K | Dec 17 |
-| **Kooth** | [Marketing Operations Manager, Web & MarTech](https://apply.workable.com/koothjobs/j/A5A034D991)<br>**US** · 5+ years | $110K to $125K | Dec 17 |
+| **Kooth** | [VP, Public and Partner Marketing](https://apply.workable.com/j/C9E3CD84D6)<br>**US** · 10+ years | $200K | Dec 17 |
 | **DEPT** | [Senior Account Manager, Retail Search](https://boards.greenhouse.io/dept/jobs/8489739)<br>**US (some time zones)** · 4+ years | $75K to $100K | Dec 17 |
 | **CSuite Content** | [Senior Executive Writer & LinkedIn Strategist](https://apply.workable.com/j/C9725FF7E5)<br>**Canada** · 5+ years | C$85K to C$110K | Dec 17 |
 | **Garage Door Marketing Lab** | [Paid Ads Expert (CRO Specialist, Google Search PPC)](https://www.careers-page.com/garage-door-marketing-lab/job/5WR833X3)<br>**India or Philippines** · 3+ years | $11 to $17 an hour | Dec 17 |
 | **Wealth Enhancement Group** | [Sr Conversion Rate Optimization Specialist](https://wealthenhancement.wd1.myworkdayjobs.com/weg_careers/job/remote/sr-conversion-rate-optimization-specialist_r-102921)<br>**US** · 6+ years | $100K to $115K | Dec 16 |
-| **Prosci** | [Product Marketer, AI Solutions](https://apply.workable.com/prosci/j/9A3B74DCB4)<br>**US** · 7+ years | $120K to $150K | Dec 16 |
 | **EverCommerce** | [EverPro - Marketing Operations Manager (US Remote)](https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/remote--us/everpro---marketing-operations-manager--us-remote-_r-106781)<br>**US** · 3+ years | $115K to $140K | Dec 16 |
 | **Databento** | [Head of Marketing](https://boards.greenhouse.io/databento/jobs/8497231)<br>**US** · listed in Boston, MA · 7+ years | $151K to $220K | Dec 16 |
 | **Thyme Care** | [Senior Manager, Member Engagement Campaigns](https://jobs.ashbyhq.com/thyme-care/3556eec3-832f-4f72-896f-f4cbe48ed536)<br>**US** · 5+ years | $153K to $180K | Dec 16 |
@@ -734,6 +725,7 @@ Growth, content, brand, social media and communications.
 | **Wolters Kluwer** | [Digital Marketing Manager - Remote USA](https://wk.wd3.myworkdayjobs.com/external/job/usa-ny-remote/digital-marketing-manager---remote-usa_r0061792)<br>**US** · 4+ years | $90K to $157K | Dec 16 |
 | **Signifyd** | [Demand Generation Manager](https://boards.greenhouse.io/signifyd95/jobs/8488241)<br>**US** · 5+ years | $80K to $125K | Dec 16 |
 | **DEPT** | [Manager, Media Planning & Strategy](https://boards.greenhouse.io/dept/jobs/8497014)<br>**US (some time zones)** · 4+ years | $75K to $95K | Dec 16 |
+| **Prosci** | [Product Marketer, AI Solutions](https://apply.workable.com/j/9A3B74DCB4)<br>**US** · 7+ years | $120K to $150K | Dec 16 |
 | **Guild Mortgage** | [Marketing Manager, Consumer Direct and Portfolio Retention](https://recruiting.ultipro.com/GUI1001/JobBoard/634382fd-6424-ec1b-8e37-2aa4ce4c10de/OpportunityDetail?opportunityId=03b02552-8c62-4ae0-9a6b-af6b7e5e6c58)<br>**US** · 5+ years | $73K to $92K | Dec 16 |
 | **RTX** | [Senior Manager, Change Management Program Engagement Lead](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/us-ct-remote/senior-manager--change-management-program-engagement-lead_01895081)<br>**US (Connecticut)** · up to 25% travel · 8+ years | $132K to $252K | Dec 16 |
 | **ABC Financial** | [Paid Marketing Manager](https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/ontario-canada/paid-marketing-manager_req-1697)<br>**Canada** · listed in Ontario and 2 more | C$97K to C$118K | Dec 16 |
@@ -742,7 +734,7 @@ Growth, content, brand, social media and communications.
 | **MediSpend** | [Manager, Marketing Operations & Revenue Technology](https://boards.greenhouse.io/medispend/jobs/4765229005)<br>**US** | $100K to $130K | Dec 16 |
 | **Syndio** | [Staff Research & Narrative Distribution](https://synd.io/careers?gh_jid=6296851004)<br>**US** · 5+ years | $144K to $180K | Dec 16 |
 | **FloatMe** | [Marketing Analyst](https://jobs.ashbyhq.com/FloatMe/1927763f-6bf8-4fcd-9413-3acd40edba4d)<br>**US** · 5+ years | $120K to $140K | Dec 16 |
-| **VC Lab** | [Agentic Growth & Conversion Specialist (Remote)](https://jobs.lever.co/decilegroup/9e83d6f7-5d32-4a70-a4d9-6821afefa793)<br>**US (some time zones)** | $60K to $130K | Dec 16 |
+| **Decile Group** | [Agentic Growth & Conversion Specialist (Remote)](https://jobs.lever.co/decilegroup/9e83d6f7-5d32-4a70-a4d9-6821afefa793)<br>**US (some time zones)** | $60K to $130K | Dec 16 |
 | **First American** | [Retention and Product Strategy Analyst](https://firstam.wd1.myworkdayjobs.com/firstamericancareers/job/usa-california-remote/retention-and-product-strategy-analyst_r059935)<br>**US (California)** · 3+ years | $74K to $99K | Dec 16 |
 | **Technolo­gyAdvice** | [SEO and AEO Specialist](https://technologyadvice.com/careers/opportunities/6283984004?gh_jid=6283984004)<br>**US** · 3+ years | $70K to $90K | Dec 16 |
 | **SecureW2** | [Senior Field Marketing Manager](https://securew2.bamboohr.com/careers/51)<br>**US** · listed in Seattle, WA · up to 40% travel · 5+ years | $130K | Dec 16 |
@@ -767,8 +759,8 @@ Growth, content, brand, social media and communications.
 | **Ethos Technologies** | [Staff Growth Manager, New Products](https://boards.greenhouse.io/ethoslife/jobs/8983746002)<br>**US** · 6+ years | $127K to $223K | Dec 16 |
 | **One Acre Fund** | [Digital Growth and Fundraising Lead](https://oneacrefund.org/vacancies?gh_jid=8476156)<br>**US** · 8+ years |  | Dec 17 |
 | **Clarius Group** | [Senior Marketing Manager (w/m/d) befristet auf 6 Monate](https://clarius.jobs.personio.de/job/2940833)<br>**Germany** · listed in Eschborn |  | Dec 17 |
-| **GAIN** | [Link Building Specialist](https://apply.workable.com/thisisgain/j/13315BE5FE)<br>**Philippines** · Contract |  | Dec 17 |
 | **ScalingCraft Solutions** | [Google Ads Specialist](https://scalingcraft.zohorecruit.com/jobs/Careers/843265000001829014/Google-Ads-Specialist)<br>**Country not stated** · 1+ years |  | Dec 17 |
+| **GAIN** | [Link Building Specialist](https://apply.workable.com/j/13315BE5FE)<br>**Philippines** · Contract |  | Dec 17 |
 | **SKELAR** | [Reputation Manager](https://jobs.ashbyhq.com/skelar/c0734f1c-a1cb-4510-a0a5-7c898d40a9c5)<br>**Ukraine** · 2+ years |  | Dec 17 |
 | **STAFFVIRTUAL** | [Digital Marketing and Campaign Specialist 1 (Remote)](https://www.careers-page.com/staffvirtualph/job/7X783785)<br>**Philippines** · 3+ years |  | Dec 17 |
 | **ZOLL LifeVest** | [Temporary Marketing Staff](https://zoll.wd5.myworkdayjobs.com/zollmedicalcorp/job/tokyo-japan/temporary-marketing-staff_r21156)<br>**Japan** · listed in Tokyo · Temporary |  | Dec 17 |
@@ -780,7 +772,6 @@ Growth, content, brand, social media and communications.
 | **Panacea Financial** | [Senior Product Marketing Manager, Individual Doctor Products](https://ats.rippling.com/panacea-financial-careers/jobs/010f4cd8-2d5d-4dcf-b7ca-0bd0038e7035)<br>**US** · 5+ years |  | Dec 16 |
 | **NextGen Healthcare** | [Sr. Specialist II, Tradeshow & Event Management](https://nextgen.wd5.myworkdayjobs.com/nextgen_careers/job/remote-ga/sr-specialist-ii--tradeshow---event-management_r-101865)<br>**US (Georgia)** · up to 35% travel · 7+ years |  | Dec 16 |
 | **AcuityMD** | [Senior Field Marketing Manager (Mktg 325)](https://boards.greenhouse.io/acuitymd/jobs/6297192004)<br>**US** · listed in Boston, MA · 7+ years |  | Dec 16 |
-| **AutoVitals** | [Demand Generation Specialist](https://apply.workable.com/autovitals/j/95D1331D07)<br>**US** |  | Dec 16 |
 | **Every** | [Content & Social Media Lead](https://jobs.ashbyhq.com/every-io/59c8d3a3-cadc-45dd-94dd-00876f7cfd6f)<br>**US** |  | Dec 16 |
 | **Power Digital** | [Programmatic Senior Media Manager, Healthcare](https://boards.greenhouse.io/powerdigitalmarketing/jobs/5329400007)<br>**Argentina, Brazil or Mexico** · 2+ years |  | Dec 16 |
 | **Multiplier Holdings** | [Portfolio Growth Marketing Expert](https://jobs.ashbyhq.com/multiplier-holdings/62c9a82d-bad7-42d4-b787-7a0398ff3b71)<br>**UK** |  | Dec 16 |
@@ -791,10 +782,11 @@ Growth, content, brand, social media and communications.
 | **VIERLIVE** | [A&R/Business Developer - London/​Europe (Remote)](https://vier.freshteam.com/jobs/2URCNyYRlhR8/a-r-business-developer-london-europe-remote)<br>**Europe** · 5+ years |  | Dec 16 |
 | **TENTENS Tech** | [Reputation Manager](https://jobs.ashbyhq.com/tentens-tech/707764de-26b1-465c-b141-1982c282768a)<br>**Ukraine** · 2+ years |  | Dec 16 |
 | **Playlist** | [Lead AEO Marketing Manager](https://jobs.ashbyhq.com/ff9aed0a-282f-436c-9e4b-9dfb235f822c/c2129374-e0c9-4c08-a1ad-06dfcd251ec4)<br>**US** · 3+ years |  | Dec 16 |
+| **AutoVitals** | [Demand Generation Specialist](https://apply.workable.com/j/95D1331D07)<br>**US** · 3+ years |  | Dec 16 |
 | **Harbor Freight Tools** | [Communi­cations Coordinator - Temp LOA Coverage (Remote)](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?jobid=1445762&PageType=JobDetails&partnerid=26281&siteid=6660)<br>**US (California)** · Temporary |  | Dec 16 |
 | **Sophos** | [Product Marketing Manager, Network Security](https://jobs.ashbyhq.com/sophos/467d1a4e-0565-4269-8644-f2ecd953b5d3)<br>**UK** · also [US](https://jobs.ashbyhq.com/sophos/3378658d-8d19-45f7-ace7-1152a19748e4), [Canada](https://jobs.ashbyhq.com/sophos/03b5f839-e654-4144-ab8e-54f261637c85) · 3+ years |  | Dec 16 |
 | **Propellic** | [Paid Media Manager](https://careers.kula.ai/propellic/70983)<br>**US or Canada** · 2+ years |  | Dec 16 |
-| **Dotworld** | [Affiliate Manager](https://dotworld.teamtailor.com/jobs/8898420-affiliate-manager)<br>**Europe** · Contract |  | Dec 16 |
+| **Dotworld** | [Affiliate Manager](https://dotworld.teamtailor.com/jobs/8898420-affiliate-manager)<br>**Europe** · 4+ years · Contract |  | Dec 16 |
 | **Kuali** | [Proposal Writer](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0879c591b0187fcf3890a3000&id=8a78859fa2397f4601a27f7cb908587d)<br>**US** · 3+ years |  | Dec 16 |
 | **Learntastic** | [SEO Specialist - AI SEO, Link Building & Community Engagement](https://learntastic.applytojob.com/apply/uNVkQ9B1pw/SEO-Specialist-AI-SEO-Link-Building-Community-Engagement)<br>**Country not stated** · 5+ years |  | Dec 16 |
 | **KLUUU** | [Praktikum Marketing & Growth (m/w/d)](https://join.com/companies/kluuucom/17046905-praktikum-marketing-und-growth-m-w-d)<br>**Germany** |  | Dec 16 |
@@ -819,8 +811,8 @@ Growth, content, brand, social media and communications.
 | **Dexcom** | [HCP Omnichannel Marketing Specialist, G-Series](https://dexcom.wd1.myworkdayjobs.com/dexcom/job/san-diego-california/hcp-omnichannel-marketing-specialist--g-series_jr122402)<br>**US** · listed in San Diego, CA · 2+ years | $74K to $95K | Dec 16 |
 | **GiveDirectly** | [Social Content Producer (Manager)](https://boards.greenhouse.io/givedirectly/jobs/4764689005)<br>**US, UK or Kenya** · 3+ years | $100K | Dec 16 |
 | **Go Vocal** | [Product Marketing Lead](https://govocal.recruitee.com/o/product-marketing-lead)<br>**Country not stated** | €65K to €75K | Dec 16 |
-| **Shameless Foods** | [Creator Community Manager, TikTok Shop & Trybe](https://apply.workable.com/shameless-foods/j/E4EECBA0C1)<br>**US** | $80K to $100K | Dec 15 |
 | **EXOS** | [Regional Communi­cations & Marketing Manager - Bay Area](https://exos.wd501.myworkdayjobs.com/exoscareers/job/remote---ca/regional-communications---marketing-manager---bay-area_26-2302)<br>**US (California)** · 4+ years | $85K to $90K | Dec 15 |
+| **Shameless Foods** | [Creator Community Manager, TikTok Shop & Trybe](https://apply.workable.com/j/E4EECBA0C1)<br>**US** · 2+ years | $80K to $100K | Dec 15 |
 | **Pacific Environment** | [Senior Director of Communi­cations](https://jobs.lever.co/pacific-environment/136ea382-b68a-4442-9caf-4c356eb91a2f)<br>**US** · 10+ years | $145K to $155K | Dec 15 |
 | **829 Studios** | [Senior Media Buyer](https://jobs.ashbyhq.com/829studios/d83b1e9c-926b-49b9-8a4a-0ec354814e5f)<br>**US (some states)** · 5+ years | $90K to $110K | Dec 15 |
 | **Optum** | [Journey Orchest­ration Team Lead - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2406549&lang=en)<br>**US** · 1+ years | $92K to $164K | Dec 15 |
@@ -845,7 +837,6 @@ Growth, content, brand, social media and communications.
 | **Hightouch** | [Senior Product Marketing Manager, Agentic Marketing](https://jobs.ashbyhq.com/hightouch-inc/9ed79aa8-27d0-46f7-a876-dc93ab7c041e)<br>**North America** · 6+ years | $155K to $210K | Dec 15 |
 | **Ferguson** | [Lifecycle Marketing Strategist](https://ferguson.wd1.myworkdayjobs.com/ferguson_experienced/job/remote/lifecycle-marketing-strategist_r-142839)<br>**US** | $4,767 to $7,625 a month | Dec 15 |
 | **Perdoceo Education Corporation** | [Senior Director Marketing - Paid Media](https://myjobs.adp.com/pec/cx/job-details?reqId=5001237425206)<br>**US** · 10+ years | $115K to $175K | Dec 15 |
-| **Right Hook Digital** | [Growth Strategist - Remote](https://apply.workable.com/righthookdigital/j/5F0667098B)<br>**US** · listed in Nashville, TN · 3+ years | $90K to $110K | Dec 15 |
 | **LocaliQ** | [Account Manager - Local Markets](https://jobs.dayforcehcm.com/en-US/gannett/LocalIQ/jobs/92907)<br>**US** · 3+ years | $50K to $55K | Dec 15 |
 | **USA TODAY Co.** | [Sr. Search Strategist](https://jobs.dayforcehcm.com/en-US/gannett/CANDIDATEPORTAL/jobs/92900)<br>**US** · 5+ years | $70K to $85K | Dec 15 |
 | **Qualtrics** | [Senior Product Marketing Manager, Voice of Patient](https://www.qualtrics.com/careers/us/en/job/8487662?gh_jid=8487662)<br>**US** · 10+ years | $175K to $231K | Dec 15 |
@@ -856,7 +847,7 @@ Growth, content, brand, social media and communications.
 | **Fetch** | [Associate Creative Director, Copy](https://jobs.gem.com/fetch/am9icG9zdDpspjoN-rkh7X9up52E0w4p)<br>**US** | $104K to $123K | Dec 15 |
 | **Sophie Society** | [Creator Growth Lead, TikTok Shop](https://sophiesociety-1744788360.teamtailor.com/jobs/8889966-creator-growth-lead-tiktok-shop)<br>**Argentina** · 2+ years | $1,500 to $2,000 a month | Dec 15 |
 | **Pets Nature GmbH** | [E-Commerce Manager (m/w/d) Onlineshop und digitales Wachstum \| Vollzeit \| ab sofort](https://join.com/companies/petsnature/17046044-e-commerce-manager-m-w-d-onlineshop-und-digitales-wachstum-oder-vollzeit-oder-ab-sofort)<br>**Germany** |  | Dec 16 |
-| **Uplifts GmbH: Shopify-/ CRO-Agentur** | [E-Commerce Consultant (m/w/d) Remote oder vor Ort](https://join.com/companies/uplifts/17044759-e-commerce-consultant-m-w-d-remote-oder-vor-ort-in-duesseldorf)<br>**Germany** |  | Dec 16 |
+| **Uplifts** | [E-Commerce Consultant (m/w/d) Remote oder vor Ort](https://join.com/companies/uplifts/17044759-e-commerce-consultant-m-w-d-remote-oder-vor-ort-in-duesseldorf)<br>**Germany** |  | Dec 16 |
 | **Acadia** | [Senior Retail Media Manager - Amazon and Marketplaces](https://www.paycomonline.net/v4/ats/web.php/portal/893B44591468A5EA4D9C69348FDAFAEA/jobs/360106)<br>**US** · 3+ years |  | Dec 16 |
 | **Multiplier** | [Senior Community Manager](https://careers.kula.ai/usemultiplier/70957)<br>**US (New York)** · 5+ years |  | Dec 16 |
 | **Planet A** | [Brand & Storytelling Associate (m/f/d)](https://join.com/companies/planet-a/17044984-brand-and-communications-associate-m-f-d)<br>**Germany** · Contract |  | Dec 16 |
@@ -864,17 +855,16 @@ Growth, content, brand, social media and communications.
 | **ZenDev** | [Paid Media Specialist](https://zendev.talentlyft.com/jobs/paid-media-specialist-cmKX)<br>**Country not stated** · 3+ years |  | Dec 16 |
 | **Governikus** | [Communi­cations Manager (m/w/d)](https://governikus.jobs.personio.de/job/2938048)<br>**Germany** · listed in Bremen |  | Dec 16 |
 | **hurra.com** | [(Senior) Paid Social Advertising Specialist (m/w/d)](https://join.com/companies/hurra/17043607-senior-paid-social-advertising-specialist-m-w-d)<br>**Germany** · 3+ years |  | Dec 16 |
-| **Workana** | [Senior Creative Strategist - Meta Ads \| E-commerce DTC](https://apply.workable.com/workana-premium/j/4011C2AA99)<br>**Mexico** · Contract |  | Dec 15 |
 | **Fox** | [Marketing Lead](https://fox.wd1.myworkdayjobs.com/domestic/job/toronto-canada/marketing-lead_r50034699)<br>**Canada** · listed in Toronto · also [US](https://fox.wd1.myworkdayjobs.com/domestic/job/usa---remote/marketing-lead_r50034625) · 7+ years |  | Dec 15 |
 | **Life360** | [Director, Integrated Marketing - Germany](https://boards.greenhouse.io/life360/jobs/8987670002)<br>**UK** · 10+ years |  | Dec 15 |
 | **SkillBench** | [Head of Marketing](https://jobs.gem.com/skillbench-com/am9icG9zdDpHrEEKE4dd3oshAVL6EsDg)<br>**US** · 5+ years |  | Dec 15 |
-| **PerformYard** | [Creative Strategy Manager](https://apply.workable.com/performyard/j/B9DD1EE8D9)<br>**US** · listed in Arlington, VA · 2+ years |  | Dec 15 |
 | **Power Digital** | [Creative Director, Fashion](https://boards.greenhouse.io/powerdigitalmarketing/jobs/5327900007)<br>**US** · 7+ years |  | Dec 15 |
+| **Workana** | [Senior Creative Strategist - Meta Ads \| E-commerce DTC](https://apply.workable.com/j/4011C2AA99)<br>**Mexico** · listed in Mexico City · Contract |  | Dec 15 |
 | **CSC Generation** | [Retention Marketing Specialist](https://jobs.lever.co/cscgeneration-2/f5da9949-ac23-4cbc-bb6f-2153c137349f)<br>**Canada** · also [US](https://jobs.lever.co/cscgeneration-2/bc517c24-1a35-4194-ae90-cd3315947cfc) · 3+ years |  | Dec 15 |
 | **Alphapet Ventures GmbH** | [Creative Strategist (m/w/d)](https://join.com/companies/alphapet/17044723-creative-strategist-m-w-d)<br>**Germany** |  | Dec 15 |
 | **Onapsis** | [Senior Manager of Customer Marketing](https://boards.greenhouse.io/onapsis/jobs/8987446002)<br>**Country not stated** · 5+ years |  | Dec 15 |
 | **Solventum** | [Director, Market Development IP & SS](https://healthcare.wd1.myworkdayjobs.com/search/job/remote-united-states/director--market-development-ip---ss_r01136196)<br>**US** · also [Canada](https://healthcare.wd1.myworkdayjobs.com/search/job/remote-canada/director--market-development-ip---ss_r01136195) · up to 35% travel · 10+ years |  | Dec 15 |
-| **Climate Dialogue Japan** | [Senior Campaigner, IDH](https://meliore.pinpointhq.com/en/postings/231b6ef7-3a70-402b-b456-9e605f3d8c19)<br>**Country not stated** · 5+ years |  | Dec 15 |
+| **Meliore Foundation** | [Senior Campaigner, IDH](https://meliore.pinpointhq.com/en/postings/231b6ef7-3a70-402b-b456-9e605f3d8c19)<br>**Country not stated** · 5+ years |  | Dec 15 |
 | **American Retirement Association** | [Senior Writer/​Editor](https://usaretirement.bamboohr.com/careers/136)<br>**US** · 7+ years |  | Dec 15 |
 | **Loot Labs** | [Growth Marketer](https://jobs.ashbyhq.com/loot-labs/53e00f25-a133-4ec0-831b-c8aa1f93c38a)<br>**US** · 3+ years |  | Dec 15 |
 | **Doximity** | [Campaign Manager, Biddable](https://boards.greenhouse.io/doximity/jobs/8438354)<br>**US** · 2+ years |  | Dec 15 |
@@ -882,19 +872,18 @@ Growth, content, brand, social media and communications.
 | **Abusix** | [Senior Content & Customer Marketing Specialist in Cyberse­curity (Remote in EU or UK) - UK](https://jobs.ashbyhq.com/abusix/252b9cad-5c34-4a5b-9f88-967cf676c513)<br>**EU or UK** · 10+ years |  | Dec 15 |
 | **Logical Media Group** | [Digital Marketing Account Manager](https://apply.workable.com/lmg-staffing-solutions/j/826755B464)<br>**Colombia** · listed in Medellín · 5+ years · Contract |  | Dec 15 |
 | **Committee to Protect Journalists** | [Specialist Editor, Africa](https://cpjorg.bamboohr.com/careers/114)<br>**Africa** · 3+ years |  | Dec 15 |
+| **PerformYard** | [Creative Strategy Manager](https://apply.workable.com/j/B9DD1EE8D9)<br>**US** · listed in Arlington, VA · 2+ years |  | Dec 15 |
 | **The Bainbridge Companies** | [Marketing Manager](https://recruiting.paylocity.com/recruiting/jobs/Details/4735177/e412467e-857d-4baa-9585-72730835ae4a)<br>**US** · listed in Orlando, FL · 5+ years |  | Dec 15 |
-| **Maker Lab** | [Senior Project Manager (Creative & Social)](https://apply.workable.com/maker-lab/j/C18DC4926F)<br>**Indonesia** · 7+ years · Contract |  | Dec 15 |
 | **GR8 Tech** | [Senior SEO Specialist](https://jobs.ashbyhq.com/GR8-TECH/570d43b9-5c44-46f9-8eaa-7c84751479c0)<br>**Europe** |  | Dec 15 |
 | **DuPont** | [End Use Marketing Manager - Tyvek Garments, North America](https://dupont.wd5.myworkdayjobs.com/jobs/job/richmond-virginia/end-use-marketing-manager---tyvek--garments--north-america_251138w)<br>**US** · listed in Richmond · up to 30% travel · 7+ years |  | Dec 15 |
-| **AI Acquisition** | [Community Growth Manager](https://apply.workable.com/ai-acquisition/j/1C14A317A7)<br>**US, Canada, UK and 1 more** · 3+ years |  | Dec 15 |
 | **Visor.ai** | [Growth Operations Manager](https://careers.visor.ai/jobs/8890809-growth-operations-manager)<br>**Portugal** · 2+ years |  | Dec 15 |
 | **Boosta** | [Linkbuilder \| Polaris](https://job-boards.eu.greenhouse.io/boosta/jobs/5073720101)<br>**Ukraine** |  | Dec 15 |
-| **Autodesk** | [Community Manager, Forma (London area)](https://jobs.autodesk.com/careers/job/1443155093319)<br>**UK** |  | Dec 15 |
 | **Alma** | [Marketing & Content Lead](https://jobs.ashbyhq.com/tryalma/af0ceb76-d556-48d6-b463-ad0e8d63357d)<br>**US or Canada** · 5+ years |  | Dec 15 |
 | **Intermate Media GmbH** | [Social Media Manager:in (gn)](https://join.com/companies/intermate/17043903-social-media-manager-in-gn)<br>**Germany** · 5+ years |  | Dec 15 |
-| **Mahaweli Reach Hotels Plc** | [Audience Writer - Content Hub](https://jobs.smartrecruiters.com/ReachPlc/744000167247960)<br>**UK** · Temporary |  | Dec 15 |
+| **Reach plc** | [Audience Writer - Content Hub](https://jobs.smartrecruiters.com/ReachPlc/744000167247960)<br>**UK** · Temporary |  | Dec 15 |
 | **Finalsite** | [Senior Director, Brand & Communi­cations](https://careers.jobscore.com/careers/finalsite/jobs/senior-director-brand-communications-cctMxG_qzhgOl7Zhn824iU)<br>**US** · 8+ years |  | Dec 15 |
 | **Fresh Del Monte Produce** | [Senior Manager Category Insights](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5000f4f9-fb48-47ea-9cf8-5ff66e8c8f11&jobId=607188)<br>**US** · 7+ years |  | Dec 15 |
+| **Autodesk** | [Community Manager, Forma (London area)](https://autodesk.eightfold.ai/careers/job/1443155093319)<br>**UK** · listed in London |  | Dec 15 |
 | **Tines** | [Senior Partner Marketing Manager](https://boards.greenhouse.io/tines/jobs/6293221004)<br>**US** · up to 30% travel · 8+ years |  | Dec 15 |
 | **M3 USA** | [Panel Content Manager](https://jobs.smartrecruiters.com/M3USA/744000167237689)<br>**Brazil** · listed in São Paulo · 3+ years · Temporary |  | Dec 15 |
 | **HSO Group B.V.** | [Global Cross-Industry Marketing Lead](https://job-boards.eu.greenhouse.io/hsogroupbv/jobs/5079442101)<br>**Country not stated** |  | Dec 15 |
@@ -913,15 +902,15 @@ Growth, content, brand, social media and communications.
 | **KnowBe4** | [Director, Web Strategy & Experience (Remote)](https://boards.greenhouse.io/knowbe4/jobs/8986499002)<br>**US** · 10+ years | $130K to $150K | Dec 15 |
 | **PDK Interna­tional** | [Marketing & Communi­cations Manager](https://pdkintl.betterteam.com/marketing-communications-manager)<br>**US** · 4+ years | $80K | Dec 15 |
 | **PairSoft** | [Senior Marketing Content Manager](https://pairsoft.applytojob.com/apply/xD6X4Kvzx9/Senior-Marketing-Content-Manager)<br>**US** · 7+ years | $99K to $135K | Dec 15 |
+| **Right Hook Digital** | [Growth Strategist - Remote](https://apply.workable.com/j/5F0667098B)<br>**US** · listed in Nashville, TN · 3+ years | $90K to $110K | Dec 15 |
 | **Nebuly** | [Demand Generation Manager, ABM (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/a3a1432b-4a60-4d47-8965-c27aaccb40da)<br>**Europe** · 3+ years | €60K to €80K | Dec 15 |
 | **OneCareer GmbH** | [CRM & Lifecycle Marketing Manager (m/w/d)](https://career1group.jobs.personio.de/job/2936196)<br>**Country not stated** | €58K to €68K | Dec 15 |
 | **Luscii** | [Lifecycle Marketing & Brand Specialist](https://luscii.recruitee.com/o/lifecycle-marketing-brand-specialist)<br>**Netherlands** | €5,750 to €6,650 a month | Dec 15 |
-| **Mazda Motor** | [Sr. Manager, Brand Strategy](https://wd5.myworkdaysite.com/recruiting/mazdausa/mazda/job/united-states/sr-manager--brand-strategy_r1320)<br>**US (some states)** · 8+ years | $142K to $216K | Dec 14 |
 | **Alpha** | [Vertical Market Events and Partner Programs Specialist](https://www.paycomonline.net/v4/ats/web.php/portal/90422BD701AE1595F3A7722A0D523FC2/jobs/313559)<br>**US** · listed in Eden Prairie, MN · 3+ years | $70K to $90K | Dec 14 |
 | **Amgen** | [Marketing Manager UPLIZNA Omnichannel Marketing](https://amgen.wd1.myworkdayjobs.com/careers/job/united-states---remote/sr-associate-uplizna-omnichannel-marketing_r-264269)<br>**US** · 2+ years | $77K to $104K | Dec 14 |
 | **IDERA** | [Marketing Manager](https://idera.applytojob.com/apply/IEH6KVEnjO/Marketing-Manager-Aquafold)<br>**US** · 5+ years · Contract | $25 an hour | Dec 14 |
 | **Deckers Outdoor Corporation** | [Sr. Manager, Integrated Marketing Performance - NA HOKA](https://deckers.wd5.myworkdayjobs.com/deckers/job/new-york-new-york-remote/sr-manager--integrated-marketing-performance---na-hoka_22030)<br>**US (some states)** · 8+ years | $139K to $187K | Dec 14 |
-| **Propedix, Inc.** | [Marketing Manager](https://propedix-inc.careerplug.com/jobs/3734892)<br>**US** · 5+ years | $90K to $100K | Dec 14 |
+| **Propedix, Inc.** | [Marketing Manager](https://propedix-inc.careerplug.com/jobs/3734892)<br>**US** · listed in New York · 5+ years | $90K to $100K | Dec 14 |
 | **Cloud Software Group** | [Endpoint GTM Strategy Specialist](https://tibco.wd5.myworkdayjobs.com/cloud_software_group/job/ft-lauderdale-fl/endpoint-gtm-strategy-specialist_r105289-2)<br>**US** · 8+ years | $147K to $221K | Dec 14 |
 | **Canopy Works** | [Senior Product Marketing Manager](https://boards.greenhouse.io/canopyworks/jobs/4552399009)<br>**US** · 6+ years | $165K to $185K | Dec 14 |
 | **Hach** | [Senior Manager, Digital Marketing](https://veralto.wd1.myworkdayjobs.com/hachjobs/job/remote-united-states-of-america/senior-manager--digital-marketing_r10270030)<br>**US** · 7+ years | $115K to $140K | Dec 14 |
@@ -930,9 +919,10 @@ Growth, content, brand, social media and communications.
 | **Climate Power** | [Head of Climate Communi­cations](https://ats.rippling.com/climatepower/jobs/b7300c33-4c28-40c1-a3f2-b6435b72ed37)<br>**US** · 10+ years | $180K to $211K | Dec 14 |
 | **Unified** | [Campaign Coordinator](https://careers.jobscore.com/careers/unified/jobs/campaign-coordinator-ctAXOIaZDk2Azc9qRHktpc)<br>**US** · 1+ years | $23 to $29 an hour | Dec 14 |
 | **Nutrafol** | [Sr. Director, Social Media](https://boards.greenhouse.io/nutrafol/jobs/4761871005)<br>**US** · 12+ years | $190K to $210K | Dec 14 |
-| **Electronic Merchant Systems** | [Email Marketing Specialist](https://www.paycomonline.net/v4/ats/web.php/portal/C5E0BD16C7EF77261C74A3BEF92DA0F4/jobs/258212)<br>**Country not stated** · 4+ years | $85K to $95K | Dec 14 |
-| **Precision Access Quotient** | [Vice President, Engagement, Healthcare Advertising](https://boards.greenhouse.io/precisionaq/jobs/6291970004)<br>**US** · 8+ years | $175K to $200K | Dec 14 |
+| **Kurv** | [Email Marketing Specialist](https://www.paycomonline.net/v4/ats/web.php/portal/C5E0BD16C7EF77261C74A3BEF92DA0F4/jobs/258212)<br>**Country not stated** · 4+ years | $85K to $95K | Dec 14 |
+| **Precision AQ** | [Vice President, Engagement, Healthcare Advertising](https://boards.greenhouse.io/precisionaq/jobs/6291970004)<br>**US** · 8+ years | $175K to $200K | Dec 14 |
 | **Precision Medicine Group** | [Vice President, Engagement, Healthcare Advertising](https://boards.greenhouse.io/precisionmedicinegroup/jobs/6290599004)<br>**US** · 8+ years | $175K to $200K | Dec 14 |
+| **Mazda North American Operations** | [Sr. Manager, Brand Strategy](https://mazdausa.wd5.myworkdayjobs.com/mazda/job/united-states/sr-manager--brand-strategy_r1320)<br>**US (some states)** · 8+ years | $142K to $216K | Dec 14 |
 | **Skydio** | [Senior Manager, Civic & Public Affairs Marketing](https://jobs.ashbyhq.com/skydio/1be57b85-ce6e-4a0c-a0c7-431f1f910765)<br>**US** · up to 25% travel · 8+ years | $150K to $220K | Dec 14 |
 | **USA TODAY Co.** | [Sr Campaign Manager - Digital COS](https://jobs.dayforcehcm.com/en-US/gannett/CANDIDATEPORTAL/jobs/92858)<br>**US** · 2+ years | $19 to $25 an hour | Dec 14 |
 | **The Village Market** | [E- Commerce Manager](https://thevillagemarketatl.applytojob.com/apply/wUILdOs6sY/E-Commerce-Manager)<br>**US** · 2+ years · Contract | $25 an hour | Dec 14 |
@@ -941,7 +931,7 @@ Growth, content, brand, social media and communications.
 | **Postmedia Network Inc.** | [Regional Editor, Northern Alberta](https://jobs.dayforcehcm.com/en-CA/postmedia/PostmediaCareers/jobs/10782)<br>**Canada** · listed in Alberta · 3+ years | C$60K to C$70K | Dec 14 |
 | **Clari + Salesloft** | [Content Marketing Manager](https://www.salesloft.com/company/careers?gh_jid=8477659)<br>**US** · 3+ years | $80K to $94K | Dec 14 |
 | **DEPT** | [Director, Client Partner - West Coast - Remote](https://boards.greenhouse.io/dept/jobs/8486168)<br>**US (New York, California and 1 more)** · 7+ years | $138K to $175K | Dec 14 |
-| **Backblaze External Website** | [Account-Based Marketing Integrated Campaign Specialist](https://boards.greenhouse.io/backblaze/jobs/5481686008)<br>**US** | $130K to $145K | Dec 14 |
+| **Backblaze** | [Account-Based Marketing Integrated Campaign Specialist](https://boards.greenhouse.io/backblaze/jobs/5481686008)<br>**US** | $130K to $145K | Dec 14 |
 | **The Nature Conservancy** | [Associate Director, Workplace Giving and Matching Gifts](https://nature.wd108.myworkdayjobs.com/externalcareers/job/remote-washington-dc/associate-director--workplace-giving-and-matching-gifts_jr104386-1)<br>**US (District of Columbia)** · 8+ years | $83K to $124K | Dec 14 |
 | **Yubico** | [Pricing & Packaging Director](https://boards.greenhouse.io/yubico/jobs/4549045009)<br>**US** · 8+ years | $200K to $230K | Dec 14 |
 | **ForeFlight** | [VP, General Aviation Marketing](https://recruiting2.ultipro.com/FOR1029FREF/JobBoard/64ac66bb-52b9-46df-9a34-49db2308f2fe/OpportunityDetail?opportunityId=04e0c728-b702-4a68-8eba-6224dbd1f6c6)<br>**US** · 15+ years | $220K to $280K | Dec 14 |
@@ -969,9 +959,9 @@ Growth, content, brand, social media and communications.
 | **Wellhub** | [Senior PR Manager, Europe](https://boards.greenhouse.io/gympass/jobs/8970248002)<br>**UK** · 8+ years |  | Dec 15 |
 | **LaCroix Water** | [LaCroix Sparkling Water - MerchMX Represe­ntative - North Miami, FL](https://jobs.dayforcehcm.com/en-US/nationalbeverage/LACROIXSPARKLINGWATER/jobs/5991)<br>**US (Florida)** · listed in North Miami Beach, FL |  | Dec 15 |
 | **National Beverage Properties** | [LaCroix Sparkling Water - MerchMX Represe­ntative - North Miami, FL](https://jobs.dayforcehcm.com/en-US/nationalbeverage/CANDIDATEPORTAL/jobs/5993)<br>**US (Florida)** · listed in North Miami Beach, FL |  | Dec 15 |
-| **AJ Media** | [Senior Meta Media Buyer - DTC](https://apply.workable.com/ajmedia/j/E662B04BA5)<br>**Anywhere** · Contract |  | Dec 14 |
-| **Trellint** | [Content & Events Marketing Specialist, TripSpark](https://wd3.myworkdaysite.com/recruiting/modaxo/tripspark/job/canada---ontario/content---events-marketing-specialist--tripspark_r61012)<br>**Canada** · listed in Ontario and 1 more |  | Dec 14 |
+| **TripSpark Technologies** | [Content & Events Marketing Specialist, TripSpark](https://wd3.myworkdaysite.com/recruiting/modaxo/tripspark/job/canada---ontario/content---events-marketing-specialist--tripspark_r61012)<br>**Canada** · listed in Ontario and 1 more |  | Dec 14 |
 | **Leap Event Technology** | [Marketing Manager, Marketing & Analytics](https://leapeventtech.bamboohr.com/careers/68)<br>**US** · listed in Dallas, TX · 2+ years |  | Dec 14 |
+| **AJ Media** | [Senior Meta Media Buyer - DTC](https://apply.workable.com/j/E662B04BA5)<br>**Anywhere** · 3+ years · Contract |  | Dec 14 |
 | **FoodChain ID** | [R - Product Marketing Manager, LATAM](https://foodchainidgroupinc.applytojob.com/apply/M0o3FbhYSc/R-Product-Marketing-Manager-LATAM)<br>**Country not stated** · 5+ years |  | Dec 14 |
 | **Goodway Group** | [Global Media Manager](https://boards.greenhouse.io/goodwaygroup/jobs/6292290004)<br>**Brazil** · 3+ years |  | Dec 14 |
 | **Voyageur Group** | [Growth Manager](https://ats.rippling.com/voyageur-group/jobs/10c9aca4-61d0-46ea-9d57-3fc561e61e3f)<br>**US** · 2+ years |  | Dec 14 |
@@ -986,7 +976,7 @@ Growth, content, brand, social media and communications.
 | **Podean** | [Senior Media Specialist](https://boards.greenhouse.io/podean/jobs/4551598009)<br>**Canada** · also [US or Canada](https://boards.greenhouse.io/podean/jobs/4547789009) · 1+ years |  | Dec 14 |
 | **Chainguard** | [Senior Brand Copywriter](https://boards.greenhouse.io/chainguard/jobs/4726061006)<br>**US** · 5+ years |  | Dec 14 |
 | **Venon Solutions** | [#1048 - Product Marketing Manager](https://www.careers-page.com/venon-solutions/job/RYWXWW7R)<br>**Country not stated** · 5+ years · Temporary |  | Dec 14 |
-| **LILT** | [Marketing MTPE Linguist (Payments & Fintech) - Offers & Promotions - Georgian (ka-GE) · Russian for...](https://jobs.ashbyhq.com/lilt-production/1650c68f-4807-44d3-b508-3ce43b634aea)<br>**Country not stated** · Contract |  | Dec 14 |
+| **Lilt** | [Marketing MTPE Linguist (Payments & Fintech) - Offers & Promotions - Georgian (ka-GE) · Russian for...](https://jobs.ashbyhq.com/lilt-production/1650c68f-4807-44d3-b508-3ce43b634aea)<br>**Country not stated** · Contract |  | Dec 14 |
 | **Linear** | [Communi­cations](https://jobs.ashbyhq.com/linear/1bae004d-d353-483d-8615-49b6ee5a6701)<br>**North America** |  | Dec 14 |
 | **MiniMed Group** | [Communi­cations Program Manager](https://mdtkangaroo.wd108.myworkdayjobs.com/minimedcareers/job/virtual-hertfordshire-united-kingdom/communications-program-manager_r-802463)<br>**UK** · listed in Hertfor­dshire · 7+ years |  | Dec 14 |
 | **Lev Haolam World Ltd.** | [Klaviyo & WooCommerce Specialist / Email Marketing Operations](https://jobs.ashbyhq.com/LevHaolam/d7e2b3f1-6051-429a-8b8d-94a1779304c6)<br>**Israel** |  | Dec 14 |
@@ -998,11 +988,11 @@ Growth, content, brand, social media and communications.
 | **Precision Medicine Group** | [SVP, Marketing](https://boards.greenhouse.io/precisionmedicinegroup/jobs/6291438004)<br>**US** · up to 25% travel · 15+ years | $280K to $420K | Dec 14 |
 | **ServiceTitan** | [Senior Marketing Strategy Manager](https://jobs.ashbyhq.com/ServiceTitan/0bc0b28d-fd3b-4064-8a2d-9af9bb5317c1)<br>**US** · 8+ years | $153K to $245K | Dec 14 |
 | **Skydio** | [Senior Manager, Industry Marketing (Corrections)](https://jobs.ashbyhq.com/skydio/47342174-3547-4d49-b9a8-9f882bfb4635)<br>**US** · 8+ years | $150K to $220K | Dec 14 |
-| **Precision Access Quotient** | [Social Media Manager, Healthcare Advertising](https://boards.greenhouse.io/precisionaq/jobs/6292008004)<br>**US** · 3+ years | $65K to $80K | Dec 14 |
+| **Precision AQ** | [Social Media Manager, Healthcare Advertising](https://boards.greenhouse.io/precisionaq/jobs/6292008004)<br>**US** · 3+ years | $65K to $80K | Dec 14 |
 | **LegalMatch** | [Digital Marketing Specialist - AI & Automation (Remote)](https://legalmatch.pinpointhq.com/en/postings/dd516826-9cdd-4a72-aa0e-eb30575a1aef)<br>**Philippines** · 4+ years |  | Dec 15 |
 | **Goodway Group** | [Global Media Coordinator](https://boards.greenhouse.io/goodwaygroup/jobs/6292281004)<br>**US or Brazil** · 1+ years |  | Dec 14 |
 | **Keeper Security** | [Director, Paid Media](https://boards.greenhouse.io/keepersecurity/jobs/4551538009)<br>**US** · 8+ years |  | Dec 14 |
-| **Trellint** | [Product Marketing Specialist, TripSpark](https://wd3.myworkdaysite.com/recruiting/modaxo/tripspark/job/canada---ontario/product-marketing-specialist--tripspark_r61014)<br>**Canada** · listed in Ontario and 1 more |  | Dec 14 |
+| **TripSpark Technologies** | [Product Marketing Specialist, TripSpark](https://wd3.myworkdaysite.com/recruiting/modaxo/tripspark/job/canada---ontario/product-marketing-specialist--tripspark_r61014)<br>**Canada** · listed in Ontario and 1 more |  | Dec 14 |
 | **Venon Solutions** | [#1046 - Demand Generation Manager](https://www.careers-page.com/venon-solutions/job/Y6797569)<br>**Country not stated** · 5+ years · Temporary |  | Dec 14 |
 | **Evolve Digital GmbH** | [Growth Manager E-Commerce (CRO & Funnels) (m/w/d) · Remote](https://evolvedigital.recruitee.com/o/growth-manager-e-commerce-cro-funnels-mwd-remote)<br>**Germany** · 3+ years |  | Dec 14 |
 | **Stripe** | [OpenRouter Developer Product Marketing Manager](https://stripe.com/jobs/search?gh_jid=8445145)<br>**US** · listed in Seattle, WA · 7+ years |  | Dec 14 |
@@ -1020,7 +1010,6 @@ Growth, content, brand, social media and communications.
 | **Beglaubigt.​de** | [Praktikum als "Founder Associate" (m/w/d)](https://join.com/companies/beglaubigtde/17022538-praktikum-als-founder-associate-m-w-d)<br>**Germany** · Contract | €2,500 a month | Dec 14 |
 | **Mediafive GmbH** | [Talent Manager (m/w/d) für Reality & Enterta­inment Talents](https://join.com/companies/mediafive1/17025878-influencer-manager-m-w-d-fuer-reality-und-entertainment-talents)<br>**Germany** · 2+ years | €42K to €50K | Dec 14 |
 | **comrce GmbH** | [Marketing Manager:in - Events (w/m/d)](https://comrce.jobs.personio.de/job/2934760)<br>**Country not stated** | €48K to €58K | Dec 14 |
-| **Launch PotatoのLead Data Enginee­rの求人応募** | [Senior Paid Search Manager](https://boards.greenhouse.io/launch2/jobs/6291191004)<br>**US** · listed in Arlington, VA and 25 more | $150K to $170K | Dec 14 |
 | **Alpha Compute** | [Head of Corporate Communi­cations](https://ats.rippling.com/alpha-compute/jobs/261389ab-6820-4afb-a511-dacf110cbe6f)<br>**US** · 8+ years | $175K to $210K | Dec 14 |
 | **WebIndia Inc.** | [Google Ads Specialist](https://webindiainc.zohorecruit.in/jobs/Careers/194361000003413211/Google-Ads-Specialist)<br>**Country not stated** · 1+ years | $500K to $700K | Dec 14 |
 | **Lone Wolf Real Estate Technologies** | [Senior Manager, Marketing Operations](https://jobs.lever.co/lwolf/7a2ed512-2ce3-465b-bda2-22008af33e10)<br>**US** · 7+ years | $130K to $140K | Dec 14 |
@@ -1056,20 +1045,20 @@ Growth, content, brand, social media and communications.
 | **Afina** | [Head of Growth - Europe](https://afina.applytojob.com/apply/MMXcwaeDvs/Head-Of-Growth-Europe)<br>**Country not stated** · also [Germany](https://afina.applytojob.com/apply/GOVnHDQb5M/Head-Of-Growth-Europe) · 3+ years |  | Dec 13 |
 | **livom möbel ag** | [Senior Influencer Marketing Manager](https://join.com/companies/livom/17033842-senior-influencer-marketing-manager)<br>**Germany** | €4,500 to €6,200 a month | Dec 14 |
 | **Leadeffect GmbH** | [Content Manager Webseiten (m/w/d) B2B-IT & Saas - 100 % remote](https://join.com/companies/mehlen-media/17025871-content-manager-webseiten-m-w-d-b2b-it-und-saas-100-remote)<br>**Germany** · 2+ years | €40K to €50K | Dec 14 |
-| **Launch PotatoのLead Data Enginee­rの求人応募** | [Paid Media Lead, Native & Google Discover](https://boards.greenhouse.io/launch2/jobs/6291177004)<br>**US** · listed in Arlington, VA and 25 more | $150K to $170K | Dec 14 |
+| **Launch Potato** | [Senior Paid Search Manager](https://boards.greenhouse.io/launch2/jobs/6291191004)<br>**US** · listed in Arlington, VA and 25 more | $150K to $170K | Dec 14 |
 | **Happy Howl** | [Head of Ecommerce and Retention](https://happy-howl.breezy.hr/p/c55e69588e08-head-of-ecommerce-and-retention)<br>**US** | $115K to $140K | Dec 13 |
 | **Tretmann** | [Werkstudent Influencer Marketing (m/w/d)](https://join.com/companies/tretmann/17010946-werkstudent-influencer-marketing-m-w-d)<br>**Germany** |  | Dec 14 |
 | **Finanzklar GmbH** | [Media Buyer / Meta Ads (m/w/d)](https://join.com/companies/finanzklarinfo/17006399-media-buyer-meta-ads-m-w-d)<br>**Germany** |  | Dec 14 |
-| **Launch Potato** | [Paid Media Lead, Native & Google Discover](https://launchpotato.com/careers-list?gh_jid=6291172004)<br>**US** |  | Dec 14 |
 | **Sprinto** | [Manager - Content Marketing](https://jobs.lever.co/Sprinto/e3dba816-5c38-4b9c-80cf-4c52ea803589)<br>**India** · listed in Bengaluru · 8+ years |  | Dec 13 |
 | **Binance** | [Binance Content Editor](https://job-boards.eu.greenhouse.io/binance/jobs/5073954101)<br>**Malaysia, Singapore or Taiwan** |  | Dec 13 |
-| **Launch PotatoのLead Data Enginee­rの求人応募** | [Paid Marketing Lead, Search](https://boards.greenhouse.io/launch2/jobs/6291184004)<br>**US** · listed in Arlington, VA and 25 more | $150K to $170K | Dec 14 |
+| **Launch Potato** | [Paid Media Lead, Native & Google Discover](https://boards.greenhouse.io/launch2/jobs/6291177004)<br>**US** · listed in Arlington, VA and 25 more | $150K to $170K | Dec 14 |
+| **Launch Potato** | [Paid Marketing Lead, Search](https://boards.greenhouse.io/launch2/jobs/6291184004)<br>**US** · listed in Arlington, VA and 25 more | $150K to $170K | Dec 14 |
 | **New Frontier Immigration Law** | [Publicist](https://newfrontierlaw.bamboohr.com/careers/414)<br>**South Africa** · also [Mexico](https://newfrontierlaw.bamboohr.com/careers/410), [Colombia](https://newfrontierlaw.bamboohr.com/careers/409) · Contract | $2,000 to $3,000 a month | Dec 12 |
 | **Elavate** | [DTC Lead Video Editor (Europe)](https://elavate.teamtailor.com/jobs/8875513-dtc-lead-video-editor-europe)<br>**UK** · listed in London · 5+ years | £60K to £70K | Dec 12 |
 | **Petauri Health** | [Group Copy Supervisor](https://secure6.saashr.com/ta/6200315.careers?ShowJob=772181574)<br>**US** · 15+ years | $140K to $170K | Dec 12 |
 | **Majescats** | [Senior Creative Strategist & Direct Response Copywriter (m/w/d)](https://karriere.majescats.de/o/senior-creative-strategist-direct-response-copywriter-mwd)<br>**Germany or Cyprus** · listed in Frankfurt and 1 more |  | Dec 13 |
 | **Wittigonia** | [Social Media Manager - AI-enabled Growth Loops with Zoho Social](https://wittigonia.zohorecruit.eu/jobs/Careers/67667000000915001/Social-Media-Manager-AI-enabled-Growth-Loops-with-Zoho-Social)<br>**EU** · 4+ years · Contract |  | Dec 12 |
-| **Checkmate** | [VP, Marketing](https://apply.workable.com/itsacheckmate-dot-com/j/65300B8EA7)<br>**US** · 3+ years |  | Dec 12 |
+| **Checkmate** | [VP, Marketing](https://apply.workable.com/j/65300B8EA7)<br>**US** · 10+ years |  | Dec 12 |
 | **Get Pulley** | [Marketing Assistant (Remote)](https://getpulley.freshteam.com/jobs/_NXxW3KT6xcF/marketing-assistant-remote)<br>**US** · 1+ years |  | Dec 12 |
 | **Elavate** | [Social Media Manager (Europe)](https://elavate.teamtailor.com/jobs/8875512-social-media-manager-europe)<br>**Germany** · listed in Berlin | €48K | Dec 12 |
 | **Elavate** | [Social Media Manager](https://elavate.teamtailor.com/jobs/8875510-social-media-manager)<br>**UK** · listed in London | £40K | Dec 12 |
@@ -1082,7 +1071,6 @@ Growth, content, brand, social media and communications.
 | **Qualtrics** | [Senior Product Marketing Manager, Life Sciences](https://www.qualtrics.com/careers/us/en/job/8477885?gh_jid=8477885)<br>**US** · 10+ years | $175K to $231K | Dec 11 |
 | **Artful Home** | [Director of Catalog & CRM Marketing](https://secure7.saashr.com/ta/6216066.careers?ShowJob=654817885)<br>**US** · 10+ years | $120K to $135K | Dec 11 |
 | **NP Digital** | [Senior Account Manager](https://jobs.jobvite.com/neilpateldigital/job/oAidBfwq)<br>**Chile** · 3+ years | $1,300 to $1,900 a month | Dec 11 |
-| **Kooth** | [Marketing Operations Manager, Generalist](https://apply.workable.com/koothjobs/j/0B59FE2500)<br>**UK** | £40K | Dec 11 |
 | **Skydio** | [Product Marketing Manager](https://jobs.ashbyhq.com/skydio/6dd80f54-415d-4ee2-ad19-cee6403fda32)<br>**US** · 5+ years | $150K to $220K | Dec 11 |
 | **Hanna Andersson** | [Associate Manager, Automations & SMS](https://jobs.lever.co/hannaandersson/cbe315c0-a590-43f3-ad9c-c373f3dc8f2d)<br>**US (some states)** · 2+ years | $85K to $95K | Dec 11 |
 | **Hercules** | [AI Creative Strategist, Paid Social](https://jobs.ashbyhq.com/hercules/861e36b6-d324-4084-8427-0123510f64b7)<br>**North America** · 2+ years | $80K to $150K | Dec 11 |
@@ -1090,9 +1078,10 @@ Growth, content, brand, social media and communications.
 | **General Dynamics Information Technology** | [Communi­cations and Stakeholder Engagement Specialist](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/communications-and-stakeholder-engagement-specialist_rq233913)<br>**US** · 4+ years | $72K to $98K | Dec 11 |
 | **Marquis Health Consulting Services** | [Digital Marketing Project Manager](https://apply-jobs.apploi.com/job/2040109)<br>**US** · listed in Brick Township, NJ · 5+ years | $90K to $110K | Dec 11 |
 | **Accel Marketing Solutions, Inc.** | [Digital Advertising Manager](https://careers.jobscore.com/careers/accelmarketingsolutionsinc/jobs/digital-advertising-manager-bZPyH8iJfjticu7wsF-2Ke)<br>**US** · 5+ years | $60K to $90K | Dec 11 |
-| **Grape Collective** | [Marketing Director](https://apply.workable.com/carazo-enterprise-sl/j/5BB7D26284)<br>**Poland** · 3+ years | $4,000 to $5,000 a month | Dec 11 |
-| **Precision Access Quotient** | [Senior Vice President, Director of Client Services - Market Access Marketing](https://boards.greenhouse.io/precisionaq/jobs/6290622004)<br>**US** · up to 40% travel · 10+ years | $200K to $250K | Dec 11 |
+| **Carazo Enterprise SL** | [Marketing Director](https://apply.workable.com/carazo-enterprise-sl/j/5BB7D26284)<br>**Poland** · 3+ years | $4,000 to $5,000 a month | Dec 11 |
+| **Precision AQ** | [Senior Vice President, Director of Client Services - Market Access Marketing](https://boards.greenhouse.io/precisionaq/jobs/6290622004)<br>**US** · up to 40% travel · 10+ years | $200K to $250K | Dec 11 |
 | **Precision Medicine Group** | [Senior Vice President, Director of Client Services - Market Access Marketing](https://boards.greenhouse.io/precisionmedicinegroup/jobs/6288589004)<br>**US** · up to 40% travel · 10+ years | $200K to $250K | Dec 11 |
+| **Kooth** | [Marketing Operations Manager, Generalist](https://apply.workable.com/j/0B59FE2500)<br>**UK** | £40K | Dec 11 |
 | **Colab** | [Content Creator - Social Media & Video Production](https://colab.applytojob.com/apply/2MONNEqafd/Content-Creator-Social-Media-Video-Production)<br>**US** | $1,500 to $2,000 a month | Dec 11 |
 | **The Athletic** | [Advertising Program Manager (Remote)](https://jobs.lever.co/theathletic/d3dfb50e-8d40-4b17-bc07-6c5ac0c77561)<br>**US** · 4+ years | $70K to $80K | Dec 11 |
 | **Fingerprint** | [ABM Manager, New Verticals](https://fingerprint.com/careers/jobs/apply?gh_jid=6290598004)<br>**Country not stated** · 3+ years | $92K to $125K | Dec 11 |
@@ -1103,7 +1092,7 @@ Growth, content, brand, social media and communications.
 | **Veeva** | [Director of Marketing - Clinical Data](https://jobs.lever.co/veeva/205c7f9b-e593-4480-99b6-305189a7aa4c)<br>**US** · listed in New York City, NY and 1 more · 10+ years | $125K to $225K | Dec 11 |
 | **Code3** | [Lead, Paid Search](https://boards.greenhouse.io/code3/jobs/8470503)<br>**US** · 5+ years | $106K to $125K | Dec 11 |
 | **71 Wellness** | [Manager, Media Strategy & Amazon Acceleration (Remote) - 71 Wellness](https://jobdetails.nestle.com/job/Holbrook-Media-Strategy-&-Amazon-Acceleration-Manager-%28Remote%29-71-Wellness-NY-11741/1465639033)<br>**US** · listed in Holbrook, NY · 5+ years | $130K to $145K | Dec 11 |
-| **Nestle Operational Services Worldwide SA** | [Media Strategy & Amazon Acceleration Manager (Remote) - 71 Wellness](https://career2.successfactors.eu/career?career_job_req_id=430748&career_ns=job_listing&company=nestleHRprdBX&rcm_site_locale=en_US)<br>**US** · 5+ years | $130K to $145K | Dec 11 |
+| **Nestlé** | [Media Strategy & Amazon Acceleration Manager (Remote) - 71 Wellness](https://career2.successfactors.eu/career?career_job_req_id=430748&career_ns=job_listing&company=nestleHRprdBX&rcm_site_locale=en_US)<br>**US** · 5+ years | $130K to $145K | Dec 11 |
 | **Life360** | [Integrated Marketing Manager Verticals](https://boards.greenhouse.io/life360/jobs/8983674002)<br>**US** · 8+ years | $128K to $180K | Dec 11 |
 | **Sun Home Saunas** | [Paid Media Manager](https://apply.workable.com/j/EB87A956F8)<br>**US** · 3+ years | $90K to $110K | Dec 11 |
 | **Verge Sense** | [Senior Content Marketing Manager](https://jobs.lever.co/vergesense/ddb74095-e684-4043-97ba-9f10a90b6bb2)<br>**US** · 5+ years | $110K to $140K | Dec 11 |
@@ -1112,7 +1101,7 @@ Growth, content, brand, social media and communications.
 | **Salsify** | [Senior Product Marketing Manager (maternity leave coverage)](https://www.salsify.com/careers/current-listings?gh_jid=8983553002)<br>**US** · 5+ years · Temporary | $149K to $175K | Dec 11 |
 | **Impiricus** | [Digital Marketing Manager, Paid Media & SEO](https://boards.greenhouse.io/impiricus/jobs/5508935008)<br>**US** · 5+ years | $100K to $120K | Dec 11 |
 | **Prime Therapeutics** | [Senior Director, External Communi­cations - Remote](https://primetherapeutics.wd1.myworkdayjobs.com/primetherapeuticscareers/job/home/senior-director--external-communications---remote_r-17645)<br>**US** · 10+ years | $143K to $243K | Dec 11 |
-| **Fella Health** | [Head of Lifecycle at AIOS - Remote, $175k-$275k/​yr + bonus + equity](https://jobs.ashbyhq.com/aios/7da80eed-6460-449e-bf7c-6844cc4ef025)<br>**US** | $175K to $275K | Dec 11 |
+| **AIOS** | [Head of Lifecycle at AIOS - Remote, $175k-$275k/​yr + bonus + equity](https://jobs.ashbyhq.com/aios/7da80eed-6460-449e-bf7c-6844cc4ef025)<br>**US** | $175K to $275K | Dec 11 |
 | **Forward Networks** | [Senior Field & Channel Marketing Manager](https://boards.greenhouse.io/forwardnetworks/jobs/8228847003)<br>**Country not stated** · up to 25% travel · 5+ years | $140K to $160K | Dec 11 |
 | **GREENHEART INTERNA­TIONAL** | [Host Family Recruiter](https://recruiting.paylocity.com/recruiting/jobs/Details/4728383/3a3214ff-339f-4d7b-8f3a-7a78f4ed1a77)<br>**US** · 2+ years | $55K to $60K | Dec 11 |
 | **Patch My PC** | [Senior Manager, Growth Marketing](https://jobs.lever.co/patchmypc/6e7ea620-3462-4e08-b58b-1150e62fd05e)<br>**US (some states)** · 8+ years | $145K to $175K | Dec 11 |
@@ -1123,14 +1112,14 @@ Growth, content, brand, social media and communications.
 | **Mira Care** | [Influencer Marketing Manager](https://miracare.na.teamtailor.com/jobs/758462-influencer-marketing-manager)<br>**Europe** · 2+ years |  | Dec 12 |
 | **On Plane Consulting** | [Director of Marketing](https://easyapply.co/job/director-of-marketing-40)<br>**US** · listed in Austin, TX and 1 more · 10+ years |  | Dec 12 |
 | **Xevio Group** | [Native Advertising Specialist](https://xevio.factorialhr.de/job_posting/native-advertising-specialist-302970)<br>**Country not stated** · Contract |  | Dec 12 |
-| **Unrivaled Sports** | [Senior Manager, Partner Marketing](https://unrivaledsports.clearcompany.com/careers/jobs/54cb36f5-9fca-9ad2-cacd-ceb8f10dcfa4?source=CJB-0)<br>**US** · also [US (Maryland or New York)](https://apply.clearcompany.com/unrivaledsports?jobId=54cb36f5-9fca-9ad2-cacd-ceb8f10dcfa4) · 5+ years |  | Dec 11 |
 | **Glytec** | [Digital & Social Media Marketing Manager](https://www.paycomonline.net/v4/ats/web.php/portal/EE30EE8FD98991B4F0D6E2FDF7A36057/jobs/280293)<br>**US** · 3+ years |  | Dec 11 |
 | **Astronomer** | [Director, Editorial Content and Strategy](https://jobs.ashbyhq.com/astronomer/39113faa-9a91-46d5-902c-aff48864b220)<br>**US** · listed in New York City, NY · 6+ years |  | Dec 11 |
-| **Twillory** | [Tune Up Fitness - Marketing Assistant (TalentPop Managed Service)](https://jobs.ashbyhq.com/TalentPop/e2e929c7-2f2f-4313-bb62-011b632e3bfd)<br>**Philippines, Jamaica or Kenya** · 1+ years |  | Dec 11 |
+| **TalentPop** | [Tune Up Fitness - Marketing Assistant (TalentPop Managed Service)](https://jobs.ashbyhq.com/TalentPop/e2e929c7-2f2f-4313-bb62-011b632e3bfd)<br>**Philippines, Jamaica or Kenya** · 1+ years |  | Dec 11 |
 | **AbsenceSoft** | [Senior Marketing Operations Manager](https://ats.rippling.com/absencesoft/jobs/f675f05a-3e28-4d9f-a87e-528f7a38f88f)<br>**Country not stated** · 7+ years |  | Dec 11 |
 | **San Ysidro Health Center** | [Grant Writer (Remote - Must Be Local To San Diego)](https://jobs.dayforcehcm.com/en-US/syhealth/CANDIDATEPORTAL/jobs/37620)<br>**US** |  | Dec 11 |
 | **Roadpass Digital** | [Paid Media Specialist (REMOTE)](https://apply.workable.com/j/5D3FE3D923)<br>**US** · listed in Chicago, IL · 2+ years |  | Dec 11 |
 | **Valnet** | [Android Police - News Writer](https://valnettech.applytojob.com/apply/XEOdmTQ9LW/Android-Police-News-Writer)<br>**US or Canada** · Temporary |  | Dec 11 |
+| **Unrivaled Sports** | [Senior Manager, Partner Marketing](https://apply.clearcompany.com/unrivaledsports?jobId=54cb36f5-9fca-9ad2-cacd-ceb8f10dcfa4)<br>**US (Maryland or New York)** · 5+ years |  | Dec 11 |
 | **Hello Heart** | [Member Marketing Manager, Strategy and AI](https://boards.greenhouse.io/helloheart/jobs/8983996002)<br>**Country not stated** · 5+ years |  | Dec 11 |
 | **MURJ** | [Events Coordinator](https://boards.greenhouse.io/murj/jobs/5508375008)<br>**US** · 1+ years |  | Dec 11 |
 | **Risepoint** | [Senior Integrated Marketing Manager](https://risepoint.wd503.myworkdayjobs.com/risepoint/job/us---remote/senior-integrated-marketing-manager_jr101411)<br>**US** · 5+ years |  | Dec 11 |
@@ -1141,9 +1130,8 @@ Growth, content, brand, social media and communications.
 | **Data Society** | [Community Director, CDO Magazine](https://datasociety.applytojob.com/apply/0xBWfnhZvP/Community-Director-CDO-Magazine)<br>**Country not stated** · 5+ years |  | Dec 11 |
 | **Power Digital** | [Paid Social Senior Media Manager, Healthcare](https://boards.greenhouse.io/powerdigitalmarketing/jobs/5324901007)<br>**Nicaragua** · also [Brazil](https://boards.greenhouse.io/powerdigitalmarketing/jobs/5324900007), [Argentina](https://boards.greenhouse.io/powerdigitalmarketing/jobs/5324899007) · 4+ years |  | Dec 11 |
 | **Triangle Community Center, Inc.** | [RFP Requested - Nonprofit Fundraiser](https://jobs.gusto.com/postings/triangle-community-center-inc-nonprofit-fundraiser-8ab19349-ee24-4125-a6b9-6461c485e406)<br>**US** · Temporary |  | Dec 11 |
-| **Remote Raven** | [AI Specialist](https://apply.workable.com/remote-raven/j/9A33E6B941)<br>**Kenya** · 2+ years |  | Dec 11 |
 | **Harbor Compliance** | [Sr. Product Marketing Manager](https://ats.rippling.com/harborcompliance/jobs/7709b0f4-54d6-4f0e-a075-2d054d97aef6)<br>**US** · 5+ years |  | Dec 11 |
-| **Clients Blackbox, Inc.** | [Demand Generation Strategist](https://apply.workable.com/clients-blackbox-inc/j/7D66E9CAED)<br>**US (Iowa)** · also [US (Maryland)](https://apply.workable.com/clients-blackbox-inc/j/8D471BA8C7), [US (Florida)](https://apply.workable.com/clients-blackbox-inc/j/5BBFA5B3DC), [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/CFC8685344) and 2 more · 4+ years |  | Dec 11 |
+| **Clients Blackbox, Inc.** | [Demand Generation Strategist](https://apply.workable.com/clients-blackbox-inc/j/7D66E9CAED)<br>**US (Iowa)** · also [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/CFC8685344), [US (Louisiana)](https://apply.workable.com/clients-blackbox-inc/j/DF3137404C), [US (Florida)](https://apply.workable.com/j/5BBFA5B3DC) and 1 more · 4+ years |  | Dec 11 |
 | **Kiss My Apps** | [Product Marketing Lead (Chillio)](https://jobs.ashbyhq.com/kissmyapps/8f27c8d4-60c7-4aba-b63e-f209f111cce4)<br>**Ukraine** · 2+ years |  | Dec 11 |
 | **Fountain Forward** | [SEO Specialist](https://fountainforward.zohorecruit.com/jobs/Careers/829453000002020001/SEO-Specialist)<br>**Country not stated** |  | Dec 11 |
 | **HighLevel** | [Content Specialist II](https://jobs.lever.co/gohighlevel/2dc54e0c-7a0b-420f-9f36-1a0d91a92c92)<br>**Mexico** · 1+ years |  | Dec 11 |
@@ -1153,55 +1141,52 @@ Growth, content, brand, social media and communications.
 | **CBR** | [Comics Writer - Classic Strips](https://cbr.applytojob.com/apply/rraozirwA3/Comics-Writer-Classic-Strips)<br>**Country not stated** · 1+ years · Contract |  | Dec 11 |
 | **SAMY** | [Campaign Manager (Influencer Facing)](https://samy1.recruitee.com/o/campaign-manager-influencer-facing)<br>**Country not stated** · Contract |  | Dec 11 |
 | **Demand.com** | [Marketing Director (Remote)](https://boards.greenhouse.io/demandcom/jobs/4763096005)<br>**US** · 7+ years |  | Dec 11 |
-| **Kaseya Careers** | [Director, Customer Communi­cations](https://www.kaseya.com/careers/jobs/id/6261106004?gh_jid=6261106004)<br>**US** · 12+ years |  | Dec 11 |
+| **Kaseya** | [Director, Customer Communi­cations](https://www.kaseya.com/careers/jobs/id/6261106004?gh_jid=6261106004)<br>**US** · 12+ years |  | Dec 11 |
 | **Bikeleasing Gruppe** | [Digital Marketing Manager Paid (gn) 12 Monate Elternzeit­vertretung mit Option auf Verlängerung](https://bikeleasing.jobs.personio.de/job/2930238)<br>**Germany** · 3+ years |  | Dec 11 |
-| **Fika Ventures** | [Social Media Specialist](https://fika.bamboohr.com/careers/130)<br>**Rwanda** |  | Dec 11 |
+| **Fika** | [Social Media Specialist](https://fika.bamboohr.com/careers/130)<br>**Rwanda** |  | Dec 11 |
 | **Power to Change Ministries** | [Associate Director of Marketing & Communi­cations](https://jobs.dayforcehcm.com/en-US/p2c/P2CS/jobs/2756)<br>**Country not stated** · 3+ years |  | Dec 11 |
 | **Bybit** | [Lifecycle CRM Lead EU](https://job-boards.eu.greenhouse.io/bybit/jobs/5059640101)<br>**Europe** · 5+ years |  | Dec 11 |
 | **ScaleClients.​io** | [Performance Marketer Role](https://scaleclientsio.teamtailor.com/jobs/5100936-performance-marketer-role)<br>**Country not stated** | $126K to $151K | Dec 12 |
 | **Qualtrics** | [Senior Product Marketing Manager, Technology & Telecommu­nications](https://www.qualtrics.com/careers/us/en/job/8477859?gh_jid=8477859)<br>**US** · 12+ years | $175K to $231K | Dec 11 |
-| **Kooth** | [Marketing Operations Manager, Experiential](https://apply.workable.com/koothjobs/j/8989229271)<br>**UK** | £53K | Dec 11 |
 | **Skydio** | [Growth Marketing Programs Manager - Public Safety](https://jobs.ashbyhq.com/skydio/6d7b083d-e02d-4515-84ae-ef19bf274204)<br>**US** · up to 25% travel · 5+ years | $120K to $170K | Dec 11 |
+| **Kooth** | [Marketing Operations Manager, Experiential](https://apply.workable.com/j/8989229271)<br>**UK** | £53K | Dec 11 |
 | **Life360** | [Retail Channel Marketing Manager, Pets](https://boards.greenhouse.io/life360/jobs/8982998002)<br>**US or Canada** · 6+ years | $110K to $152K | Dec 11 |
 | **Glytec** | [VP, Marketing](https://www.paycomonline.net/v4/ats/web.php/portal/EE30EE8FD98991B4F0D6E2FDF7A36057/jobs/280310)<br>**US** · up to 25% travel · 10+ years |  | Dec 11 |
 | **Valnet** | [MakeUseOf - Home & DIY Tech Writer](https://valnettech.applytojob.com/apply/1h22BCVhco/MakeUseOf-Home-DIY-Tech-Writer)<br>**US** · Temporary |  | Dec 11 |
 | **Venon Solutions** | [#1043 - Marketing Operations Coordinator](https://www.careers-page.com/venon-solutions/job/X97VY88R)<br>**Latin America** · 3+ years · Temporary |  | Dec 11 |
-| **Clients Blackbox, Inc.** | [Paid Social Specialist](https://apply.workable.com/clients-blackbox-inc/j/33098616FD)<br>**US (Florida)** · also [US (Louisiana)](https://apply.workable.com/clients-blackbox-inc/j/CA6C1B0F21), [US (Maryland)](https://apply.workable.com/clients-blackbox-inc/j/D1E14B1FC5), [US (Alabama)](https://apply.workable.com/j/D1E14B1FC5) and 2 more · 4+ years |  | Dec 11 |
+| **Clients Blackbox, Inc.** | [Performance Marketing Strategist](https://apply.workable.com/clients-blackbox-inc/j/3F2568F10C)<br>**US (Iowa)** · also [US (Louisiana)](https://apply.workable.com/clients-blackbox-inc/j/C654D12C14), [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/8726EEBCC0), [US (Alabama)](https://apply.workable.com/j/DD255F52CE) and 1 more · 4+ years |  | Dec 11 |
 | **SAMY** | [Creative Strategist](https://samy1.recruitee.com/o/creative-strategist)<br>**Country not stated** · Contract |  | Dec 11 |
 | **ScaleClients.​io** | [Performance Marketer](https://scaleclientsio.teamtailor.com/jobs/5154613-performance-marketer)<br>**Country not stated** · 3+ years | $126K to $151K | Dec 12 |
 | **Qualtrics** | [Senior Product Marketing Manager, Sports, Media & Enterta­inment](https://www.qualtrics.com/careers/us/en/job/8477853?gh_jid=8477853)<br>**US** · 12+ years | $175K to $231K | Dec 11 |
 | **Valnet** | [Tech Features Writer - Raspberry Pi, 3D Printing & Hobbies Tech](https://valnettech.applytojob.com/apply/h2E12hRBST/Tech-Features-Writer-Raspberry-Pi-3D-Printing-Hobbies-Tech)<br>**US or Canada** · Temporary |  | Dec 11 |
 | **Venon Solutions** | [#1042 - Digital Marketing Specialist](https://www.careers-page.com/venon-solutions/job/W39R588W)<br>**Latin America** · 4+ years · Temporary |  | Dec 11 |
-| **Clients Blackbox, Inc.** | [Performance Marketing Strategist](https://apply.workable.com/clients-blackbox-inc/j/3F2568F10C)<br>**US (Iowa)** · also [US (Louisiana)](https://apply.workable.com/clients-blackbox-inc/j/C654D12C14), [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/8726EEBCC0), [US (Maryland)](https://apply.workable.com/clients-blackbox-inc/j/DD255F52CE) and 2 more · 4+ years |  | Dec 11 |
+| **Clients Blackbox, Inc.** | [Meta Media Buyer](https://apply.workable.com/clients-blackbox-inc/j/E9538D3FCF)<br>**US (Louisiana)** · also [US (Iowa)](https://apply.workable.com/clients-blackbox-inc/j/BD813247F4), [US (Florida)](https://apply.workable.com/j/E1953C29B4), [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/2646912005) and 1 more · 4+ years |  | Dec 11 |
 | **SAMY** | [Client Manager - North America](https://samy1.recruitee.com/o/client-manager-north-america)<br>**Country not stated** |  | Dec 11 |
 | **ScaleClients.​io** | [Demand Generation Specialist](https://scaleclientsio.teamtailor.com/jobs/5142897-demand-generation-specialist)<br>**Country not stated** | $126K to $151K | Dec 12 |
 | **Qualtrics** | [Senior Product Marketing Manager, Retail](https://www.qualtrics.com/careers/us/en/job/8477844?gh_jid=8477844)<br>**US** · 12+ years | $175K to $231K | Dec 11 |
 | **Valnet** | [Android Police - Features Writer](https://valnettech.applytojob.com/apply/1zcU73b9tY/Android-Police-Features-Writer)<br>**US** · 3+ years · Contract |  | Dec 11 |
-| **Clients Blackbox, Inc.** | [Financial Advisor Marketing Specialist](https://apply.workable.com/clients-blackbox-inc/j/200D1B5359)<br>**US (Maryland)** · also [US (Florida)](https://apply.workable.com/clients-blackbox-inc/j/9551FE8D14), [US (Louisiana)](https://apply.workable.com/clients-blackbox-inc/j/1411C279B6), [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/BC32968A51) and 2 more · 4+ years |  | Dec 11 |
+| **Clients Blackbox, Inc.** | [Direct Response Strategist](https://apply.workable.com/clients-blackbox-inc/j/77D9DEC81F)<br>**US (Louisiana)** · also [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/4A307FBEBA), [US (Florida)](https://apply.workable.com/j/39694FB3B3), [US (Alabama)](https://apply.workable.com/j/78E98E7073) and 1 more · 4+ years |  | Dec 11 |
 | **ScaleClients.​io** | [Account Manager / Meta Media Buyer](https://scaleclientsio.teamtailor.com/jobs/5147778-account-manager-meta-media-buyer)<br>**Country not stated** · 3+ years | $144K to $180K | Dec 12 |
 | **Valnet** | [Android Police - News Editor](https://valnettech.applytojob.com/apply/Xs4TlTT7vx/Android-Police-News-Editor)<br>**US or Canada** · Temporary |  | Dec 11 |
-| **Clients Blackbox, Inc.** | [Meta Media Buyer](https://apply.workable.com/clients-blackbox-inc/j/E9538D3FCF)<br>**US (Louisiana)** · also [US (Iowa)](https://apply.workable.com/clients-blackbox-inc/j/BD813247F4), [US (Florida)](https://apply.workable.com/clients-blackbox-inc/j/E1953C29B4), [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/2646912005) and 2 more · 4+ years |  | Dec 11 |
+| **Clients Blackbox, Inc.** | [Paid Social Manager](https://apply.workable.com/clients-blackbox-inc/j/4F2F870C92)<br>**US (Louisiana)** · also [US (Iowa)](https://apply.workable.com/clients-blackbox-inc/j/1676EDDA1B), [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/1F7E084E8F), [US (Florida)](https://apply.workable.com/j/3FDACF60F7) and 1 more · 4+ years |  | Dec 11 |
 | **Valnet** | [MakeUseOf - Features Writer](https://valnettech.applytojob.com/apply/qgxHZxQDqa/MakeUseOf-Features-Writer)<br>**US** · Contract |  | Dec 11 |
-| **Clients Blackbox, Inc.** | [Direct Response Strategist](https://apply.workable.com/clients-blackbox-inc/j/77D9DEC81F)<br>**US (Louisiana)** · also [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/4A307FBEBA), [US (Maryland)](https://apply.workable.com/clients-blackbox-inc/j/78E98E7073), [US (Florida)](https://apply.workable.com/clients-blackbox-inc/j/39694FB3B3) and 2 more · 4+ years |  | Dec 11 |
+| **Clients Blackbox, Inc.** | [Paid Media Specialist](https://apply.workable.com/clients-blackbox-inc/j/E6CE0BD00F)<br>**US (Louisiana)** · also [US (Iowa)](https://apply.workable.com/clients-blackbox-inc/j/4935D956E9), [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/C5AA5F3C1E), [US (Alabama)](https://apply.workable.com/j/839762D94B) and 1 more · 4+ years |  | Dec 11 |
 | **Valnet** | [Pocket-Lint - Tech Writer](https://valnettech.applytojob.com/apply/uWNZYTJMV3/PocketLint-Tech-Writer)<br>**US** · Temporary |  | Dec 11 |
-| **Clients Blackbox, Inc.** | [Paid Social Manager](https://apply.workable.com/clients-blackbox-inc/j/4F2F870C92)<br>**US (Louisiana)** · also [US (Iowa)](https://apply.workable.com/clients-blackbox-inc/j/1676EDDA1B), [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/1F7E084E8F), [US (Florida)](https://apply.workable.com/clients-blackbox-inc/j/3FDACF60F7) and 2 more · 4+ years |  | Dec 11 |
-| **Clients Blackbox, Inc.** | [Paid Media Specialist](https://apply.workable.com/clients-blackbox-inc/j/E6CE0BD00F)<br>**US (Louisiana)** · also [US (Iowa)](https://apply.workable.com/clients-blackbox-inc/j/4935D956E9), [US (Florida)](https://apply.workable.com/clients-blackbox-inc/j/1ACF2ECB46), [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/C5AA5F3C1E) and 2 more · 4+ years |  | Dec 11 |
-| **Clients Blackbox, Inc.** | [Demand Generation Manager](https://apply.workable.com/clients-blackbox-inc/j/BA0CDA66E4)<br>**US (Iowa)** · also [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/04353B9ABB), [US (Florida)](https://apply.workable.com/clients-blackbox-inc/j/FAABFC2FE9), [US (Louisiana)](https://apply.workable.com/clients-blackbox-inc/j/6EBF6D3E71) and 2 more · 4+ years |  | Dec 11 |
-| **Clients Blackbox, Inc.** | [Performance Marketing Manager](https://apply.workable.com/clients-blackbox-inc/j/7002658854)<br>**US (Iowa)** · also [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/3FDA9CF94F), [US (Maryland)](https://apply.workable.com/clients-blackbox-inc/j/99145177A1), [US (Louisiana)](https://apply.workable.com/clients-blackbox-inc/j/A35D40F509) and 2 more · 4+ years |  | Dec 11 |
-| **Clients Blackbox, Inc.** | [Direct Response Media Buyer](https://apply.workable.com/clients-blackbox-inc/j/C32C4CBE4A)<br>**US (Florida)** · also [US (Maryland)](https://apply.workable.com/clients-blackbox-inc/j/53933CBCFE), [US (Iowa)](https://apply.workable.com/clients-blackbox-inc/j/B9E12680F7), [US (Louisiana)](https://apply.workable.com/clients-blackbox-inc/j/6552E169A3) and 2 more · 4+ years |  | Dec 11 |
-| **Clients Blackbox, Inc.** | [Paid Acquisition Manager](https://apply.workable.com/clients-blackbox-inc/j/AAA351942B)<br>**US (Iowa)** · also [US (Louisiana)](https://apply.workable.com/clients-blackbox-inc/j/94F6E08D19), [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/DFCD60D5EB), [US (Maryland)](https://apply.workable.com/clients-blackbox-inc/j/0721543A75) and 2 more · 4+ years |  | Dec 11 |
-| **Clients Blackbox, Inc.** | [Paid Social Strategist](https://apply.workable.com/clients-blackbox-inc/j/7199350D56)<br>**US (Florida)** · also [US (Louisiana)](https://apply.workable.com/clients-blackbox-inc/j/1996A8E126), [US (Iowa)](https://apply.workable.com/clients-blackbox-inc/j/B8C45D5386), [US (Maryland)](https://apply.workable.com/clients-blackbox-inc/j/9AC5EC4004) and 2 more · 4+ years |  | Dec 11 |
-| **Clients Blackbox, Inc.** | [Growth Marketing Manager](https://apply.workable.com/clients-blackbox-inc/j/3121C69353)<br>**US (New Jersey)** · also [US (Maryland)](https://apply.workable.com/clients-blackbox-inc/j/758A7CBD1B), [US (Florida)](https://apply.workable.com/clients-blackbox-inc/j/8A9125F67F), [US (Louisiana)](https://apply.workable.com/clients-blackbox-inc/j/375A4F456E) and 2 more · 4+ years |  | Dec 11 |
-| **Clients Blackbox, Inc.** | [Media Buyer](https://apply.workable.com/clients-blackbox-inc/j/0987B075B0)<br>**US (Louisiana)** · also [US (Maryland)](https://apply.workable.com/clients-blackbox-inc/j/477B9BD206), [US (Florida)](https://apply.workable.com/clients-blackbox-inc/j/45968C1299), [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/98F0B5A032) and 2 more · 4+ years |  | Dec 11 |
-| **Clients Blackbox, Inc.** | [Financial Services Marketing Manager](https://apply.workable.com/clients-blackbox-inc/j/EAB5ECB5C5)<br>**US (New Jersey)** · also [US (Florida)](https://apply.workable.com/clients-blackbox-inc/j/5FDB7E0EB4), [US (Louisiana)](https://apply.workable.com/clients-blackbox-inc/j/C0E8629FCA), [US (Maryland)](https://apply.workable.com/clients-blackbox-inc/j/056BE56C03) and 2 more · 4+ years |  | Dec 11 |
-| **Clients Blackbox, Inc.** | [Meta Ads Specialist](https://apply.workable.com/clients-blackbox-inc/j/D47E284DF9)<br>**US (Maryland)** · also [US (Alabama)](https://apply.workable.com/j/D47E284DF9), [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/BF11673610), [US (Florida)](https://apply.workable.com/clients-blackbox-inc/j/5954F9A91B) and 2 more · 4+ years |  | Dec 11 |
-| **Clients Blackbox, Inc.** | [Meta Ads Strategist](https://apply.workable.com/clients-blackbox-inc/j/943DC2BC6F)<br>**US (Louisiana)** · also [US (Iowa)](https://apply.workable.com/clients-blackbox-inc/j/DC86E5CD54), [US (Florida)](https://apply.workable.com/clients-blackbox-inc/j/E222724889), [US (Maryland)](https://apply.workable.com/clients-blackbox-inc/j/4118151155) and 2 more · 4+ years |  | Dec 11 |
+| **Clients Blackbox, Inc.** | [Demand Generation Manager](https://apply.workable.com/clients-blackbox-inc/j/BA0CDA66E4)<br>**US (Iowa)** · also [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/04353B9ABB), [US (Louisiana)](https://apply.workable.com/clients-blackbox-inc/j/6EBF6D3E71), [US (Alabama)](https://apply.workable.com/j/F7FBE194A2) and 1 more · 4+ years |  | Dec 11 |
+| **Clients Blackbox, Inc.** | [Performance Marketing Manager](https://apply.workable.com/clients-blackbox-inc/j/7002658854)<br>**US (Iowa)** · also [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/3FDA9CF94F), [US (Louisiana)](https://apply.workable.com/clients-blackbox-inc/j/A35D40F509), [US (Alabama)](https://apply.workable.com/j/99145177A1) and 1 more · 4+ years |  | Dec 11 |
+| **Clients Blackbox, Inc.** | [Paid Acquisition Manager](https://apply.workable.com/clients-blackbox-inc/j/AAA351942B)<br>**US (Iowa)** · also [US (Louisiana)](https://apply.workable.com/clients-blackbox-inc/j/94F6E08D19), [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/DFCD60D5EB), [US (Alabama)](https://apply.workable.com/j/0721543A75) and 1 more · 4+ years |  | Dec 11 |
+| **Clients Blackbox, Inc.** | [Paid Social Strategist](https://apply.workable.com/clients-blackbox-inc/j/1996A8E126)<br>**US (Louisiana)** · also [US (Iowa)](https://apply.workable.com/clients-blackbox-inc/j/B8C45D5386), [US (Florida)](https://apply.workable.com/j/7199350D56), [US (Alabama)](https://apply.workable.com/j/9AC5EC4004) and 1 more · 4+ years |  | Dec 11 |
+| **Clients Blackbox, Inc.** | [Financial Advisor Marketing Specialist](https://apply.workable.com/clients-blackbox-inc/j/1411C279B6)<br>**US (Louisiana)** · also [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/BC32968A51), [US (Iowa)](https://apply.workable.com/clients-blackbox-inc/j/B950F88B6D), [US (Alabama)](https://apply.workable.com/j/200D1B5359) and 1 more · 4+ years |  | Dec 11 |
+| **Clients Blackbox, Inc.** | [Growth Marketing Manager](https://apply.workable.com/clients-blackbox-inc/j/3121C69353)<br>**US (New Jersey)** · also [US (Louisiana)](https://apply.workable.com/clients-blackbox-inc/j/375A4F456E), [US (Florida)](https://apply.workable.com/j/8A9125F67F), [US (Alabama)](https://apply.workable.com/j/758A7CBD1B) and 1 more · 4+ years |  | Dec 11 |
+| **Clients Blackbox, Inc.** | [Media Buyer](https://apply.workable.com/clients-blackbox-inc/j/0987B075B0)<br>**US (Louisiana)** · also [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/98F0B5A032), [US (Iowa)](https://apply.workable.com/clients-blackbox-inc/j/8865BD233E), [US (Alabama)](https://apply.workable.com/j/477B9BD206) and 1 more · 4+ years |  | Dec 11 |
+| **Clients Blackbox, Inc.** | [Financial Services Marketing Manager](https://apply.workable.com/clients-blackbox-inc/j/EAB5ECB5C5)<br>**US (New Jersey)** · also [US (Florida)](https://apply.workable.com/j/5FDB7E0EB4), [US (Louisiana)](https://apply.workable.com/clients-blackbox-inc/j/C0E8629FCA), [US (Iowa)](https://apply.workable.com/clients-blackbox-inc/j/23460685FF) and 1 more · 4+ years |  | Dec 11 |
+| **Clients Blackbox, Inc.** | [Paid Social Specialist](https://apply.workable.com/clients-blackbox-inc/j/CA6C1B0F21)<br>**US (Louisiana)** · also [US (Florida)](https://apply.workable.com/j/33098616FD), [US (Alabama)](https://apply.workable.com/j/D1E14B1FC5), [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/17953AFC66) and 1 more · 4+ years |  | Dec 11 |
+| **Clients Blackbox, Inc.** | [Meta Ads Strategist](https://apply.workable.com/clients-blackbox-inc/j/943DC2BC6F)<br>**US (Louisiana)** · also [US (Iowa)](https://apply.workable.com/clients-blackbox-inc/j/DC86E5CD54), [US (New Jersey)](https://apply.workable.com/clients-blackbox-inc/j/C12E8EA83D), [US (Alabama)](https://apply.workable.com/j/4118151155) and 1 more · 4+ years |  | Dec 11 |
 | **WebIndia Inc.** | [Performance Marketing Specialist](https://webindiainc.zohorecruit.in/jobs/Careers/194361000003289694/Performance-Marketing-Specialist)<br>**Country not stated** · 1+ years | $500K to $700K | Dec 11 |
 | **Cronofy** | [Demand Generation Manager](https://cronofy.jobs.personio.de/job/2931710)<br>**UK** · listed in London · 5+ years | £64K to £89K | Dec 11 |
 | **Tucuvi Care SL** | [Marketing Lead](https://tucuvipeople.factorial.com/job_posting/marketing-lead-338519)<br>**US** · 8+ years | $160K to $200K | Dec 11 |
 | **Dexcom** | [Marketing Manager - Digital Growth](https://dexcom.wd1.myworkdayjobs.com/dexcom/job/remote---ireland/marketing-manager---digital-growth_jr122086-1)<br>**Ireland** · 8+ years | €81K to €105K | Dec 11 |
 | **GiveDirectly** | [Senior Director, Emergency Cash Fundraising and GTM](https://boards.greenhouse.io/givedirectly/jobs/4762906005)<br>**Country not stated** | $167K | Dec 11 |
-| **Savvy Talent** | [Demand Generation Manager](https://apply.workable.com/savvytalent/j/E371AED92F)<br>**Canada** · listed in Ontario and 1 more | C$100K to C$130K | Dec 10 |
 | **Hex** | [Marketing Systems](https://jobs.ashbyhq.com/hex/874e9a93-d84f-41ed-8cc6-87ce0e3bb612)<br>**US** · 4+ years | $126K to $165K | Dec 10 |
 | **Spotnana** | [Director of Marketing Operations](https://jobs.gem.com/spotnana/am9icG9zdDpj9Jly-Udxq7QwqbstrTtw)<br>**US** · 8+ years | $180K to $230K | Dec 10 |
 | **THE EMPLOYEE CONNECT** | [Field Marketing Specialist I (Anchorage, AK) 839](https://www.careers-page.com/the-employee-connect-2/job/6385XV3R)<br>**US (Alaska)** · Temporary | $39 an hour | Dec 10 |
@@ -1212,5 +1197,20 @@ Growth, content, brand, social media and communications.
 | **Code3** | [Creative Strategist](https://boards.greenhouse.io/code3/jobs/8474718)<br>**US** · 3+ years | $75K to $80K | Dec 10 |
 | **Invaluable** | [Senior Digital Growth Marketing Specialist](https://invaluable.applytojob.com/apply/RlRexOOSKh/Senior-Digital-Growth-Marketing-Specialist)<br>**US** · 5+ years | $95K to $114K | Dec 10 |
 | **71 Wellness** | [Senior Manager, Media Strategy & Amazon Acceleration (Remote) - 71 Wellness](https://jobdetails.nestle.com/job/Holbrook-Senior-Media-Strategy-&-Amazon-Acceleration-Manager-%28Remote%29-71-Wellness-NY-11741/1465263733)<br>**US** · listed in Holbrook, NY · 10+ years | $175K to $190K | Dec 10 |
+| **Nestlé** | [Senior Media Strategy & Amazon Acceleration Manager (Remote) - 71 Wellness](https://career2.successfactors.eu/career?career_job_req_id=430747&career_ns=job_listing&company=nestleHRprdBX&rcm_site_locale=en_US)<br>**US** · 10+ years | $175K to $190K | Dec 10 |
+| **TRM Labs** | [Product Marketing Lead, Public Sector](https://jobs.ashbyhq.com/trm-labs/91d7c6cf-c119-462a-b4a6-d153fe9c26e3)<br>**US** · 5+ years | $175K to $235K | Dec 10 |
+| **Savvy Talent** | [Demand Generation Manager](https://apply.workable.com/j/E371AED92F)<br>**Canada** · listed in Alberta | C$100K to C$130K | Dec 10 |
+| **Aura** | [Sr. Director, Digital Acquisition](https://boards.greenhouse.io/aura798/jobs/6262727004)<br>**Country not stated** · 12+ years | $170K to $190K | Dec 10 |
+| **Frontiers** | [Video Content Creator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0563c51f-1e38-4e60-8edf-5b4cfa2e58f7&jobId=600007)<br>**US** · 1+ years | $50K to $55K | Dec 10 |
+| **829 Studios** | [Programmatic Strategist](https://jobs.ashbyhq.com/829studios/e2892616-08a5-4824-bfe4-50c51fc69799)<br>**Canada** · listed in Ontario · also [US (some states)](https://jobs.ashbyhq.com/829studios/698f861e-c4ce-4d92-bf49-c8de9c953678) · 5+ years | C$80K to C$90K | Dec 10 |
+| **Bluepeak** | [GTM Strategy & Revenue Director](https://recruiting2.ultipro.com/cla1025ctele/JobBoard/46027cbe-d53f-4c8c-bd7c-2cb0ce46f41e/OpportunityDetail?opportunityId=8d5c0a22-b56f-4d8e-b5ce-97ff32aa5403)<br>**US** · 10+ years | $129K to $170K | Dec 10 |
+| **Courier Newsroom** | [Vice President of Social](https://boards.greenhouse.io/couriernewsroom/jobs/4547298009)<br>**US** · 8+ years | $120K | Dec 10 |
+| **Outside Interactive** | [Social Media Strategist - Cycling Specialist](https://www.outsideinc.com/openings?gh_jid=5505718008)<br>**US or Canada** | $45K to $55K | Dec 10 |
+| **Livekit** | [Customer Marketing Lead](https://jobs.ashbyhq.com/livekit/7fa042ab-bd8a-4a2e-bf43-94eb2a922c15)<br>**US** · 6+ years | $171K to $231K | Dec 10 |
+| **Cars Commerce** | [Digital Advertising Specialist - D2C](https://cars.wd12.myworkdayjobs.com/cars/job/remote---quebec/digital-advertising-specialist---d2c_jr11448)<br>**Canada** · listed in Quebec · 3+ years | C$59K to C$71K | Dec 10 |
+| **Ashley Digital** | [Amazon Advertising Manager](https://boards.greenhouse.io/ashleydigital/jobs/6270636004)<br>**US** · 2+ years | $85K to $100K | Dec 10 |
+| **HigherVi­sibility** | [Brand Success Manager](https://jobs.gohire.io/bjGwFojI/309946)<br>**US (Tennessee)** | $45K to $55K | Dec 10 |
+| **Susan G. Komen** | [Specialist, Digital Advocacy](https://secure7.saashr.com/ta/6215635.careers?ShowJob=654814472)<br>**US (District of Columbia)** · listed in Washington, DC · up to 25% travel · 3+ years | $59K to $75K | Dec 10 |
+| **Novara** | [Marketing Operations Specialist](https://jobs.lever.co/novara/63659510-18e6-40a9-b39a-7967ca8188e8)<br>**US** · 1+ years | $80K to $90K | Dec 10 |
 
 [Older jobs](marketing-2.md)
