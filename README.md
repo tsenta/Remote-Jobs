@@ -4,22 +4,22 @@
 
 Remote jobs from around the world, each with where you can live and a link to the company's own page. Updated December 31, 2026. Star it to find it again.
 
-**25,067 remote jobs**, 5,915 of them in tech · **9,007 companies**
+**25,197 remote jobs**, 5,937 of them in tech · **9,017 companies**
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
 | | |
 |---|---|
-| **Most wanted** | [Work from anywhere](jobs/work-from-anywhere.md) 80 · [Pays $100K or more](jobs/pays-100k-or-more.md) 6,124 · [Entry level and internships](jobs/entry-level.md) 2,561 · [Companies hiring remotely now](jobs/companies-hiring-remotely.md) 2,737 |
-| **By place** | [United States](jobs/united-states.md) 16,612 · [Canada](jobs/canada.md) 1,493 · [United Kingdom](jobs/united-kingdom.md) 1,393 · [Europe](jobs/europe.md) 2,662 · [India](jobs/india.md) 671 · [Latin America](jobs/latin-america.md) 1,509 |
-| **Tech** | [Software engineering](jobs/software.md) 3,891 · [AI and data science](jobs/ai-and-data-science.md) 574 · [Data and analytics](jobs/data-and-analytics.md) 545 · [Product and design](jobs/product-and-design.md) 815 · [Chips and hardware](jobs/chips-and-hardware.md) 62 |
-| **Other fields** | [Customer support](jobs/customer-support.md) 908 · [Marketing](jobs/marketing.md) 1,854 · [Sales](jobs/sales.md) 4,220 · [Finance and accounting](jobs/finance.md) 1,694 · [HR and recruiting](jobs/hr-and-recruiting.md) 683 · [Healthcare](jobs/healthcare.md) 2,401 · [Project management](jobs/project-management.md) 606 · [Operations and administration](jobs/operations.md) 2,400 · [Legal and compliance](jobs/legal.md) 856 · [Teaching and training](jobs/education.md) 353 · [Everything else](jobs/everything-else.md) 2,971 |
+| **Most wanted** | [Work from anywhere](jobs/work-from-anywhere.md) 80 · [Pays $100K or more](jobs/pays-100k-or-more.md) 6,160 · [Entry level and internships](jobs/entry-level.md) 2,579 · [Companies hiring remotely now](jobs/companies-hiring-remotely.md) 2,742 |
+| **By place** | [United States](jobs/united-states.md) 16,735 · [Canada](jobs/canada.md) 1,523 · [United Kingdom](jobs/united-kingdom.md) 1,408 · [Europe](jobs/europe.md) 2,686 · [India](jobs/india.md) 697 · [Latin America](jobs/latin-america.md) 1,517 |
+| **Tech** | [Software engineering](jobs/software.md) 3,903 · [AI and data science](jobs/ai-and-data-science.md) 576 · [Data and analytics](jobs/data-and-analytics.md) 548 · [Product and design](jobs/product-and-design.md) 820 · [Chips and hardware](jobs/chips-and-hardware.md) 62 |
+| **Other fields** | [Customer support](jobs/customer-support.md) 911 · [Marketing](jobs/marketing.md) 1,855 · [Sales](jobs/sales.md) 4,232 · [Finance and accounting](jobs/finance.md) 1,700 · [HR and recruiting](jobs/hr-and-recruiting.md) 686 · [Healthcare](jobs/healthcare.md) 2,457 · [Project management](jobs/project-management.md) 609 · [Operations and administration](jobs/operations.md) 2,413 · [Legal and compliance](jobs/legal.md) 858 · [Teaching and training](jobs/education.md) 354 · [Everything else](jobs/everything-else.md) 2,979 |
 
 The newest tech jobs are below. The last 24 hours come first, and each day starts with the jobs that show their pay. [How this list works](#how-this-list-works) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 
 ## Software engineering
 
-Software engineers and developers of every kind, cloud, security, testing, architects and IT systems. [See all 3,891](jobs/software.md).
+Software engineers and developers of every kind, cloud, security, testing, architects and IT systems. [See all 3,903](jobs/software.md).
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
@@ -60,7 +60,6 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **intive** | [Senior OpenShift Virtual­ization Engineer Contractor](https://intive.wd3.myworkdayjobs.com/intive/job/remote-poland/senior-openshift-virtualization-engineer-contractor_jr102037)<br>**Poland** |  | Dec 29 |
 | **The RealReal** | [Salesforce Adminis­trator](https://therealreal.wd1.myworkdayjobs.com/careers/job/remote---california/salesforce-administrator_r13814)<br>**US (California)** · 3+ years | $87K to $122K | Dec 27 |
 | **ExeQut** | [Delinea PAM Engineer](https://www.careers-page.com/exequt/job/3W7V4YYW)<br>**Egypt** · 4+ years |  | Dec 28 |
-| **Modernizing Medicine** | [NetSuite Engineer](https://modmed.wd501.myworkdayjobs.com/modmed12/job/remote---usa/netsuite-engineer_r5476)<br>**US** · 3+ years |  | Dec 24 |
 | **Future Group** | [Information Security Analyst](https://futuregroup.pinpointhq.com/en/postings/42ac1442-350f-406c-a128-d0c211a5825e)<br>**Australia** | A$100K to A$180K | Dec 23 |
 | **Tailscale** | [Software Engineer, Infrast­ructure & Tooling](https://boards.greenhouse.io/tailscale/jobs/4766957005)<br>**US** · also [Canada](https://boards.greenhouse.io/tailscale/jobs/4766948005) | $163K to $204K | Dec 23 |
 | **Intus Care, Inc.** | [Senior DevSecOps Engineer](https://jobs.ashbyhq.com/intus/2c6cfa16-2990-4119-bf16-3dd60ca5e9c0)<br>**US** · 6+ years | $150K to $180K | Dec 23 |
@@ -75,7 +74,6 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **CareMessage** | [Director of Engineering](https://jobs.ashbyhq.com/caremessage/b4059e26-b35f-4296-86bf-75a0a1c38623)<br>**US** | $229K | Dec 22 |
 | **VibeIQ** | [Platform Engineer](https://jobs.ashbyhq.com/vibeiq/3120de34-a03f-4e5f-8ed5-788fd7ec3f73)<br>**US** · 5+ years | $150K to $200K | Dec 22 |
 | **Fortive** | [Senior Software Engineering P17](https://fortive.eightfold.ai/careers/job/893399241398)<br>**Canada** · 5+ years | C$102K to C$170K | Dec 22 |
-| **Prevail** | [Quality Assurance Engineer](https://boards.greenhouse.io/prevail/jobs/5518922008)<br>**US** · 2+ years | $85K to $115K | Dec 22 |
 | **Packetlabs** | [Principal Software Engineer, R&D](https://ats.rippling.com/packetlabs/jobs/6454429d-6461-4d70-8c31-e4e5dde760f0)<br>**Canada** · 5+ years | C$120K to C$150K | Dec 22 |
 | **Meridianlink** | [Software Engineer (L2)- Tazworks OBS](https://jobs.ashbyhq.com/meridianlink/1deaeb67-7eba-4e1f-80be-0ecffd7e6f5e)<br>**US** · 3+ years | $93K to $147K | Dec 22 |
 | **Bitwarden** | [Senior Software Engineer (Billing)](https://bitwarden.com/careers/8238555003?gh_jid=8238555003)<br>**US** | $180K to $215K | Dec 22 |
@@ -85,6 +83,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **SAIC** | [Senior ITOM ServiceNow Developer](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2620252)<br>**US (Virginia)** · 9+ years |  | Dec 23 |
 | **Action1 Corporation** | [Engineering Team Lead](https://apply.workable.com/action1/j/5728772AD0)<br>**Spain, Portugal, Poland and 2 more** · also [Ireland](https://apply.workable.com/action1/j/81DE23B637) |  | Dec 22 |
 | **Oportun** | [Staff Software Engineer (R14423)](https://boards.greenhouse.io/oportun/jobs/4766685005)<br>**Mexico** · 10+ years |  | Dec 22 |
+| **Bishop Fox** | [Senior AI/LLM Penetration Tester](http://www.bishopfox.com/jobs?gh_jid=8510081)<br>**US** · 5+ years |  | Dec 22 |
 | **Sysco** | [Cyber Security Engineer](https://sysco.wd5.myworkdayjobs.com/syscocareers/job/remote---usa---texas/cyber-security-engineer_r273694)<br>**US (Texas)** · 5+ years |  | Dec 22 |
 | **Asymmetric Research** | [Security Engineer - Incident Response](https://jobs.ashbyhq.com/asymmetric.re/e7a0aca9-f542-4158-95f2-f09778d2db1a)<br>**Americas or Europe** · 5+ years |  | Dec 22 |
 | **Exp Realty** | [Senior Software Developer - (REMOTE)](https://ats.rippling.com/exp-jobs/jobs/c1fd8231-7b45-4f16-a4ff-3298a517bd71)<br>**Canada** · 6+ years |  | Dec 22 |
@@ -98,7 +97,6 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Coinbase** | [Engineering Manager, TRUST & Travel Rule](https://www.coinbase.com/careers/positions/8507335?gh_jid=8507335)<br>**US** | $218K to $257K | Dec 22 |
 | **Action1 Corporation** | [Full-Stack Team Lead](https://apply.workable.com/action1/j/EB7FC67B4B)<br>**Spain, Portugal, Poland and 2 more** · also [Ireland](https://apply.workable.com/action1/j/77A8CE9689) |  | Dec 22 |
 | **Oportun** | [Senior Staff Software Engineer (R14418)](https://boards.greenhouse.io/oportun/jobs/4766683005)<br>**India** · 13+ years |  | Dec 22 |
-| **Vultr** | [Forward Deployed Engineer](https://jobs.ashbyhq.com/Vultr/69e91180-0af9-42ad-91a1-cbb401a30180)<br>**US** · 3+ years | $135K to $160K | Dec 22 |
 | **Alteryx** | [Senior Salesforce & Certina Adminis­trator](https://alteryx.wd108.myworkdayjobs.com/alteryxcareers/job/us---remote/senior-salesforce---certina-administrator_r12717)<br>**US** · 5+ years | $121K to $132K | Dec 22 |
 | **Airbnb** | [Senior Backend Engineer, GraphQL](https://careers.airbnb.com/positions/8502470?gh_jid=8502470)<br>**US (some states)** · 6+ years | $196K to $230K | Dec 21 |
 | **Nutrafol** | [Email Developer, Associate](https://boards.greenhouse.io/nutrafol/jobs/4765774005)<br>**US** · 1+ years | $70K to $80K | Dec 21 |
@@ -113,7 +111,6 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Pythian** | [Site Reliability Engineer](https://ats.rippling.com/pythian/jobs/bdbb5f26-bee9-4dc2-86b0-0ae8ebcc517a)<br>**India** |  | Dec 22 |
 | **CoverGo** | [Senior Cloud Infrast­ructure Engineer - Fully Remote](https://apply.workable.com/covergo/j/BEF254F518)<br>**Brazil** · also [Argentina](https://apply.workable.com/covergo/j/89C35E2FDD) |  | Dec 22 |
 | **Oscilar** | [Staff Software Engineer - Backend (India)](https://jobs.ashbyhq.com/oscilar/3f50fb1b-de86-40e8-9132-4ed2184e952f)<br>**India** · 10+ years |  | Dec 21 |
-| **Zencastr** | [QA Engineer](https://jobs.ashbyhq.com/zencastr/b1b7edc4-729d-4ce7-8e17-c5d56998ac9a)<br>**US (Arizona, California and 13 more)** · 3+ years |  | Dec 21 |
 | **Twilio** | [DevOps Engineer (Observa­bility)](https://jobs.twilio.com/careers/job/1099557914591)<br>**UK** |  | Dec 21 |
 | **Ciklum** | [Senior Kinaxis Engineer](https://ialmme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5444)<br>**Poland** |  | Dec 21 |
 | **Visa** | [Director, Site Reliability Engineering](https://visa.wd5.myworkdayjobs.com/visa/job/br---remote---brazil/director--site-reliability-engineering_ref091221w)<br>**Brazil** · 10+ years |  | Dec 21 |
@@ -123,12 +120,15 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **CrowdStrike** | [Threat Emulation & Exposure Management Manager (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/threat-emulation---exposure-management-manager--remote-_r31423)<br>**US** · 6+ years | $140K to $200K | Dec 21 |
 | **Future Media** | [Senior Full-Stack Engineer](https://jobs.ashbyhq.com/futuremedia/97cc7d56-816c-4ae2-84bc-fd27ea1924a6)<br>**Europe** · 5+ years |  | Dec 21 |
 | **Sporty Group** | [Senior Android Engineer](https://job-boards.eu.greenhouse.io/sportygroup/jobs/5084627101)<br>**Latin America** · 6+ years |  | Dec 21 |
+| **Sport Alliance** | [Senior Backend Software Engineer - Stripe POS Integration (m/f/d)](https://jobs.eu.lever.co/sportalliance/647cccac-f116-4594-9a37-f8e40cab1063)<br>**UK** · also [Poland](https://jobs.eu.lever.co/sportalliance/c2de2c81-2db3-431c-bd38-ad93ea673889) · Contract |  | Dec 21 |
+| **Pythian** | [Senior SQL Server Database Consultant](https://ats.rippling.com/pythian/jobs/97c90991-c302-4f4e-afe7-76b6f00e3623)<br>**Romania** |  | Dec 20 |
+| **Sport Alliance** | [Senior Backend Software Engineer - PayPal Integration (m/f/d)](https://jobs.eu.lever.co/sportalliance/c87d4549-c5cb-427f-b7f0-76a5e8e58b3e)<br>**UK** · also [Poland](https://jobs.eu.lever.co/sportalliance/95c86658-fd8e-4899-92ef-08ef7f80b69f) · Contract |  | Dec 21 |
 
-[See all 3,891](jobs/software.md) · [Back to the top](#remote-jobs)
+[See all 3,903](jobs/software.md) · [Back to the top](#remote-jobs)
 
 ## AI and data science
 
-Machine learning and AI engineers, data scientists and applied scientists. [See all 574](jobs/ai-and-data-science.md).
+Machine learning and AI engineers, data scientists and applied scientists. [See all 576](jobs/ai-and-data-science.md).
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
@@ -140,11 +140,9 @@ Machine learning and AI engineers, data scientists and applied scientists. [See 
 | **Public Consulting Group** | [AI Solutions Analyst](https://pcg.wd1.myworkdayjobs.com/pcg_external_careers/job/united-states-remote/ai-solutions-analyst_jr102325)<br>**US** · 4+ years | $100K to $120K | Dec 23 |
 | **Deepgram** | [Research Staff, Voice AI Foundations](https://jobs.ashbyhq.com/Deepgram/c39c4b08-4291-4124-81d0-60ff252adde0)<br>**US** | $149K to $338K | Dec 23 |
 | **Venon Solutions** | [#1057 - AI Engineer](https://www.careers-page.com/venon-solutions/job/638Y4V6R)<br>**Latin America** · 3+ years · Temporary |  | Dec 23 |
-| **Exadel** | [AI Platform Engineer (Python, Go)](https://exadel.wd503.myworkdayjobs.com/exadel/job/brazil/ai-platform-engineer--python--go-_jr100066)<br>**Brazil** |  | Dec 23 |
 | **Ciklum** | [Senior Agentic Consultant](https://ialmme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5399)<br>**Poland** |  | Dec 22 |
 | **Amgen** | [Associate Data Scientist](https://amgen.wd1.myworkdayjobs.com/careers/job/united-states---remote/associate-data-scientist_r-264937-1)<br>**US** | $81K to $110K | Dec 21 |
 | **Sovos Compliance** | [AI Growth Engineer](https://recruit.hirebridge.com/v3/application/AppLink.aspx?cid=6875&jid=613322)<br>**US** |  | Dec 21 |
-| **Parallels** | [AI Automation Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8a680274-0b2e-46cf-b2cc-49bd2ef0c20f&jobId=600348)<br>**Canada** · 5+ years | C$120K to C$130K | Dec 21 |
 | **Everai** | [LLM Engineer - Post-Training (Remote - Turkey)](https://jobs.ashbyhq.com/everai/6879ee6e-3a2c-4fd6-ab41-52b4d3d1b46f)<br>**Turkey** | €75K to €125K | Dec 18 |
 | **Data Innovations** | [Senior AI Software Engineer](https://datainnovations.wd504.myworkdayjobs.com/dicareers/job/remote---usa/senior-ai-software-engineer_jr100046-1)<br>**US** · 5+ years | $140K to $169K | Dec 18 |
 | **Everai** | [LLM Engineer - Post-Training (Remote - Armenia)](https://jobs.ashbyhq.com/everai/f2170211-6b14-424b-af21-9cffbd347e5d)<br>**Armenia** | €75K to €125K | Dec 18 |
@@ -154,14 +152,13 @@ Machine learning and AI engineers, data scientists and applied scientists. [See 
 | **Nvidia** | [Solution Architect - AI Governance](https://nvidia.eightfold.ai/careers/job/893395735151)<br>**UK** · 3+ years |  | Dec 17 |
 | **Venon Solutions** | [#1054 - Data Scientist (Real-World Data & AI)](https://www.careers-page.com/venon-solutions/job/RYWX8RXR)<br>**Latin America** · 5+ years · Temporary |  | Dec 17 |
 | **Zepz** | [Senior Data Scientist](https://zepz.careers.hibob.com/jobs/22db109a-219d-4885-927d-5dd517482090)<br>**US (some time zones)** · 6+ years |  | Dec 17 |
-| **Hopper** | [Staff Machine Learning Engineer, Pricing and Customi­zation](https://jobs.ashbyhq.com/hopper/c26fd4a6-a361-4086-b498-3713a1bc9759)<br>**Spain** · also [Canada](https://jobs.ashbyhq.com/hopper/f650e801-e173-449e-b770-816e40279ec1), [US](https://jobs.ashbyhq.com/hopper/b9b82feb-fd3f-4461-a4f6-b2e7c6af02f3) | €233K to €280K | Dec 17 |
+| **Hopper** | [Staff Machine Learning Engineer, Pricing and Customi­zation](https://jobs.ashbyhq.com/hopper/c26fd4a6-a361-4086-b498-3713a1bc9759)<br>**Spain** · also [UK](https://jobs.ashbyhq.com/hopper/e240c421-c857-43dc-bff7-32581d77619d), [Canada](https://jobs.ashbyhq.com/hopper/f650e801-e173-449e-b770-816e40279ec1), [US](https://jobs.ashbyhq.com/hopper/b9b82feb-fd3f-4461-a4f6-b2e7c6af02f3) | €233K to €280K | Dec 17 |
 | **Northrop Grumman** | [AI Software Engineer](https://ngc.eightfold.ai/careers/job/1340075845349)<br>**US** · 2+ years | $104K to $156K | Dec 16 |
 | **VibeIQ** | [Staff Software Engineer, Product & AI](https://jobs.ashbyhq.com/vibeiq/f65b2828-30ff-44fd-a13d-38fd04b0032f)<br>**US** | $180K to $220K | Dec 16 |
 | **Inizio** | [Solutions Architect - Data Science & Advanced Analytics](https://inizio.wd3.myworkdayjobs.com/cso/job/united-states---remote/solutions-architect---data-science---advanced-analytics_jr37221)<br>**US** · 10+ years | $185K to $240K | Dec 16 |
 | **Jirav** | [Finance Engineer (Accounting, FP&A & AI)](https://apply.workable.com/j/61B1804FAB)<br>**US** · 5+ years | $120K to $150K | Dec 16 |
 | **Fortra** | [Data Scientist II](https://fortra.wd12.myworkdayjobs.com/fortracareers/job/spain/data-scientist-ii_r26-0580)<br>**Spain** · 4+ years |  | Dec 16 |
 | **Oportun** | [Sr Staff Machine Learning Scientist (R14404)](https://boards.greenhouse.io/oportun/jobs/4765135005)<br>**India** · 10+ years |  | Dec 16 |
-| **RapidSOS** | [Senior Software Engineer, AI](https://boards.greenhouse.io/rapidsos/jobs/5328548007)<br>**Europe** · also [US](https://boards.greenhouse.io/rapidsos/jobs/5314908007) |  | Dec 16 |
 | **Jirav** | [Lead Software Engineer (Agentic AI & Full-Stack)](https://apply.workable.com/j/DFE003ED06)<br>**US** · 7+ years | $170K to $200K | Dec 16 |
 | **Oportun** | [Sr. Machine Learning Scientist (R14407)](https://boards.greenhouse.io/oportun/jobs/4765133005)<br>**India** · 5+ years |  | Dec 16 |
 | **CDW** | [AI Forward Deployed Engineer - Managing Consultant - Customer Pod](https://cdw.wd5.myworkdayjobs.com/careers/job/remote--usa/ai-forward-deployed-engineer---managing-consultant---customer-pod_r26_00003736)<br>**US** · 7+ years | $144K to $202K | Dec 16 |
@@ -191,11 +188,11 @@ Machine learning and AI engineers, data scientists and applied scientists. [See 
 | **OpenSesame** | [Applied AI Engineer, Internal Automation](https://boards.greenhouse.io/opensesame/jobs/8435728?gh_jid=8435728)<br>**US** | $150K to $170K | Dec 1 |
 | **OpenSesame** | [AI Automation Engineer](https://boards.greenhouse.io/opensesame/jobs/8435659?gh_jid=8435659)<br>**US** | $150K to $170K | Dec 1 |
 
-[See all 574](jobs/ai-and-data-science.md) · [Back to the top](#remote-jobs)
+[See all 576](jobs/ai-and-data-science.md) · [Back to the top](#remote-jobs)
 
 ## Data and analytics
 
-Data engineers, data analysts and business intelligence. [See all 545](jobs/data-and-analytics.md).
+Data engineers, data analysts and business intelligence. [See all 548](jobs/data-and-analytics.md).
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
@@ -208,12 +205,10 @@ Data engineers, data analysts and business intelligence. [See all 545](jobs/data
 | **MANSCAPED** | [Senior Business Intelligence Manager, Operations](https://boards.greenhouse.io/manscaped/jobs/5520828008)<br>**US** · 8+ years | $135K to $145K | Dec 28 |
 | **Bigcommerce** | [Senior Data Analyst](https://bigcommerce.wd12.myworkdayjobs.com/commerce/job/mexico---remote/senior-data-analyst_jr102933)<br>**Mexico** · 5+ years |  | Dec 28 |
 | **Sun King** | [Data Engineer](https://sunking.pinpointhq.com/en/postings/f7e01475-8b33-485c-b116-a1d2883b15a5)<br>**India** · 2+ years |  | Dec 28 |
-| **Datavail** | [Senior Data Engineer](https://eifn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2058)<br>**US** · 12+ years |  | Dec 27 |
 | **UnitedHealth Group** | [Clinical Trend and Analytics Manager - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403436&lang=en)<br>**US** · 4+ years | $92K to $164K | Dec 24 |
 | **Velera** | [Data Architect](https://velera.wd5.myworkdayjobs.com/veleracareers/job/remote-usa/data-architect_9907-1)<br>**US** · 7+ years | $110K to $176K | Dec 23 |
 | **RemoFirst** | [Senior Data Modeler](https://apply.workable.com/remofirst/j/853AC9D12F)<br>**Egypt, Tunisia, Kazakhstan and 2 more** · 5+ years |  | Dec 23 |
 | **TRG** | [Principal Data Engineer](https://trgintelligencerdsrl.applytojob.com/apply/LLQk9wvOx4/Principal-Data-Engineer)<br>**Europe** |  | Dec 23 |
-| **Consensus Cloud Solutions** | [Revops Data & Systems Analyst](https://consensus.com/careers/jobs?gh_jid=4735881006)<br>**US** · 2+ years | $90K to $100K | Dec 22 |
 | **AbbVie** | [Clinical Data Systems Lead II (US-Remote)](https://jobs.smartrecruiters.com/AbbVie/3743990017604756)<br>**US** · 4+ years |  | Dec 23 |
 | **Cytel** | [Senior Statistical Programmer FSP](https://iblyjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2019)<br>**India** · also [US](https://iblyjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/1966) · 5+ years |  | Dec 22 |
 | **Parexel** | [Senior Statistical Programmer - FSP](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/poland-remote/senior-statistical-programmer---fsp_r0000048422)<br>**Poland** |  | Dec 21 |
@@ -254,23 +249,22 @@ Data engineers, data analysts and business intelligence. [See all 545](jobs/data
 | **Form Health** | [Senior Data Analyst](https://boards.greenhouse.io/formhealth/jobs/5494617008)<br>**US** · 3+ years | $125K to $165K | Dec 1 |
 | **CDW** | [Principal Consulting Snowflake Architect](https://cdw.wd5.myworkdayjobs.com/careers/job/remote--usa/principal-consulting-snowflake-architect_r26_00003564)<br>**US** · 10+ years | $156K to $241K | Dec 1 |
 
-[See all 545](jobs/data-and-analytics.md) · [Back to the top](#remote-jobs)
+[See all 548](jobs/data-and-analytics.md) · [Back to the top](#remote-jobs)
 
 ## Product and design
 
-Product managers, technical program managers and product designers. [See all 815](jobs/product-and-design.md).
+Product managers, technical program managers and product designers. [See all 820](jobs/product-and-design.md).
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
 | **Thermo Fisher Scientific** | [Product Owner](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-north-carolina-usa/product-owner_r-01380725)<br>**US (North Carolina)** · 6+ years |  | Dec 30 |
 | **refurbed** | [Machine Learning Product Manager-Steering (f/m/x) - remote](https://www.refurbed.de/jobs?gh_jid=5079465101)<br>**Europe** · 5+ years |  | Dec 30 |
-| **Irth Solutions** | [Product Manager - Asset Integrity for Oil & Gas Pipelines](https://apply.workable.com/irth-solutions/j/912B4F468E)<br>**US** · 4+ years |  | Dec 28 |
+| **Turner & Townsend** | [Technical Program Management Support](https://jobs.smartrecruiters.com/TurnerTownsend/744000169171224)<br>**US** · 3+ years |  | Dec 28 |
 | **CrowdStrike** | [Sr. Data Governance Product Manager (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/sr-data-governance-product-manager--remote-_r31271)<br>**US** · 7+ years | $145K to $220K | Dec 28 |
 | **Allstate** | [Digital Product Manager (End User Compute)](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/us---remote/digital-product-manager--end-user-compute-_r38220)<br>**US** · also [Canada](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/canadian-head-office-it/digital-product-manager--end-user-compute-_r37975) · 5+ years | $120K to $194K | Dec 27 |
 | **Privia Health** | [Sr. Product Owner](https://priviahealth.wd504.myworkdayjobs.com/priviahealth/job/virginia/sr-product-owner_jr100051)<br>**US (Virginia)** | $88K to $110K | Dec 23 |
 | **Curriculum Associates** | [Sr. Product Manager - Magnetic Literacy](https://curriculumassociates.eightfold.ai/careers/job/1443155297357)<br>**US (Massach­usetts)** · 5+ years | $82K to $140K | Dec 23 |
 | **WIN Reality** | [Product Manager, Consumer Flywheel & Blast Enterprise](https://jobs.gusto.com/postings/win-reality-llc-product-manager-consumer-flywheel-blast-enterprise-cee2b1ad-b965-45a0-9009-3d3ba546f61e)<br>**US** · 1+ years |  | Dec 23 |
-| **DataDome** | [Senior Product Manager, Platform & Data](https://boards.greenhouse.io/ddome/jobs/8998989002)<br>**France** · 8+ years |  | Dec 23 |
 | **Wex** | [Senior Product Manager, Health & Benefits Core Platform (Fraud)](https://wexinc.wd5.myworkdayjobs.com/wexinc/job/us---remote/senior-product-manager--health---benefits-core-platform--fraud-_r23605)<br>**US** · 5+ years | $125K to $154K | Dec 22 |
 | **Vultr** | [Staff Product Manager, Dedicated AI Infrast­ructure](https://jobs.ashbyhq.com/Vultr/b671be75-9d50-47fd-b975-cddaadea8479)<br>**US** · 6+ years | $200K to $225K | Dec 21 |
 | **Ground News** | [Senior Product Manager](https://jobs.ashbyhq.com/groundnews/5d9d3e13-1197-46d5-89bf-5e78411992e2)<br>**Canada** · 7+ years |  | Dec 22 |
@@ -311,7 +305,6 @@ Product managers, technical program managers and product designers. [See all 815
 | **Life360** | [Staff Technical Program Manager (AI Native)](https://boards.greenhouse.io/life360/jobs/8977552002)<br>**US or Canada** · 10+ years | $113K to $209K | Dec 8 |
 | **Owner** | [Staff Product Designer, Product Creative](https://jobs.ashbyhq.com/owner/eec10ca1-6f3a-414c-a6af-40a6bbf675af)<br>**US or Canada** · 7+ years | $190K to $270K | Dec 8 |
 | **OpenSesame** | [Senior Product Designer](https://boards.greenhouse.io/opensesame/jobs/8465124?gh_jid=8465124)<br>**US** | $130K to $170K | Dec 8 |
-| **Insurity** | [Director of Product Management / Directeur de la gestion des produits](https://boards.greenhouse.io/insurityllc/jobs/4523120009)<br>**Canada** · up to 25% travel · 10+ years | C$125K to C$225K | Dec 8 |
 | **Merative** | [Principal Product Manager- Radiology](https://merative.wd12.myworkdayjobs.com/external_career_site/job/remote--united-states/principal-product-manager--radiology_jr01819)<br>**US** · 8+ years | $166K to $250K | Dec 8 |
 | **Siemens Healthineers** | [Product Manager, Third-Party Interope­rability (Remote US)](https://onehealthineers.wd3.myworkdayjobs.com/shsjb/job/product-manager--third-party-interoperability--remote-us-_r-32204)<br>**US** | $130K to $178K | Dec 8 |
 | **Amplify** | [Senior Product Manager, 6-12 Core Math](https://jobs.ashbyhq.com/amplify/c2767311-6869-45be-9c8d-fd72dfc6a78c)<br>**US** · 8+ years | $150K to $170K | Dec 7 |
@@ -322,7 +315,6 @@ Product managers, technical program managers and product designers. [See all 815
 | **NMI** | [Product Manager, Payments CRM & Reporting](https://boards.greenhouse.io/nmi/jobs/5501021008)<br>**US** · 3+ years | $130K to $150K | Dec 4 |
 | **Newfold Digital** | [Principal Product Manager, AI Applications](https://web.wd1.myworkdayjobs.com/externalcareersite/job/united-states---remote/principal-product-manager--ai-applications_r15575)<br>**US** · 8+ years | $160K to $200K | Dec 3 |
 | **Signifyd** | [Senior Technical Program Manager](https://boards.greenhouse.io/signifyd95/jobs/8434239)<br>**US** · 5+ years | $130K to $180K | Dec 3 |
-| **Arctic Wolf** | [Senior Product Manager - MDR (Data Pipeline)](https://arcticwolf.wd1.myworkdayjobs.com/external/job/remote-canada/senior-product-manager---mdr--data-pipeline-_r26_1326)<br>**Canada** · 4+ years | C$120K to C$211K | Dec 3 |
 | **OpenRouter** | [Product Manager, Developer Experience](https://jobs.ashbyhq.com/openrouter/2cffb694-d21d-4dea-b9fe-8072c3b24b17)<br>**US** · 5+ years | $245K to $280K | Dec 3 |
 | **Interra Health** | [Product Owner](https://jobs.ashbyhq.com/Interrahealth/cad5cf49-1629-4bb7-9e1b-b9123aee8452)<br>**US** · 2+ years | $75K to $100K | Dec 3 |
 | **EULER** | [Product Manager](https://euler.breezy.hr/p/8861457e2166-product-manager)<br>**Anywhere** · 3+ years |  | Dec 3 |
@@ -332,7 +324,7 @@ Product managers, technical program managers and product designers. [See all 815
 | **Alteryx** | [Sr. Director, Product Management (AI)](https://alteryx.wd108.myworkdayjobs.com/alteryxcareers/job/us---remote/director--product-management--ai-_r12526)<br>**US** · 10+ years | $200K to $250K | Dec 1 |
 | **NEOGOV** | [Product Manager, Recruiting & Commercial Strategy](https://www.governmentjobs.com/careers/neogovpe/jobs/5565629/product-manager-recruiting-commercial-strategy)<br>**US** |  | Dec 1 |
 
-[See all 815](jobs/product-and-design.md) · [Back to the top](#remote-jobs)
+[See all 820](jobs/product-and-design.md) · [Back to the top](#remote-jobs)
 
 ## How this list works
 

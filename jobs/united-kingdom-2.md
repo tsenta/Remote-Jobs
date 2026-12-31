@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the UK.
 
-**1,393 jobs** from the last 30 days, the 389 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
+**1,408 jobs** from the last 30 days, the 392 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,6 +12,20 @@ Remote jobs open to people in the UK.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
+| **Precision Medicine Group** | [Senior Site Contracts Manager - FSP](https://boards.greenhouse.io/precisionmedicinegroup/jobs/6280595004)<br>**UK** · 7+ years |  | Dec 7 |
+| **Effective People** | [Senior SAP SucessF­actors Project Manager (Europe, remote) 1 1](https://careers.effectivepeople.com/job/Poland-Senior-SAP-SucessFactors-Project-Manager-%28Europe%2C-remote%29-1-1/1463895733)<br>**Europe** · 8+ years |  | Dec 7 |
+| **Hack The Box** | [Senior Business Development Represe­ntative (DACH)](https://apply.workable.com/hack-the-box-ltd/j/FD8D2293E7)<br>**UK** |  | Dec 7 |
+| **Fiserv** | [Senior Partner Development Manager](https://fiserv.wd5.myworkdayjobs.com/ext/job/remote-uk/senior-partner-development-manager_r-10407991)<br>**UK** |  | Dec 7 |
+| **Nasstar** | [Account Director - Strategic Accounts](https://nasstar.pinpointhq.com/en/postings/97b4fb68-e0b9-4677-a2bb-0a8420d56e5c)<br>**UK** · 3+ years |  | Dec 8 |
+| **Boosta** | [Senior Creative Marketing Manager \| Brainer](https://job-boards.eu.greenhouse.io/boosta/jobs/5072167101)<br>**Anywhere** · 3+ years |  | Dec 8 |
+| **CrowdStrike** | [Professional Services Principal Consultant - Incident Response (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/united-kingdom---remote/professional-services-principal-consultant---incident-response--remote-_r31161)<br>**UK** |  | Dec 8 |
+| **goFLUENT** | [Corporate Dutch (Flemish) Trainer](https://gofluentjobs-1737148459.teamtailor.com/jobs/8852351-corporate-dutch-flemish-trainer)<br>**Europe** |  | Dec 8 |
+| **Wiser Solutions** | [Enterprise Account Executive (French Speaking)](https://jobs.smartrecruiters.com/WiserSolutions/744000165859429)<br>**UK** · listed in London · 5+ years |  | Dec 7 |
+| **Rwazi, Inc.** | [Project Manager (AI Datasets)](https://jobs.ashbyhq.com/rwazi/d944ea07-8523-4091-bbe5-fae75cfc0d1d)<br>**Anywhere** · 3+ years |  | Dec 7 |
+| **CrowdStrike** | [Regional Sales Manager, New Accounts (Remote, GBR)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/united-kingdom---remote/regional-sales-manager--new-accounts--remote--gbr-_r31132)<br>**UK** · 8+ years |  | Dec 8 |
+| **Rwazi, Inc.** | [Supply and Acquisition Lead](https://jobs.ashbyhq.com/rwazi/80746e2e-8e5c-4c43-aa5c-cca211c169c5)<br>**Anywhere** · 5+ years |  | Dec 7 |
+| **Rwazi, Inc.** | [Head of Supply and Delivery](https://jobs.ashbyhq.com/rwazi/2309fb2a-5ef6-4808-9f36-a920171433bc)<br>**Anywhere** · 8+ years |  | Dec 7 |
+| **Rwazi, Inc.** | [Account Executive](https://jobs.ashbyhq.com/rwazi/d206ff08-b742-409c-b089-33f0205d974a)<br>**Anywhere** · 3+ years |  | Dec 7 |
 | **Rwazi, Inc.** | [Sales Director](https://jobs.ashbyhq.com/rwazi/0af98d2a-c467-4637-a4fd-150b9203714e)<br>**Anywhere** · 8+ years |  | Dec 7 |
 | **Rwazi, Inc.** | [GTM Engineering Lead](https://jobs.ashbyhq.com/rwazi/4538a33f-563f-4ca2-bed2-f20d86942fee)<br>**Anywhere** · 3+ years |  | Dec 7 |
 | **Rwazi, Inc.** | [Director of Marketing](https://jobs.ashbyhq.com/rwazi/3bd5e239-6646-4120-81ad-dd8fc58a0a6d)<br>**Anywhere** · 8+ years |  | Dec 7 |
@@ -70,7 +84,7 @@ Remote jobs open to people in the UK.
 | **EY** | [US Seasonal Tax Indirect Senior Manager - State Income Tax](https://career5.successfactors.eu/career?career_job_req_id=1767031&career_ns=job_listing&company=EYHRISPRD1&rcm_site_locale=en_US)<br>**US or UK** · listed in New York, NY and 78 more · 4+ years · Contract | $120 to $150 an hour | Dec 3 |
 | **Minerva’s Virtual Academy** | [Business Studies & Economics Teacher](https://minervavirtualacademyltd.teamtailor.com/jobs/8839125-business-studies-economics-teacher)<br>**UK** · listed in London | £33K | Dec 3 |
 | **Volta** | [Senior Director Power Markets & Policy](https://jobs.ashbyhq.com/volta/49b7a74c-a559-4f6b-a40d-726b9494582d)<br>**UK** · 10+ years | £183K to £238K | Dec 3 |
-| **Powerful Medical** | [Clinical Operations Associate](https://powerfulmedical.jobs.personio.de/job/2920387)<br>**UK** | €24K | Dec 3 |
+| **Powerful Medical** | [Clinical Operations Associate](https://powerfulmedical.jobs.personio.de/job/2920387)<br>**UK** · listed in Bratislava | €24K | Dec 3 |
 | **My Money Matters** | [Strategic Partnerships Lead](https://jobs.ashbyhq.com/mymoneymatters/3b07f4c4-9c0c-47e5-aec7-ca9fa3b9a1ab)<br>**UK** |  | Dec 4 |
 | **Worldwide Clinical Trials** | [Fellow, Clinical Research Methodology (UK/Europe)](https://worldwide.wd1.myworkdayjobs.com/external/job/england-united-kingdom/fellow--clinical-research-methodology--uk-europe-_jr103481-1)<br>**UK, Italy, France and 1 more** · listed in Rome and 2 more |  | Dec 4 |
 | **Griffin** | [Senior Cards Operations Manager](https://jobs.ashbyhq.com/griffin/43396167-97bc-40ef-bf97-e3f4ef9ad978)<br>**UK** · listed in London |  | Dec 4 |
@@ -151,6 +165,7 @@ Remote jobs open to people in the UK.
 | **3E** | [Associate Consultant - Regulatory Intelligence](https://jobs.ashbyhq.com/3E/8702cb3e-563f-411c-b32b-fb6009077bc4)<br>**UK** |  | Dec 2 |
 | **Five9** | [Partner Success Manager](https://www.five9.com/about/careers/job-detail?gh_jid=6277456004)<br>**UK** |  | Dec 2 |
 | **insights­oftware** | [Senior Sales Operations Analyst](https://magnitudesoftware.wd1.myworkdayjobs.com/external/job/uk---remote/senior-sales-operations-analyst_req001381)<br>**UK** | £52K to £65K | Dec 2 |
+| **ICON plc** | [CQM - Principal Manager](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/regional-great-britain-northern-ireland/cqm---principal-manager_jr165290)<br>**UK** · up to 25% travel |  | Dec 3 |
 | **Percona** | [Product Marketing Manager - MongoDB (Remote)](https://jobs.ashbyhq.com/percona/01fe8a03-ba07-4419-b8d5-42c3c74c0b4b)<br>**Anywhere** · 5+ years |  | Dec 3 |
 | **OKX** | [Social & Motion Brand Designer](https://boards.greenhouse.io/okx/jobs/8223101003)<br>**EMEA** · 5+ years |  | Dec 3 |
 | **Valdera** | [Customer Success Manager (Europe)](https://jobs.lever.co/valdera/b5a9eeeb-7d5c-4e53-8182-d87f7aa6f46d)<br>**Europe** · 3+ years |  | Dec 3 |

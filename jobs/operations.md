@@ -4,7 +4,7 @@
 
 Operations, administrative assistants, procurement and logistics.
 
-**2,400 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 2.
+**2,413 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 3.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -98,6 +98,7 @@ Operations, administrative assistants, procurement and logistics.
 | **Trojan Technologies** | [Executive Assistant to the President (Remote - Eastern Time Zone)](https://veralto.wd1.myworkdayjobs.com/trojanjobs/job/remote-united-states-of-america/executive-assistant_r10270059)<br>**US (some time zones)** · 5+ years | $95K to $110K | Dec 30 |
 | **The Trevor Project** | [Senior Director, TrevorSpace](https://jobs.lever.co/thetrevorproject/05a47345-3681-4cfd-8081-d6bfb338b5f9)<br>**US** · 10+ years | $135K to $170K | Dec 29 |
 | **Banner Health** | [Senior HP Project Assistant](https://bannerhealth.wd108.myworkdayjobs.com/careers/job/remote-arizona/senior-hp-project-assistant_r4461777)<br>**US (Arizona)** · 5+ years | $25 to $37 an hour | Dec 29 |
+| **iSpot.tv** | [Client Operations Specialist](https://boards.greenhouse.io/ispottv/jobs/4767482005)<br>**US** | $71K to $85K | Dec 29 |
 | **Medimpact** | [Impleme­ntation Manager I-III](https://medimpact.wd5.myworkdayjobs.com/medimpact/job/remote/implementation-manager-i-iii_jr103109)<br>**US** · 2+ years | $61K to $145K | Dec 29 |
 | **VSP Vision** | [Supervisor, Provider Relations](https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/remote-us/supervisor--provider-relations_r-10353)<br>**US** · 2+ years | $59K to $108K | Dec 29 |
 | **Abbott** | [Revenue Cycle Coverage and Claims Associate II](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/united-states-of-america--remote/revenue-cycle-coverage-and-claims-associate-ii_31170108-1)<br>**US** · 3+ years | $17 to $34 an hour | Dec 29 |
@@ -112,7 +113,7 @@ Operations, administrative assistants, procurement and logistics.
 | **ScaleSource** | [Adminis­trative Assistant, U.S. Swim School - Remote (Africa)](https://apply.workable.com/scalesource-1/j/7A1A5E432C)<br>**Africa** · 3+ years | $1,250 to $1,500 a month | Dec 29 |
 | **Melone Hatley** | [Contact Center Manager - Reception & Intake - Remote](https://melonelaw.clearcompany.com/careers/jobs/dbe79a85-c5fa-99b0-c079-5994aeb25f27?source=CJB-0)<br>**US** · 5+ years | $65K to $80K | Dec 29 |
 | **Devoted Health** | [Membership Operations Associate - Reconci­liation](https://devoted.wd1.myworkdayjobs.com/devoted/job/remote-usa/membership-operations-associate---recon_r4091)<br>**US** · 1+ years | $23 to $34 an hour | Dec 29 |
-| **Teleperf­ormance** | [Client Solutions Account Manager](https://onetp.wd1.myworkdayjobs.com/teleperformance/job/usa-remote-in-al-ar-az-ct-de-fl-ga-ia-id-il-in-ks-ky-la-ma-md-me-mi-mn-mo-ms-mt-nc-nd-ne-nh-nj-nm-nv-ny-oh-ok-pa-ri-sc-sd-tn-tx-ut-va-vt-wi-wv-wy/client-solutions-account-manager_req-2026-70076-1)<br>**US** · listed in Alabama and 43 more | $48K to $55K | Dec 29 |
+| **Teleperf­ormance** | [Client Solutions Account Manager](https://onetp.wd1.myworkdayjobs.com/teleperformance/job/usa-remote-in-al-ar-az-ct-de-fl-ga-ia-id-il-in-ks-ky-la-ma-md-me-mi-mn-mo-ms-mt-nc-nd-ne-nh-nj-nm-nv-ny-oh-ok-pa-ri-sc-sd-tn-tx-ut-va-vt-wi-wv-wy/client-solutions-account-manager_req-2026-70076-1)<br>**US** | $48K to $55K | Dec 29 |
 | **Paxon Energy & Infrast­ructure Services, LLC** | [Timecard Adminis­trator - Saturday - Wednesday - REMOTE](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=da505bab-0035-4b51-a315-54e9bb974792&jobId=580139)<br>**US (Oklahoma)** | $25 to $26 an hour | Dec 29 |
 | **Exol** | [Manager, Process and Systems](https://symbotic.wd504.myworkdayjobs.com/symbotic/job/usa-remote--travel/manager--process-and-systems_r8865)<br>**US** · 10+ years | $121K to $177K | Dec 29 |
 | **Athena Health** | [Revenue Cycle Case & Escalation Management, Claim Resolution Manager](https://athenahealth.wd1.myworkdayjobs.com/external/job/remote---me/revenue-cycle-case---escalation-management--claim-resolution-_r15796)<br>**US (Maine)** | $76K to $130K | Dec 29 |
@@ -147,7 +148,7 @@ Operations, administrative assistants, procurement and logistics.
 | **Percepta** | [Global Knowledge Base Content Specialist](https://teletech.taleo.net/careersection/10300/jobdetail.ftl?job=04GZQ&lang=en)<br>**US** · listed in Melbourne, FL |  | Dec 30 |
 | **Presidio** | [Customer Digital Adoption Manager](https://recruiting.ultipro.com/pre1019prsd/JobBoard/4c05f321-903e-43d5-a4c0-5d9dd55dc34d/OpportunityDetail?opportunityId=217ad926-6a60-45fe-9e82-337ff4337c30)<br>**US** · 3+ years |  | Dec 30 |
 | **ReWorks Solutions** | [Operations Manager](https://apply.workable.com/j/33509E5F51)<br>**South Africa** |  | Dec 30 |
-| **Amazon** | [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10639106)<br>**Country not stated** · Temporary |  | Dec 30 |
+| **Amazon** | [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10639106)<br>**India** · Temporary |  | Dec 30 |
 | **Peak Support LLC** | [CSR - Emergency Roadside Assistance Dispatcher \| Philippines](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762232)<br>**Philippines** |  | Dec 30 |
 | **GoGlobal** | [Onboarding Manager](https://apply.workable.com/goglobal/j/A7D4D17A20)<br>**US** · 7+ years |  | Dec 30 |
 | **Alpine Specialty** | [VP of Operations](https://jobs.gusto.com/postings/alpine-specialty-vp-of-operations-0a630111-5ae1-41f5-a424-78660494ac6b)<br>**US** · listed in Raleigh, NC · 8+ years |  | Dec 30 |
@@ -208,7 +209,7 @@ Operations, administrative assistants, procurement and logistics.
 | **Motive** | [Category Manager, Travel & Events](https://boards.greenhouse.io/gomotive/jobs/8995515002)<br>**US** · 5+ years | $115K to $182K | Dec 28 |
 | **Turtles** | [Live Show Producer (Remote - Canada)](https://turtles.bamboohr.com/careers/34)<br>**Canada** · listed in Calgary | C$6,250 a month | Dec 28 |
 | **CVS Health** | [Analyst, Projects](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/il---work-from-home/analyst--projects_r1132598)<br>**US (Illinois)** | $21 to $45 an hour | Dec 28 |
-| **Prime Therapeutics** | [Enterprise Transfo­rmation Office VP - REMOTE](https://primetherapeutics.wd1.myworkdayjobs.com/primetherapeuticscareers/job/home/enterprise-transformation-office-vp---remote_r-17703)<br>**US** · listed in Home, WA · 12+ years | $189K to $321K | Dec 28 |
+| **Prime Therapeutics** | [Enterprise Transfo­rmation Office VP - REMOTE](https://primetherapeutics.wd1.myworkdayjobs.com/primetherapeuticscareers/job/home/enterprise-transformation-office-vp---remote_r-17703)<br>**US** · 12+ years | $189K to $321K | Dec 28 |
 | **Ambercare** | [Data Entry Specialist (Remote but located in TX or IL)](https://addus.clearcompany.com/careers/jobs/5351c1af-d04b-5327-43e9-ebb43f00a11f?source=CJB-0)<br>**US (Texas or Illinois)** · listed in Frisco, TX · 1+ years | $17 an hour | Dec 28 |
 | **UnitedHealth Group** | [Revenue Cycle Management Operations Support Lead - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2409912&lang=en)<br>**US** · 5+ years | $73K to $130K | Dec 28 |
 | **EasyPay Finance** | [Merchant Services Represe­ntative - AZ, UT, NV, TX](https://easypayfinance.breezy.hr/p/9e5a88b79225-merchant-services-representative-az-ut-nv-tx)<br>**US (Arizona, Utah and 2 more)** · listed in Phoenix, AZ and 2 more | $17 an hour | Dec 28 |
@@ -639,6 +640,7 @@ Operations, administrative assistants, procurement and logistics.
 | **Fieldwire** | [Deployment Specialist](https://www.fieldwire.com/job/8993367002?gh_jid=8993367002)<br>**US** · 3+ years | $90K to $123K | Dec 21 |
 | **Thyme Care** | [Thyme Therapeutics \| Director, Provider & Pricing Strategy](https://jobs.ashbyhq.com/thyme-care/e253e6c7-47e6-48a4-a971-3a7cffff6f65)<br>**US** · 8+ years | $191K to $225K | Dec 21 |
 | **Nutrafol** | [Packaging Operations Manager](https://boards.greenhouse.io/nutrafol/jobs/4765509005)<br>**US** · 5+ years | $115K to $130K | Dec 21 |
+| **Tradewater** | [Methane Adminis­trative Associate](https://tradewater.applytojob.com/apply/xO7HR4CVuK/Methane-Administrative-Associate)<br>**US** · 3+ years | $55K to $70K | Dec 21 |
 | **WGU** | [Clinical & Field Experience Assistant](https://olivia.paradox.ai/co/WesternGovernorsUniversity133/Job?job_id=JR-026825_1)<br>**US** · listed in Salt Lake City · 1+ years | $19 to $28 an hour | Dec 21 |
 | **Cigna** | [Director, Evernorth Wholesale Distribution & Manufacturer Relations - Remote](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/united-states-work-at-home/director--evernorth-wholesale-distribution---manufacturer-relations---remote_26015271)<br>**US** · up to 30% travel · 10+ years | $165K to $275K | Dec 21 |
 | **CLEAResult** | [Energy Advisor](https://clearesult.wd1.myworkdayjobs.com/clearesult_external_careers/job/remote---colorado/energy-advisor_r0018677)<br>**US (Colorado)** | $20 to $27 an hour | Dec 21 |
@@ -749,7 +751,7 @@ Operations, administrative assistants, procurement and logistics.
 | **AMSURG** | [MGR, Contracting - Health Plan Relations (West Region)](https://recruiting.ultipro.com/ams1004amsrg/JobBoard/94a3d750-7693-4943-8b5d-0a9b17bb4e4f/OpportunityDetail?opportunityId=c2eaa0e7-f76c-4f4f-8891-ac59d8dafb94)<br>**US** · up to 25% travel · 5+ years |  | Dec 21 |
 | **Azurreo** | [Operational Delivery Manager (Remote)](https://join.com/companies/azurreo/17060499-operational-delivery-manager-remote)<br>**Lebanon** · 4+ years |  | Dec 21 |
 | **Milo's Tea Company, Inc.** | [Senior Director of Procurement](https://drinkmilos.wd1.myworkdayjobs.com/drinkmilos/job/remote---al/senior-director-of-procurement_jr-2026-2139)<br>**US (Alabama)** · 10+ years |  | Dec 21 |
-| **Bosch Group** | [Remote \| Front Office French Speaker \| Maternity Leave Cover (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000168271039)<br>**Country not stated** · Temporary |  | Dec 21 |
+| **Bosch Group** | [Remote \| Front Office French Speaker \| Maternity Leave Cover (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000168271039)<br>**Portugal** · Temporary |  | Dec 21 |
 | **Your Startup Operations** | [Virtual Assistant](https://boards.greenhouse.io/yourstartupoperationsllc/jobs/4560543009)<br>**Latin America** · 4+ years |  | Dec 21 |
 | **Suvoda** | [Project Delivery Manager](https://www.suvoda.com/careers/job-openings?gh_jid=8979222002)<br>**UK** |  | Dec 21 |
 | **BioPhorum** | [Global Change Facilitator - Fill Finish](https://biophorum.bamboohr.com/careers/233)<br>**UK** · listed in London |  | Dec 21 |
@@ -835,7 +837,7 @@ Operations, administrative assistants, procurement and logistics.
 | **Oura** | [Business Operations Lead](https://boards.greenhouse.io/oura/jobs/4558453009)<br>**US (some states)** · 8+ years | $142K to $210K | Dec 18 |
 | **JLL** | [Regional Director, ILM EMEA](https://jll.wd1.myworkdayjobs.com/jllcareers/job/charlotte-nc/regional-director--ilm-emea_req555226)<br>**US** · 10+ years | $150K to $195K | Dec 18 |
 | **Autodesk** | [Executive Assistant, APM](https://jobs.autodesk.com/careers/job/1443155204220)<br>**US** · listed in Massach­usetts and 11 more · up to 25% travel · 6+ years | $72K to $129K | Dec 18 |
-| **Clearwave Fiber LLC** | [Manager Operations](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746385)<br>**US (some states)** | $80K to $95K | Dec 18 |
+| **Clearwave Fiber LLC** | [Manager Operations](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746385)<br>**US (Florida, Georgia and 4 more)** | $80K to $95K | Dec 18 |
 | **Samsara** | [Senior Partner Services Manager](https://www.samsara.com/company/careers/roles/7996946?gh_jid=7996946)<br>**US** · 5+ years | $90K to $151K | Dec 18 |
 | **Smithfield Foods** | [Regional Transpo­rtation Manager](https://smithfieldfoods.wd1.myworkdayjobs.com/careers/job/remote-ks/regional-transportation-manager_r-2026-17436)<br>**US (Kansas)** · up to 25% travel · 5+ years | $75K to $110K | Dec 18 |
 | **Rocky Mountain Institute** | [Senior Associate, Strategic Events and Convenings - NEIS Center](https://rockymountain.wd1.myworkdayjobs.com/rmi/job/remote---us/senior-associate--strategic-events-and-convenings---neis-center_r-101687-1)<br>**US** · 3+ years | $78K to $91K | Dec 18 |
@@ -1103,6 +1105,7 @@ Operations, administrative assistants, procurement and logistics.
 | **Valiant Integrated Services** | [Senior Buyer](https://myjobs.adp.com/valiantexternalcareersite/cx/job-details?reqId=5001243323906)<br>**US** · 5+ years |  | Dec 17 |
 | **Fresenius Medical Care** | [Content Governance & Taxonomy Lead](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/waltham-ma-usa/content-governance---taxonomy-lead_r0281478-1)<br>**US** · listed in Waltham, MA · 5+ years |  | Dec 17 |
 | **Verve** | [Business Builder - Leadership Training Track (m/f/d)](https://boards.greenhouse.io/verve/jobs/8980975002)<br>**Germany** |  | Dec 17 |
+| **CVS Health** | [Mgr, Project Mgt](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/tx---work-from-home/mgr--project-mgt_r1133675)<br>**US (Texas)** · 5+ years | $60K to $133K | Dec 17 |
 | **Tecspal** | [Logistic Analyst - APAC](https://tecspal.bamboohr.com/careers/74)<br>**Philippines** |  | Dec 18 |
 | **Thermo Fisher Scientific** | [aPL Vendor Manager](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-chile/apl-vendor-manager_r-01379800)<br>**Chile** · also [Peru](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-peru/apl-vendor-manager_r-01379791), [Mexico](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-mexico/apl-vendor-manager_r-01379786) · 5+ years |  | Dec 17 |
 | **ICON plc** | [Workstream Lead](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/poland-warsaw/workstream-lead_jr166625)<br>**Poland, Spain, Hungary and 4 more** · listed in Warsaw and 6 more |  | Dec 17 |
@@ -1209,8 +1212,5 @@ Operations, administrative assistants, procurement and logistics.
 | **Atlas** | [Support Lead](https://jobs.ashbyhq.com/atlasfin/f219460f-6fca-4540-9415-b77991ad9593)<br>**US or Canada** · 3+ years |  | Dec 16 |
 | **PetIQ** | [General Manager, Yolked](https://myjobs.adp.com/petiqcorp/cx/job-details?reqId=5001243865306)<br>**US** · 8+ years |  | Dec 16 |
 | **Ladgov Corporation** | [Contract Manager](https://httpsladgovcomjobopenings.applytojob.com/apply/C2mdK5lsAW/Contract-Manager)<br>**Country not stated** · Contract |  | Dec 16 |
-| **Acxiom** | [Offshore Program Delivery Manager](https://acxiomllc.wd5.myworkdayjobs.com/acxiomusa/job/remotehomebased/offshore-program-delivery-manager_jr014567)<br>**US** · 12+ years |  | Dec 16 |
-| **MoboTrex** | [Estimator - TX Central Region / Remote](https://recruiting.paylocity.com/recruiting/jobs/Details/4739510/88830066-1598-4f3c-ad76-16724307640e)<br>**US** · listed in Pflugerville, TX · 3+ years |  | Dec 16 |
-| **Crossroads Treatment Centers** | [Manager of Transfo­rmation - Remote East Coast](https://crossroadstreatmentcenters.wd1.myworkdayjobs.com/crossroads/job/greenville-sc/manager-of-transformation---remote-east-coast_r-105252)<br>**US (some states)** · listed in Greenville, SC and 9 more · up to 25% travel · 4+ years |  | Dec 16 |
 
 [Older jobs](operations-2.md)

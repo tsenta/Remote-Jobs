@@ -4,7 +4,7 @@
 
 Teachers, tutors, trainers, course designers and academic advisors.
 
-**353 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
+**354 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -43,7 +43,7 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **Study119.com** | [Practice Test Content Editor, Health (Contract)](https://boards.greenhouse.io/studycontractors/jobs/4949521008)<br>**India** · also [Philippines](https://boards.greenhouse.io/studycontractors/jobs/4949524008) · 3+ years · Contract |  | Dec 25 |
 | **Study119.com** | [Practice Test Content Editor, Math (Contract)](https://boards.greenhouse.io/studycontractors/jobs/5520226008)<br>**India** · also [Philippines](https://boards.greenhouse.io/studycontractors/jobs/5520225008) · 3+ years · Contract |  | Dec 25 |
 | **Tempus** | [New Hire Training Program Manager - Minimal Residual Disease (MRD)](https://tempus.wd5.myworkdayjobs.com/tempus_careers/job/remote---usa/new-hire-training-program-manager---minimal-residual-disease--mrd-_jr202601400)<br>**US** · 2+ years | $120K to $150K | Dec 24 |
-| **Reed.co.uk** | [L&D Executive](https://reed.wd3.myworkdayjobs.com/reed_in_partnership_careers/job/rinp-remote-working/l-d-executive_jr10007129-1)<br>**Country not stated** | £34K to £36K | Dec 24 |
+| **Reed.co.uk** | [L&D Executive](https://reed.wd3.myworkdayjobs.com/reed_in_partnership_careers/job/rinp-remote-working/l-d-executive_jr10007129-1)<br>**UK** | £34K to £36K | Dec 24 |
 | **State of Georgia** | [Prov Rel Educ & Outreach Cord](https://georgia.wd5.myworkdayjobs.com/tgc/job/atlanta/prov-rel-educ---outreach-cord_jr0000009659)<br>**US** · listed in Atlanta, GA · 5+ years | $51K to $66K | Dec 23 |
 | **Magellan Health Services** | [Federal Contracting Senior Training Program Specialist, PFC - Remote](https://magellanhealth.wd5.myworkdayjobs.com/magellan_health_careers/job/united-states/federal-contracting-senior-training-program-specialist--pfc---remote_r00000071831)<br>**US** · 5+ years | $64K to $103K | Dec 23 |
 | **Interna­tional Rescue Committee** | [Career Development Specialist, NVPPA](https://theirc.wd1.myworkdayjobs.com/external_careers/job/united-states-remote/career-development-specialist--nvppa_jr00006552)<br>**US** · 1+ years | $19 to $28 an hour | Dec 23 |
@@ -192,7 +192,7 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **StartSteps Digital Education GmbH** | [Trainer - SAP Production Planning (PP) - full-time](https://join.com/companies/startsteps/17045177-trainer-sap-production-planning-pp-full-time)<br>**Germany** · 2+ years · Contract |  | Dec 16 |
 | **Cloud Software Group** | [Senior Education Content Developer](https://tibco.wd5.myworkdayjobs.com/cloud_software_group/job/france---home-office/senior-education-content-developer_r105303-1)<br>**France** · 3+ years |  | Dec 16 |
 | **KodeKloud** | [Manager, Curriculum (Cloud)](https://kodekloud.careers.hibob.com/jobs/a8baa73d-0b22-42af-a244-15e256a944ab)<br>**Country not stated** · 5+ years |  | Dec 16 |
-| **Onto Innovation** | [Senior L&D Technical Trainer](https://onto.wd1.myworkdayjobs.com/onto_careers/job/remote-korea/senior-learning-experience-designer_r-6903)<br>**Country not stated** · up to 30% travel · 3+ years |  | Dec 15 |
+| **Onto Innovation** | [Senior L&D Technical Trainer](https://onto.wd1.myworkdayjobs.com/onto_careers/job/remote-korea/senior-learning-experience-designer_r-6903)<br>**South Korea** · up to 30% travel · 3+ years |  | Dec 15 |
 | **Stride** | [At Risk Coordinator](https://strideinc.wd1.myworkdayjobs.com/sk/job/us---wv---remote/at-risk-coordinator_jr117202)<br>**US (West Virginia)** |  | Dec 15 |
 | **Maximus** | [Trainer I - Remote (Temporary)](https://maximus.avature.net/careers/FolderDetail/45605)<br>**US** · 3+ years · Contract |  | Dec 15 |
 | **University of Tennessee Health Science Center** | [Coordinator for Academic Programs and DARS: College of Arts & Sciences - UTK](https://fa-ewlq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11057)<br>**US** · listed in Knoxville, TN · 2+ years |  | Dec 15 |
@@ -255,7 +255,7 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **CodePath** | [Learning Architect](https://boards.greenhouse.io/codepath/jobs/5322306007)<br>**US** | $185K to $265K | Dec 10 |
 | **Precise Systems** | [Remote Technical Trainer](https://jobs.silkroad.com/Precise/ProfessionalCareers/jobs/5118?embedded=true)<br>**US** · listed in Hawaii · 3+ years | $60K to $70K | Dec 10 |
 | **Walls to Home Interiors** | [Training & Development Manager - Interior Design - Remote](https://wallstohomeinteriors.zohorecruit.com/jobs/Careers/807736000001923058/Training-Development-Manager-Interior-Design-Remote)<br>**Country not stated** · 3+ years |  | Dec 11 |
-| **goFLUENT** | [Corporate Korean Trainer](https://careers.gofluent.com/jobs/8869801-corporate-korean-trainer)<br>**Saudi Arabia** · also [Oman](https://careers.gofluent.com/jobs/8865393-corporate-korean-trainer), [Yemen](https://careers.gofluent.com/jobs/8865389-corporate-korean-trainer), [New Zealand](https://careers.gofluent.com/jobs/8865193-corporate-korean-trainer) and 22 more |  | Dec 10 |
+| **goFLUENT** | [Corporate Korean Trainer](https://careers.gofluent.com/jobs/8869801-corporate-korean-trainer)<br>**Saudi Arabia** · also [Oman](https://careers.gofluent.com/jobs/8865393-corporate-korean-trainer), [Yemen](https://careers.gofluent.com/jobs/8865389-corporate-korean-trainer), [New Zealand](https://careers.gofluent.com/jobs/8865193-corporate-korean-trainer) and 23 more |  | Dec 10 |
 | **American Institutes for Research** | [Sociology Item Writer (Independent Consultant)](https://boards.greenhouse.io/americaninstitutesforresearch/jobs/5508362008)<br>**US** · 1+ years · Contract |  | Dec 10 |
 | **Stride** | [Elementary School Teacher](https://strideinc.wd1.myworkdayjobs.com/sk/job/us---mi---remote/elementary-school-teacher_jr117110)<br>**US (Michigan)** · also [US (Indiana)](https://strideinc.wd1.myworkdayjobs.com/sk/job/us---in---remote/elementary-school-teacher_jr117055) |  | Dec 10 |
 | **Correlation One** | [Teaching Assistant: Foundational Digital Skills (Somali speaking)](https://boards.greenhouse.io/correlationone/jobs/6288357004)<br>**Country not stated** · 1+ years |  | Dec 10 |
@@ -345,6 +345,7 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **Catalyst Education** | [Faculty Success Manager (FSM) - Catalyst Education](https://catalysteducation.applytojob.com/apply/VFujL860w7/Faculty-Success-Manager-FSM-Catalyst-Education)<br>**US** | $70K | Dec 2 |
 | **GENERAL BOARD OF GLOBAL MINISTRIES OF THE UNITED METHODIST C** | [Mission Engagement Liaison, South Central Jurisdiction](https://www.paycomonline.net/v4/ats/web.php/portal/0C7E88204A7B100865BF4F15FB72EA8B/jobs/498432)<br>**US (some states)** · 3+ years | $86K to $112K | Dec 2 |
 | **BookNook** | [Remote Virtual K-8 Reading and Math Tutor (both subjects) within 5 to 7 pm ET](https://apply.workable.com/booknook-inc/j/D2167A7894)<br>**US (some states)** · listed in Jacksonville, FL · Contract | $20 an hour | Dec 2 |
+| **CentralReach** | [Content Developer](https://boards.greenhouse.io/centralreach/jobs/4529473009)<br>**US** · 5+ years | $95K to $110K | Dec 2 |
 | **Karriere Tutor GmbH** | [Freiber­ufliche Lehrkraft (m/w/d) für Vertretung im Professional Agile Leadership Kurs](https://karrieretutor-de.jobs.personio.de/job/2919293)<br>**Germany** |  | Dec 3 |
 | **SAIC** | [Training Analyst](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2619669)<br>**US (California)** · also [US (Virginia)](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2619665) · 3+ years |  | Dec 2 |
 | **GXO Logistics** | [Director, Learning and Development](https://jobs.gxo.com/job/Remote-Director%2C-Learning-and-Development-NC-99999/1455373400)<br>**US (North Carolina)** · up to 30% travel · 7+ years |  | Dec 2 |

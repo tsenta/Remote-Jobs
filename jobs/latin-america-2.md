@@ -4,7 +4,7 @@
 
 Remote jobs open to people in Mexico, Central America or South America.
 
-**1,509 jobs** from the last 30 days, the 495 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
+**1,517 jobs** from the last 30 days, the 499 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,6 +12,14 @@ Remote jobs open to people in Mexico, Central America or South America.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
+| **Workana** | [Sales Adminis­trative Assistant - Account Executive Support](https://apply.workable.com/workana-premium/j/D584D28F96)<br>**Latin America** · Contract |  | Dec 10 |
+| **Vialto Partners** | [HR People Operations Associate - Fixed Term](https://careers.vialto.com/careers/job/563602814109542)<br>**Argentina** · listed in Buenos Aires · 1+ years · Contract |  | Dec 10 |
+| **CleverTap** | [Account Executive (Farming)](https://careers.kula.ai/clevertap/70463)<br>**Colombia** · listed in Bogota · 2+ years |  | Dec 10 |
+| **WEPAYMENTS** | [Analista Jurídico Sênior](https://wepayments.vagas.solides.com.br/vaga/965064)<br>**Brazil** · listed in Curitiba · Contract |  | Dec 10 |
+| **Octave** | [Solution Consultant, Presales](https://career5.successfactors.eu/career?career_job_req_id=3560&career_ns=job_listing&company=intergraphP2&rcm_site_locale=en_US)<br>**Brazil** · listed in Rio de Janeiro |  | Dec 9 |
+| **OSA Outsourcing Advantage** | [Property & Casualty (P&C) Insurance Specialist](https://apply.workable.com/osa/j/7BC79FEF93)<br>**Dominican Republic** · also [Dominican Republic, Costa Rica, Mexico and 2 more](https://apply.workable.com/j/7BC79FEF93) |  | Dec 9 |
+| **Prosci** | [Integration Specialist - Latin America](https://apply.workable.com/prosci/j/B481EE6D0A)<br>**Mexico, Brazil or Colombia** · 5+ years |  | Dec 9 |
+| **Thermo Fisher Scientific** | [Sr CTM Internal Medicine](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-argentina/sr-ctm-internal-medicine_r-01346469)<br>**Argentina, Brazil, Chile and 3 more** · 8+ years |  | Dec 9 |
 | **ICON plc** | [senior adminis­trative assistant](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/mexico-mexico-city/senior-administrative-assistant_jr166249)<br>**Mexico** |  | Dec 9 |
 | **frete.com** | [Senior Application Security](https://frete.inhire.app/vagas/dd48bdc8-0b40-4bea-9161-16f88e910523/senior-application-security)<br>**Brazil** |  | Dec 9 |
 | **Beauty by Earth** | [TikTok Affiliate and Customer Support Specialist](https://beautybyearth.applytojob.com/apply/lX1FAu27RN/TikTok-Affiliate-And-Customer-Support-Specialist)<br>**Latin America** |  | Dec 9 |

@@ -4,7 +4,7 @@
 
 Product managers, technical program managers and product designers.
 
-**815 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
+**820 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -84,7 +84,7 @@ Product managers, technical program managers and product designers.
 | **CareFirst** | [Lead Technical Platform Product Owner (Remote)](https://carefirstcareers.ttcportals.com/jobs/18594548)<br>**US** · 5+ years | $106K to $210K | Dec 25 |
 | **NTT DATA Services** | [Managing Director, AI Solutions Product Leader - REMOTE](https://careers-inc.nttdata.com/job/Plano-Managing-Director%2C-AI-Solutions-Product-Leader-REMOTE-TX/1435126600)<br>**US** · listed in Plano, TX · 15+ years | $150K to $350K | Dec 25 |
 | **Aledade** | [Technical Product Manager, EHR Rules Engine](https://jobs.lever.co/aledade/041cb5c4-80b9-4d2a-ad9c-fde11aed6779)<br>**US** · 5+ years | $139K to $180K | Dec 24 |
-| **Vertex** | [Principal Technical Program Manager (Compliance & Return)](https://vertexinc.wd1.myworkdayjobs.com/vertexinc/job/remote---can/principal-technical-program-manager--compliance---return-_jr103032-1)<br>**Country not stated** · 12+ years | C$139K to C$181K | Dec 24 |
+| **Vertex** | [Principal Technical Program Manager (Compliance & Return)](https://vertexinc.wd1.myworkdayjobs.com/vertexinc/job/remote---can/principal-technical-program-manager--compliance---return-_jr103032-1)<br>**Canada** · 12+ years | C$139K to C$181K | Dec 24 |
 | **Comfrt** | [Product Director - Home](https://boards.greenhouse.io/comfrt/jobs/4568703009)<br>**US** · 10+ years | $180K to $210K | Dec 24 |
 | **PointCl­ickCare** | [Sr. Product Manager - Revenue Cycle Management](https://jobs.lever.co/pointclickcare/14d2d397-7f85-4771-91d8-ce761919262e)<br>**US** · 5+ years | $132K to $166K | Dec 24 |
 | **PriceLabs** | [Product Manager - AI (Listing Optimizer)](https://apply.workable.com/pricelabs/j/F7AF71DF4C)<br>**India** · 8+ years |  | Dec 24 |
@@ -487,6 +487,7 @@ Product managers, technical program managers and product designers.
 | **United Tech** | [Lead Digital Designer (UX/UI, Web, Brand)](https://jobs.lever.co/vacancies/9b0819c5-114d-40bd-9ed2-751796d5dfc5)<br>**Ukraine** · listed in Kyiv |  | Dec 14 |
 | **ServiceTitan** | [Staff Product Manager, Voice & Telephony](https://jobs.ashbyhq.com/ServiceTitan/d9e055fc-85ad-41cb-8043-2796182f23f0)<br>**US** · 7+ years | $168K to $270K | Dec 14 |
 | **Allegheny Health Network** | [Senior Product Manager - Medicare Shopping and Enrollment](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/pa-working-at-home---pennsylvania/senior-product-manager---digital-shopping-and-enrollment-portfolio_j292829)<br>**US** · listed in Colorado Springs, CO · up to 25% travel · 5+ years | $103K to $168K | Dec 14 |
+| **CVS Health** | [Senior UX Design Analyst](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/ca---work-from-home/senior-ux-design-analyst_r1125935)<br>**US (California)** · 3+ years | $79K to $159K | Dec 14 |
 | **Expo** | [Foundation Product Manager](https://ats.rippling.com/expo/jobs/71cbfe80-222d-4d6e-9985-e3f506c957d0)<br>**US** |  | Dec 14 |
 | **Digital Forms** | [UX/UI Designer (Senior)](https://digitalforms.recruitee.com/o/uxui-designer-senior)<br>**Country not stated** · Contract |  | Dec 14 |
 | **Expo** | [Activation Product Manager](https://ats.rippling.com/expo/jobs/1f57b0dc-17f0-42ad-a3cd-18047bd32230)<br>**US** |  | Dec 14 |
@@ -524,6 +525,7 @@ Product managers, technical program managers and product designers.
 | **Phaidra** | [Technical Program Manager (United Kingdom)](https://careers.kula.ai/phaidra/70746)<br>**UK** · 3+ years | £52K to £125K | Dec 11 |
 | **Sixfold AI** | [Product Lead, AI Underwriter (P&C)](https://boards.greenhouse.io/sixfold/jobs/5505063008)<br>**US** · 10+ years | $175K to $225K | Dec 11 |
 | **Watch Duty** | [Principal Product Manager](https://boards.greenhouse.io/watch-duty-careers/jobs/5323564007)<br>**US** · 8+ years | $210K to $230K | Dec 11 |
+| **Fabletics** | [Director, Product Management - Merch Systems](https://fabletics.wd1.myworkdayjobs.com/fabletics/job/california/director--product-management---merch-systems_r8773)<br>**US (California)** · 7+ years | $160K to $195K | Dec 11 |
 | **DigiCert** | [Product Manager, DNS](https://www.digicert.com/careers?gh_jid=8970419002)<br>**US** · 3+ years | $125K to $165K | Dec 11 |
 | **Versapay** | [Director of Product Management, Payments Gateway](https://jobs.lever.co/versapay/1eb349f4-c4d2-47f2-9d2b-5aace50aa323)<br>**Canada** · also [US](https://jobs.lever.co/versapay/9b49d50f-7112-443e-bc9d-4e3a20d7c29e) · 10+ years | C$200K to C$230K | Dec 11 |
 | **Inovalon** | [Product Owner - Care Management](https://jobs.ashbyhq.com/Inovalon/f8a5cfb1-8b41-4d14-b711-005f0025e70f)<br>**US** · 2+ years | $85K to $100K | Dec 11 |
@@ -533,7 +535,7 @@ Product managers, technical program managers and product designers.
 | **Crowdlinker** | [UX/UI Designer (remote, open roster contract opportunity)](https://crowdlinker.hire.trakstar.com/jobs/fk0vxnv)<br>**Canada** · listed in Toronto · 3+ years · Contract |  | Dec 12 |
 | **Superformula** | [Senior Digital Product Manager - LATAM](https://careers.superformula.com/o/senior-digital-product-manager-latam)<br>**Brazil** · listed in Rio de Janeiro · Contract |  | Dec 11 |
 | **Cable ONE** | [Product Manager](https://cableone.wd1.myworkdayjobs.com/cable_one_external_careers/job/remote-usa/product-manager_r-107668)<br>**US** · 7+ years |  | Dec 11 |
-| **Corpay** | [Product Manager Fleet Growth](https://corpay.wd103.myworkdayjobs.com/ext_001/job/irl-remote---ivp/product-manager-fleet-growth_r10430)<br>**Country not stated** · 3+ years |  | Dec 11 |
+| **Corpay** | [Product Manager Fleet Growth](https://corpay.wd103.myworkdayjobs.com/ext_001/job/irl-remote---ivp/product-manager-fleet-growth_r10430)<br>**Ireland** · 3+ years |  | Dec 11 |
 | **Rhythm Energy** | [Product Manager, Growth & Lifecycle](https://ats.rippling.com/rhythm-energy/jobs/156c6b35-c1ea-4ff3-88d1-7c8e78bdcc52)<br>**US** · 3+ years |  | Dec 11 |
 | **Motive** | [Product Manager - Enterprise Systems (Quote to Cash)](https://boards.greenhouse.io/gomotive/jobs/8976019002)<br>**India** · 6+ years |  | Dec 11 |
 | **Revance** | [Upstream Product Manager, Aesthetics](http://www.revance.com/careers/job-listings?gh_jid=8983042002)<br>**US** · 5+ years |  | Dec 11 |
@@ -544,6 +546,7 @@ Product managers, technical program managers and product designers.
 | **Optum** | [VP of Product- Risk, Quality & Afforda­bility - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2407281&lang=en)<br>**US** · up to 25% travel · 10+ years | $200K to $344K | Dec 11 |
 | **Tyler Technologies** | [Associate Product Manager](https://jobs.jobvite.com/tylertech/job/odU7Afwy)<br>**US** | $83K to $100K | Dec 10 |
 | **Wrapbook** | [Senior Product Manager II, Payroll Calculation & Experience (Remote, USA / Canada)](https://jobs.ashbyhq.com/wrapbook/045e722c-082d-4cec-8b91-4476c2e5f56b)<br>**US or Canada** · 5+ years | $157K to $242K | Dec 10 |
+| **TaskRay** | [Director of Product](https://jobs.ashbyhq.com/taskray/72aaa5cb-9aef-427b-888d-6225a337062e)<br>**US** · 4+ years | $190K to $220K | Dec 10 |
 | **Guardant Health** | [Partnership Integration Sr. Product Manager](https://gh.wd1.myworkdayjobs.com/gh/job/remote---open-position-usa/partnership-integration-sr-product-manager_r-101625-1)<br>**US** · up to 25% travel · 8+ years | $154K to $212K | Dec 10 |
 | **Humana** | [Associate Director, Product Management](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/remote-kentucky/associate-director--product-management_r-434199)<br>**US (Kentucky)** · 6+ years | $139K to $191K | Dec 10 |
 | **Omada Health** | [Technical Program Manager, Data](https://boards.greenhouse.io/omadahealth/jobs/8464628)<br>**US** · 5+ years | $136K to $196K | Dec 10 |
@@ -556,11 +559,11 @@ Product managers, technical program managers and product designers.
 | **SandboxAQ** | [Principal Technical Product Manager, Agentic Science](https://jobs.ashbyhq.com/sandboxaq/faec8ed4-e26f-44ed-987b-0cf76bd49814)<br>**US** · 5+ years | $163K to $306K | Dec 10 |
 | **Cutsforth** | [Associate Product Manager](https://cutsforth.applytojob.com/apply/qUu1ApTNy3/Associate-Product-Manager)<br>**US** · 2+ years | $122K to $152K | Dec 10 |
 | **Dropbox** | [Principal Product Manager, Dropbox Agent Cloud](https://jobs.dropbox.com/listing/8469734?gh_jid=8469734)<br>**Canada** · 10+ years | C$196K to C$266K | Dec 10 |
-| **FullStory** | [Director, Product Management](https://jobs.ashbyhq.com/fullstory/a883b0a1-e3c8-4bc9-a877-f3c891b83b3b)<br>**US** | $225K to $250K | Dec 10 |
+| **FullStory** | [Director, Product Management](https://jobs.ashbyhq.com/fullstory/a883b0a1-e3c8-4bc9-a877-f3c891b83b3b)<br>**US, near San Francisco Bay** | $225K to $250K | Dec 10 |
 | **Coleridge Initiative** | [VP Product & Services](https://coleridgeinitiative.bamboohr.com/careers/118)<br>**US** · 10+ years | $175K to $190K | Dec 10 |
 | **Aleph** | [Applied Products Lead](https://jobs.ashbyhq.com/aleph/c133f864-e6af-4b50-bd12-6d151d65b4b0)<br>**Americas** · 3+ years | $92K to $220K | Dec 10 |
 | **OpenRouter** | [Product Designer, Brand & Marketing](https://jobs.ashbyhq.com/openrouter/3367b7d2-ed84-4f53-b941-adfcbe1e68d2)<br>**US** · 6+ years | $175K to $275K | Dec 10 |
-| **FreeWill** | [Senior Product Manager](https://jobs.ashbyhq.com/freewill/38d556b3-ee07-4dbb-91f5-0e03fa519308)<br>**US (some states)** · listed in Excluding AL, CO · 5+ years | $160K to $170K | Dec 10 |
+| **FreeWill** | [Senior Product Manager](https://jobs.ashbyhq.com/freewill/38d556b3-ee07-4dbb-91f5-0e03fa519308)<br>**US (some states)** · listed in Alabama and 2 more · 5+ years | $160K to $170K | Dec 10 |
 | **Smartcat** | [Product Builder](https://www.smartcat.com/career?gh_jid=6285895004)<br>**Europe or US** · 4+ years |  | Dec 11 |
 | **ValueNet HR&IT Solutions** | [Product Manager (all genders) Mobility - auf Fuertev­entura oder den kanarischen Inseln](https://valuenethrundit.jobs.personio.de/job/2931687)<br>**Germany** |  | Dec 11 |
 | **Maxflow BV / CrazyGames** | [Product Manager Monetization](https://crazygames.recruitee.com/o/product-manager-monetization-1)<br>**Belgium** |  | Dec 11 |
@@ -642,7 +645,7 @@ Product managers, technical program managers and product designers.
 | **The Home Depot** | [Senior Product Manager, BlackLocus division](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/texas---virtual---tx01/senior-product-manager--blacklocus--division_req200590)<br>**US (some states)** · listed in Texas · 3+ years | $90K to $190K | Dec 8 |
 | **Siemens Healthineers** | [Product Manager, Third-Party Interope­rability (Remote US)](https://onehealthineers.wd3.myworkdayjobs.com/shsjb/job/product-manager--third-party-interoperability--remote-us-_r-32204)<br>**US** | $130K to $178K | Dec 8 |
 | **6sense** | [Staff Product Manager - Agentic Activation](https://boards.greenhouse.io/6sense/jobs/8444277?gh_jid=8444277)<br>**US** · 12+ years | $175K to $257K | Dec 8 |
-| **CVS Health** | [Sr Manager, Product Management and Development - Medicare Advantage](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/hartford-farmington-ave-atrium/sr-manager--product-management-and-development---medicare-advantage_r1119114)<br>**US** · listed in Hartford, CT and 6 more · 3+ years | $75K to $199K | Dec 8 |
+| **CVS Health** | [Digital Product Owner, Content Experience (Medicaid)](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/az---work-from-home/digital-product-owner--content-experience--medicaid-_r1122434)<br>**US (Arizona)** · 5+ years | $93K to $185K | Dec 8 |
 | **Tessera Labs** | [SAP Technical Project Manager](https://jobs.ashbyhq.com/tessera-labs/c959765f-252c-454b-b49a-ba758cac81b3)<br>**US** · 5+ years | $150K to $200K | Dec 8 |
 | **COGNNA** | [Senior Product Manager, Cyberse­curity - Remote](https://apply.workable.com/j/92977ED67B)<br>**India, Romania, Egypt and 3 more** · 5+ years |  | Dec 9 |
 | **Corsearch** | [Product Manager](https://corsearch.teamtailor.com/jobs/8860431-product-manager)<br>**EMEA** · also [UK, Ireland, Netherlands and 1 more](https://careers.corsearch.com/jobs/8860431-product-manager) |  | Dec 9 |
@@ -661,6 +664,7 @@ Product managers, technical program managers and product designers.
 | **Pennylane** | [Staff Product Designer](https://jobs.ashbyhq.com/pennylane/bc3725b2-d8f3-45ed-adcc-b64049fc27a0)<br>**France** |  | Dec 8 |
 | **Terra Global Capital** | [Nature-based Solutions (NbS) GHG Quantif­ication and Geospatial Software Engineer Project/​Product Manager](https://terraglobal.applytojob.com/apply/D2qVUxblhv/Naturebased-Solutions-NbS-GHG-Quantification-And-Geospatial-Software-Engineer-ProjectProduct-Manager)<br>**Country not stated** · 8+ years | $80K to $130K | Dec 8 |
 | **Insurity** | [Director of Product Management](https://boards.greenhouse.io/insurityllc/jobs/4523118009)<br>**Country not stated** · up to 25% travel · 10+ years | $125K to $225K | Dec 8 |
+| **CVS Health** | [Sr Manager, Product Management and Development - Medicare Advantage](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/hartford-farmington-ave-atrium/sr-manager--product-management-and-development---medicare-advantage_r1119114)<br>**US** · listed in Hartford, CT and 6 more · 3+ years | $75K to $199K | Dec 8 |
 | **The CSI Companies** | [Product Manager](https://csiweb.wd1.myworkdayjobs.com/csi_careers/job/paducah-ky-corporate/product-manager_r-100776)<br>**US** · listed in Paducah, KY and 5 more · 5+ years |  | Dec 8 |
 | **Gainsight** | [Product Manager, AI Scaled Customer Success](https://jobs.ashbyhq.com/gainsight/c36f7d67-51a3-470d-8d3b-8a5f41855846)<br>**US (Tennessee)** · 10+ years | $220K to $250K | Dec 7 |
 | **Dropbox** | [Director of Product Design](https://jobs.dropbox.com/listing/8417464?gh_jid=8417464)<br>**Canada** · also [US (some states)](https://jobs.dropbox.com/listing/8417461?gh_jid=8417461) · 5+ years | C$217K to C$293K | Dec 7 |
@@ -669,6 +673,7 @@ Product managers, technical program managers and product designers.
 | **CRH** | [Product Manager - Remote](https://career2.successfactors.eu/career?career_job_req_id=531292&career_ns=job_listing&company=CRH&rcm_site_locale=en_US)<br>**US (New Jersey)** · 5+ years | $100K to $125K | Dec 7 |
 | **Rare Candy** | [Product Designer (Full-time / Open to Contract-to-Hire)](https://jobs.ashbyhq.com/rarecandy/8a228070-8596-40ad-bd7d-2461a424f134)<br>**US (some time zones)** · 3+ years · Contract | $65 to $90 an hour | Dec 7 |
 | **TE Connectivity** | [PRODUCT MANAGER II (Remote)](https://career8.successfactors.com/career?career_job_req_id=163508&career_ns=job_listing&company=TEConnect&rcm_site_locale=en_US)<br>**US** · up to 25% travel · 1+ years | $88K to $104K | Dec 7 |
+| **CVS Health** | [Senior Manager, Digital UX Design](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/or---work-from-home/senior-manager--digital-ux-design_r1115200)<br>**US (Oregon)** · 7+ years | $118K to $237K | Dec 7 |
 | **Affirm** | [Staff Product Designer, Loyalty Buyer Protection](https://boards.greenhouse.io/affirm/jobs/8215882003)<br>**US** · 7+ years | $173K to $255K | Dec 7 |
 | **Atticus** | [Head of Growth Product](https://jobs.ashbyhq.com/atticus/280b8ea6-75d6-4992-b013-2491d036c43f)<br>**US** · 8+ years | $207K to $266K | Dec 7 |
 | **Phreesia** | [Senior Product Manager, Medication Adherence](https://phreesia.wd1.myworkdayjobs.com/phreesia/job/remote-united-states/senior-product-manager--medication-adherence_r4905-1)<br>**US or Canada** · 5+ years | $135K to $170K | Dec 7 |

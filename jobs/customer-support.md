@@ -4,7 +4,7 @@
 
 Customer service, technical support and customer success.
 
-**908 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
+**911 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -56,7 +56,7 @@ Customer service, technical support and customer success.
 | **1 Alpha Consulting LLC** | [Bilingual Customer Service Represe­ntative](https://1alphaconsulting.applytojob.com/apply/IDlBVC18Wa/Bilingual-Customer-Service-Representative)<br>**US (Pennsylvania)** | $19 an hour | Dec 30 |
 | **Stayd Collective** | [Guest Experience Specialist - Renjoy (Remote, San Pedro Sula, Honduras)](https://www.careers-page.com/stayd-collective/job/93VW36X4)<br>**Latin America** · 3+ years | $1,200 to $1,500 a month | Dec 30 |
 | **Stayd Collective** | [Guest Experience Specialist - Renjoy (Remote, Buenos Aires, Argentina)](https://www.careers-page.com/stayd-collective/job/7X79X6VX)<br>**Latin America** · 3+ years | $1,200 to $1,500 a month | Dec 30 |
-| **EMS Management & Consultants** | [Client Success Executive II](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761167)<br>**US** · 3+ years | $60K to $100K | Dec 30 |
+| **EMS Management & Consultants** | [Client Success Executive II](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761167)<br>**US (Wisconsin)** · 3+ years | $60K to $100K | Dec 30 |
 | **Wing Assistant** | [IT Helpdesk Support (Full-Time) \| 21661](https://jobs.lever.co/getwingapp/b8a1c448-23a3-482f-b859-95084bccfc91)<br>**Philippines** · 3+ years | ₱48K a month | Dec 30 |
 | **Sunshine Behavioral Health** | [Remote Call Center Represe­ntative (Texas Residents Only)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7b19c21e-3228-4211-8da3-d229cec18cc6&jobId=667068)<br>**US (Texas)** | $18 an hour | Dec 30 |
 | **Excella** | [IT Support Analyst](https://www.excella.com/careers/apply?gh_jid=4767529005)<br>**US** · listed in Arlington, VA | $59K to $97K | Dec 29 |
@@ -251,14 +251,14 @@ Customer service, technical support and customer success.
 | **Akamai Technologies** | [Technical Support Engineer II](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4856)<br>**Brazil** · 5+ years |  | Dec 22 |
 | **RENOVO Solutions** | [Renovo Imaging Technical Support Specialist](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d088e0b78e0188e317d5190000&id=8a7887a1a2397e2501a29e8b7eaf4e52)<br>**Country not stated** · 10+ years |  | Dec 22 |
 | **Sigma Software** | [Technical Support Engineer](https://jobs.smartrecruiters.com/SigmaSoftware2/744000168565590)<br>**Europe** · 3+ years |  | Dec 22 |
-| **Flexera** | [Senior Customer Success Manager](https://flexerasoftware.wd1.myworkdayjobs.com/flexerasoftware/job/home-united-states/senior-customer-success-manager_17804)<br>**US** · listed in Home · 5+ years |  | Dec 22 |
+| **Flexera** | [Senior Customer Success Manager](https://flexerasoftware.wd1.myworkdayjobs.com/flexerasoftware/job/home-united-states/senior-customer-success-manager_17804)<br>**US** · 5+ years |  | Dec 22 |
 | **Resolv.​Global** | [Remote IT Service Desk Analyst](https://www.comeet.com/jobs/resolvglobal/BA.006/remote-it-service-desk-analyst/BF.E6E-99.601)<br>**Mexico** · 2+ years |  | Dec 22 |
 | **Xentral** | [Senior Customer Success Operations Manager als Squad Lead (m/w/d) - Remote](https://xentral.recruitee.com/o/senior-customer-success-operations-manager-als-squad-lead-mwd-remote)<br>**Germany** · listed in Berlin |  | Dec 22 |
 | **RainFocus** | [Client Care Analyst (Remote)](https://jobs.lever.co/rainfocus/18d7cb7c-61de-4e0d-abc6-03a744006a92)<br>**US** · 1+ years |  | Dec 22 |
 | **YouSet** | [Bilingual Customer Service Specialist](https://youset.breezy.hr/p/3ccf3f9585cc-bilingual-customer-service-specialist)<br>**Canada** · listed in Montreal |  | Dec 22 |
 | **iManage** | [Customer Success Manager, Closing Folders](https://boards.greenhouse.io/imanage/jobs/4564988009)<br>**Canada (some time zones)** |  | Dec 22 |
 | **Roadie** | [Customer Support Specialist](https://boards.greenhouse.io/roadie/jobs/8991585002)<br>**US** · 2+ years |  | Dec 22 |
-| **Lineage** | [Customer Care Represe­ntative](https://onelineage.wd1.myworkdayjobs.com/external/job/montreal-qc-saint-laurent-cte-de-liesse/customer-care-representative_r0112340)<br>**Country not stated** |  | Dec 22 |
+| **Lineage** | [Customer Care Represe­ntative](https://onelineage.wd1.myworkdayjobs.com/external/job/montreal-qc-saint-laurent-cte-de-liesse/customer-care-representative_r0112340)<br>**Canada** · listed in Saint-Laurent |  | Dec 22 |
 | **Claroty** | [Customer Success Manager (German speaker)](https://www.comeet.com/jobs/Claroty/F2.004/customer-success-manager-german-speaker/80.578-1F.10D)<br>**Germany** · up to 25% travel · 4+ years |  | Dec 22 |
 | **Foundever** | [Remote Customer Service Represe­ntative](https://jobs.foundever.com/job/Remote-Remote-Customer-Service-Representative-Any/1460703700)<br>**US** · 1+ years | $16 an hour | Dec 22 |
 | **iManage** | [Customer Success Manager, Closing Folders (West Coast)](https://boards.greenhouse.io/imanage/jobs/4563437009)<br>**US (some states)** | $90K to $125K | Dec 22 |
@@ -333,6 +333,7 @@ Customer service, technical support and customer success.
 | **Comfy** | [Product Specialist, Models & Templates](https://jobs.ashbyhq.com/comfy-org/3af52f6b-a590-45f1-a9e6-286f2694fa4b)<br>**US** | $180K to $240K | Dec 18 |
 | **Reliant Health Partners** | [Client Success Manager](https://boards.greenhouse.io/reliant/jobs/5481881008)<br>**US** · 5+ years | $80K to $90K | Dec 18 |
 | **LawnStarter** | [Remote Customer Service Represe­ntative](https://apply.workable.com/lawnstarter/j/8D0B293CD0)<br>**Philippines** · 2+ years | ₱38K a month | Dec 18 |
+| **CVS Health** | [Senior Customer Service Represe­ntative](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/az---work-from-home/senior-customer-service-representative_r1126723-1)<br>**US** · listed in Atlanta, GA · 3+ years | $19 to $39 an hour | Dec 18 |
 | **RELX** | [Technical Support Analyst](https://relx.wd3.myworkdayjobs.com/relx/job/remote---usa---nationwide/technical-support-analyst_r122701-1)<br>**US** · 2+ years | $40K to $67K | Dec 18 |
 | **ICIS** | [Technical Support Analyst](https://relx.wd3.myworkdayjobs.com/risksolutions/job/remote---usa---nationwide/technical-support-analyst_r122701)<br>**US** · 2+ years | $40K to $67K | Dec 18 |
 | **Siftwell Analytics, Inc.** | [Director of Customer Success](https://jobs.ashbyhq.com/siftwell-analytics/babeb500-fc17-4da1-a615-1e07786d1f75)<br>**US (some states)** · up to 25% travel · 7+ years | $160K to $180K | Dec 18 |
@@ -371,6 +372,7 @@ Customer service, technical support and customer success.
 | **secjur GmbH** | [Customer Success Manager (all genders)](https://secjur-gmbh.jobs.personio.de/job/2062292)<br>**Germany** · listed in Hamburg |  | Dec 18 |
 | **Sharp Performance** | [IT Specialist](https://ats.rippling.com/sharp-performance/jobs/3ed11cc1-fb46-4b34-999f-b8e906a6834b)<br>**US** · 5+ years |  | Dec 18 |
 | **Leap Tools** | [Customer Success Manager - SMB (North America)](https://jobs.gem.com/leap-tools/am9icG9zdDqzGqk3nha8119LkkHfF7BG)<br>**Canada** · 1+ years | C$45K to C$65K | Dec 18 |
+| **CVS Health** | [Customer Service Represe­ntative - Behavioral Health (Shift: Mon-Fri 11:45 AM- 8:00 PM EST)](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/work-at-home-michigan/customer-service-representative---behavioral-health--shift--mon-fri-11-45-am--8-00-pm-est-_r0991440)<br>**US (Michigan)** · listed in Atlanta, GA · 1+ years | $17 to $31 an hour | Dec 18 |
 | **Lincoln Electric** | [Technical Support Specialist](https://career2.successfactors.eu/career?career_job_req_id=30338&career_ns=job_listing&company=LEPROD&rcm_site_locale=en_US)<br>**US (Ohio)** · 5+ years | $42K to $77K | Dec 18 |
 | **PlusOne Company** | [Remote Mortgage Customer Service Represe­ntative (NC Residents Only)](https://plusoneco.bamboohr.com/careers/102)<br>**US (North Carolina)** | $16 an hour | Dec 18 |
 | **Connexus Resource Group** | [Customer Service Represe­ntative - Work From Home](https://www.paycomonline.net/v4/ats/web.php/portal/63E0831D18A487C550B6034F866C45DC/jobs/360929)<br>**US** | $12 to $14 an hour | Dec 18 |
@@ -485,7 +487,7 @@ Customer service, technical support and customer success.
 | **BMC Software** | [Mainframe Customer Success Specialist - Spain](https://jobs.bmc.com/Careers/JobDetail/48924)<br>**Spain** · 10+ years | €52K to €87K | Dec 15 |
 | **Protective Life** | [Customer Experience Manager](https://jobs.lever.co/protective/bfd34752-3585-42c8-886e-7c03748f82e0)<br>**US** · 3+ years | $61K to $80K | Dec 15 |
 | **ABB** | [EOEM Technical Application Specialist](https://abb.wd3.myworkdayjobs.com/external_career_page/job/remote-north-carolina-united-states-of-america/eoem-technical-application-manager_jr00055355)<br>**US (North Carolina)** · 10+ years | $101K to $161K | Dec 15 |
-| **ASSA ABLOY** | [ASSA ABLOY Openings Studio Technical Support and Training Specialist](https://career2.successfactors.eu/career?career_job_req_id=53377&career_ns=job_listing&company=assaabloya&rcm_site_locale=en_US)<br>**US** · listed in Connecticut and 48 more · up to 25% travel · 2+ years | $60K to $80K | Dec 15 |
+| **ASSA ABLOY** | [ASSA ABLOY Openings Studio Technical Support and Training Specialist](https://career2.successfactors.eu/career?career_job_req_id=53377&career_ns=job_listing&company=assaabloya&rcm_site_locale=en_US)<br>**US** · up to 25% travel · 2+ years | $60K to $80K | Dec 15 |
 | **New Lantern** | [Clinical Customer Success Partner](https://jobs.ashbyhq.com/newlantern/94edb18c-cc6c-4644-a776-ae0771ce6d88)<br>**US** | $80K to $130K | Dec 15 |
 | **Versapay** | [Customer Success Manager, Scaled (Payments)](https://jobs.lever.co/versapay/ad6fa369-b716-4fa2-bcf1-39e591ad21f9)<br>**US** · also [Canada](https://jobs.lever.co/versapay/6d959b5b-1570-4e5b-b908-5e90aa75f224) · 5+ years | $85K to $105K | Dec 15 |
 | **Lively** | [Member Support Associate](https://boards.greenhouse.io/lively43/jobs/6293392004)<br>**US** | $22 to $28 an hour | Dec 15 |
@@ -538,7 +540,7 @@ Customer service, technical support and customer success.
 | **AnswerNet** | [Call Center Agent Remote](https://gusea1p01.rec.pro.ukg.net/ans1005answ/JobBoard/9a4f95ca-3b66-42fb-ae31-72c089787962/OpportunityDetail?opportunityId=eeb2f903-8184-4ddc-af66-94f35fc1dac1)<br>**US** · listed in El Paso, TX · 1+ years | $17 an hour | Dec 14 |
 | **Great American Insurance Group** | [Associate Customer Service Manager - Employer Health Solutions](https://gaig.wd1.myworkdayjobs.com/gaig_external/job/remote-usa/associate-customer-service-manager---employer-health-solutions_r9984)<br>**US** · 10+ years | $80K to $90K | Dec 14 |
 | **Omada Health** | [Customer Success Manager - Mid Market](https://boards.greenhouse.io/omadahealth/jobs/8435153)<br>**US** · 2+ years | $110K to $147K | Dec 14 |
-| **Contour Software** | [VP, Customer Support](https://talentmanagementsolution.wd3.myworkdayjobs.com/perseus-careers1/job/remote---can/vp--customer-support_r55839)<br>**Country not stated** | C$158K to C$193K | Dec 14 |
+| **Contour Software** | [VP, Customer Support](https://talentmanagementsolution.wd3.myworkdayjobs.com/perseus-careers1/job/remote---can/vp--customer-support_r55839)<br>**Canada** | C$158K to C$193K | Dec 14 |
 | **Watts Water** | [Technical Support Product Advisor](https://wattswater.wd5.myworkdayjobs.com/external/job/remote---united-states/technical-support-product-advisor_10018108)<br>**US** · 2+ years | $23 to $24 an hour | Dec 14 |
 | **Dropbox** | [Product Support Represe­ntative - DBX Agent Cloud](https://jobs.dropbox.com/listing/8430038?gh_jid=8430038)<br>**Ireland** · 3+ years | €49K to €66K | Dec 14 |
 | **McKesson** | [Sr. Associate Service Desk Represe­ntative](https://mckesson.wd3.myworkdayjobs.com/external_careers/job/usa-va-remote/sr-associate-service-desk-representative_jr0158821)<br>**US (Virginia)** | $21 to $36 an hour | Dec 14 |
@@ -643,6 +645,7 @@ Customer service, technical support and customer success.
 | **EverCommerce** | [EverPro - Manager of Member Experience](https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/remote-us/everpro---manager-of-member-experience_r-106765)<br>**US** · 5+ years | $110K to $120K | Dec 10 |
 | **Ping Identity** | [Senior Technical Support Engineer](https://boards.greenhouse.io/pingidentity/jobs/8961303002)<br>**US** · 8+ years | $80K to $100K | Dec 10 |
 | **Ubiquity Retirement + Savings** | [Client Experience Team Lead](https://jobs.lever.co/myubiquity/ba2a8bc5-2990-4b48-ad4e-7c3066c04a48)<br>**US** · 6+ years | $80K to $85K | Dec 10 |
+| **Premise Health** | [Member Success Specialist for Heather H](https://premisehealth2.avature.net/externalcareers/FolderDetail/43674)<br>**US** · listed in Brentwood, TN · 2+ years | $18 to $22 an hour | Dec 10 |
 | **MG Properties** | [Customer Care Specialist - Remote](https://boards.greenhouse.io/mgproperties/jobs/5323971007)<br>**US** · listed in San Diego, CA | $24 to $26 an hour | Dec 10 |
 | **Project Expedition** | [Front Line Client Experience Associate \| February 2027 Start Date (UK)](https://jobs.ashbyhq.com/project-expedition/782513d3-6402-4188-8ce5-82deafdf526c)<br>**UK** | £28K to £30K | Dec 10 |
 | **Clarius Mobile Health** | [Customer Support, Remote](https://www.comeet.com/jobs/clarius/D7.009/customer-support-remote/74.67E)<br>**Canada (some time zones)** · 2+ years | C$60K to C$63K | Dec 10 |
@@ -682,7 +685,7 @@ Customer service, technical support and customer success.
 | **Smartcat** | [Director of Customer Experience](https://www.smartcat.com/career?gh_jid=6286058004)<br>**US, UK, Costa Rica and 2 more** · 10+ years |  | Dec 10 |
 | **myITcrew** | [IT Support Engineer II - South Africa](https://myitcrew.bamboohr.com/careers/176)<br>**South Africa** |  | Dec 10 |
 | **Higginbotham** | [Commercial Lines Client Service Manager](https://recruiting2.ultipro.com/HIG1010HIGG/JobBoard/445d7d1d-5db5-4658-8aa2-80a47743a0c0/OpportunityDetail?opportunityId=14d75c08-23f7-4f87-97c4-c71194f767bd)<br>**US** · 3+ years |  | Dec 10 |
-| **INFUSE** | [Client Success, Content Solutions (Remote, Contract)](https://boards.greenhouse.io/infuse/jobs/4762527005)<br>**Ukraine** · also [Slovenia](https://boards.greenhouse.io/infuse/jobs/4762526005), [Slovakia](https://boards.greenhouse.io/infuse/jobs/4762525005), [Serbia](https://boards.greenhouse.io/infuse/jobs/4762524005) and 13 more · 1+ years · Contract |  | Dec 10 |
+| **INFUSE** | [Client Success, Content Solutions (Remote, Contract)](https://boards.greenhouse.io/infuse/jobs/4762527005)<br>**Ukraine** · also [Slovenia](https://boards.greenhouse.io/infuse/jobs/4762526005), [Slovakia](https://boards.greenhouse.io/infuse/jobs/4762525005), [Serbia](https://boards.greenhouse.io/infuse/jobs/4762524005) and 14 more · 1+ years · Contract |  | Dec 10 |
 | **Simeio** | [L2 Technical Support Engineer - IBM ISIM](https://simeio.applytojob.com/apply/2KQIYMFnSH/L2-Technical-Support-Engineer-IBM-ISIM)<br>**US** · 3+ years |  | Dec 10 |
 | **CNX** | [Customer Service Represe­ntative (Portuguese-speaking) - Remote WE01](https://cnx.wd1.myworkdayjobs.com/external_global/job/esp-barcelona---c-de-la-selva-de-mar-129/customer-service-representative--portuguese-speaking----on-site-we01_r1787817)<br>**Spain** · listed in Barcelona | €20K | Dec 10 |
 | **Booksy** | [Customer Success Retention Advisor (Bilingual English/​Spanish)](https://apply.workable.com/booksy-1/j/81C7EB38FE)<br>**US (Florida)** | $40K to $50K | Dec 9 |
@@ -843,7 +846,7 @@ Customer service, technical support and customer success.
 | **PeakMetrics** | [Customer Experience Manager](https://jobs.ashbyhq.com/PeakMetrics/71983287-2115-4552-996d-5a1bd1b9055c)<br>**US** · 3+ years | $120K to $130K | Dec 3 |
 | **HYPR** | [Senior Customer Support Engineer](https://www.hypr.com/open-positions?gh_jid=8965844002)<br>**US** · 3+ years | $75K to $90K | Dec 3 |
 | **Contour Education** | [Customer Success Manager](https://contoureducation.zohorecruit.in/jobs/Careers/181336000036835393/Customer-Success-Manager)<br>**India** |  | Dec 4 |
-| **Teladoc Health** | [Team Lead, Engineering Technical Support](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/ind---any-location-remote/team-lead--engineering-technical-support_jr21341)<br>**Country not stated** · 8+ years |  | Dec 4 |
+| **Teladoc Health** | [Team Lead, Engineering Technical Support](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/ind---any-location-remote/team-lead--engineering-technical-support_jr21341)<br>**India** · 8+ years |  | Dec 4 |
 | **AIRS Medical** | [Technical Customer Success Manager - Italy](https://apply.workable.com/airs-medical-inc/j/370FC2F724)<br>**Italy** · 1+ years |  | Dec 4 |
 | **Capgemini** | [FBS Tier 2 Application Support (Service Now & Jira) (Remote)](https://apply.workable.com/capgemini-insurance/j/72C40F5884)<br>**Brazil** · also [Brazil or Mexico](https://apply.workable.com/j/72C40F5884) |  | Dec 3 |
 | **YouSet** | [Bilingual Customer Service Specialist / Spécialiste du service à la clientèle bilingue](https://youset.breezy.hr/p/eef5c37b0d0b-bilingual-customer-service-specialist-specialiste-du-service-a-la-clientele-bilingue)<br>**Canada** · listed in Montreal |  | Dec 3 |
@@ -903,7 +906,7 @@ Customer service, technical support and customer success.
 | **Sedgwick Claims Management Services** | [Entry- Level, -REMOTE Bilingual Spanish and Brazilian Portuguese , Customer Service and Claims Positions](https://sedgwick.wd1.myworkdayjobs.com/sedgwick/job/telecommuter-oh/entry--level---remote-bilingual-spanish-and-brazilian-portuguese---customer-service-and-claims-positions_r81125)<br>**US** · 1+ years | $17 an hour | Dec 1 |
 | **Fellow.ai** | [Enterprise Customer Success Manager](https://jobs.ashbyhq.com/fellowai/f9cebc8d-9d3e-4b18-ae03-36265d6edcbb)<br>**Canada** · 5+ years | $100K to $120K | Dec 1 |
 | **DealerOn** | [Manager of Customer Support](https://ats.rippling.com/dealeron/jobs/91ad22c2-51f2-40ca-809c-815407d1b2ea)<br>**US** · 5+ years | $75K to $95K | Dec 1 |
-| **CVS Health** | [Customer Service Represe­ntative - Provider Advocate](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/nv---work-from-home/customer-service-representative---provider-advocate_r1113508)<br>**US (some time zones)** · listed in Home, WA and 1 more | $17 to $31 an hour | Dec 1 |
+| **CVS Health** | [Customer Service Represe­ntative - Provider Advocate](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/nv---work-from-home/customer-service-representative---provider-advocate_r1113508)<br>**US (some time zones)** | $17 to $31 an hour | Dec 1 |
 | **MineHub Technologies** | [Customer Success Manager (French-speaking)](https://minehubtechnologies.applytojob.com/apply/xT04RTqxJI/Customer-Success-Manager-Frenchspeaking)<br>**Country not stated** |  | Dec 2 |
 | **Fortive** | [Customer Success Management P16](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/11304)<br>**Ireland or Poland** · 2+ years |  | Dec 2 |
 | **MultiplyMii** | [AI Technical Support Specialist](https://jobs.ashbyhq.com/multiplymii/b36ed59f-8fa8-455d-a40c-af720b27c75d)<br>**Philippines** |  | Dec 2 |

@@ -4,7 +4,7 @@
 
 Growth, content, brand, social media and communications.
 
-**1,854 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
+**1,855 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,6 +12,7 @@ Growth, content, brand, social media and communications.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
+| **71 Wellness** | [Senior Manager, Media Strategy & Amazon Acceleration (Remote) - 71 Wellness](https://jobdetails.nestle.com/job/Holbrook-Senior-Media-Strategy-&-Amazon-Acceleration-Manager-%28Remote%29-71-Wellness-NY-11741/1465263733)<br>**US** · listed in Holbrook, NY · 10+ years | $175K to $190K | Dec 10 |
 | **Nestle Operational Services Worldwide SA** | [Senior Media Strategy & Amazon Acceleration Manager (Remote) - 71 Wellness](https://career2.successfactors.eu/career?career_job_req_id=430747&career_ns=job_listing&company=nestleHRprdBX&rcm_site_locale=en_US)<br>**US** · 10+ years | $175K to $190K | Dec 10 |
 | **TRM Labs** | [Product Marketing Lead, Public Sector](https://jobs.ashbyhq.com/trm-labs/91d7c6cf-c119-462a-b4a6-d153fe9c26e3)<br>**US** · 5+ years | $175K to $235K | Dec 10 |
 | **Aura** | [Sr. Director, Digital Acquisition](https://boards.greenhouse.io/aura798/jobs/6262727004)<br>**Country not stated** · 12+ years | $170K to $190K | Dec 10 |

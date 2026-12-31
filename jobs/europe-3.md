@@ -4,7 +4,7 @@
 
 Remote jobs open to people in one or more European countries. Those only for the UK have their own page.
 
-**2,662 jobs** from the last 30 days, the 730 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
+**2,686 jobs** from the last 30 days, the 739 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,6 +12,29 @@ Remote jobs open to people in one or more European countries. Those only for the
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
+| **Baltic Assist** | [Marketing & Communi­cation Specialist (Various Seniorities)](https://baltic-assist.talentlyft.com/jobs/marketing-communication-specialist-various-seniorities-cmCM)<br>**Lithuania or Poland** · 1+ years | €2,000 a month | Dec 7 |
+| **Yopeso Romania SRL** | [Sales Partner - Netherlands](https://yopeso.recruitee.com/o/sales-partner-netherlands-1)<br>**Netherlands** |  | Dec 7 |
+| **Autodesk** | [Account Based Renewals Rep, Italy](https://autodesk.eightfold.ai/careers/job/1443154808218)<br>**Ireland** |  | Dec 7 |
+| **Genpact** | [Associate - F&A - R2R 5A](https://genpact.wd108.myworkdayjobs.com/external_careers/job/6102-g-romania-ubc-5-lazar-street-iasi-romania/associate---f-a---r2r-5a_jr10037863)<br>**Romania** |  | Dec 7 |
+| **Affirm** | [BSA Compliance Lead - Affirm Bank](https://boards.greenhouse.io/affirm/jobs/8219408003)<br>**EU or US** · 8+ years | $115K to $180K | Dec 5 |
+| **Evolve Digital GmbH** | [Head of Marketing Social Ads (m/w/d) · Remote](https://karriere.evolve-digital.de/o/head-of-marketing-social-ads-remote)<br>**Germany** |  | Dec 6 |
+| **FYI.LTD** | [Community Manager DACH - Proptraders.​de](https://app.dover.com/apply/fyi/a7fe7f15-58ef-49a1-8f4d-6429660f7583)<br>**Europe** |  | Dec 6 |
+| **The Restaurant Zone** | [Recruiting Sourcing Specialist (Remote)](https://therestaurantzone.catsone.com/careers/97918/jobs/15626033)<br>**Anywhere** · 5+ years |  | Dec 5 |
+| **SearchApi** | [Captcha Solver Engineer](https://jobs.ashbyhq.com/SearchApi/39902e45-c012-464b-bc08-b39177d5ad00)<br>**Canada, UK, Lithuania and 55 more** |  | Dec 5 |
+| **The Restaurant Zone** | [Client Account Manager (Remote)](https://therestaurantzone.catsone.com/careers/97918/jobs/15626024)<br>**Anywhere** · 5+ years | $50K to $60K | Dec 5 |
+| **Evolve Digital GmbH** | [E-Commerce Marketing Manager (m/w/d) · Remote](https://evolvedigital.recruitee.com/o/e-commerce-marketing-manager-remote)<br>**Germany** · 2+ years |  | Dec 6 |
+| **The Restaurant Zone** | [Business Development (Remote)](https://therestaurantzone.catsone.com/careers/97918/jobs/15626021)<br>**Anywhere** | $40K to $50K | Dec 5 |
+| **Evolve Digital GmbH** | [Growth Marketing Manager E-Commerce (m/w/d) · Remote](https://evolvedigital.recruitee.com/o/growth-marketing-manager-e-commerce)<br>**Germany** |  | Dec 6 |
+| **Evolve Digital GmbH** | [Project Manager Performance Marketing E-Commerce (m/w/d) · Remote](https://evolvedigital.recruitee.com/o/project-manager-performance-marketing-e-commerce-mwd-remote-3)<br>**Germany** · 2+ years |  | Dec 6 |
+| **Whiskey Library** | [Creative Strategist, Direct Response Ads](https://jobs.ashbyhq.com/whiskeylibrary/9a7ecf96-273e-461a-afb0-69b0b1716c52)<br>**Anywhere** · Temporary | $5,000 to $10,000 a month | Dec 4 |
+| **ABC Financial** | [Account Executive, SMB - EMEA](https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/united-kingdom/account-executive--smb---emea_req-1675)<br>**UK or Ireland** · 2+ years | €55K to €64K | Dec 4 |
+| **Salas O'Brien** | [Senior Plumbing Engineer (Water Supply, Sewerage)](https://ehvert.betterteam.com/senior-plumbing-engineer-%28water-supply-sewerage%29)<br>**Ukraine** · listed in Kyiv · 5+ years · Contract | $2,000 to $3,000 a month | Dec 4 |
+| **ilek** | [Responsable d'équipe Service Client H/F (Toulouse, Bordeaux ou Remote)](https://jobs.lever.co/ilek.fr/ac4f0855-32f4-43ce-bfbd-d2ade9e0ee42)<br>**France** · listed in Toulouse · 2+ years | €33K to €35K | Dec 4 |
+| **Grafana Labs** | [People Technology Analyst \| Spain \| Remote](https://boards.greenhouse.io/grafanalabs/jobs/6280757004)<br>**Spain** · 1+ years | €52K to €63K | Dec 4 |
+| **Bitmovin** | [Head of Digital Experience, Web & AI Search](https://bitmovin.com/careers/8972349002?gh_jid=8972349002)<br>**Europe** · 5+ years | €70K | Dec 4 |
+| **www⁠.​polarise.​eu** | [Account Executive (m/w/d)](https://polarise.jobs.personio.de/job/2922667)<br>**Germany** | €70K to €100K | Dec 4 |
+| **SALTYBRANDS** | [Account Manager/ Key Account Manager - Remote - Vollzeit (m/w/d)](https://karriere.saltybrands.de/o/account-manager-key-account-manager-remote-vollzeit-mwd)<br>**Germany** · listed in Hamburg | €80K to €120K | Dec 4 |
+| **Fortrea** | [Site Budget and Contract Specialist - FSP Model Italy](https://fortrea.wd1.myworkdayjobs.com/fortrea/job/milan/site-budget-and-contract-specialist---fsp-model-italy_267210)<br>**Italy** · listed in Milan · 2+ years | €32K to €51K | Dec 4 |
 | **SOFTGAMES** | [Head of Player Relations (AI-first) - Fully Remote](https://softgames.recruitee.com/o/head-of-player-relations-ai-first-fully-remote)<br>**Germany** · 5+ years |  | Dec 5 |
 | **Oxford Economics** | [Analyst, Europe Healthcare Strategic Insights](https://oxfordeconomics.pinpointhq.com/en/postings/0cfd6a4e-b9f1-42f4-9d1a-0872af06e41e)<br>**Austria, Germany or Switzerland** · 2+ years |  | Dec 4 |
 | **Constructor** | [Head of Talent](https://jobs.ashbyhq.com/constructor/f46a4e59-a937-4afe-a575-f1c6fbd13b80)<br>**US or Germany** · 8+ years |  | Dec 4 |
@@ -238,6 +261,7 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Evertrust** | [Account Executive DACH (H/F/X)](https://evertrust.teamtailor.com/jobs/8824719-account-executive-dach-h-f-x)<br>**Germany** · listed in Berlin and 1 more · 5+ years |  | Dec 2 |
 | **ahead GmbH** | [Team Lead E-Commerce (All Genders)](https://ahead-gmbh.jobs.personio.de/job/2917277)<br>**Germany** · listed in Berlin · 5+ years |  | Dec 2 |
 | **TE Connectivity** | [Senior Manager (m/f/d) - Commercial Intelligence (REMOTE EMEA)](https://career8.successfactors.com/career?career_job_req_id=163232&career_ns=job_listing&company=TEConnect&rcm_site_locale=en_US)<br>**EMEA** · 10+ years |  | Dec 2 |
+| **CluePoints** | [Director of Business Development - Mid Market](https://cluepoints.careers.hibob.com/jobs/055c3740-b645-434a-bc91-23bf2195db2f)<br>**Ireland** |  | Dec 2 |
 | **SysEleven** | [Senior Agile People Lead (m/w/d)](https://syseleven.jobs.personio.de/job/2917199)<br>**Germany** · listed in Berlin |  | Dec 2 |
 | **Nitrobox GmbH** | [Finance Manager / Senior Controller (m/w/d)](https://nitrobox.factorialhr.de/job_posting/finance-manager-senior-controller-m-w-d-313735)<br>**Germany** |  | Dec 2 |
 | **Jedox** | [(Senior) Account Executive (m/w/d)](https://jedox.jobs.personio.de/job/2916510)<br>**Germany** · 5+ years |  | Dec 2 |

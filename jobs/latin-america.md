@@ -4,7 +4,7 @@
 
 Remote jobs open to people in Mexico, Central America or South America.
 
-**1,509 jobs** from the last 30 days, the 495 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 2.
+**1,517 jobs** from the last 30 days, the 499 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -31,6 +31,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **Luxuryp­resence** | [Sr. Product Engineer, Internal Tools - LATAM (Remote)](https://jobs.lever.co/luxurypresence/dc0d0c0b-5c0b-41e1-94c0-b7d44b88c47c)<br>**Latin America** |  | Dec 29 |
 | **Dropbox** | [Senior Full Stack Product Software Engineer](https://jobs.dropbox.com/listing/7172905?gh_jid=7172905)<br>**Mexico** · 9+ years |  | Dec 29 |
 | **Localiza&Co** | [PRODUCT OWNER PLENO \| Remoto](https://localiza.gupy.io/jobs/13069426)<br>**Brazil** |  | Dec 29 |
+| **Vertex** | [DevOps Engineer](https://vertexinc.wd1.myworkdayjobs.com/vertexinc/job/remote---ury/devops-engineer_jr103038)<br>**Uruguay** · 8+ years |  | Dec 29 |
 | **Clara** | [Tech Lead, ClarOps (Líder Técnico de ClarOps) - Remote First](https://boards.greenhouse.io/clara/jobs/5340016007)<br>**Colombia, Mexico or Brazil** · 7+ years |  | Dec 29 |
 | **Spread Tecnologia** | [Especialista em Segurança e SoD (Oracle Fusion) SR - RHA4985](https://spread.gupy.io/jobs/13082881)<br>**Brazil** · Contract |  | Dec 29 |
 | **Premiersoft** | [Desenvo­lvedor Full Stack Sênior (React, React Native e Node) \| Remoto](https://premiersoft.inhire.app/vagas/51391007-0ab2-4852-8ea0-1c6bb0d1a16a/desenvolvedor-full-stack-senior-react-react-native-e-node-remoto)<br>**Brazil** · Contract |  | Dec 29 |
@@ -73,6 +74,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **Helppi** | [Product Manager](https://helppi.gupy.io/jobs/13036883)<br>**Brazil** · Contract |  | Dec 28 |
 | **Helppi** | [Tech Lead - Gestão](https://helppi.gupy.io/jobs/13036811)<br>**Brazil** · Contract |  | Dec 28 |
 | **Ruby Labs** | [Senior Data Analyst](https://jobs.ashbyhq.com/ruby-labs/9c8fd615-955e-4fe5-b21e-b1afbbf84d6a)<br>**Anywhere (some time zones)** · 3+ years |  | Dec 25 |
+| **Vertex** | [Web Platform Engineer III (Headless CMS Platform)](https://vertexinc.wd1.myworkdayjobs.com/vertexinc/job/remote---bra/web-platform-engineer-iii--headless-cms-platform-_jr103033-1)<br>**Brazil** · 5+ years | R$161K to R$218K | Dec 24 |
 | **IT Scout** | [Microsoft Dynamics 365 Functional Consultants - Multiple Opportu­nities](https://itscout.breezy.hr/p/ff296c47d449-microsoft-dynamics-365-functional-consultants-multiple-opportunities)<br>**Argentina** · listed in Ciudad Autónoma de Buenos Aires · Contract |  | Dec 24 |
 | **Keppri** | [Adminis­trador Técnico de Plataformas - Salesforce y Marketing Cloud (Remoto)(Exp en Banca) K1226](https://www.careers-page.com/keppri/job/V67R97R8)<br>**Peru** · also [Colombia](https://www.careers-page.com/keppri/job/X97WV7WY) · 3+ years |  | Dec 24 |
 | **Conduent** | [Infrast­ructure Systems Engineer II](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/27961)<br>**Guatemala** |  | Dec 24 |
@@ -206,6 +208,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **Lendable** | [Senior Software Engineer](https://jobs.ashbyhq.com/Zable/1ba21ee9-5790-4328-a273-2c78926e2eb0)<br>**Mexico or Argentina** · 6+ years |  | Dec 18 |
 | **Workana** | [Senior AI Developer - ML, GenAI & Agent Engineering](https://apply.workable.com/workana-premium/j/214770861E)<br>**Latin America** · 5+ years |  | Dec 17 |
 | **Keppri** | [IA Software Engineer (Remoto)(Exp en Banca) K1226](https://www.careers-page.com/keppri/job/4R793WWV)<br>**Bolivia** · also [Colombia](https://www.careers-page.com/keppri/job/3W7YXVVW), [Peru](https://www.careers-page.com/keppri/job/63857YYR) · 4+ years |  | Dec 17 |
+| **JLL** | [Director, Cloud Infrast­ructure](https://jll.wd1.myworkdayjobs.com/jllcareers/job/jaliscomex/director--cloud-infrastructure_req550431)<br>**Mexico** · listed in Jalisco · 8+ years |  | Dec 17 |
 | **Porch Group** | [UX Designer, PMG](https://porch.wd1.myworkdayjobs.com/careers/job/co-remote/ux-designer--pmg_jr101846)<br>**Colombia** · 5+ years |  | Dec 17 |
 | **Petco** | [IT QA Engineer](https://petco.wd504.myworkdayjobs.com/external/job/remote---mexico/it-qa-engineer_r388134)<br>**Mexico** · 3+ years |  | Dec 17 |
 | **Concord USA** | [Senior Software Engineer - Python](https://concordusa.applytojob.com/apply/1f7hVfBVO3/Senior-Software-Engineer-Python)<br>**Colombia** · 7+ years · Temporary |  | Dec 17 |
@@ -359,6 +362,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **Genesis** | [Middle/​Senior Product Analyst](https://gen-tech.breezy.hr/p/bfe72c078981-middle-senior-product-analyst)<br>**Anywhere** · 3+ years |  | Dec 11 |
 | **CrowdStrike** | [Platform Professional Services Senior Consultant - Cloud (Remote, MEX)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/mexico---remote/platform-professional-services-senior-consultant---cloud--remote--mex-_r31249)<br>**Mexico** · 8+ years |  | Dec 11 |
 | **Elsa** | [AI Security Engineering Lead](https://elsa.teamtailor.com/jobs/8870305-ai-security-engineering-lead)<br>**US, India, Vietnam and 5 more** · 8+ years |  | Dec 11 |
+| **JLL** | [Senior APIM Platform Engineer](https://jll.wd1.myworkdayjobs.com/jllcareers/job/jaliscomex/senior-apim-platform-engineer_req552951)<br>**Mexico** · listed in Jalisco · 4+ years |  | Dec 11 |
 | **Gainsight** | [Senior Security Operations Engineer](https://jobs.ashbyhq.com/gainsight/f34a69c8-4382-4d72-98b7-3269d4c0dde5)<br>**Mexico** · 4+ years |  | Dec 10 |
 | **Workana** | [Senior Full Stack Developer](https://apply.workable.com/workana-premium/j/81A25EBF70)<br>**Latin America** · 5+ years · Contract |  | Dec 10 |
 | **Blossom** | [Senior Full Stack Developer / Credit Core](https://careers.jobscore.com/careers/blossom/jobs/senior-full-stack-developer-credit-core-d9asPBqZrodl-zB1MLIHAM)<br>**Colombia** · 5+ years |  | Dec 10 |
@@ -531,6 +535,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **Casa de la Familia** | [Workers Compensation Billing Assistant](https://apply.clearcompany.com/casadelafamilia?jobId=ed740e74-cfc2-c63f-ad0f-dccc903445c4)<br>**Mexico** |  | Dec 30 |
 | **Stayd Collective** | [Guest Experience Specialist - Renjoy (Remote, Buenos Aires, Argentina)](https://www.careers-page.com/stayd-collective/job/7X79X6VX)<br>**Latin America** · 3+ years | $1,200 to $1,500 a month | Dec 30 |
 | **ECI Development** | [Marketing Operations Assistant](https://ecidevelopment.factorial.com/job_posting/marketing-operations-assistant-306950)<br>**Latin America** · 1+ years · Contract | $950 to $1,150 a month | Dec 30 |
+| **Wing Assistant** | [Client Success Partner](https://jobs.lever.co/getwingapp/c4ce6405-464e-4c9d-bdcb-62875cd51a7f)<br>**Colombia** · 4+ years | $1,450 to $1,600 a month | Dec 29 |
 | **ScaleSource** | [Customer Service and Sales, U.S. Fence Company - Remote (LATAM)](https://apply.workable.com/scalesource-1/j/09D042C0FE)<br>**Latin America** · 3+ years | $1,250 to $1,500 a month | Dec 29 |
 | **SmartHire** | [Supervisor de Logística y Reparto - 100% Remoto - Mexicali](https://www.careers-page.com/smarthire/job/8XRVY6Y3)<br>**Mexico** · 3+ years | MXN 11K to MXN 17K a month | Dec 29 |
 | **Zallpy Digital** | [Pessoa Automat­izadora de Testes Sênior (Foco em Automações com IA)](https://zallpy.inhire.app/vagas/81c0c0a8-96e2-463c-9bdb-432b80bc5e93/pessoa-automatizadora-de-testes-senior-foco-em-automacoes-com-ia)<br>**Brazil** |  | Dec 30 |
@@ -595,6 +600,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **BCD Travel** | [CSS TSSM Travel Technology Specialist](https://career2.successfactors.eu/career?career_job_req_id=11101&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**UK, India, Germany and 4 more** · also [India or Costa Rica](https://career2.successfactors.eu/career?career_job_req_id=11035&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US) | €110K to €130K | Dec 28 |
 | **Accenture** | [Consultor(a) SAP Billing/​FICA/​WM/​CRM (Utilities/​CCS/​ISU)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/recife-armazem-9/analistas-e-consultores-sap-utilities---ccs-is-u_r00253070)<br>**Brazil** · listed in Recife |  | Dec 29 |
 | **Infios** | [GRC Analyst](https://infios.wd502.myworkdayjobs.com/infios/job/remote-mexico/grc-analyst_jr103113)<br>**Mexico** · 2+ years |  | Dec 28 |
+| **Syneoshealth** | [Assoc Dir, Central Monitoring](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/arg-remote/assoc-dir--central-monitoring_25116001)<br>**Argentina** |  | Dec 28 |
 | **ScaleSource** | [Adminis­trative Assistant - Remote (LATAM)](https://apply.workable.com/scalesource-1/j/79ECD26D9B)<br>**Latin America** · 3+ years | $1,250 to $1,500 a month | Dec 29 |
 | **Accenture** | [Consultor(a) SAP FI e FICO](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/pernambuco---recife/analistas-e-consultores-sap-fi---co---trm---mastersaf_r00253065)<br>**Brazil** · listed in Recife |  | Dec 29 |
 | **ScaleSource** | [Customer Service Represe­ntative, U.S. Swim School - Remote (LATAM)](https://apply.workable.com/j/B982E42772)<br>**Latin America** · 3+ years | $1,250 to $1,500 a month | Dec 28 |
@@ -693,6 +699,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **Hazan Gestão de RH** | [Assistente de Atendimento Digital](https://jobs.recrutei.com.br/hazan-gestao-de-rh/vacancy/171573-assistente-de-atendimento-digital)<br>**Brazil** | R$2,500 a month | Dec 22 |
 | **TENTENS Tech** | [Review Specialist](https://jobs.ashbyhq.com/tentens-tech/96331fbc-4b42-4811-a6dc-651ca501aed8)<br>**Anywhere** · 1+ years |  | Dec 23 |
 | **Power Digital** | [Creative Strategist, Healthcare](https://boards.greenhouse.io/powerdigitalmarketing/jobs/5335685007)<br>**Argentina, Brazil, Chile and 6 more** |  | Dec 23 |
+| **Accenture** | [Record to Report Processor Associate](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/medellin-rivana-2/record-to-report-processor-associate_15020553)<br>**Colombia** · 1+ years |  | Dec 23 |
 | **Bayer** | [Associate Clinical Study Excellence Scientist](https://bayer.wd103.myworkdayjobs.com/bayer_external_career_site/job/remote-workforce-in-brazil/associate-clinical-study-excellence-scientist-1_jr10003423)<br>**Brazil** |  | Dec 23 |
 | **Boosta** | [C&B Specialist \| Head Office](https://job-boards.eu.greenhouse.io/boosta/jobs/5084428101)<br>**Anywhere** · 3+ years |  | Dec 23 |
 | **PAREXEL** | [Site Contracts Lead](https://wd1.myworkdaysite.com/recruiting/parexel/parexel_external_careers/job/argentina-remote/site-contracts-lead_r0000045056)<br>**Argentina** · 3+ years |  | Dec 22 |
@@ -712,7 +719,6 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **Solenis** | [Analista Logistico en COTA](https://solenis.wd1.myworkdayjobs.com/solenis/job/colombia-remote/analista-logistico-en-cota_r0036093)<br>**Colombia** · 1+ years |  | Dec 22 |
 | **TaskUs** | [Corporate Talent Acquisition Specialist - Internship Program](https://taskus.wd1.myworkdayjobs.com/careers/job/cali-valle-del-cauca-colombia---remote/corporate-talent-acquisition-specialist---internship-program_r_2612_17230)<br>**Colombia** · listed in Cali · 2+ years · Internship |  | Dec 22 |
 | **ICON plc** | [Site Management Associate II](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/brazil-sao-paulo/site-management-associate-ii_jr167198)<br>**Brazil** · also [Argentina or Brazil](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/argentina-buenos-aires/site-management-associate-ii_jr166983) · up to 25% travel |  | Dec 22 |
-| **Accenture** | [Gerente Sênior Coupa](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/sao-paulo-torre-paineira/gerente-snior-coupa_14945350-1)<br>**Brazil** |  | Dec 22 |
 | **Akamai Technologies** | [Technical Support Engineer II](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4856)<br>**Brazil** · 5+ years |  | Dec 22 |
 | **Atlântico** | [Pessoa Gerente de Contas - Óleo e Gás (ANP)](https://atlantico.inhire.app/vagas/7ac5685e-dc50-4496-9061-bc98fe60a58a/pessoa-gerente-de-contas-oleo-e-gas-anp)<br>**Brazil** |  | Dec 22 |
 | **Hopper** | [Senior IT Operations Specialist](https://jobs.ashbyhq.com/hopper/9dd372d1-8b13-4dd4-b85b-487059a78a7c)<br>**Argentina** · also [Colombia](https://jobs.ashbyhq.com/hopper/8905ba05-3e16-4cbd-962e-7ab2f9c5a3c9), [Mexico](https://jobs.ashbyhq.com/hopper/c57750c3-3f5f-4659-9667-8619ec0fe7f4) · 5+ years |  | Dec 22 |
@@ -735,6 +741,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **The Ward Law Group PL** | [Medical Management Team Lead (Remote)](https://jobs.smartrecruiters.com/TheWardLawGroupPL/744000168618564)<br>**Colombia** · listed in Bogotá · 2+ years |  | Dec 22 |
 | **GFT Technologies SE** | [Desarro­llador Frontend Pleno Flutter & Vue.js - 138002 INT](https://career5.successfactors.eu/career?career_job_req_id=138002&career_ns=job_listing&company=gfttechnol&rcm_site_locale=pt_BR)<br>**Brazil** · listed in Barueri |  | Dec 22 |
 | **Starian** | [Pessoa Analista de Suporte de Infraes­trutura de TI - Suporte N1 (Remoto) - Afirmativa para PcD - 8668](https://starian.gupy.io/jobs/13068668)<br>**Brazil** |  | Dec 22 |
+| **Accenture** | [Gerente Sênior Coupa](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/sao-paulo-torre-paineira/gerente-snior-coupa_14945350-1)<br>**Brazil** |  | Dec 22 |
 | **ICON plc** | [In House Clinical Research Associate](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/argentina-buenos-aires/cta_jr167030)<br>**Argentina** · listed in Buenos Aires |  | Dec 22 |
 | **SailPoint** | [Sr. Sales Commission Analyst](https://sailpoint.wd1.myworkdayjobs.com/sailpoint/job/remote-mexico/sr-sales-commission-analyst_r014766)<br>**Mexico** · 3+ years |  | Dec 22 |
 | **GRAN** | [Analista de CX Júnior com foco em CRM (CLT) \| Remoto](https://vemsergran.gupy.io/jobs/13031776)<br>**Brazil** |  | Dec 22 |
@@ -1170,6 +1177,7 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **Resolv.​Global** | [Bilingual Customer Support Represe­ntative](https://www.comeet.com/jobs/resolvglobal/BA.006/bilingual-customer-support-representative/6A.C67-5F.605)<br>**Mexico** · 1+ years |  | Dec 10 |
 | **World Wide Technology Holding, LLC** | [Customer Success Manager](https://myjobs.adp.com/wwtexternalcareersite/cx/job-details?reqId=5001237156400)<br>**Costa Rica** · 4+ years |  | Dec 10 |
 | **Capgemini UK** | [Cost Engineering Chassis & Engine Systems Specialist](https://career5.successfactors.eu/career?career_job_req_id=594009&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**Mexico** · listed in Aguasca­lientes · 3+ years |  | Dec 10 |
+| **Teladoc Health** | [Accounts Payable Specialist](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/arg---any-location-remote/accounts-payable-specialist_jr21432)<br>**Argentina** · 2+ years |  | Dec 10 |
 | **G-P/​Globali­zation Partners** | [Digital Sales Represe­ntative](https://boards.greenhouse.io/globalizationpartners/jobs/8199381003)<br>**Brazil** · 2+ years |  | Dec 10 |
 | **GoGlobal** | [Business Support Executive - Colombia](https://apply.workable.com/goglobal/j/E119C7492C)<br>**Colombia** · 3+ years |  | Dec 10 |
 | **Turnitin** | [Sales Support Specialist - Bilingual (Mexico Remote)](https://jobs.smartrecruiters.com/TurnitinLLC/744000166496529)<br>**Mexico or Netherlands** · listed in Monterrey · also [Mexico](https://jobs.smartrecruiters.com/TurnitinLLC/744000166061809) · 2+ years |  | Dec 10 |
@@ -1204,13 +1212,5 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **PAREXEL** | [Senior Manager, Feasibility - FSP](https://wd1.myworkdaysite.com/recruiting/parexel/parexel_external_careers/job/mexico-remote/senior-manager--feasibility---fsp_r0000048623)<br>**Mexico** · 5+ years |  | Dec 10 |
 | **Epson America, Inc.** | [SENIOR PRIVACY AND COMPLIANCE ANALYST](https://career4.successfactors.com/career?career_job_req_id=10763&career_ns=job_listing&company=epsonameri&rcm_site_locale=en_US)<br>**Brazil** · listed in Barueri · also [Mexico](https://career4.successfactors.com/career?career_job_req_id=10766&career_ns=job_listing&company=epsonameri&rcm_site_locale=en_US) |  | Dec 10 |
 | **Premiersoft** | [Desenvo­lvedor de IA Sênior \| Remoto](https://premiersoft.inhire.app/vagas/ef81b0ed-8434-4e66-9728-3dbae1415fc6/desenvolvedor-de-ia-senior-remoto)<br>**Brazil** · Contract |  | Dec 10 |
-| **Workana** | [Sales Adminis­trative Assistant - Account Executive Support](https://apply.workable.com/workana-premium/j/D584D28F96)<br>**Latin America** · Contract |  | Dec 10 |
-| **Vialto Partners** | [HR People Operations Associate - Fixed Term](https://careers.vialto.com/careers/job/563602814109542)<br>**Argentina** · listed in Buenos Aires · 1+ years · Contract |  | Dec 10 |
-| **CleverTap** | [Account Executive (Farming)](https://careers.kula.ai/clevertap/70463)<br>**Colombia** · listed in Bogota · 2+ years |  | Dec 10 |
-| **WEPAYMENTS** | [Analista Jurídico Sênior](https://wepayments.vagas.solides.com.br/vaga/965064)<br>**Brazil** · listed in Curitiba · Contract |  | Dec 10 |
-| **Octave** | [Solution Consultant, Presales](https://career5.successfactors.eu/career?career_job_req_id=3560&career_ns=job_listing&company=intergraphP2&rcm_site_locale=en_US)<br>**Brazil** · listed in Rio de Janeiro |  | Dec 9 |
-| **OSA Outsourcing Advantage** | [Property & Casualty (P&C) Insurance Specialist](https://apply.workable.com/osa/j/7BC79FEF93)<br>**Dominican Republic** · also [Dominican Republic, Costa Rica, Mexico and 2 more](https://apply.workable.com/j/7BC79FEF93) |  | Dec 9 |
-| **Prosci** | [Integration Specialist - Latin America](https://apply.workable.com/prosci/j/B481EE6D0A)<br>**Mexico, Brazil or Colombia** · 5+ years |  | Dec 9 |
-| **Thermo Fisher Scientific** | [Sr CTM Internal Medicine](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-argentina/sr-ctm-internal-medicine_r-01346469)<br>**Argentina, Brazil, Chile and 3 more** · 8+ years |  | Dec 9 |
 
 [Older jobs](latin-america-2.md)

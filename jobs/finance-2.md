@@ -4,7 +4,7 @@
 
 Accountants, analysts, payroll, tax and insurance.
 
-**1,694 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
+**1,700 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,6 +12,9 @@ Accountants, analysts, payroll, tax and insurance.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
+| **Attain Partners** | [Associate Controller - Financial Reporting](https://boards.greenhouse.io/attainpartners/jobs/5506945008)<br>**US** · 10+ years | $140K to $150K | Dec 9 |
+| **Premier Enterprise Solutions** | [Senior Accountant](https://pesolutionsit.isolvedhire.com/jobs/1919596)<br>**US** · listed in Washington, DC · 7+ years | $130K to $150K | Dec 9 |
+| **Optum** | [Actuarial Consultant - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2401100&lang=en)<br>**US** · 2+ years | $73K to $130K | Dec 9 |
 | **Docker** | [Payroll Analyst](https://jobs.ashbyhq.com/docker/0772fe6c-5146-4e72-ac69-4ae4a3c434ce)<br>**US** · 4+ years | $89K to $127K | Dec 9 |
 | **Cardinal Health** | [Supervisor, Collections](https://cardinalhealth.wd1.myworkdayjobs.com/ext/job/us-nationwide-field/supervisor--collections_20192455)<br>**US** · 4+ years | $69K to $98K | Dec 9 |
 | **Sorren** | [CAS Manager](https://sorren.wd12.myworkdayjobs.com/us/job/remote/cas-manager_jr100875)<br>**US** · 5+ years | $100K to $135K | Dec 9 |
@@ -167,7 +170,7 @@ Accountants, analysts, payroll, tax and insurance.
 | **Urgent Action Fund for Feminist Activism** | [Senior Partnerships Officer](https://apply.workable.com/urgent-action-fund-fa/j/A84CF1522B)<br>**US** · up to 35% travel | $113K | Dec 7 |
 | **Sedgwick Claims Management Services** | [Claims Examiner - Workers Compensation \| Jurisdiction: KY, NC, SC \| Licensing: KY, NC, SC Required - Remote](https://sedgwick.wd1.myworkdayjobs.com/sedgwick/job/us-telecommuter/claims-examiner---workers-compensation---jurisdiction--ky--nc--sc---licensing---ky--nc--sc-required---remote_r81352)<br>**US (Kentucky, North Carolina and 1 more)** · 5+ years | $70K to $80K | Dec 7 |
 | **Upstart** | [Associate, Regulatory Reporting & Data Specialist](https://careers.upstart.com/jobs?gh_jid=8460862)<br>**US or Canada** · 3+ years | $84K to $116K | Dec 7 |
-| **Fresenius Kabi** | [Director, Corporate Portfolio and M&A](https://freseniusglobal.wd3.myworkdayjobs.com/fk_careers/job/united-states-of-america-remote/director--corporate-portfolio-and-m-a_r-01032658)<br>**US** · listed in Vermont and 49 more · 12+ years | $200K to $213K | Dec 7 |
+| **Fresenius Kabi** | [Director, Corporate Portfolio and M&A](https://freseniusglobal.wd3.myworkdayjobs.com/fk_careers/job/united-states-of-america-remote/director--corporate-portfolio-and-m-a_r-01032658)<br>**US** · 12+ years | $200K to $213K | Dec 7 |
 | **Instacart** | [Manager, Workforce Planning](https://instacart.careers/job?gh_jid=8460522)<br>**Canada (some provinces)** · listed in Ontario · also [US](https://instacart.careers/job?gh_jid=8460520) · 6+ years | C$153K to C$162K | Dec 7 |
 | **Helfer and Company, LLC** | [Tax Accountant CPA Firm](https://helfer-and-company-llc.careerplug.com/jobs/3723926)<br>**US** · 3+ years | $65K to $95K | Dec 7 |
 | **Learneo** | [Senior Associate, Corporate Development & Acquisitions](https://boards.greenhouse.io/learneo/jobs/8460566)<br>**US or Canada** · 3+ years | $151K to $256K | Dec 7 |
@@ -260,7 +263,7 @@ Accountants, analysts, payroll, tax and insurance.
 | **Doximity** | [Internal Auditor](https://boards.greenhouse.io/doximity/jobs/8439586)<br>**US** · listed in San Francisco, CA · 3+ years | $88K to $141K | Dec 4 |
 | **Affect Therapeutics** | [Revenue Analyst](https://boards.greenhouse.io/joinaffect/jobs/5503150008)<br>**US** · 3+ years | $75K to $80K | Dec 4 |
 | **Ledgebrook** | [Senior Actuary/AVP, Large Account Pricing](https://www.comeet.com/jobs/ledgebrook/D9.006/senior-actuaryavp-large-account-pricing/A2.67A)<br>**US** | $190K to $240K | Dec 4 |
-| **CVS Health** | [Stop Loss Aggregate Analyst](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/mn---work-from-home/stop-loss-aggregate-analyst_r1109080)<br>**US** · listed in Homer and 4 more · 2+ years | $19 to $42 an hour | Dec 4 |
+| **CVS Health** | [Stop Loss Aggregate Analyst](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/mn---work-from-home/stop-loss-aggregate-analyst_r1109080)<br>**US** · 2+ years | $19 to $42 an hour | Dec 4 |
 | **BetterHealth: A Planned Parenthood Partnership** | [Reimbur­sement Specialist](https://www.paycomonline.net/v4/ats/web.php/portal/D31525B269DE58A7773D5A4E59411E7C/jobs/255464)<br>**Country not stated** · 3+ years | $23 to $27 an hour | Dec 4 |
 | **Samsara** | [Director, Finance](https://www.samsara.com/company/careers/roles/8175608?gh_jid=8175608)<br>**US** · 10+ years | $135K to $217K | Dec 4 |
 | **Dent Wizard** | [Pricing Analyst](https://dealertire.wd5.myworkdayjobs.com/4710/job/cleveland-oh/pricing-analyst_r15045-1)<br>**US** · listed in Cleveland, OH | $70K to $90K | Dec 4 |
@@ -315,6 +318,7 @@ Accountants, analysts, payroll, tax and insurance.
 | **Ensemble Health Partners** | [Senior Staff Accountant](https://ensemblehp.wd5.myworkdayjobs.com/ensemblehealthpartnerscareers/job/remote---nationwide/senior-staff-accountant_r055292)<br>**US** · 3+ years | $89K to $134K | Dec 3 |
 | **Thatch** | [Solutions Associate](https://thatch.com/jobs/5501772008?gh_jid=5501772008)<br>**US** · 2+ years | $115K to $150K | Dec 3 |
 | **Ambercare** | [Payroll Specialist](https://addus.clearcompany.com/careers/jobs/21192a30-4c1b-d964-95a0-81c7a525f3f3?source=CJB-0)<br>**US** · listed in Frisco, TX and 1 more · 2+ years | $21 an hour | Dec 3 |
+| **CVS Health** | [Accounting & Financial Operations Analyst](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/md---work-from-home/accounting---financial-operations-analyst_r1106009)<br>**US (Maryland)** · 2+ years | $44K to $94K | Dec 3 |
 | **Westinghouse Electric Company, LLC** | [Retirement Analyst](https://career4.successfactors.com/career?career_job_req_id=36205&career_ns=job_listing&company=WestinghouseP&rcm_site_locale=en_US)<br>**US** · listed in Cranberry Township, PA | $54K to $68K | Dec 3 |
 | **L3Harris Technologies** | [Associate, Finance Shared Svcs](https://career-hcm20.ns2cloud.com/career?career_job_req_id=47996&career_ns=job_listing&company=L3HHCM20&rcm_site_locale=en_US)<br>**US** · listed in Tallahassee, FL | $49K to $104K | Dec 3 |
 | **Lattice** | [Tax Manager](https://lattice.com/job?gh_jid=8967392002)<br>**US** · 5+ years | $132K to $165K | Dec 3 |
@@ -327,7 +331,7 @@ Accountants, analysts, payroll, tax and insurance.
 | **Prime Pensions** | [Defined Benefit Pension Adminis­trator](https://www.careers-page.com/prime-pensions-inc-2/job/7X76V893)<br>**US** · 2+ years | $70K to $75K | Dec 3 |
 | **Contour Software** | [Analyst, M&A Operations and AI Enablement](https://talentmanagementsolution.wd3.myworkdayjobs.com/perseus-careers1/job/remote---usa/analyst--m-a-operations-and-ai-enablement_r55869)<br>**US** | $72K to $88K | Dec 3 |
 | **EY** | [US Seasonal Tax Indirect Senior Manager - State Income Tax](https://career5.successfactors.eu/career?career_job_req_id=1767031&career_ns=job_listing&company=EYHRISPRD1&rcm_site_locale=en_US)<br>**US or UK** · listed in New York, NY and 78 more · 4+ years · Contract | $120 to $150 an hour | Dec 3 |
-| **OpenAI** | [Risk & Fraud Analyst - Toronto](https://jobs.ashbyhq.com/openai/08ee6514-216d-48f6-bbcc-71952ed783b6)<br>**US** · 8+ years | C$170K to C$188K | Dec 3 |
+| **OpenAI** | [Risk & Fraud Analyst - Toronto](https://jobs.ashbyhq.com/openai/08ee6514-216d-48f6-bbcc-71952ed783b6)<br>**Canada** · listed in Ontario · 8+ years | C$170K to C$188K | Dec 3 |
 | **Addus HomeCare** | [Payroll Specialist](https://apply.clearcompany.com/addus?jobId=21192a30-4c1b-d964-95a0-81c7a525f3f3)<br>**US** · listed in Texas and 1 more · 2+ years | $21 an hour | Dec 3 |
 | **Onebrief** | [Senior Corporate Development Associate](https://jobs.ashbyhq.com/onebrief/0945c3c3-613a-4c20-9007-9acde8a245fe)<br>**US** · 4+ years | $160K to $200K | Dec 3 |
 | **Reactivate** | [Finance Director](https://boards.greenhouse.io/reactivate/jobs/4733647006)<br>**US** · 7+ years | $200K to $250K | Dec 3 |
@@ -359,6 +363,7 @@ Accountants, analysts, payroll, tax and insurance.
 | **Worldwide Clinical Trials** | [Proposal Manager - Pricing - (UK/Europe)](https://worldwide.wd1.myworkdayjobs.com/external/job/england-united-kingdom/proposal-manager---pricing----uk-europe-_jr103568)<br>**UK, Bulgaria, Serbia and 1 more** · listed in Sofia and 1 more · 3+ years |  | Dec 3 |
 | **Binance** | [Treasury & Clearing Specialist, Kazakhstan](https://job-boards.eu.greenhouse.io/binance/jobs/5058149101)<br>**Kazakhstan** · 3+ years |  | Dec 3 |
 | **Dropbox** | [Finance Transfo­rmation Project Manager, FP&A, Record to Report & Internal Audit](https://jobs.dropbox.com/listing/8381093?gh_jid=8381093)<br>**Canada** · also [US (some states)](https://jobs.dropbox.com/listing/8381092?gh_jid=8381092) · 8+ years | C$128K to C$174K | Dec 3 |
+| **CVS Health** | [Coordinator, Revenue Cycle Billing (Billing Projects)](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/oh---work-from-hom/coordinator--revenue-cycle-billing--billing-projects-_r1117647-1)<br>**US** · listed in Ohio · 2+ years | $17 to $28 an hour | Dec 3 |
 | **MedHQ** | [Medical AR and Billing Specialist](https://trajectoryrcsllc.applytojob.com/apply/VuXsBIepn8/Medical-AR-And-Billing-Specialist)<br>**US** · 3+ years |  | Dec 3 |
 | **Fortive** | [Financial Planning & Analyst](https://fortive.eightfold.ai/careers/job/893399073456)<br>**Colombia, Mexico or Brazil** · 3+ years |  | Dec 3 |
 | **MSI** | [Claims Examiner I - MSI](https://baldwin.wd1.myworkdayjobs.com/msi/job/remote-us/claims-examiner-i---msi_jr110548)<br>**US** · 2+ years |  | Dec 3 |
@@ -393,6 +398,7 @@ Accountants, analysts, payroll, tax and insurance.
 | **Porch Group** | [Actuarial Analyst](https://porch.wd1.myworkdayjobs.com/careers/job/us-wa-remote---non-seattle/actuarial-analyst_jr101826)<br>**US (some states)** · listed in Seattle | $86K to $121K | Dec 2 |
 | **First American** | [Investor Reporting Analyst (Remote)](https://firstam.wd1.myworkdayjobs.com/firstamericancareers/job/usa-south-carolina-remote/investor-reporting-analyst--remote-_r059727)<br>**US (South Carolina)** · 2+ years | $58K to $78K | Dec 2 |
 | **Cengage** | [Sr Accountant (Remote)](https://cengage.wd5.myworkdayjobs.com/cengagenorthamericacareers/job/ohio-usa/sr-accountant--remote-_r2026-1382)<br>**US (Ohio)** | $67K to $87K | Dec 2 |
+| **CVS Health** | [Manager, Regulatory Reporting](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/az---work-from-home/manager--regulatory-reporting_r1100705)<br>**US (Arizona)** · 5+ years | $60K to $133K | Dec 2 |
 | **Devoted Health** | [Senior Statutory Reporting Accountant](https://devoted.wd1.myworkdayjobs.com/devoted/job/remote-usa/senior-statutory-reporting-accountant_r3981)<br>**US** | $80K to $100K | Dec 2 |
 | **Cushman & Wakefield** | [OIS Finance Manager](https://cw.wd1.myworkdayjobs.com/external/job/minneapolis-minnesota-usa/ois-finance-manager_r344465)<br>**US** · listed in Minneapolis, MN | $94K to $110K | Dec 2 |
 | **Rimini Street** | [Sr. Director, Investor Relations & Corporate Development](https://riministreet.wd1.myworkdayjobs.com/riministreet/job/remote-united-states/sr-director--investor-relations---corporate-development_r-102516)<br>**US** · 7+ years | $140K to $220K | Dec 2 |
@@ -469,7 +475,7 @@ Accountants, analysts, payroll, tax and insurance.
 | **Mutual of Omaha Mortgage** | [Mortgage Loan Processor - Reverse](https://mutualmortgage.applytojob.com/apply/24Ia2skgTE/Mortgage-Loan-Processor-Reverse)<br>**US** · 2+ years | $24 to $30 an hour | Dec 1 |
 | **Vessel Advisors** | [Full-Time Remote Controller (Multi-Industry Client Portfolio)](https://apply.workable.com/vessel-advisors/j/4E7CA107E6)<br>**US** · 8+ years | $95K | Dec 1 |
 | **Otis Elevator Co.** | [Senior Associate, Job Cost Specialist](https://otis.wd504.myworkdayjobs.com/rec_ext_gateway/job/otflh-florida-home-offices-remote-location-remote-city-fl-33408-usa/senior-associate--job-cost-specialist_20172240-1)<br>**US** · listed in Florida · 2+ years | $75K to $85K | Dec 1 |
-| **Cardinal Health** | [Advisor, Deal Management & Pricing Strategy](https://cardinalhealth.wd1.myworkdayjobs.com/ext/job/oh-ohio-field/advisor--deal-management---pricing-strategy_20191758-1)<br>**US** · listed in Virginia Beach, VA and 2 more · 2+ years | $82K to $105K | Dec 1 |
+| **Cardinal Health** | [Advisor, Deal Management & Pricing Strategy](https://cardinalhealth.wd1.myworkdayjobs.com/ext/job/oh-ohio-field/advisor--deal-management---pricing-strategy_20191758-1)<br>**US** · 2+ years | $82K to $105K | Dec 1 |
 | **ECS FEDERAL LLC** | [Financial Analyst](https://myjobs.adp.com/ecsfederal/cx/job-details?reqId=5001240010906)<br>**Country not stated** · 5+ years | $90K to $115K | Dec 1 |
 | **Bonterra** | [Collections Specialist](https://bonterra.wd1.myworkdayjobs.com/bonterratech/job/remote---mexico/collections-specialist_r2026-0442)<br>**Mexico** | MXN 147 to MXN 180 an hour | Dec 1 |
 | **Johns Hopkins University** | [Sr Grants & Contracts Analyst (SOM - Pulmonary)](https://career4.successfactors.com/career?career_job_req_id=123115&career_ns=job_listing&company=jhu&rcm_site_locale=en_US)<br>**Country not stated** · also [US](https://hiring.jhu.edu/careers/job/1133916968283) · 4+ years | $64K to $113K | Dec 1 |

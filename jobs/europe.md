@@ -4,7 +4,7 @@
 
 Remote jobs open to people in one or more European countries. Those only for the UK have their own page.
 
-**2,662 jobs** from the last 30 days, the 730 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 3.
+**2,686 jobs** from the last 30 days, the 739 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 3.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -128,6 +128,7 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **OLX Group** | [Senior Product Manager - Motors](https://jobs.eu.lever.co/olx/e1809489-7727-4748-8be9-047a579f735d)<br>**Spain** · listed in Barcelona |  | Dec 23 |
 | **M-KOPA** | [Senior Backend Engineer III (.NET)](https://jobs.ashbyhq.com/M-KOPA/4550111b-d86e-4e6a-bce2-4d0929c34cdc)<br>**UK, Spain, Netherlands and 2 more** · listed in London |  | Dec 23 |
 | **Eye-Able** | [Senior Data & AI Automation Engineer (m/f/d)](https://eye-able.jobs.personio.de/job/2949017)<br>**Germany** · listed in Würzburg · 1+ years |  | Dec 23 |
+| **BeyondTrust** | [Solutions Engineer](https://boards.greenhouse.io/beyondtrust/jobs/8509516)<br>**Spain** · listed in Madrid and 1 more · 3+ years |  | Dec 23 |
 | **1Komma5°** | [Product Manager - Interna­tional Energy Retail (m/f/d)](https://1komma5grad.jobs.personio.de/job/2948905)<br>**Germany** · listed in Hamburg · 2+ years |  | Dec 23 |
 | **OKAPI:Orbits GmbH** | [Solution Engineer for Space Applications](https://okapiorbits.jobs.personio.de/job/855632)<br>**EU** · 5+ years |  | Dec 23 |
 | **Docplanner** | [Senior Detection & Response Engineer (SecOps) (100% Remote within Poland)](https://jobs.ashbyhq.com/docplanner/6ed854d2-6e44-48c5-b28a-26a15fc72bd0)<br>**Poland or Spain** · listed in Warsaw · 5+ years |  | Dec 23 |
@@ -213,6 +214,7 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **knowmad mood** | [Java Software Developer + Inglés (100% teletrabajo)](https://knowmadmood.teamtailor.com/jobs/8934817-java-software-developer-ingles-100-teletrabajo)<br>**Spain** · listed in Madrid | €37K to €44K | Dec 22 |
 | **GitLab** | [Staff Software Engineer, Security Platform: Dependency Firewall and Build Security](https://boards.greenhouse.io/gitlab/jobs/8977395002)<br>**Poland** | PLN 328K to PLN 492K | Dec 21 |
 | **HyPlus Technology GmbH** | [Data Analyst](https://hyand.recruitee.com/o/data-analyst)<br>**Romania** |  | Dec 22 |
+| **Nagarro SE** | [SAP FICA Consultant with German](https://jobs.smartrecruiters.com/Nagarro1/744000168498339)<br>**Hungary** · also [Poland](https://jobs.smartrecruiters.com/Nagarro1/744000168498119), [Romania](https://jobs.smartrecruiters.com/Nagarro1/744000168497758) |  | Dec 22 |
 | **Cisco** | [Senior Software Engineer, Content Experience - (Python, React) - Splunk](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/krakow-poland/software-engineer--content-experience----python--react----splunk_2034066)<br>**Poland** · 6+ years |  | Dec 22 |
 | **Quality Group of Companies** | [PHP Engineer (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5036921101)<br>**Germany** · 3+ years |  | Dec 22 |
 | **The Quality Group** | [PHP Engineer (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5036920101)<br>**Germany** · 3+ years |  | Dec 22 |
@@ -374,6 +376,7 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **PAREXEL** | [Information Security Specialist (Cyber GRC Specialist)](https://wd1.myworkdaysite.com/recruiting/parexel/parexel_external_careers/job/poland-remote/information-security-specialist--cyber-grc-specialist-_r0000048697)<br>**Poland** | PLN 150K to PLN 230K a month | Dec 15 |
 | **Tenable** | [Senior Enterprise Security Engineer](https://boards.greenhouse.io/tenableinc/jobs/5511344008)<br>**Sweden or Denmark** · up to 25% travel | SEK 739K to SEK 985K | Dec 15 |
 | **Rebuy, Inc.** | [Information Security Manager (m/f/x)](https://rebuy.recruitee.com/o/information-security-manager-mfd)<br>**Germany** |  | Dec 16 |
+| **Neurocom S.A.** | [Cloud Data Engineer](https://neurocom-sa.jobs.personio.de/job/2938806)<br>**Greece** · listed in Athens · 3+ years |  | Dec 16 |
 | **Dropsolid** | [Infrast­ructure Engineer](https://dropsolid.recruitee.com/o/infrastructure-engineer-1)<br>**EU** |  | Dec 16 |
 | **Greenfield Technology AG** | [Softwaree­ntwickler (m/w/d) - Einstieg in Pega](https://greenfieldtechnology.jobs.personio.de/job/2938598)<br>**Germany** · 2+ years |  | Dec 16 |
 | **MDW** | [Data Engineer](https://mdw-group.factorial.com/job_posting/data-engineer-339335)<br>**Poland** · also [Spain](https://mdw-group.factorial.com/job_posting/data-engineer-333160) · 3+ years |  | Dec 16 |
@@ -412,6 +415,7 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Carwow** | [Software Engineer (SDE 3)](https://jobs.ashbyhq.com/carwow/e5dfb8cd-6d03-4173-b0a0-8912530257c7)<br>**UK or Portugal** |  | Dec 15 |
 | **Medialine EuroTrade AG** | [Operations Engineer mit Schwerpunkt Monitoring (m/w/d) - Remote](https://join.com/companies/medialine/17043457-operations-engineer-mit-schwerpunkt-monitoring-m-w-d-remote)<br>**Germany** |  | Dec 15 |
 | **Arctic Wolf** | [Senior Incident Response Forensics Analyst (all genders)](https://arcticwolf.wd1.myworkdayjobs.com/external/job/remote-germany/senior-incident-response-forensics-analyst--all-genders-_r26_1354)<br>**Germany** · 3+ years | €65K to €122K | Dec 15 |
+| **Neurocom S.A.** | [Data Engineer](https://neurocom-sa.jobs.personio.de/job/2938486)<br>**Greece** · listed in Athens · 2+ years |  | Dec 16 |
 | **M-KOPA** | [Lead Security Engineer](https://jobs.ashbyhq.com/M-KOPA/0eeee9fc-9f67-4840-a8a7-7d08838c45bc)<br>**UK, Spain, Portugal and 1 more (some time zones)** · listed in London · 8+ years |  | Dec 16 |
 | **Alphapet Ventures GmbH** | [Senior Product Manager (m/f/d)](https://join.com/companies/alphapet/17044732-senior-product-manager-m-f-d)<br>**Germany** · Temporary |  | Dec 15 |
 | **Lightforce Orthodontics** | [Senior Machine Learning Researcher - 3D Deep Learning](https://boards.greenhouse.io/lightforceorthodontics/jobs/5326490007)<br>**Ukraine** · 5+ years |  | Dec 15 |
@@ -466,6 +470,7 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **ZeroHassle - Interac­tivated Solutions Group** | [Senior AI-Native Full-Stack Developer - .NET (C#) + React](https://join.com/companies/interactivated/17005531-senior-ai-native-full-stack-developer-net-c-react)<br>**EU** · 5+ years |  | Dec 14 |
 | **Raya Diagnostics GmbH** | [Senior IT Systems Engineer (m/w/d) - Microsoft 365, Endpoint Security & Automation](https://join.com/companies/raya-diagnostics/16985584-senior-it-systems-engineer-m-w-d-microsoft-365-endpoint-security-und-automation)<br>**Germany** |  | Dec 14 |
 | **Weiler Consult GmbH** | [Senior Power BI, Fabric & Datenbank Experte (m/w/d)](https://join.com/companies/weilerconsultde/17034709-senior-power-bi-fabric-und-datenbank-experte-m-w-d)<br>**Germany** |  | Dec 14 |
+| **Nagarro SE** | [Senior SAP FICA Developer with German](https://jobs.smartrecruiters.com/Nagarro1/744000166952279)<br>**Hungary** · also [Romania](https://jobs.smartrecruiters.com/Nagarro1/744000166951999), [Poland](https://jobs.smartrecruiters.com/Nagarro1/744000166951759) |  | Dec 14 |
 | **AAA Auctor Actor Advisor GmbH** | [(Senior) IT-Architect Insurance (m/w/d)](https://join.com/companies/3-a-3/17025272-senior-it-architect-insurance-m-w-d)<br>**Germany** · 3+ years |  | Dec 14 |
 | **Wrike** | [Senior Mobile Engineer - iOS Focus](https://boards.greenhouse.io/wrike/jobs/4764235005)<br>**Estonia** |  | Dec 14 |
 | **Arista Networks** | [Software Engineer - Platform Team - C++ on Linux - Fully remote](https://jobs.smartrecruiters.com/AristaNetworks/744000166941709)<br>**Greece** · listed in Athens · also [Spain](https://jobs.smartrecruiters.com/AristaNetworks/744000166941409), [Hungary](https://jobs.smartrecruiters.com/AristaNetworks/744000166938419) · 5+ years · Temporary |  | Dec 14 |
@@ -477,14 +482,15 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **MWDN** | [Full stack Developer (Python, React)](https://www.comeet.com/jobs/mwdn/61.005/full-stack-developer-python-react/29.671)<br>**Netherlands** · 5+ years |  | Dec 14 |
 | **CXM Direct** | [DevOps Engineer - Platform and Trading](https://cxm.bamboohr.com/careers/274)<br>**Cyprus** · 3+ years |  | Dec 14 |
 | **principal33** | [MS Dynamics 365 CRM Operations Manager](https://principal33.jobs.personio.de/job/2920207)<br>**Romania** |  | Dec 14 |
-| **Nagarro SE** | [Senior SAP FICO Consultant](https://jobs.smartrecruiters.com/Nagarro1/744000166885169)<br>**Denmark** |  | Dec 14 |
 | **ICON plc** | [Senior Power BI Developer / Senior Data Analytics Specialist](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/uk-reading/senior-power-bi-developer---senior-data-analytics-specialist_jr166542)<br>**UK or Ireland** · listed in Reading and 1 more · 5+ years |  | Dec 13 |
 | **ZeroHassle - Interac­tivated Solutions Group** | [Senior AI-Native Full-Stack Developer - Java (Spring Boot) + Vue.js](https://join.com/companies/interactivated/17005532-senior-ai-native-full-stack-developer-java-spring-boot-vue-js)<br>**EU** · 5+ years |  | Dec 14 |
 | **Arista Networks** | [Software Engineer - Platform Team - Fully remote](https://jobs.smartrecruiters.com/AristaNetworks/744000166937739)<br>**Romania** · listed in Bucharest · 5+ years · Temporary |  | Dec 14 |
+| **Nagarro SE** | [Senior SAP FICO Consultant](https://jobs.smartrecruiters.com/Nagarro1/744000166885169)<br>**Denmark** |  | Dec 14 |
 | **ZeroHassle - Interac­tivated Solutions Group** | [Senior AI-Native Full-Stack Developer - Python + React](https://join.com/companies/interactivated/17005530-senior-ai-native-full-stack-developer-python-react)<br>**EU** · 5+ years |  | Dec 14 |
 | **Accenture** | [Integration Developer - APIs & Low-Code](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/bratislava/integration-developer---apis---low-code_r00381213)<br>**Slovakia** · listed in Bratislava · 2+ years | €1,500 to €3,150 a month | Dec 11 |
 | **MDW** | [AI Engineer](https://mdw-group.factorial.com/job_posting/ai-engineer-333170)<br>**Spain** |  | Dec 12 |
 | **Brainstack** | [Senior Data Engineer \[FinTech\]](https://brainstack.recruitee.com/o/senior-data-engineer-fintech)<br>**Ukraine** |  | Dec 11 |
+| **Corpay** | [Product Manager Fleet Growth](https://corpay.wd103.myworkdayjobs.com/ext_001/job/irl-remote---ivp/product-manager-fleet-growth_r10430)<br>**Ireland** · 3+ years |  | Dec 11 |
 | **Rho** | [Staff Security Engineer](https://jobs.ashbyhq.com/rho/0362678f-9e38-4d9d-bd94-85b20ba94008)<br>**Poland** · 6+ years |  | Dec 11 |
 | **Nebius** | [Senior Software Developer: Inference Infrast­ructure (Token Factory)](https://careers.nebius.com/?gh_jid=5076691101)<br>**Europe** |  | Dec 11 |
 | **Chess.com** | [Software Engineer, ChessKid](https://ats.rippling.com/chess/jobs/674e805a-335d-45c4-b927-566c5a295b82)<br>**Spain** · 5+ years |  | Dec 11 |
@@ -507,6 +513,7 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Affirm** | [Staff Machine Learning Engineer (Credit Interna­tional ML)](https://boards.greenhouse.io/affirm/jobs/8231488003)<br>**Spain** · 8+ years | €103K to €139K | Dec 10 |
 | **SQUAD** | [Senior Platform Engineer, AWS (Shifted working hours)](https://squad.tech/careers?gh_jid=8476266)<br>**Poland** · 5+ years |  | Dec 11 |
 | **BE-terna** | [Projekt­manager (w/m/d) D365 Business Central](https://be-terna.csod.com/ux/ats/careersite/4/home/requisition/1287?c=be-terna)<br>**Germany** |  | Dec 11 |
+| **Nagarro SE** | [Senior SAP Basis Consultant](https://jobs.smartrecruiters.com/Nagarro1/744000166650356)<br>**Poland** · also [Hungary](https://jobs.smartrecruiters.com/Nagarro1/744000166650945), [Romania](https://jobs.smartrecruiters.com/Nagarro1/744000166652559) |  | Dec 11 |
 | **Nebius** | [Senior Software Engineer (Internal Developer Platform team)](https://careers.nebius.com/?gh_jid=5076067101)<br>**Europe** · 5+ years |  | Dec 11 |
 | **Briloner GmbH & Co. KG** | [Microsoft Cloud & Power Platform Adminis­trator (m/w/d)](https://briloner.jobs.personio.de/job/2931845)<br>**Germany** · listed in Meschede |  | Dec 11 |
 | **Genesis** | [Middle/​Senior Product Analyst](https://gen-tech.breezy.hr/p/bfe72c078981-middle-senior-product-analyst)<br>**Anywhere** · 3+ years |  | Dec 11 |
@@ -631,9 +638,11 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Nebius** | [Technical Project Manager (Major Maintenances)](https://careers.nebius.com/?gh_jid=5059908101)<br>**Europe or Israel** · 3+ years |  | Dec 7 |
 | **JustMarkets** | [Group Engineering Manager (Data Science)](https://job-boards.eu.greenhouse.io/justmarkets/jobs/5056962101)<br>**Europe** · 8+ years |  | Dec 7 |
 | **Entrada AI** | [Senior Semantic Layer & GenAI Engineer (Cube, RAG & Azure)](https://app.dover.com/apply/entrada/81a8e94b-adaf-40fe-86a1-8f4b8eca1fba)<br>**Poland, Greece or Romania** · 7+ years · Contract |  | Dec 7 |
+| **Nagarro SE** | [Senior Backend Developer (Golang)](https://jobs.smartrecruiters.com/Nagarro1/744000165696441)<br>**Romania** · 5+ years |  | Dec 7 |
 | **Ensono** | [Product Manager](https://ensono.com/company/careers/jobs-board?gh_jid=4759301005)<br>**Poland** · 3+ years |  | Dec 7 |
 | **Naphora Games Group** | [Senior Backend Engineer](https://job-boards.eu.greenhouse.io/alemnafora/jobs/5059637101)<br>**Europe** · 5+ years |  | Dec 6 |
 | **Holtzbrinck** | [SENIOR AI ENGINEER (FULL-STACK) (m/f/d)](https://holtzbrinck-careers.softgarden.io/job/69217477)<br>**Germany** · listed in Berlin |  | Dec 7 |
+| **Nagarro SE** | [SAP Development Team Lead with German](https://jobs.smartrecruiters.com/Nagarro1/744000165692119)<br>**Poland** · also [Romania](https://jobs.smartrecruiters.com/Nagarro1/744000165691929) · 8+ years |  | Dec 7 |
 | **Mend.io** | [AI Engineer](https://jobs.ashbyhq.com/mend-io/ecee541c-0462-41f5-8cc1-08557a4f3089)<br>**Poland** |  | Dec 6 |
 | **SearchApi** | [AI Loop Engineer](https://jobs.ashbyhq.com/SearchApi/49bcea08-b6b0-46c4-87c2-57f896cce7dd)<br>**Canada, UK, Lithuania and 55 more** |  | Dec 5 |
 | **SearchApi** | [AI Search Engineer](https://jobs.ashbyhq.com/SearchApi/e1c8024a-30a8-4ed2-aec5-9439aaa8b1e3)<br>**Canada, UK, Lithuania and 55 more** |  | Dec 5 |
@@ -757,7 +766,7 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Simplyright GmbH** | [Remote Sales Manager B2B (m/w/d) \| 100% Homeoffice](https://join.com/companies/simplyrightde/17085118-remote-sales-manager-b2b-m-w-d-oder-100-homeoffice)<br>**Germany** · 2+ years |  | Dec 31 |
 | **Jolera** | [Service Impleme­ntation Project Manager](https://apply.workable.com/jolera/j/805AF78336)<br>**Poland** · listed in Warsaw · 3+ years · Contract |  | Dec 30 |
 | **Support­YourApp** | [(English C1) Customer Support Consultant (EMEA, Remote)](https://apply.workable.com/supportyourapp/j/A389F56FE9)<br>**EMEA** · 3+ years · Contract |  | Dec 30 |
-| **AuditBoard** | [Accounts Receivable Specialist II (Remote Poland)](https://jobs.ashbyhq.com/optro/a9cfa8c1-6a5c-48be-a1e0-6844c0023a7b)<br>**Poland, Netherlands, Singapore and 1 more** · 2+ years |  | Dec 30 |
+| **AuditBoard** | [Accounts Receivable Specialist II (Remote Poland)](https://jobs.ashbyhq.com/optro/a9cfa8c1-6a5c-48be-a1e0-6844c0023a7b)<br>**Poland** · 2+ years |  | Dec 30 |
 | **QAD** | [Solutions Consultant, Large Enterprise, EMEA](https://jobs.smartrecruiters.com/QADInc/744000169430639)<br>**UK, Netherlands, Germany and 1 more** · listed in Birmingham · 10+ years |  | Dec 30 |
 | **Propeller Aero** | [Sales Development Represe­ntative](https://apply.workable.com/propeller/j/50775E05B6)<br>**Germany** |  | Dec 30 |
 | **Vimachem - IIoT Pharma 4.0 AI Platform** | [Senior Impleme­ntation Project Manager](https://ats.rippling.com/vimachem/jobs/f6a10e90-f7f6-4e3f-bf14-f35151599bfa)<br>**Europe** · 10+ years |  | Dec 30 |
@@ -871,8 +880,9 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Centric Software** | [Sales Executive - PXM](https://centricsoftware.wd501.myworkdayjobs.com/centric/job/zrich-switzerland/enterprise-sales-executive---plm-f-b_jr495)<br>**Switzerland** · listed in Zürich · 7+ years |  | Dec 28 |
 | **1Komma5°** | [Legal Counsel (m/w/d)](https://1komma5grad.jobs.personio.de/job/2954496)<br>**Germany** · listed in München · 1+ years |  | Dec 28 |
 | **Constructor** | [People Business Partner](https://jobs.ashbyhq.com/constructor/95bb4fb7-53fa-4da5-b21d-27453466e75a)<br>**US or Germany** · 5+ years |  | Dec 28 |
-| **INFUSE** | [Middle Project Manager (Remote, Contract)](https://boards.greenhouse.io/infuse/jobs/4767236005)<br>**Slovenia** · also [Slovakia](https://boards.greenhouse.io/infuse/jobs/4767235005), [Serbia](https://boards.greenhouse.io/infuse/jobs/4767232005), [Portugal](https://boards.greenhouse.io/infuse/jobs/4767231005) and 14 more · 3+ years · Contract |  | Dec 28 |
+| **INFUSE** | [Middle Project Manager (Remote, Contract)](https://boards.greenhouse.io/infuse/jobs/4767236005)<br>**Slovenia** · also [Slovakia](https://boards.greenhouse.io/infuse/jobs/4767235005), [Serbia](https://boards.greenhouse.io/infuse/jobs/4767232005), [Portugal](https://boards.greenhouse.io/infuse/jobs/4767231005) and 15 more · 3+ years · Contract |  | Dec 28 |
 | **Tucuvi Care SL** | [Senior Strategy & Operations Manager](https://tucuvipeople.factorial.com/job_posting/senior-strategy-operations-manager-340553)<br>**Spain** · 5+ years |  | Dec 28 |
+| **Revalize** | [Account Executive (Food&​Beverage)](https://jobs.smartrecruiters.com/Revalize/744000169154009)<br>**Slovakia** · up to 40% travel · 3+ years |  | Dec 28 |
 | **Lyric** | [Industry Solutions, Principal (EMEA)](https://jobs.ashbyhq.com/lyric/fdfc8cdb-53d0-4591-ab36-974a09023eaf)<br>**EU** · up to 30% travel · 12+ years |  | Dec 28 |
 | **Okendo** | [Customer Success Manager - Remote, Poland](https://jobs.lever.co/okendo/459b68dc-8908-475c-9a4d-a1aceb87e37e)<br>**Poland** · 5+ years |  | Dec 28 |
 | **Smartcat** | [Enterprise Account Manager](https://www.smartcat.com/career?gh_jid=6280006004)<br>**US, Costa Rica, Portugal and 2 more** · 3+ years |  | Dec 28 |
@@ -886,7 +896,7 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Exoticca** | [Sales Agent (Travel Sector) - Full Remote Based in Spain](https://apply.workable.com/exoticca/j/BE8925A082)<br>**Spain** |  | Dec 28 |
 | **Nagarro SE** | [Senior Sales Manager - Salesforce ecosystem & AI transfo­rmation](https://jobs.smartrecruiters.com/Nagarro1/744000169128654)<br>**France** · 10+ years |  | Dec 28 |
 | **Capgemini** | [Electrom­agnetics Simulation Engineer (Remote)](https://careers.capgemini.com/job/Vila-Nova-de-Gaia-Electromagnetics-Simulation-Engineer-%28Remote%29/1469423133)<br>**Portugal** · listed in Vila Nova de Gaia · 4+ years |  | Dec 28 |
-| **SGS** | [Quality Assurance Officer (1 year maternity cover)](https://jobs.smartrecruiters.com/SGS/744000169124180)<br>**Italy** · listed in Milan · also [France](https://jobs.smartrecruiters.com/SGS/744000169123831) · Temporary |  | Dec 28 |
+| **SGS** | [Quality Assurance Officer (1 year maternity cover)](https://jobs.smartrecruiters.com/SGS/744000169124174)<br>**Portugal** · also [Italy](https://jobs.smartrecruiters.com/SGS/744000169124180), [France](https://jobs.smartrecruiters.com/SGS/744000169123831) · Temporary |  | Dec 28 |
 | **Schülerhilfe GmbH & Co. KG** | [Vertriebsm­itarbeiter / Junior Sales Manager (m/w/d) - keine Kaltakquise! 100% Remote](https://schuelerhilfe.softgarden.io/job/69640141/Vertriebsmitarbeiter-Junior-Sales-Manager-m-w-d-keine-Kaltakquise-100-Remote?l=de)<br>**Germany** · listed in Gelsenk­irchen |  | Dec 28 |
 | **Powerpr­ozesse** | [Opener im Vertrieb (m/w/d), 100% Remote](https://powerprozesse.recruitee.com/o/opener-im-vertrieb-mwd-100-remote-3)<br>**Eastern Europe or Germany** | €2,500 to €6,000 a month | Dec 28 |
 | **Okendo** | [Customer Success Manager - Remote, Portugal](https://jobs.lever.co/okendo/fa436496-3d57-4024-b3a5-e535ce12ee54)<br>**Portugal** · 5+ years |  | Dec 28 |
@@ -908,6 +918,7 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **NN Group** | [Security Officer](https://nngroup.wd3.myworkdayjobs.com/wdexternal/job/the-hague/security-officer_req2709833)<br>**Netherlands** · listed in The Hague | €5,933 to €7,910 a month | Dec 27 |
 | **Liebl & Frank** | [Telefonist/​in (Remote)](https://lieblundfrank.recruitee.com/o/telefonistin-remote-27-12-26)<br>**Germany** | €36K to €43K | Dec 27 |
 | **SICODA GmbH** | [Informatio­nssicherhe­it - Junior (m/w/d)](https://join.com/companies/sicoda/17077470-informationssicherheit-junior-m-w-d)<br>**Germany** |  | Dec 28 |
+| **JLL** | [Senior Associate, Lease Admin](https://jll.wd1.myworkdayjobs.com/jllcareers/job/warsaw-pol/senior-associate--lease-admin_req552760)<br>**Poland** · listed in Warsaw · 1+ years |  | Dec 28 |
 | **Gamdom** | [CRM Campaign Specialist](https://www.gamdomcareers.com/jobs/8948529-crm-campaign-specialist)<br>**Bulgaria or Gibraltar** · listed in Sofia |  | Dec 28 |
 | **Mawave Marketing** | [Creative Strategist (d/w/m)](https://mawave-marketing-gmbh.jobs.personio.de/job/2953818)<br>**Germany** · listed in Hamburg · 2+ years |  | Dec 28 |
 | **Consultport** | [ATS Executive Relations Manager](https://consultport.recruitee.com/o/ats-executive-relations-manager)<br>**Germany** · 2+ years |  | Dec 28 |
@@ -1201,16 +1212,5 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Precoro** | [Senior Partner Growth Specialist (B2B SaaS)](https://precoroinc.recruitee.com/o/senior-partner-growth-specialist-b2b-saas)<br>**Ukraine** · 5+ years · Contract |  | Dec 22 |
 | **Syneoshealth** | [Clinical Trial Manager II or Senior - Regional or Global - Bulgaria](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/bgr-remote/clinical-trial-manager-ii-or-senior---regional-or-global---bulgaria_25115980)<br>**Bulgaria** · listed in Sofia |  | Dec 22 |
 | **BE-terna** | [Automation Consultant (w/m/d) 80%-100%](https://be-terna.csod.com/ux/ats/careersite/4/home/requisition/1289?c=be-terna)<br>**Switzerland** · 2+ years |  | Dec 22 |
-| **GFN GmbH** | [Dozent/​Trainer (m/w/x) für Datenschutz (geförderter Bildungs­bereich)](https://join.com/companies/gfn/17061172-dozent-trainer-m-w-x-fuer-datenschutz-gefoerderter-bildungsbereich)<br>**Germany** · Contract |  | Dec 22 |
-| **Lincoln Electric** | [Customer Service Specialist Automation (m/f/d)](https://career2.successfactors.eu/career?career_job_req_id=30735&career_ns=job_listing&company=LEPROD&rcm_site_locale=en_US)<br>**Germany** |  | Dec 22 |
-| **Radisson Hotel Group** | [Junior Financial Controller, Radisson Blu Hotel Firenze - remoto](https://jobs.smartrecruiters.com/RHG/744000168464859)<br>**Italy** · 3+ years |  | Dec 22 |
-| **Thermo Fisher Scientific** | [Sales Training Specialist II](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-italy/sales-training-specialist-ii_r-01376869)<br>**UK or Italy** · up to 40% travel · 2+ years |  | Dec 22 |
-| **Coinscope** | [Smart Contract Auditor / Blockchain Developer (Remote)](https://jobs.smartrecruiters.com/Coinscope/743999961866934-smart-contract-auditor-blockchain-developer-remote-)<br>**Greece** · listed in Rhodes · 3+ years |  | Dec 22 |
-| **Data Edge** | [Principal Quality Engineer](https://www.careers-page.com/data-edge/job/Y6366565)<br>**EU** · Contract |  | Dec 22 |
-| **Real-Time Innovations** | [Sales Team Lead, Aerospace & Defense](https://boards.greenhouse.io/rti/jobs/8508360)<br>**UK, Germany or Spain** · 10+ years |  | Dec 21 |
-| **Reliaquest** | [Sales Engineer](https://reliaquest.wd5.myworkdayjobs.com/reliaquest_careers/job/remote---germany/sales-engineer_r15348)<br>**Germany** · also [Netherlands](https://reliaquest.wd5.myworkdayjobs.com/reliaquest_careers/job/remote---amsterdam-nl/sales-engineer_r15347) · up to 40% travel · 5+ years |  | Dec 21 |
-| **Valsoft Corporation** | [Hotel Technology Consultant](https://apply.workable.com/valsoft-corp/j/FF9136C8D2)<br>**Germany** |  | Dec 21 |
-| **Dune Analytics** | [Demand Gen Associate](https://jobs.ashbyhq.com/dune/d2bf4f66-e4ec-41f6-888e-7486f794b7b8)<br>**Europe or US (some states)** · 2+ years |  | Dec 21 |
-| **Tether** | [Expansion Strategy Manager (100% REMOTE)](https://tether.recruitee.com/o/expansion-strategy-manager-100-remote-5)<br>**Portugal** · listed in Lisbon · also [Italy](https://tether.recruitee.com/o/expansion-strategy-manager-100-remote-4), [Netherlands](https://tether.recruitee.com/o/expansion-strategy-manager-100-remote-3) · 5+ years |  | Dec 21 |
 
 [Older jobs](europe-2.md)
