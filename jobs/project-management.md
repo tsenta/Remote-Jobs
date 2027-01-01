@@ -4,7 +4,7 @@
 
 Project and program managers, coordinators and scrum masters.
 
-**592 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
+**577 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,6 +12,15 @@ Project and program managers, coordinators and scrum masters.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
+| **UnitedHealth Group** | [Program Manager VACCN Dental Contract - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2394537&lang=en)<br>**US** · 4+ years | $135K to $231K | Dec 31 |
+| **High-Light Electric** | [IC - Construction Project Coordinator](https://hleincusa.bamboohr.com/careers/168)<br>**Mexico** · Contract | $1,660 a month | Dec 31 |
+| **Interstate Renewable Energy Council** | [Senior Program Manager - CHARGER Program](https://ats.rippling.com/irecjobs/jobs/6dd9395d-b035-467b-a1c8-b9513d8e6b14)<br>**US** · 4+ years | $70K to $85K | Dec 31 |
+| **Red Carrot** | [Program Manager](https://redcarrot.applytojob.com/apply/pzaQSTC7Ai/Program-Manager)<br>**US** · 7+ years |  | Dec 31 |
+| **AECOM** | [Construction Adminis­trator Project Coordinator, Data Centers, Remote (U.S.)](https://jobs.smartrecruiters.com/AECOM2/744000169538779)<br>**US** · listed in Arlington, VA · 4+ years |  | Dec 31 |
+| **Vandalia Health** | [Senior Project Manager - REMOTE](https://css-camc-prd.inforcloudsuite.com/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28CAMC,85366,3%29.JobPostingDisplayNav?csk.HROrganization=CAMC&csk.JobBoard=NORTHEXTERNAL)<br>**US** · 8+ years |  | Dec 31 |
+| **HSP Group** | [Senior Program Manager](https://boards.greenhouse.io/hspgroup/jobs/5521848008)<br>**Spain** · also [Poland](https://boards.greenhouse.io/hspgroup/jobs/5521847008), [Hungary](https://boards.greenhouse.io/hspgroup/jobs/5521846008), [UK](https://boards.greenhouse.io/hspgroup/jobs/5521876008) · 10+ years |  | Dec 31 |
+| **CAMC Health System** | [Senior Project Manager - REMOTE](https://css-camc-prd.inforcloudsuite.com/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%28CAMC,85366,1%29.JobPostingDisplayNav?csk.HROrganization=CAMC&csk.JobBoard=EXTERNAL)<br>**US** · 8+ years |  | Dec 31 |
+| **HH Global** | [Creative Project Manager (Temporary)](https://jobs.dayforcehcm.com/en-US/hhglobal/candidateportal/jobs/28192)<br>**US** · 5+ years · Temporary |  | Dec 31 |
 | **Gas Technology Institute** | [Project Manager III/IV - (Fully Remote - California)](https://recruiting.ultipro.com/gas1003/JobBoard/6eb19b1f-4963-9bbd-eff5-d321e7265519/OpportunityDetail?opportunityId=9157213f-6961-40e6-9e16-b86e33cd5c3a)<br>**US (California)** · listed in Des Plaines, IL · 5+ years | $130K to $160K | Dec 30 |
 | **Vynca** | [Senior Project Manager](https://jobs.ashbyhq.com/vynca/5ef05e46-c731-46e6-9681-b6e35e0c8260)<br>**US (some states)** · 5+ years | $120K to $140K | Dec 30 |
 | **Agilent Technologies** | [Sr Enterprise Project Manager, Global Technology](https://agilent.wd5.myworkdayjobs.com/agilent_careers/job/us-ca-remote-location/sr-enterprise-project-manager--global-technology_4041534)<br>**US** · listed in California · up to 25% travel · 8+ years | $149K to $233K | Dec 30 |
@@ -26,14 +35,15 @@ Project and program managers, coordinators and scrum masters.
 | **Mind Computing** | [Scrum Master (Remote Opportunity)](https://mind-computing.breezy.hr/p/37c1b3b007f2-scrum-master-remote-opportunity)<br>**US** · 5+ years | $95K to $105K | Dec 30 |
 | **DEPT** | [DMUS - Associate Director, Delivery (Media) - Project Management & Delivery - US Remote](https://boards.greenhouse.io/dept/jobs/8522200)<br>**US** · 5+ years | $96K to $125K | Dec 30 |
 | **Sprezzatura Management Consulting** | [Junior Cyber Security Project Manager](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1e214623-c126-4ee7-a61f-d40253fd1123&jobId=28083)<br>**US** · 2+ years | $75K to $85K | Dec 30 |
-| **HH Global** | [Creative Project Manager (Temporary)](https://jobs.dayforcehcm.com/en-US/hhglobal/candidateportal/jobs/28192)<br>**US** · 5+ years · Temporary |  | Dec 31 |
+| **4Liberty** | [Project Manager, Security](https://recruiting.myapps.paychex.com/appone/MainInfoReq.asp?R_ID=7236209&B_ID=91&fid=1&SearchScreenID=16178)<br>**US (California)** · 3+ years | $80K to $125K | Dec 30 |
 | **Jolera** | [Service Impleme­ntation Project Manager](https://apply.workable.com/jolera/j/805AF78336)<br>**Poland** · listed in Warsaw · 3+ years · Contract |  | Dec 30 |
 | **Optro** | [Impleme­ntation Project Lead (Remote Philippines)](https://jobs.ashbyhq.com/optro/e96b067b-794b-46a9-a44b-770f582fba07)<br>**Philippines** · 3+ years |  | Dec 30 |
 | **ActiveP­rospect** | [Project Management Manager](https://activeprospect.applytojob.com/apply/HQKqjxX985/Project-Management-Manager)<br>**US** · 5+ years |  | Dec 30 |
 | **Xplor Technologies** | [Senior Program Manager, AI Transfo­rmation](https://ats.rippling.com/xplor-technologies/jobs/0d238e24-fe5c-4440-9195-30c58dc6f686)<br>**US** |  | Dec 30 |
 | **Vimachem** | [Senior Impleme­ntation Project Manager](https://ats.rippling.com/vimachem/jobs/f6a10e90-f7f6-4e3f-bf14-f35151599bfa)<br>**Europe** · 10+ years |  | Dec 30 |
 | **Ferrilli** | [Sr Project Manager- Colleague](https://apply.clearcompany.com/ferrilli?jobId=a3255a27-b6e6-dee3-285a-91e7dc9ed7f5)<br>**US** · 5+ years |  | Dec 30 |
-| **4Liberty** | [Project Manager, Security](https://recruiting.myapps.paychex.com/appone/MainInfoReq.asp?R_ID=7236209&B_ID=91&fid=1&SearchScreenID=16178)<br>**US (California)** · 3+ years | $80K to $125K | Dec 30 |
+| **Information Design One AG** | [Projekt­manager Datenint­egration (m/w/d)](https://id1.jobs.personio.de/job/2916579)<br>**Germany** · listed in Frankfurt · 2+ years |  | Dec 30 |
+| **Accenture** | [Program/​Project Management Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/bengaluru/program-project-management-analyst_14992794)<br>**India** · listed in Bengaluru · 2+ years |  | Dec 30 |
 | **VIATechnik** | [VDC Project Manager, M&P](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741589)<br>**US** · listed in Chicago, IL | $95K to $116K | Dec 29 |
 | **Providence** | [IS Program Manager - Remote](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/476865)<br>**US** · listed in Renton, WA · 6+ years | $59 to $93 an hour | Dec 29 |
 | **Parsons** | [Senior Program Director, Rail & Transit - CBTC Program Delivery](https://parsons.wd5.myworkdayjobs.com/search/job/us---remote-any-location/senior-program-director--rail---transit---cbtc-program-delivery_r190038)<br>**US** · listed in California · 20+ years | $177K to $332K | Dec 29 |
@@ -51,18 +61,17 @@ Project and program managers, coordinators and scrum masters.
 | **VivSoft Technologies** | [Scrum Master](https://vivsofttechnologiesfa.applytojob.com/apply/2zYWzOaQnp/Scrum-Master)<br>**US** · 3+ years | $115K to $125K | Dec 29 |
 | **CVS Health** | [Senior Project Manager - Healthcare](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/fl---work-from-home/senior-project-manager---healthcare_r1133336-1)<br>**US (Florida)** · 5+ years | $60K to $133K | Dec 29 |
 | **Maximus** | [Director IT Project Management -Integrated Cutover Planning](https://maximus.avature.net/careers/FolderDetail?folderId=45809)<br>**US** · 10+ years | $170K to $190K | Dec 29 |
-| **Information Design One AG** | [Projekt­manager Datenint­egration (m/w/d)](https://id1.jobs.personio.de/job/2916579)<br>**Germany** · listed in Frankfurt · 2+ years |  | Dec 30 |
-| **Accenture** | [Program/​Project Management Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/bengaluru/program-project-management-analyst_14992794)<br>**India** · listed in Bengaluru · 2+ years |  | Dec 30 |
+| **SailPoint** | [Project Manager](https://sailpoint.wd1.myworkdayjobs.com/sailpoint/job/remote-germany/project-manager_r014362)<br>**Germany** · also [UK](https://sailpoint.wd1.myworkdayjobs.com/sailpoint/job/remote-united-kingdom/project-manager_r014646-1), [UAE](https://sailpoint.wd1.myworkdayjobs.com/sailpoint/job/remote-dubai-uae/project-manager_r014566) · 3+ years | €54K to €91K | Dec 29 |
 | **Xcelerate Solutions** | [Scrum Master - Secret](https://jobs.jobvite.com/xceleratesolutions/job/oCLgBfwY)<br>**US** · 2+ years |  | Dec 29 |
 | **Elyon Interna­tional** | [Content Audit & Project Coordinator-Remote](https://elyoninternational.bamboohr.com/careers/1121)<br>**US** · listed in Portland, OR · Contract |  | Dec 29 |
 | **Direct Travel** | [Gestionnaire Principal de programmes/ Sr. Project Manager - Meetings and Events - Sports](https://myjobs.adp.com/directtravelcanada/cx/job-details?reqId=5001245400406)<br>**Canada** · 5+ years |  | Dec 29 |
 | **Dev.Pro** | [Senior Project Manager - OP02373](https://apply.workable.com/j/463ED21284)<br>**Argentina, Brazil or Colombia** · 6+ years |  | Dec 29 |
+| **QAD** | [Senior Project Manager](https://jobs.smartrecruiters.com/QADInc/744000169193739)<br>**India** · listed in Mumbai · 10+ years |  | Dec 29 |
 | **ScaleSource** | [Project Manager, U.S. Fence Company - Remote (Asia)](https://apply.workable.com/j/60DF03F0F2)<br>**Asia** · 3+ years | $1,250 to $1,500 a month | Dec 29 |
 | **Lighthouse** | [Project Manager, Client Services (Fri - Mon 8 AM PST - 6 PM PST)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7f4d718d-fbb0-4f5f-87f5-c2c0598c7277&jobId=959489)<br>**US** · 4+ years | $98K to $110K | Dec 29 |
 | **VivSoft Technologies** | [Project Manager - Migration Team Lead](https://vivsofttechnologiesfa.applytojob.com/apply/876TyrY0be/Project-Manager-Migration-Team-Lead)<br>**US** · 5+ years | $145K to $165K | Dec 29 |
 | **Xcelerate Solutions** | [Program Manager - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oczgBfwm)<br>**US** · listed in McLean, VA · 7+ years |  | Dec 29 |
 | **VivSoft Technologies** | [Project Manager - Software Delivery](https://vivsofttechnologiesfa.applytojob.com/apply/I2AjwPpfdX/Project-Manager-Software-Delivery)<br>**US** · 5+ years | $130K to $145K | Dec 29 |
-| **SailPoint** | [Project Manager](https://sailpoint.wd1.myworkdayjobs.com/sailpoint/job/remote-germany/project-manager_r014362)<br>**Germany** · also [UK](https://sailpoint.wd1.myworkdayjobs.com/sailpoint/job/remote-united-kingdom/project-manager_r014646-1), [UAE](https://sailpoint.wd1.myworkdayjobs.com/sailpoint/job/remote-dubai-uae/project-manager_r014566) · 3+ years | €54K to €91K | Dec 29 |
 | **Aligned Labs** | [Senior Program Manager, Strategic Projects](https://apply.workable.com/j/5C617E35FF)<br>**Canada** · also [US](https://apply.workable.com/j/31D601AAF1) · 5+ years | C$150K | Dec 28 |
 | **Powerpr­ozesse** | [🇩🇪 IT-Projekt­manager (m/w/d) - 100% Remote - Deutsch fließend](https://powerprozesse.recruitee.com/o/it-projektmanager-mwd-100-remote-deutsch-flieend-2)<br>**Romania, Tunisia, Morocco and 15 more** | $1,500 to $3,000 a month | Dec 28 |
 | **ScaleSource** | [Project Manager, U.S. Fence Company - Remote (LATAM)](https://apply.workable.com/j/04486A7628)<br>**Latin America** · 3+ years | $1,250 to $1,500 a month | Dec 28 |
@@ -70,51 +79,53 @@ Project and program managers, coordinators and scrum masters.
 | **General Dynamics Information Technology** | [Integration IT Project Manager - Veterans Affairs](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/integration-it-project-manager---veterans-affairs_rq234484)<br>**US** · up to 25% travel · 5+ years | $102K to $138K | Dec 28 |
 | **Rise8** | [Principal Program Director, Veterans Affairs](https://boards.greenhouse.io/rise8/jobs/5338781007)<br>**US** · 15+ years | $241K to $302K | Dec 28 |
 | **Young Life** | [Program Manager II, Budget, Capacity & Investment Performance](https://younglife.wd5.myworkdayjobs.com/younglife_careers/job/remote-co/program-manager-ii--budget--capacity---investment-performance_jr106635)<br>**US (Colorado)** · 2+ years | $68K to $85K | Dec 28 |
-| **Rain** | [Project Manager](https://apply.clearcompany.com/rainagency?jobId=5aa23956-7ab1-a6fe-296b-6fdb01746a74)<br>**US** · 3+ years | $71K to $87K | Dec 28 |
 | **Infosys** | [SAP S/4HANA Transfo­rmation Senior Program Manager](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?jobid=2255718&PageType=JobDetails&partnerid=25633&siteid=5531)<br>**US** · 20+ years | $118K to $174K | Dec 28 |
 | **Tree Ring Digital** | [Assistant Website Project Coordinator](https://treeringdigital.betterteam.com/assistant-website-project-coordinator)<br>**US (Colorado)** | $24 to $30 an hour | Dec 28 |
 | **Gallagher & Associates** | [Director of Program Management (Architecture and Construction)](https://gallagherassociatesllc.applytojob.com/apply/pE2ju2AaSU/Director-Of-Program-Management-Architecture-And-Construction)<br>**US** · 5+ years | $125K to $165K | Dec 28 |
-| **Maximus** | [Senior Project Manager](https://maximus.avature.net/careers/FolderDetail?folderId=45799)<br>**US** · 7+ years | $150K to $170K | Dec 28 |
 | **ECS FEDERAL LLC** | [Project Manager](https://myjobs.adp.com/ecsfederal/cx/job-details?reqId=5001244828700)<br>**Country not stated** · 5+ years | $120K to $125K | Dec 28 |
 | **Spheros Environ­mental** | [Assistant Project Manager](https://secure7.saashr.com/ta/6203043.careers?ShowJob=654832648)<br>**US (some states)** · 5+ years | $82K to $95K | Dec 28 |
-| **QAD** | [Senior Project Manager](https://jobs.smartrecruiters.com/QADInc/744000169193739)<br>**India** · listed in Mumbai · 10+ years |  | Dec 29 |
 | **University of Iowa** | [Program Coordinator - CDD (Remote eligible w/in Iowa)](https://uiowa.taleo.net/careersection/2b/jobdetail.ftl?job=26006771&lang=en)<br>**US (Iowa)** · 1+ years · Temporary |  | Dec 28 |
 | **INFUSE** | [Middle Project Manager (Remote, Contract)](https://boards.greenhouse.io/infuse/jobs/4767236005)<br>**Slovenia** · also [Slovakia](https://boards.greenhouse.io/infuse/jobs/4767235005), [Serbia](https://boards.greenhouse.io/infuse/jobs/4767232005), [Portugal](https://boards.greenhouse.io/infuse/jobs/4767231005) and 22 more · 3+ years · Contract |  | Dec 28 |
 | **RMS Energy Co., LLC** | [Project Manager](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0843a56f50184639efc051929&id=8a78839fa2397dff01a2bda3f4a91fa4)<br>**US** · up to 30% travel · 5+ years |  | Dec 28 |
 | **vantage point logistics** | [Impleme­ntation Project Manager](https://www.readypayonline.com/Proliant/Career/CareerApply.aspx?CID=ef4e2ec9-909b-4662-b638-0a29ac0525ce&CSID=2a75e61f-23cf-47f8-84be-6d1b513bad54&JID=3a1bd343-c402-f211-ac4b-b026284a2e91#/career/apply)<br>**US** · up to 40% travel · 5+ years |  | Dec 28 |
-| **Aligned Labs** | [Strategic Project Lead](https://apply.workable.com/j/FB8DB94272)<br>**Canada** · also [US](https://apply.workable.com/j/3B3761C5E3) · 5+ years | C$150K | Dec 28 |
-| **INS Engineering** | [Project Manager - Power Delivery Engineering](https://ins-engineering.com/careers?gh_jid=4567621009)<br>**US** · 7+ years | $120K to $160K | Dec 27 |
 | **Azurreo** | [Senior Project Manager - Field Operations (Remote)](https://join.com/companies/azurreo/17078308-senior-project-manager-field-operations-remote)<br>**Lebanon** · also [Tunisia](https://join.com/companies/azurreo/17068010-senior-project-manager-field-operations-remote), [Syria](https://join.com/companies/azurreo/17064102-senior-project-manager-field-operations-remote) · 5+ years |  | Dec 28 |
 | **Thermo Fisher Scientific** | [Associate Project Manager Vendor Management FSP - Vietnam](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-vietnam/associate-project-manager-vendor-management-fsp---vietnam_r-01379691)<br>**Vietnam** · 5+ years |  | Dec 28 |
-| **Wipro Limited** | [PROJECT LEAD L1](https://career55.sapsf.eu/career?career_job_req_id=230269&career_ns=job_listing&company=wiprolimitP2&rcm_site_locale=en_US)<br>**India** · 5+ years |  | Dec 27 |
-| **INS Engineering** | [Project Manager - Grid Intercon­nection](https://ins-engineering.com/careers?gh_jid=4567586009)<br>**US** · 7+ years | $120K to $160K | Dec 27 |
+| **Aligned Labs** | [Strategic Project Lead](https://apply.workable.com/j/FB8DB94272)<br>**Canada** · also [US](https://apply.workable.com/j/3B3761C5E3) · 5+ years | C$150K | Dec 28 |
 | **Thermo Fisher Scientific** | [Associate Project Manager Vendor Management FSP - Singapore](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-singapore/associate-project-manager-vendor-management-fsp---singapore_r-01379695)<br>**Singapore** · 5+ years |  | Dec 28 |
+| **INS Engineering** | [Project Manager - Power Delivery Engineering](https://ins-engineering.com/careers?gh_jid=4567621009)<br>**US** · 7+ years | $120K to $160K | Dec 27 |
+| **Wipro Limited** | [PROJECT LEAD L1](https://career55.sapsf.eu/career?career_job_req_id=230269&career_ns=job_listing&company=wiprolimitP2&rcm_site_locale=en_US)<br>**India** · 5+ years |  | Dec 27 |
 | **Thermo Fisher Scientific** | [Associate Project Manager Vendor Management FSP - Malaysia](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-malaysia/associate-project-manager-vendor-management-fsp---malaysia_r-01379704)<br>**Malaysia** · 5+ years |  | Dec 27 |
+| **INS Engineering** | [Project Manager - Grid Intercon­nection](https://ins-engineering.com/careers?gh_jid=4567586009)<br>**US** · 7+ years | $120K to $160K | Dec 27 |
 | **D&K Co. AEC Talent Solutions** | [REMOTE Project Manager/​Owner Engineer - DOE - Transmission](https://www.careers-page.com/dk-co/job/8XR44R3R)<br>**US** · listed in Phoenix, AZ · 15+ years |  | Dec 26 |
 | **Cisco** | [Program Manager](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/rtp-north-carolina-us/program-manager_2032906-1)<br>**US** · listed in San Jose, CA and 2 more · 5+ years | $128K to $162K | Dec 25 |
 | **CrowdStrike** | [Professional Services Associate Project Manager (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/professional-services-associate-project-manager--remote-_r31529)<br>**US** · 2+ years | $95K to $140K | Dec 24 |
 | **i9 Sports** | [Program Manager - Youth Sports](https://i9-sports-careers.careerplug.com/jobs/3748715)<br>**US** · listed in Fairfax, VA | $55K | Dec 24 |
 | **University of North Dakota** | [Project Coordinator](https://careers.pageuppeople.com/1132/cw/en-us/job/500096)<br>**US** · listed in Grand Forks, ND · 1+ years | $47K | Dec 24 |
-| **GAMA-1 Technologies** | [Project Manager III](https://secure5.saashr.com/ta/payserv214003.careers?ShowJob=554020132)<br>**US** · 10+ years · Temporary |  | Dec 24 |
-| **Pershing Consultants** | [Project Controller or Project Manager - Project Controls Specialist](https://pershingconsultants.zohorecruit.eu/jobs/Careers/88284000001972008/Project-Controller-or-Project-Manager-Project-Controls-Specialist)<br>**Country not stated** |  | Dec 24 |
 | **Sargent & Lundy** | [Lead Project Manager - Substation & Transmission](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/lead-project-manager---substation---transmission_jr-2026-23730)<br>**US** · up to 25% travel · 15+ years | $145K to $222K | Dec 24 |
 | **Xsolla** | [Program Manager, Shop Builder](https://jobs.lever.co/xsolla/efdc3f6a-3eed-4460-a260-038f28efcf47)<br>**UK** · listed in London · 6+ years | $40K to $70K | Dec 24 |
 | **Lilt** | [Project Manager, Production, PST working hours](https://jobs.ashbyhq.com/lilt-production/a4d5b745-472c-43a5-aa55-eaca958cf0de)<br>**US (California)** · 2+ years · Contract | $15 to $18 an hour | Dec 24 |
+| **GAMA-1 Technologies** | [Project Manager III](https://secure5.saashr.com/ta/payserv214003.careers?ShowJob=554020132)<br>**US** · 10+ years · Temporary |  | Dec 24 |
+| **Pershing Consultants** | [Project Controller or Project Manager - Project Controls Specialist](https://pershingconsultants.zohorecruit.eu/jobs/Careers/88284000001972008/Project-Controller-or-Project-Manager-Project-Controls-Specialist)<br>**Country not stated** |  | Dec 24 |
+| **Constructor** | [Project Manager - Data Science Integrations](https://jobs.ashbyhq.com/constructor/41dda106-9909-4049-9eb6-98e769247530)<br>**Germany** · 4+ years |  | Dec 24 |
+| **INFUSE** | [Project Manager (Contract, Remote)](https://boards.greenhouse.io/infuse/jobs/4767032005)<br>**Poland** · also [Ukraine](https://boards.greenhouse.io/infuse/jobs/4767033005), [Spain](https://boards.greenhouse.io/infuse/jobs/4767034005), [Czechia](https://boards.greenhouse.io/infuse/jobs/4767035005) · 3+ years · Contract |  | Dec 24 |
+| **Paintgun** | [Project Manager (Creative Agency)](https://join.com/companies/paintgun/15687469-project-manager-creative-agency)<br>**Germany** · 3+ years · Contract |  | Dec 24 |
+| **Sargent & Lundy** | [Project Manager -- Clean Energy Consultant](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/project-manager----clean-energy-consultant_jr100849)<br>**US** · 15+ years | $145K to $222K | Dec 24 |
 | **PhoenixTeam** | [Federal Project Manager (Task Order Delivery)](https://recruiting.paylocity.com/recruiting/jobs/Details/4755545/20687ad0-2fa2-4254-8387-3362e5f0726a)<br>**US** · 6+ years | $125K to $160K | Dec 23 |
 | **Astreya** | [Program Manager III](https://astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities/job/remote-ca/program-manager-iii_r0018969)<br>**US (California)** · 5+ years | $81K to $134K | Dec 23 |
 | **SCS Global Services** | [Sr. Program Coordinator, Seafood](https://apply.clearcompany.com/scs?jobId=4366dbd7-721f-2b3d-2a0a-07553daafd94)<br>**US** · 2+ years | $48K to $63K | Dec 23 |
 | **Olsson** | [Outside Plant Engineering Project Manager](https://boards.greenhouse.io/olsson/jobs/5519723008)<br>**US** · listed in Texas and 9 more · 6+ years | $97K to $140K | Dec 23 |
 | **Cushman & Wakefield** | [Sr. Assistant Project Manager - Ops](https://cw.wd1.myworkdayjobs.com/external/job/flexible-location-usa/sr-assistant-project-manager---ops_r346878)<br>**US** · listed in Columbia, SC and 36 more · 2+ years | $60K to $70K | Dec 23 |
-| **Compass Group USA** | [SR. FACILITIES PROJECT MANAGER - REMOTE](https://jobs.compassgroupcareers.com/United_States/job/Remote-SR_-FACILITIES-PROJECT-MANAGER-REMOTE-NC-Remote/1461058200)<br>**US (North Carolina)** · 8+ years | $120K to $150K | Dec 23 |
+| **Compass Group** | [SR. FACILITIES PROJECT MANAGER - REMOTE](https://career8.successfactors.com/career?career_job_req_id=1599733&career_ns=job_listing&company=CGNA&rcm_site_locale=en_US)<br>**US (North Carolina)** · 8+ years | $120K to $150K | Dec 23 |
 | **Centene** | [Project Manager II](https://centene.wd5.myworkdayjobs.com/centene_external/job/remote-ca/project-manager-ii_1680647)<br>**US (California)** · 3+ years | $70K to $126K | Dec 23 |
 | **JLL** | [Senior Project Manager, Design & Construction](https://jll.wd1.myworkdayjobs.com/jllcareers/job/dallas-tx/senior-project-manager--design---construction_req555833)<br>**US** · listed in Dallas, TX and 6 more · 7+ years | $120K to $160K | Dec 23 |
 | **Washington University in St. Louis** | [Project/​Program Coordinator (Remote) - Infectious Disease](https://wustl.wd1.myworkdayjobs.com/external/job/remote/project-program-coordinator--remote----infectious-disease_jr99402)<br>**US** · 3+ years | $50K to $82K | Dec 23 |
 | **Enable Dental** | [Senior Program Manager, Client Partnerships](https://apply.workable.com/j/D1F6D578E4)<br>**US** · 5+ years | $105K to $115K | Dec 23 |
 | **Woolpert** | [Aviation Planning Project Manager](https://boards.greenhouse.io/woolpert/jobs/4520620009)<br>**US** · 5+ years | $101K to $152K | Dec 23 |
 | **VIATechnik** | [Project Coordinator, Electrical](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4744485)<br>**US** | $75K to $100K | Dec 23 |
-| **Constructor** | [Project Manager - Data Science Integrations](https://jobs.ashbyhq.com/constructor/41dda106-9909-4049-9eb6-98e769247530)<br>**Germany** · 4+ years |  | Dec 24 |
-| **INFUSE** | [Project Manager (Contract, Remote)](https://boards.greenhouse.io/infuse/jobs/4767032005)<br>**Poland** · also [Ukraine](https://boards.greenhouse.io/infuse/jobs/4767033005), [Spain](https://boards.greenhouse.io/infuse/jobs/4767034005), [Czechia](https://boards.greenhouse.io/infuse/jobs/4767035005) · 3+ years · Contract |  | Dec 24 |
-| **Paintgun** | [Project Manager (Creative Agency)](https://join.com/companies/paintgun/15687469-project-manager-creative-agency)<br>**Germany** · 3+ years · Contract |  | Dec 24 |
+| **Covista** | [Project Manager, Clinical Partnerships](https://jobs.smartrecruiters.com/Covista/744000168751739)<br>**US** · 5+ years | $62K to $112K | Dec 23 |
+| **Leidos** | [Project Manager](https://leidos.wd5.myworkdayjobs.com/external/job/6314-remoteteleworker-us/project-manager_r-00199836)<br>**US** · 20+ years | $52K to $94K | Dec 23 |
+| **Sargent & Lundy** | [Project Manager -- Electrical Engineering Consultant](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/project-manager----electrical-engineering-consultant_jr-2026-28678)<br>**US** · 15+ years | $145K to $222K | Dec 23 |
+| **Heimatw­urzeln** | [Projekt­manager - Projektp­ortfolio & Prozessma­nagement (PMO) (m/w/d)](https://heimatwurzelnev.jobs.personio.de/job/2949019)<br>**Germany** · Temporary | €50K to €60K | Dec 23 |
 | **Molina Healthcare** | [Program Director, PMO (Cyberse­curity / Enterprise Infrast­ructure) - REMOTE](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2040897)<br>**US** · 8+ years |  | Dec 23 |
 | **Expression Networks** | [Program Manager](https://expression-networks.breezy.hr/p/8d8c8e924781-program-manager)<br>**US** · 10+ years |  | Dec 23 |
 | **Diné Development Corporation** | [Technical Project Lead](https://ddcdine.wd501.myworkdayjobs.com/ddc_careers/job/remote/technical-project-lead_jr100538-1)<br>**US** · 3+ years |  | Dec 23 |
@@ -126,13 +137,13 @@ Project and program managers, coordinators and scrum masters.
 | **ALSAC** | [Specialist - Scrum Master (Memphis, TN or Remote in USA)](https://alsacstjude.wd1.myworkdayjobs.com/careersalsacstjude/job/memphis-tn/specialist---scrum-master--memphis--tn-or-remote-in-usa-_r0011438)<br>**US** · listed in Memphis, TN · 2+ years |  | Dec 23 |
 | **G MASS Consulting** | [Program Manager](https://apply.workable.com/j/7ABC6D6888)<br>**US** · Temporary |  | Dec 23 |
 | **Modernizing Medicine** | [RCM Impleme­ntation Project Manager 2](https://modmed.wd501.myworkdayjobs.com/modmed12/job/remote---usa/rcm-implementation-project-manager-2_r5524)<br>**US** · 2+ years |  | Dec 23 |
-| **Sargent & Lundy** | [Project Manager -- Clean Energy Consultant](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/project-manager----clean-energy-consultant_jr100849)<br>**US** · 15+ years | $145K to $222K | Dec 24 |
-| **JLL** | [Project Manager](https://jll.wd1.myworkdayjobs.com/jllcareers/job/glasgow-gbr/project-manager_req555322)<br>**UK** · listed in Glasgow · 10+ years |  | Dec 23 |
-| **Covista** | [Project Manager, Clinical Partnerships](https://jobs.smartrecruiters.com/Covista/744000168751739)<br>**US** · 5+ years | $62K to $112K | Dec 23 |
-| **Leidos** | [Project Manager](https://leidos.wd5.myworkdayjobs.com/external/job/6314-remoteteleworker-us/project-manager_r-00199836)<br>**US** · 20+ years | $52K to $94K | Dec 23 |
-| **Sargent & Lundy** | [Project Manager -- Electrical Engineering Consultant](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/project-manager----electrical-engineering-consultant_jr-2026-28678)<br>**US** · 15+ years | $145K to $222K | Dec 23 |
-| **Heimatw­urzeln** | [Projekt­manager - Projektp­ortfolio & Prozessma­nagement (PMO) (m/w/d)](https://heimatwurzelnev.jobs.personio.de/job/2949019)<br>**Germany** · Temporary | €50K to €60K | Dec 23 |
+| **JBT Marel** | [Senior Project Manager](https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/us---chalfont-pa/senior-project-manager_24490)<br>**US** · listed in Chalfont, PA · up to 40% travel · 5+ years |  | Dec 23 |
+| **Harris Computer** | [Project Manager](https://harriscomputer.wd3.myworkdayjobs.com/1/job/remote---uk/project-manager_r0475384)<br>**UK** · 6+ years |  | Dec 23 |
+| **ConMendo** | [Project Manager HR -Transfo­rmation (w/m/d)](https://conmendo.zohorecruit.eu/jobs/Careers/94339000000514034/Project-Manager-HR-Transformation-w-m-d)<br>**Germany** · listed in Frankfurt am Main · 2+ years |  | Dec 23 |
+| **Sargent & Lundy** | [Lead Project Manager 2 - Nuclear](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/lead-project-manager-2---nuclear_jr-2026-29156)<br>**US** · 12+ years | $135K to $206K | Dec 23 |
 | **VIATechnik** | [VDC Project Manager, Electrical](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752871)<br>**US** · listed in Chicago, IL · 5+ years | $95K to $115K | Dec 23 |
+| **JLL** | [Project Manager](https://jll.wd1.myworkdayjobs.com/jllcareers/job/glasgow-gbr/project-manager_req555322)<br>**UK** · listed in Glasgow · 10+ years |  | Dec 23 |
+| **ConMendo** | [Project Manager Finance -Transfo­rmation (w/m/d)](https://conmendo.zohorecruit.eu/jobs/Careers/94339000000482015/Project-Manager-Finance-Transformation-w-m-d)<br>**Germany** · listed in Frankfurt am Main · 2+ years |  | Dec 23 |
 | **Zillow Group** | [Principal Program Manager, ZHL Field Operations](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/remote-usa/principal-program-manager--zhl-field-operations_p752421-1)<br>**US** · 8+ years | $130K to $218K | Dec 22 |
 | **Cushman & Wakefield** | [Project Coordinator](https://cw.wd1.myworkdayjobs.com/external/job/birmingham-alabama-usa/project-coordinator_r344901)<br>**US** · listed in Birmingham, AL | $22 to $26 an hour | Dec 22 |
 | **Spellman High Voltage Electronic­srporation** | [IT Project Manager](https://spellmanhv.wd1.myworkdayjobs.com/spellmanhvcareers/job/remote---new-york/it-project-manager_jr3743)<br>**US (New York)** · 3+ years | $84K to $127K | Dec 22 |
@@ -154,9 +165,7 @@ Project and program managers, coordinators and scrum masters.
 | **DEPT** | [DMUS - Director, Delivery (Creative) - Project Management & Delivery - US Remote](https://boards.greenhouse.io/dept/jobs/8506583)<br>**US** · 10+ years | $109K to $140K | Dec 22 |
 | **OXG Glasfaser** | [Projekt­manager Process Enablement (m/w/d)](https://oxg.jobs.personio.de/job/2948094)<br>**Germany** · listed in Berlin | €55K to €70K | Dec 22 |
 | **The Health Initiative** | [Project Manager](https://thehealthinitiative-cis0gs.na.teamtailor.com/jobs/763903-project-manager)<br>**US** · 5+ years | $107K to $115K | Dec 22 |
-| **JBT Marel** | [Senior Project Manager](https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/us---chalfont-pa/senior-project-manager_24490)<br>**US** · listed in Chalfont, PA · up to 40% travel · 5+ years |  | Dec 23 |
-| **Harris Computer** | [Project Manager](https://harriscomputer.wd3.myworkdayjobs.com/1/job/remote---uk/project-manager_r0475384)<br>**UK** · 6+ years |  | Dec 23 |
-| **ConMendo** | [Project Manager HR -Transfo­rmation (w/m/d)](https://conmendo.zohorecruit.eu/jobs/Careers/94339000000514034/Project-Manager-HR-Transformation-w-m-d)<br>**Germany** · listed in Frankfurt am Main · 2+ years |  | Dec 23 |
+| **Sargent & Lundy** | [Project Manager 2 - Substation & Transmission](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/project-manager-2---substation---transmission_jr-2026-30276)<br>**US** · up to 25% travel · 12+ years | $135K to $206K | Dec 22 |
 | **Kellermeyer Bergensons Services** | [Robotics Project Manager](https://olivia.paradox.ai/co/KellermeyerBergensonsServices6/Job?job_id=P1-6388392-2)<br>**US** · 2+ years |  | Dec 23 |
 | **Kitsch** | [AI Workflow & Project Manager](https://kitsch.applytojob.com/apply/VmHIz3YoX2/AI-Workflow-Project-Manager)<br>**Country not stated** |  | Dec 22 |
 | **AvantGarde** | [Project Coordinator (Program Support)](https://recruit.hirebridge.com/v3/application/AppLink.aspx?cid=8102&jid=739950)<br>**US (Washington)** |  | Dec 22 |
@@ -166,10 +175,9 @@ Project and program managers, coordinators and scrum masters.
 | **SkillsUSA** | [Program Manager, Champio­nships](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c675e27bdc017625a91b721e20&id=8a78839fa2397dff01a29f331bc927ab)<br>**US** · listed in Leesburg, VA · 5+ years |  | Dec 22 |
 | **Welle und Partner** | [Senior Projekt­manager (m/w/d) für IT-Transfo­rmation in Versich­erungen](https://welle-und-partner.jobs.personio.de/job/2947808)<br>**Country not stated** |  | Dec 22 |
 | **Alliant Insurance Services** | [Employee Benefits Project Manager - Strategic Capabilities](https://jobs.dayforcehcm.com/en-US/allianthcm/CANDIDATEPORTAL/jobs/45787)<br>**US** · 5+ years |  | Dec 22 |
-| **Sargent & Lundy** | [Lead Project Manager 2 - Nuclear](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/lead-project-manager-2---nuclear_jr-2026-29156)<br>**US** · 12+ years | $135K to $206K | Dec 23 |
 | **Zillow Group** | [Principal Program Manager, ZHL Sales Performance](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/remote-usa/principal-program-manager--zhl-sales-performance_p752420-2)<br>**US** · 8+ years | $130K to $218K | Dec 22 |
-| **ConMendo** | [Project Manager Finance -Transfo­rmation (w/m/d)](https://conmendo.zohorecruit.eu/jobs/Careers/94339000000482015/Project-Manager-Finance-Transformation-w-m-d)<br>**Germany** · listed in Frankfurt am Main · 2+ years |  | Dec 23 |
-| **Sargent & Lundy** | [Project Manager 2 - Substation & Transmission](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/project-manager-2---substation---transmission_jr-2026-30276)<br>**US** · up to 25% travel · 12+ years | $135K to $206K | Dec 22 |
+| **Sargent & Lundy** | [Project Manager 1 - Substation & Transmission](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/little-rock-ar/project-manager-1---substation---transmission_jr-2026-27387)<br>**US** · listed in Little Rock, AR · up to 25% travel · 7+ years | $100K to $153K | Dec 22 |
+| **Sargent & Lundy** | [Project Manager 1 - Substation (STATCOM)](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/project-manager-1---substation--statcom-_jr-2026-28520-1)<br>**US** · up to 25% travel · 7+ years | $100K to $153K | Dec 22 |
 | **Day Wireless Systems** | [SB Project Coordinator](https://careers.jobscore.com/careers/daywireless/jobs/sb-project-coordinator-dZdd2N5HrbSBqWfuPNlX3j)<br>**US** · 3+ years | $27 to $33 an hour | Dec 21 |
 | **New Roots Institute** | [Program Manager](https://new-roots-institute.rippling-ats.com/job/1085126/program-manager)<br>**North America** | $80K | Dec 21 |
 | **Playlist** | [Lead Strategy Program Manager](https://jobs.ashbyhq.com/ff9aed0a-282f-436c-9e4b-9dfb235f822c/e5faaea0-db05-4c60-81b8-b41033bc259a)<br>**US** · 5+ years | $131K to $175K | Dec 21 |
@@ -177,6 +185,8 @@ Project and program managers, coordinators and scrum masters.
 | **Faith Group** | [Program Manager/​Project Manager - Data Center](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d092bba0c20193030613d94d1c&id=8a7887a1a2397e2501a29a331def4c5d)<br>**US** · 8+ years | $160K to $180K | Dec 21 |
 | **BIM Technology Management** | [Electrical Project Manager](https://bimtm.zohorecruit.com/jobs/Careers/834303000003002210/Electrical-Project-Manager)<br>**US** | $85K to $115K | Dec 21 |
 | **Index Analytics** | [Scrum Master (51886)](https://www.paycomonline.net/v4/ats/web.php/portal/F631D597336939B4041FBF6F99B99804/jobs/198092)<br>**US** · 6+ years | $120K to $140K | Dec 21 |
+| **Mathematica** | [Managing Consultant - Medicaid Operations Lead/Project Manager](https://mathematica.csod.com/ux/ats/careersite/4/home/requisition/418?c=mathematica)<br>**US** · 5+ years | $100K to $130K | Dec 21 |
+| **AvantStay** | [Business Operations Program Manager (Global)](https://careers.kula.ai/avantstay/71282)<br>**Mexico, Brazil or Argentina** · 3+ years | $35K to $45K | Dec 21 |
 | **Olsson** | [Project Manager II-Federal Engineer and Design](https://boards.greenhouse.io/olsson/jobs/5517738008)<br>**US** · 6+ years |  | Dec 21 |
 | **Nordic Global** | [IT Project Manager II](https://nordic.wd1.myworkdayjobs.com/nordic/job/us---national/it-project-manager-ii_r6335)<br>**US** · 3+ years |  | Dec 21 |
 | **Precise Software Solutions** | [Project Manager/​Scrum Master](https://recruiting.paylocity.com/recruiting/jobs/Details/4748640/b1074347-c2f7-4a0d-b01f-9c2d89b8a00d)<br>**US** · listed in Rockville, MD · 10+ years |  | Dec 21 |
@@ -188,27 +198,25 @@ Project and program managers, coordinators and scrum masters.
 | **IT-Strat** | [Program Manager](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=750c862e-b802-49e4-952d-5049b07cf887&jobId=960536)<br>**US** · 15+ years |  | Dec 21 |
 | **OpenLoop Health** | [Sr. IT Project Manager](https://jobs.ashbyhq.com/openloophealth/afe60ef7-3db9-44cd-b07e-ca3b346e891a)<br>**US** · 5+ years |  | Dec 21 |
 | **OXG Glasfaser** | [Projekt­manager Kundenans­chaltung (m/w/d)](https://oxg.jobs.personio.de/job/2946028)<br>**Germany** · listed in Düsseldorf |  | Dec 21 |
-| **Sargent & Lundy** | [Project Manager 1 - Substation & Transmission](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/little-rock-ar/project-manager-1---substation---transmission_jr-2026-27387)<br>**US** · listed in Little Rock, AR · up to 25% travel · 7+ years | $100K to $153K | Dec 22 |
-| **Faith Group** | [Program Manager/Data Center Market Lead](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d092bba0c20193030613d94d1c&id=8a7887a1a2397e2501a29a301d854b53)<br>**US** · 10+ years | $130K to $160K | Dec 21 |
-| **Vertech** | [Project Manager II, Energy](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675524475901552826e45f0102&id=8a78839fa2397dff01a266a5af511920)<br>**US** · 5+ years |  | Dec 21 |
-| **Sargent & Lundy** | [Project Manager 1 - Substation (STATCOM)](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/project-manager-1---substation--statcom-_jr-2026-28520-1)<br>**US** · up to 25% travel · 7+ years | $100K to $153K | Dec 22 |
-| **Faith Group** | [Project Manager - Data Center](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d092bba0c20193030613d94d1c&id=8a7887a1a2397e2501a29a2b7691487f)<br>**US** · 2+ years | $130K to $160K | Dec 21 |
-| **Vertech** | [Project Manager II](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675524475901552826e45f0102&id=8a78839fa2397dff01a27a10ec9a7bc5)<br>**US** · 5+ years |  | Dec 21 |
-| **Mathematica** | [Managing Consultant - Medicaid Operations Lead/Project Manager](https://mathematica.csod.com/ux/ats/careersite/4/home/requisition/418?c=mathematica)<br>**US** · 5+ years | $100K to $130K | Dec 21 |
-| **AvantStay** | [Business Operations Program Manager (Global)](https://careers.kula.ai/avantstay/71282)<br>**Mexico, Brazil or Argentina** · 3+ years | $35K to $45K | Dec 21 |
-| **BCD Travel** | [T4M Program Manager](https://career2.successfactors.eu/career?career_job_req_id=11160&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**US or UK** · listed in London | $80K to $100K | Dec 20 |
-| **UBC** | [Director, Program Management - Patient Access HUB Services](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a158e395-baec-4e08-8f75-7d0702e34f73&jobId=593967)<br>**US** · up to 40% travel · 10+ years |  | Dec 21 |
 | **Stripe** | [Operations Program Manager (Collections)](https://stripe.com/jobs/search?gh_jid=8499999)<br>**US** · listed in Chicago, IL · 6+ years |  | Dec 21 |
 | **Kardex** | [Projekt­manager (m/w/d)](https://kardex.wd103.myworkdayjobs.com/kardex/job/wchtersbach/projektmanager_jr105512)<br>**Germany** · listed in Wächtersbach |  | Dec 21 |
 | **Johnson & Johnson** | [Transcend Senior Project Manager](https://jj.wd5.myworkdayjobs.com/jj/job/tempo-maidenhead-berkshire-united-kingdom/transcend-senior-project-manager_r-115751)<br>**UK or Ireland** · listed in Maidenhead · 10+ years · Temporary |  | Dec 21 |
 | **Massive Bio** | [Clinical Research Project Manager](https://careers.kula.ai/massive-bio/71224)<br>**Brazil** · listed in São Paulo and 1 more · 5+ years · Contract |  | Dec 21 |
 | **Codekeeper BV** | [Project Manager](https://codekeeper.applytojob.com/apply/ufJsvraZHz/Project-Manager)<br>**Country not stated** |  | Dec 21 |
 | **JLL** | [Construction Project Manager](https://jll.wd1.myworkdayjobs.com/jllcareers/job/hong-kong-sar-china/construction-project-manager_req549570)<br>**Hong Kong** · 5+ years |  | Dec 21 |
-| **AiFi** | [Systems Integration Project Manager](https://app.trinethire.com/companies/31978/jobs/29681)<br>**US** · listed in Nashville, TN · 5+ years |  | Dec 20 |
+| **Faith Group** | [Program Manager/Data Center Market Lead](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d092bba0c20193030613d94d1c&id=8a7887a1a2397e2501a29a301d854b53)<br>**US** · 10+ years | $130K to $160K | Dec 21 |
+| **Vertech** | [Project Manager II, Energy](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675524475901552826e45f0102&id=8a78839fa2397dff01a266a5af511920)<br>**US** · 5+ years |  | Dec 21 |
+| **UBC** | [Director, Program Management - Patient Access HUB Services](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a158e395-baec-4e08-8f75-7d0702e34f73&jobId=593967)<br>**US** · up to 40% travel · 10+ years |  | Dec 21 |
 | **JLL** | [Construction Project Manager, PDS Projects](https://jll.wd1.myworkdayjobs.com/jllcareers/job/hong-kong-sar-china/construction-project-manager--pds-projects_req551968)<br>**Hong Kong** · 5+ years |  | Dec 21 |
+| **Faith Group** | [Project Manager - Data Center](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d092bba0c20193030613d94d1c&id=8a7887a1a2397e2501a29a2b7691487f)<br>**US** · 2+ years | $130K to $160K | Dec 21 |
+| **Vertech** | [Project Manager II](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675524475901552826e45f0102&id=8a78839fa2397dff01a27a10ec9a7bc5)<br>**US** · 5+ years |  | Dec 21 |
+| **BCD Travel** | [T4M Program Manager](https://career2.successfactors.eu/career?career_job_req_id=11160&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**US or UK** · listed in London | $80K to $100K | Dec 20 |
+| **AiFi** | [Systems Integration Project Manager](https://app.trinethire.com/companies/31978/jobs/29681)<br>**US** · listed in Nashville, TN · 5+ years |  | Dec 20 |
 | **NuView IT** | [Project Manager](https://nuviewit.isolvedhire.com/jobs/1924636)<br>**US (New Hampshire)** · 3+ years | $75K to $95K | Dec 19 |
 | **Rush University Medical Center** | [Enterprise Data Program Manager](https://rush.wd501.myworkdayjobs.com/joinrush/job/chicago-triangle-office-building-tob/enterprise-data-program-manager_31183)<br>**US** · listed in Chicago · 6+ years | $105K to $177K | Dec 19 |
 | **Privia Health** | [Sr. Project Manager](https://priviahealth.wd504.myworkdayjobs.com/priviahealth/job/florida/sr-project-manager_jr100043)<br>**US (Florida)** · 4+ years | $84K to $105K | Dec 19 |
+| **ICON plc** | [Project Manager](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/mexico-mexico-city/project-manager_jr166921)<br>**Mexico** · up to 25% travel |  | Dec 19 |
+| **Rush University Medical Center** | [Digital Program Manager - Healthcare](https://rush.wd501.myworkdayjobs.com/joinrush/job/chicago-triangle-office-building-tob/digital-program-manager_30207)<br>**US** · listed in Chicago · 5+ years | $105K to $177K | Dec 19 |
 | **Olsson** | [Project Manager III - Substation Engineering](https://boards.greenhouse.io/olsson/jobs/5516093008)<br>**US** · 8+ years | $116K to $197K | Dec 18 |
 | **Palo Alto Networks** | [Senior Program Manager, Global Packaging & Environ­mental Compliance](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/remote---usa---ca/senior-program-manager--global-packaging---environmental-compliance_jr-025228)<br>**US (California)** · 7+ years | $122K to $198K | Dec 18 |
 | **UndauntedK12** | [Program Director](https://apply.workable.com/j/F88FD9E92C)<br>**US (some states)** · 7+ years | $100K to $140K | Dec 18 |
@@ -224,7 +232,8 @@ Project and program managers, coordinators and scrum masters.
 | **Sevan Multi-Site Solutions** | [Project Manager, Vertical Transpo­rtation](https://apply.clearcompany.com/sevansolutions?jobId=d70d07f9-6170-f36e-3804-0be1ba6975af)<br>**US** · 7+ years | $95K to $115K | Dec 18 |
 | **Amentum** | [Program Management Support Specialist](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/us-va-richmond/program-management-support-specialist_r0178678)<br>**US** · listed in Richmond · 3+ years | $58K | Dec 18 |
 | **Ascent Global Logistics** | [Aerospace Program Manager](https://ascentgl.wd1.myworkdayjobs.com/asg/job/belleville-mi/aerospace-program-manager_r1837-1)<br>**US** · listed in Belleville, MI · 5+ years | $100K to $110K | Dec 18 |
-| **ICON plc** | [Project Manager](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/mexico-mexico-city/project-manager_jr166921)<br>**Mexico** · up to 25% travel |  | Dec 19 |
+| **Blueprint Technologies** | [Senior Program Manager](https://boards.greenhouse.io/bpcs/jobs/8498486)<br>**US** | $110K to $125K | Dec 18 |
+| **Planet** | [Program Manager, Germany D&I](https://boards.greenhouse.io/planetlabs/jobs/8497191)<br>**Germany** · 4+ years | €65K to €81K | Dec 18 |
 | **Nestlé** | [Manager, Technical Project Management](https://career2.successfactors.eu/career?career_job_req_id=427316&career_ns=job_listing&company=nestleHRprdBX&rcm_site_locale=en_US)<br>**US** · 10+ years |  | Dec 18 |
 | **LTS** | [Scrum Master](https://boards.greenhouse.io/lts/jobs/4555451009)<br>**US** · 5+ years |  | Dec 18 |
 | **Veeam Software** | [Sr Program Manager Channel](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5072633101)<br>**US** · 7+ years |  | Dec 18 |
@@ -239,12 +248,11 @@ Project and program managers, coordinators and scrum masters.
 | **Faith Group** | [Project Manager](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d092bba0c20193030613d94d1c&id=8a7887a1a2397e2501a289e42f350ed9)<br>**US** · 2+ years |  | Dec 18 |
 | **Volta** | [Digital Design Programme Director](https://jobs.ashbyhq.com/volta/90210fcb-df95-48f6-b51d-d4f694e2f67a)<br>**UK** |  | Dec 18 |
 | **LAUKOA** | [Project Manager - Secret Clearance](https://apply.clearcompany.com/laukoa?jobId=75e4fa30-8f63-fab0-666f-e9b63de277b7)<br>**US** · listed in Port Hueneme · 5+ years |  | Dec 18 |
-| **Rush University Medical Center** | [Digital Program Manager - Healthcare](https://rush.wd501.myworkdayjobs.com/joinrush/job/chicago-triangle-office-building-tob/digital-program-manager_30207)<br>**US** · listed in Chicago · 5+ years | $105K to $177K | Dec 19 |
+| **Adaptavist** | [Senior Services Project Manager](https://jobs.smartrecruiters.com/TheAdaptavistGroup/744000167879628)<br>**UK** |  | Dec 18 |
+| **PROLOGA GmbH** | [Senior SAP Consultant / Project Manager (m/w/d) - remote DE](https://prologa-1.jobs.personio.de/job/2942643)<br>**Germany** · listed in Halle |  | Dec 18 |
 | **Humane World for Animals** | [Program Director, Interna­tional Growth and Strategy](https://jobs.dayforcehcm.com/en-US/humaneworld/CANDIDATEPORTAL/jobs/6781)<br>**Belgium** · 10+ years | €84K | Dec 18 |
 | **LAUKOA** | [Program Manager - Secret Clearance](https://apply.clearcompany.com/laukoa?jobId=d5669d19-d98b-de37-660a-99fe71fe88c6)<br>**US** · listed in Port Hueneme · 6+ years |  | Dec 18 |
 | **Humane World for Animals** | [Program Director, Advancement Systems & Strategy](https://jobs.dayforcehcm.com/en-US/humaneworld/CANDIDATEPORTAL/jobs/6777)<br>**Belgium** · 8+ years | $92K to $138K | Dec 18 |
-| **Blueprint Technologies** | [Senior Program Manager](https://boards.greenhouse.io/bpcs/jobs/8498486)<br>**US** | $110K to $125K | Dec 18 |
-| **Planet** | [Program Manager, Germany D&I](https://boards.greenhouse.io/planetlabs/jobs/8497191)<br>**Germany** · 4+ years | €65K to €81K | Dec 18 |
 | **Appunite** | [Delivery Owner (Senior Project Manager)](https://appunite.recruitee.com/o/delivery-owner-senior-project-manager)<br>**Poland** · 7+ years | PLN 18K to PLN 25K a month | Dec 17 |
 | **Salted** | [Real Estate Development & Project Manager](https://saltedinc.applytojob.com/apply/Zdxm9KiCpy/Real-Estate-Development-Project-Manager)<br>**US** · 5+ years | $100K to $160K | Dec 17 |
 | **Twilio** | [Senior Program Manager - Disaster Recovery](https://jobs.twilio.com/careers/job/1099557779615)<br>**US** · 7+ years | $120K to $176K | Dec 17 |
@@ -257,15 +265,13 @@ Project and program managers, coordinators and scrum masters.
 | **American Coatings Association** | [PaintCare Program Coordinator for New York](https://american-coatings-association.breezy.hr/p/e923c588257c-paintcare-program-coordinator-for-new-york)<br>**US (New York)** · up to 25% travel | $65K to $85K | Dec 17 |
 | **Intermedia Cloud Communi­cations** | [Project Manager - Business Strategy (CONTRACT)](https://intermedia.pinpointhq.com/en/postings/e3c536f1-e5dc-470c-836d-86c4835d05d7)<br>**US** · 8+ years · Temporary | $50 to $55 an hour | Dec 17 |
 | **A.T. Still University** | [ATSU - Project Manager Assessment and Accredi­tation (remote)](https://recruiting.paylocity.com/recruiting/jobs/Details/4735621/5bf37f63-92e9-4ad2-94ca-ceae3e679330)<br>**Country not stated** · 1+ years | $51K to $71K | Dec 17 |
-| **PAR Technology** | [Loyalty & Rewards Program Manager, PAR Retail](https://jobs.ashbyhq.com/PAR%20Technology/522fa9fd-9bdf-4a30-9963-bed10ee1ebf9)<br>**US** · 1+ years | $75K to $85K | Dec 17 |
 | **Lighthouse** | [Senior Project Manager, Client Services](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7f4d718d-fbb0-4f5f-87f5-c2c0598c7277&jobId=959198)<br>**US** · 6+ years | $120K to $160K | Dec 17 |
 | **Allied Benefit Systems** | [Project Manager, Operations](https://www.paycomonline.net/v4/ats/web.php/portal/518A90CE68B712867516B5A3986512DA/jobs/281806)<br>**US** · 5+ years | $70K to $85K | Dec 17 |
 | **Johns Hopkins University** | [Sr. Research Project Coordinator (School of Nursing-Research Adminis­tration)](https://hiring.jhu.edu/careers/job/1133917387273)<br>**US** · listed in Baltimore, MD · 3+ years | $42K to $74K | Dec 17 |
 | **CACI** | [Workforce Development Project Manager - Journeyman](https://caci.wd1.myworkdayjobs.com/external/job/remote-any-state/workforce-development-project-manager---journeymanam_336270)<br>**US** · 3+ years | $68K to $144K | Dec 17 |
 | **DSV** | [Program Manager, Dangerous Goods](https://career2.successfactors.eu/career?career_job_req_id=135406&career_ns=job_listing&company=dsvas&rcm_site_locale=en_US)<br>**US** · listed in Austin, TX · 7+ years | $104K to $130K | Dec 17 |
 | **IEM** | [Program Manager](https://myjobs.adp.com/iemcareers/cx/job-details?reqId=5001243912306)<br>**US** · 10+ years | $110K to $145K | Dec 17 |
-| **Adaptavist** | [Senior Services Project Manager](https://jobs.smartrecruiters.com/TheAdaptavistGroup/744000167879628)<br>**UK** |  | Dec 18 |
-| **PROLOGA GmbH** | [Senior SAP Consultant / Project Manager (m/w/d) - remote DE](https://prologa-1.jobs.personio.de/job/2942643)<br>**Germany** · listed in Halle |  | Dec 18 |
+| **Carrier Global** | [Senior Program Manager, Supply Chain](https://carrier.wd5.myworkdayjobs.com/jobs/job/caflo-carrier-home-florida-remote-location-remote-city-fl-33412-usa/senior-program-manager--supply-chain_30221666)<br>**US** · listed in Florida · 7+ years | $118K to $235K | Dec 17 |
 | **Premier Research** | [Regulatory Associate Project Manager](https://premierresearch.wd12.myworkdayjobs.com/premierresearch/job/san-francisco-ca/regulatory-associate-project-manager_r7355)<br>**US** · listed in San Francisco, CA · 2+ years |  | Dec 17 |
 | **Kantata** | [Principal Project Manager](https://jobs.jobvite.com/mavenlink/job/o7RdBfww)<br>**US** |  | Dec 17 |
 | **Vector Security** | [Project Manager](https://recruiting.ultipro.com/vec1000/JobBoard/efa47289-614a-853c-0fbf-b23f53b84946/OpportunityDetail?opportunityId=5cdec710-b034-451b-b18f-e444a93fea6a)<br>**US** · 1+ years |  | Dec 17 |
@@ -280,8 +286,12 @@ Project and program managers, coordinators and scrum masters.
 | **Crystalia Glass LLC** | [Project Manager (Construction)](https://apply.workable.com/j/8AFAB0F8BB)<br>**Georgia, Armenia, Brazil and 3 more** · Contract |  | Dec 17 |
 | **Neovance** | [Senior Project Manager, Process Optimization](https://neovance.rec.pro.ukg.net/END1501EDBL/JobBoard/da8670b9-9a55-418b-a572-6644687cc480/OpportunityDetail?opportunityId=1fea2fa2-f4ed-4801-b95f-8c36e50f1bcd)<br>**US** · up to 25% travel · 7+ years |  | Dec 17 |
 | **Mongoose Agency** | [Trade Show and Event Project Manager](https://themissiongroup-mongoose-group.teamtailor.com/jobs/8905660-trade-show-and-event-project-manager)<br>**US** · listed in Burr Ridge, IL · 2+ years |  | Dec 17 |
+| **Thermo Fisher Scientific** | [Project Manager II - Labs](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/athlone-ireland/project-manager-ii---labs_r-01379860)<br>**Ireland** · listed in Athlone · 3+ years |  | Dec 17 |
+| **Alvotech** | [Program Manager](https://alvotech.wd103.myworkdayjobs.com/alvotech_careers/job/us-home-office/program-manager_jr100633)<br>**US** |  | Dec 17 |
+| **fino data services GmbH** | [Software-Projekt­manager (all genders) - 100% Homeoffice](https://join.com/companies/fino2/17048526-software-projektmanager-all-genders-100-homeoffice)<br>**Germany** |  | Dec 17 |
+| **Volkswagen AG** | [Project Management & Finance Consultant with German and English (f/m)](https://career5.successfactors.eu/career?career_job_req_id=34114&career_ns=job_listing&company=VWAGLPPROD10&rcm_site_locale=en_US)<br>**Poland** · listed in Poznan · Contract |  | Dec 17 |
+| **Binance** | [PMO - Regional KOL (APAC Remote)](https://job-boards.eu.greenhouse.io/binance/jobs/5079285101)<br>**Asia Pacific** |  | Dec 17 |
 | **Trapeze Group** | [Senior Project Manager](https://modaxo.wd3.myworkdayjobs.com/trapeze/job/remote-canada/senior-project-manager_r60973)<br>**Canada** · up to 25% travel · 5+ years | C$100K to C$120K | Dec 17 |
-| **Carrier Global** | [Senior Program Manager, Supply Chain](https://carrier.wd5.myworkdayjobs.com/jobs/job/caflo-carrier-home-florida-remote-location-remote-city-fl-33412-usa/senior-program-manager--supply-chain_30221666)<br>**US** · listed in Florida · 7+ years | $118K to $235K | Dec 17 |
 | **Humane World for Animals** | [Program Director, Workplace Giving, Business Development](https://jobs.dayforcehcm.com/en-US/humaneworld/CANDIDATEPORTAL/jobs/6731)<br>**US** · 6+ years | $65K to $95K | Dec 16 |
 | **Johnson Controls** | [Senior Project Manager, Digital - Remote](https://jci.wd5.myworkdayjobs.com/jci/job/concord-ontario-canada/senior-project-manager--digital---remote_wd30287671)<br>**Canada** · listed in Edmonton and 2 more · 8+ years | C$103K to C$155K | Dec 16 |
 | **The Climate Center** | [Phase Out Polluting Fuels Program Manager](https://ats.rippling.com/the-climate-center/jobs/442a6a35-9135-4e30-83d5-da7f11618367)<br>**US (California)** · 5+ years | $79K to $89K | Dec 16 |
@@ -299,11 +309,8 @@ Project and program managers, coordinators and scrum masters.
 | **MSQ DX** | [Senior Scrum Master (1099 \| Contractor)](https://boards.greenhouse.io/arke/jobs/4556188009)<br>**US** · 10+ years · Contract | $60 to $68 an hour | Dec 16 |
 | **Liftoff Mobile** | [Program Manager](https://liftoff.io/job/8493402?gh_jid=8493402)<br>**US** · 7+ years | $113K to $159K | Dec 16 |
 | **Resource Innovations** | [Client Services Project Coordinator](https://resourceinnovations.wd504.myworkdayjobs.com/ri/job/salt-lake-city-ut/client-services-project-coordinator_jr209)<br>**US** · listed in Salt Lake City, UT · 2+ years | $20 to $23 an hour | Dec 16 |
-| **Thermo Fisher Scientific** | [Project Manager II - Labs](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/athlone-ireland/project-manager-ii---labs_r-01379860)<br>**Ireland** · listed in Athlone · 3+ years |  | Dec 17 |
-| **Alvotech** | [Program Manager](https://alvotech.wd103.myworkdayjobs.com/alvotech_careers/job/us-home-office/program-manager_jr100633)<br>**US** |  | Dec 17 |
-| **fino data services GmbH** | [Software-Projekt­manager (all genders) - 100% Homeoffice](https://join.com/companies/fino2/17048526-software-projektmanager-all-genders-100-homeoffice)<br>**Germany** |  | Dec 17 |
-| **Volkswagen AG** | [Project Management & Finance Consultant with German and English (f/m)](https://career5.successfactors.eu/career?career_job_req_id=34114&career_ns=job_listing&company=VWAGLPPROD10&rcm_site_locale=en_US)<br>**Poland** · listed in Poznan · Contract |  | Dec 17 |
-| **Binance** | [PMO - Regional KOL (APAC Remote)](https://job-boards.eu.greenhouse.io/binance/jobs/5079285101)<br>**Asia Pacific** |  | Dec 17 |
+| **WSP** | [EHV EPC Project Manager (Power Delivery)- Remote](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/101332)<br>**US** · listed in Portland, OR · 10+ years | $120K to $210K | Dec 16 |
+| **Community Change** | [Fiscally Sponsored Projects Program Director](https://www.paycomonline.net/v4/ats/web.php/portal/4D4D25BCF038D164675DEE8F1BDB8D64/jobs/248968)<br>**US** · 8+ years | $160K to $180K | Dec 16 |
 | **Fivetran** | [Developer Experience Program Manager](https://www.fivetran.com/careers/job?gh_jid=8223785003)<br>**US** · 5+ years |  | Dec 16 |
 | **Evry Health** | [Project Manager](https://jobs.lever.co/evry-health/f5d6ac15-0e10-4f89-b296-55b80d251546)<br>**US** · 8+ years |  | Dec 16 |
 | **Infosys** | [Contact Center Program Manager](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?jobid=2255153&PageType=JobDetails&partnerid=25633&siteid=5439)<br>**US** |  | Dec 16 |
@@ -315,10 +322,12 @@ Project and program managers, coordinators and scrum masters.
 | **Red River** | [Project Manager](https://redriver.rec.pro.ukg.net/RED1507RDRIV/JobBoard/66584047-1f18-48fb-b1b7-b5760ba35dfd/OpportunityDetail?opportunityId=d3ffbd6b-e947-4bd9-8627-7b69cf829714)<br>**US** · up to 25% travel · 1+ years |  | Dec 16 |
 | **Dianthus Therapeutics, Inc.** | [Director, Device Project Management (Combination Products)](https://boards.greenhouse.io/dianthustherapeutics/jobs/4762842005)<br>**Country not stated** · 10+ years |  | Dec 16 |
 | **QualityAI** | [COE - Cyberse­curity Program Manager](https://career44.sapsf.com/career?career_job_req_id=12531&career_ns=job_listing&company=qualitesti&rcm_site_locale=en_GB)<br>**Canada, Argentina or Mexico** · listed in Buenos Aires · 10+ years |  | Dec 16 |
+| **Uplifts** | [Projekt­manager E-Commerce (m/w/d) Remote oder vor Ort](https://join.com/companies/uplifts/17044758-projektmanager-e-commerce-m-w-d)<br>**Germany** |  | Dec 16 |
+| **ICON plc** | [Global Project Manager - Managed Access](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/uk-reading/global-project-manager---managed-access_jr166417)<br>**UK, Poland or Spain** · listed in Reading and 2 more |  | Dec 16 |
+| **Thermo Fisher Scientific** | [Associate Project Manager](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-romania/associate-project-manager_r-01376630)<br>**Romania** |  | Dec 16 |
+| **Datakrew** | [Customer Project Manager](https://jobs.smartrecruiters.com/DataKrewPvtLtd/744000167364999)<br>**India** · listed in Pune · 4+ years |  | Dec 16 |
 | **ServiceTitan** | [Lead Strategic Program Manager, R&D](https://jobs.ashbyhq.com/ServiceTitan/de3e4ec9-347c-48ed-89e3-3d0dde7f11a1)<br>**US (Washington)** · 1+ years | $153K to $245K | Dec 16 |
 | **JLL** | [Sr Project Manager](https://jll.wd1.myworkdayjobs.com/jllcareers/job/trenton-nj/sr-project-manager_req555360)<br>**US** · listed in Trenton, NJ · 7+ years | $125K | Dec 16 |
-| **WSP** | [EHV EPC Project Manager (Power Delivery)- Remote](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/101332)<br>**US** · listed in Portland, OR · 10+ years | $120K to $210K | Dec 16 |
-| **Community Change** | [Fiscally Sponsored Projects Program Director](https://www.paycomonline.net/v4/ats/web.php/portal/4D4D25BCF038D164675DEE8F1BDB8D64/jobs/248968)<br>**US** · 8+ years | $160K to $180K | Dec 16 |
 | **JLL** | [Site Development Senior Project Manager](https://jll.wd1.myworkdayjobs.com/jllcareers/job/st-paul-mn/site-development-senior-project-manager_req555026)<br>**US** · listed in St. Paul, MN · 3+ years | $146K to $149K | Dec 15 |
 | **United by Nature** | [Rewilding Senior Program Manager](https://natureisnonpartisan.isolvedhire.com/jobs/1922852)<br>**US** · 3+ years | $70K to $75K | Dec 15 |
 | **Latacora** | [Security Program Manager](https://jobs.ashbyhq.com/latacora/75959d32-eaea-4656-a52f-5203e9ba409c)<br>**Canada** | C$110K to C$140K | Dec 15 |
@@ -336,10 +345,7 @@ Project and program managers, coordinators and scrum masters.
 | **Stryker** | [Senior Project Manager (Remote)](https://stryker.wd1.myworkdayjobs.com/strykercareers/job/toronto-canada/senior-project-manager--remote-_r579378)<br>**Canada** · listed in Toronto · 6+ years | C$93K to C$123K | Dec 15 |
 | **Siemens** | [Sustain­ability Solutions Sr Project Manager](https://jobs.siemens.com/en_US/externaljobs/JobDetail/530479)<br>**US** · up to 40% travel · 10+ years | $113K to $194K | Dec 15 |
 | **Astreya** | [Project Coordinator III](https://astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities/job/remote-ca/project-coordinator-iii_r0018672)<br>**US (California)** · 2+ years | $54K to $85K | Dec 15 |
-| **Uplifts** | [Projekt­manager E-Commerce (m/w/d) Remote oder vor Ort](https://join.com/companies/uplifts/17044758-projektmanager-e-commerce-m-w-d)<br>**Germany** |  | Dec 16 |
-| **ICON plc** | [Global Project Manager - Managed Access](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/uk-reading/global-project-manager---managed-access_jr166417)<br>**UK, Poland or Spain** · listed in Reading and 2 more |  | Dec 16 |
-| **Thermo Fisher Scientific** | [Associate Project Manager](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-romania/associate-project-manager_r-01376630)<br>**Romania** |  | Dec 16 |
-| **Datakrew** | [Customer Project Manager](https://jobs.smartrecruiters.com/DataKrewPvtLtd/744000167364999)<br>**India** · listed in Pune · 4+ years |  | Dec 16 |
+| **Advoc8** | [Events Program Manager](https://ats.rippling.com/advoc8/jobs/3e71771e-f090-4a71-824e-71ef7452f2f6)<br>**US** · listed in Charlotte, NC · 2+ years | $60K to $75K | Dec 15 |
 | **Ralliant** | [Senior Program Manager](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11469)<br>**Mexico** · 12+ years |  | Dec 15 |
 | **Netrix Global** | [Senior Project Manager](https://netrix-global.breezy.hr/p/43d8fcfc2851-senior-project-manager)<br>**Argentina** · listed in Buenos Aires · 4+ years |  | Dec 15 |
 | **Avantpage, Inc.** | [Project Manager - Remote - LATAM](https://avantpage.bamboohr.com/careers/224)<br>**Latin America** · 5+ years |  | Dec 15 |
@@ -349,9 +355,15 @@ Project and program managers, coordinators and scrum masters.
 | **AmSurg Corporation** | [EPMO Program Manager](https://recruiting.ultipro.com/AMS1004AMSRG/JobBoard/94a3d750-7693-4943-8b5d-0a9b17bb4e4f/OpportunityDetail?opportunityId=12cdf382-57e6-449b-9f1f-12bdef4dbc52)<br>**US** · 10+ years · Temporary |  | Dec 15 |
 | **XTIUM** | [Project Manager](https://atsg.wd108.myworkdayjobs.com/xtiumcareers/job/pakistan---remote/project-manager_jr100312)<br>**Pakistan** · 5+ years |  | Dec 15 |
 | **ioSENTRIX** | [Cyberse­curity Project Manager - Client Delivery](https://app.dover.com/apply/iosentrix/410eff59-8dbb-4e28-beca-bea14c4ea440)<br>**Latin America** · 3+ years |  | Dec 15 |
+| **Maker Lab** | [Senior Project Manager (Creative & Social)](https://apply.workable.com/j/C18DC4926F)<br>**Indonesia** · 7+ years · Temporary |  | Dec 15 |
+| **Syneos Health** | [Project Manager II](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/usa-ca-remote/project-manager-ii_25115659)<br>**US (California)** · also [US (Illinois)](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/usa-il-remote/project-manager-ii_25115316) · up to 25% travel |  | Dec 15 |
+| **Veolia** | [Senior Project Manager - MicroEle­ctronics](https://jobs.smartrecruiters.com/Veolia/744000167172096-senior-project-manager-microelectronics)<br>**US** · listed in Houston, TX · 10+ years |  | Dec 15 |
+| **Lead Exposure Elimination Project** | [Senior Program Manager (Francophone)](https://leadelimination.pinpointhq.com/en/postings/46796402-f9b2-41f2-8da5-063666c58b9a)<br>**UK** · 5+ years |  | Dec 15 |
+| **M3 USA** | [Senior Qualitative Project Manager (Remote)](https://jobs.smartrecruiters.com/M3USA/744000167150060)<br>**Spain** · listed in Madrid · 2+ years |  | Dec 15 |
+| **Boosta** | [Middle Project Manager \| Traffic7](https://job-boards.eu.greenhouse.io/boosta/jobs/5072925101)<br>**Anywhere** |  | Dec 15 |
 | **Netrix Global** | [Junior Project Coordinator](https://netrix-global.breezy.hr/p/e8b47207ca1b-junior-project-coordinator)<br>**Argentina** · listed in Buenos Aires · 2+ years |  | Dec 15 |
-| **Connect­Med360** | [Program Manager-HUB/​Specialty Pharmacy](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67523dc7c017528bdad2d0119&id=8a78839ea2397fdc01a27a075fab486f)<br>**US** · listed in Scottsdale, AZ | $78K | Dec 15 |
-| **Advoc8** | [Events Program Manager](https://ats.rippling.com/advoc8/jobs/3e71771e-f090-4a71-824e-71ef7452f2f6)<br>**US** · listed in Charlotte, NC · 2+ years | $60K to $75K | Dec 15 |
+| **Veolia** | [Project Manager - Microele­ctronics](https://jobs.smartrecruiters.com/Veolia/744000167176942-project-manager-microelectronics)<br>**US** · listed in Houston, TX · 10+ years |  | Dec 15 |
+| **M3 USA** | [Qualitative Project Manager (Remote)](https://jobs.smartrecruiters.com/M3USA/744000167162189)<br>**Brazil** · listed in São Paulo · 2+ years |  | Dec 15 |
 | **PSC Biotech** | [GxP IT Program Manager](https://biotech.zohorecruit.com/jobs/Careers/474128000071481153/GxP-IT-Program-Manager)<br>**US** · 7+ years | $125K to $150K | Dec 14 |
 | **Independence Pet Group** | [Program Manager - Product Filings](https://independencepetgroup.wd12.myworkdayjobs.com/careers/job/chicago-il/program-manager---product-filings_jr103273-1)<br>**US** · 5+ years | $113K to $141K | Dec 14 |
 | **Palo Alto Networks** | [Professional Services Program Manager](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/remote---usa---ca/professional-services-program-manager_jr-025746)<br>**US (California)** · 8+ years | $156K to $215K | Dec 14 |
@@ -369,13 +381,8 @@ Project and program managers, coordinators and scrum masters.
 | **Atwell** | [Enterprise Quality Program Manager (Remote)](https://boards.greenhouse.io/atwellgroup/jobs/5324491007)<br>**Country not stated** · 5+ years | $119K to $155K | Dec 14 |
 | **J29** | [Healthcare Program Manager - Contingent](https://j29inc.applytojob.com/apply/ILdEQe2mUx/Program-Manager-Contingent)<br>**US** · 7+ years | $143K to $163K | Dec 14 |
 | **Molina Healthcare** | [Program Manager - (NCQA Accredi­tation) (Remote)](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040747)<br>**US** · 5+ years | $60K to $130K | Dec 14 |
-| **Maker Lab** | [Senior Project Manager (Creative & Social)](https://apply.workable.com/j/C18DC4926F)<br>**Indonesia** · 7+ years · Temporary |  | Dec 15 |
-| **Syneos Health** | [Project Manager II](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/usa-ca-remote/project-manager-ii_25115659)<br>**US (California)** · also [US (Illinois)](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/usa-il-remote/project-manager-ii_25115316) · up to 25% travel |  | Dec 15 |
-| **Veolia** | [Senior Project Manager - MicroEle­ctronics](https://jobs.smartrecruiters.com/Veolia/744000167172096-senior-project-manager-microelectronics)<br>**US** · listed in Houston, TX · 10+ years |  | Dec 15 |
-| **Lead Exposure Elimination Project** | [Senior Program Manager (Francophone)](https://leadelimination.pinpointhq.com/en/postings/46796402-f9b2-41f2-8da5-063666c58b9a)<br>**UK** · 5+ years |  | Dec 15 |
-| **M3 USA** | [Senior Qualitative Project Manager (Remote)](https://jobs.smartrecruiters.com/M3USA/744000167150060)<br>**Spain** · listed in Madrid · 2+ years |  | Dec 15 |
-| **Boosta** | [Middle Project Manager \| Traffic7](https://job-boards.eu.greenhouse.io/boosta/jobs/5072925101)<br>**Anywhere** |  | Dec 15 |
 | **WeConnect Technology** | [Project Coordinator - Telecom (WFH)](https://weconnecttechnology.teamtailor.com/jobs/8885949-project-coordinator-telecom-wfh)<br>**Philippines** · listed in Makati |  | Dec 14 |
+| **Syneos Health** | [Sr Project Manager](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/chn-client/sr-project-manager_25115680)<br>**China** |  | Dec 14 |
 | **Globibo** | [Project Manager - Localization & Translation (India)](https://www.careers-page.com/globibo/job/L7XWR685)<br>**India** · 5+ years |  | Dec 14 |
 | **CyberMedia Technologies** | [Project Manager](https://boards.greenhouse.io/cybermediatechnologies/jobs/5510811008)<br>**US** · 3+ years · Temporary |  | Dec 14 |
 | **JANUS Research Group** | [Program Manager](https://apply.clearcompany.com/cape-henry?jobId=fb2b57af-b068-be33-25ed-01b0500dd5ea)<br>**US** · 10+ years |  | Dec 14 |
@@ -387,19 +394,14 @@ Project and program managers, coordinators and scrum masters.
 | **VetsEZ** | [Project Manager (Remote Opportunity)](https://vetsez.breezy.hr/p/11ce93544be901-project-manager-remote-opportunity)<br>**US** · 8+ years |  | Dec 14 |
 | **Experts Inside** | [Projekt­leiter Microsoft Copilot und AI Agents (m/w/d)](https://expertsinsideag.recruitee.com/o/de-projektleiter-microsoft-copilot-ai-agents)<br>**Germany** |  | Dec 14 |
 | **Suvoda** | [Principal Project Manager, Group Lead](https://www.suvoda.com/careers/job-openings?gh_jid=8976523002)<br>**Romania** · 8+ years |  | Dec 14 |
-| **Veolia** | [Project Manager - Microele­ctronics](https://jobs.smartrecruiters.com/Veolia/744000167176942-project-manager-microelectronics)<br>**US** · listed in Houston, TX · 10+ years |  | Dec 15 |
-| **M3 USA** | [Qualitative Project Manager (Remote)](https://jobs.smartrecruiters.com/M3USA/744000167162189)<br>**Brazil** · listed in São Paulo · 2+ years |  | Dec 15 |
-| **Syneos Health** | [Sr Project Manager](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/chn-client/sr-project-manager_25115680)<br>**China** |  | Dec 14 |
+| **Vexcash AG** | [Freelancer Project Manager / Business Analyst (all genders)](https://join.com/companies/vexcash/17010626-freelancer-project-manager-business-analyst-all-genders)<br>**Germany** · 3+ years · Temporary |  | Dec 14 |
+| **Nagarro SE** | [SAP Project Manager Logistics (m/f/d)](https://jobs.smartrecruiters.com/Nagarro1/744000166886049)<br>**Sweden** · 10+ years |  | Dec 14 |
 | **Globibo** | [Project Manager - Localization & Translation (Mexico)](https://www.careers-page.com/globibo/job/L8X7W68R)<br>**Mexico** · 5+ years |  | Dec 14 |
 | **CyberMedia Technologies** | [Program Manager / Account Manager](https://boards.greenhouse.io/cybermediatechnologies/jobs/5510800008)<br>**US** · 3+ years |  | Dec 14 |
 | **Thermo Fisher Scientific** | [(Senior) Project Manager - Internal Medicine](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-united-kingdom/xmlname--senior--project-manager---internal-medicine_r-01377392)<br>**UK, Greece, France and 14 more** · listed in Cambridge · 8+ years |  | Dec 14 |
 | **Thermo Fisher Scientific** | [Project Manager, Clinical Supplies](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-north-carolina-usa/project-manager--clinical-supplies_r-01376023)<br>**US (North Carolina)** · 5+ years |  | Dec 14 |
 | **Blue Mantis** | [Senior IT Program Manager, Wholesale/​Channel Marketplace - Remote US Only](https://bluemantis.pinpointhq.com/en/postings/36fcbea7-8ef0-4866-9f81-97349dfedd9d)<br>**US** · 8+ years | $160K to $210K | Dec 13 |
 | **Pershing Consultants** | [Senior / Principal / Associate Project Manager \| Centre of Excellence Lead](https://pershingconsultants.zohorecruit.eu/jobs/Careers/88284000001853005/Senior-Principal-Associate-Project-Manager-Centre-of-Excellence-Lead)<br>**UK** | £45K to £90K | Dec 13 |
-| **W9R Limited OÜ** | [Project Manager - AI first venture](https://join.com/companies/w9reu/17023366-project-manager-ai-first-venture)<br>**Country not stated** |  | Dec 14 |
-| **Vexcash AG** | [Freelancer Project Manager / Business Analyst (all genders)](https://join.com/companies/vexcash/17010626-freelancer-project-manager-business-analyst-all-genders)<br>**Germany** · 3+ years · Temporary |  | Dec 14 |
-| **Nagarro SE** | [SAP Project Manager Logistics (m/f/d)](https://jobs.smartrecruiters.com/Nagarro1/744000166886049)<br>**Sweden** · 10+ years |  | Dec 14 |
-| **Dayforce** | [Program Manager Global Ecosystems Prin](https://jobs.dayforcehcm.com/en-AU/mydayforce/INDEEDJOBS/jobs/105771)<br>**US** · 8+ years |  | Dec 14 |
 | **Sentrex Health Solutions** | [Program Coordinator (West Coast) - Remote](https://recruiting.ultipro.ca/sen5000senx/JobBoard/6fb48162-c3e8-4579-93b7-29ce79199149/OpportunityDetail?opportunityId=ff3a7e0e-12cc-41b5-a903-113726f9f1ac)<br>**Canada** · listed in Markham · 2+ years |  | Dec 13 |
 | **Sonata Software** | [Project Manager](https://sonataone.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6b128d2954db2)<br>**China** · listed in Shanghai · 10+ years · Contract |  | Dec 13 |
 | **Pershing Consultants** | [Senior/​Principal Project Manager \| DCO/NSIP Projects](https://pershingconsultants.zohorecruit.eu/jobs/Careers/88284000001853014/SeniorPrincipal-Project-Manager-DCONSIP-Projects)<br>**UK** | £45K to £90K | Dec 13 |
@@ -422,6 +424,9 @@ Project and program managers, coordinators and scrum masters.
 | **Lightship** | [Project Manager, Patient Engagement](https://ats.rippling.com/lightship/jobs/e6b5079c-3759-440b-a4d0-deaf23035f4e)<br>**US** · listed in Durham, NC · 3+ years |  | Dec 11 |
 | **Symetri** | [Project Manager](https://symetri.isolvedhire.com/jobs/1920722)<br>**US** · 3+ years |  | Dec 11 |
 | **Fingerpaint** | [Project Manager - Branding](https://jobs.ashbyhq.com/fingerpaint/accec56a-35a2-4dce-a957-1865658b82c9)<br>**US** · 3+ years |  | Dec 11 |
+| **Premier Research** | [Senior Project Manager](https://premierresearch.wd12.myworkdayjobs.com/premierresearch/job/bulgaria/senior-project-manager_r7331)<br>**UK, Bulgaria, Italy and 5 more** · 5+ years |  | Dec 11 |
+| **ICON plc** | [Project Manager - Risk Surveillance Team](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/spain-madrid/project-manager---risk-surveillance-team_jr166226)<br>**EU or UK** |  | Dec 11 |
+| **Maker Lab** | [Project Manager (Creative & Social)](https://apply.workable.com/j/7ADCB5B5AE)<br>**Indonesia** · 4+ years · Temporary |  | Dec 11 |
 | **TE Connectivity** | [Director, Business Line Program Management (BL PgM)](https://career8.successfactors.com/career?career_job_req_id=163910&career_ns=job_listing&company=TEConnect&rcm_site_locale=en_US)<br>**US** · 12+ years | $204K to $305K | Dec 10 |
 | **Northrop Grumman** | [Principal / Sr Principal Project Management (Comms & Change Management)](https://ngc.eightfold.ai/careers/job/1340075684230)<br>**US** · up to 25% travel · 5+ years | $89K to $166K | Dec 10 |
 | **Penn Mutual** | [Senior Strategic Program Manager](https://pennmutual.wd1.myworkdayjobs.com/_penn-careers/job/remote---united-states/senior-strategic-program-manager_r-100743-1)<br>**US** · 10+ years | $120K to $140K | Dec 10 |
@@ -429,9 +434,8 @@ Project and program managers, coordinators and scrum masters.
 | **BCS365** | [IT Project Manager (Client Onboarding and Offboarding)](https://bcs365.pinpointhq.com/en/postings/8fd9ca22-5db4-4ecb-aee3-1dba4cdb8a6d)<br>**US** | $90K to $110K | Dec 10 |
 | **Boulevard Brewing** | [Risk Program Manager](https://boards.greenhouse.io/boulevard/jobs/4733543006)<br>**US** · 5+ years | $121K to $142K | Dec 10 |
 | **Baxter Interna­tional** | [Program Lead, Enterprise Programs](https://baxter.wd1.myworkdayjobs.com/baxter/job/united-states-of-america---remote/program-lead--enterprise-programs_jr-212871-1)<br>**US** · 4+ years | $104K to $143K | Dec 10 |
-| **Premier Research** | [Senior Project Manager](https://premierresearch.wd12.myworkdayjobs.com/premierresearch/job/bulgaria/senior-project-manager_r7331)<br>**UK, Bulgaria, Italy and 5 more** · 5+ years |  | Dec 11 |
-| **ICON plc** | [Project Manager - Risk Surveillance Team](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/spain-madrid/project-manager---risk-surveillance-team_jr166226)<br>**EU or UK** |  | Dec 11 |
-| **Maker Lab** | [Project Manager (Creative & Social)](https://apply.workable.com/j/7ADCB5B5AE)<br>**Indonesia** · 4+ years · Temporary |  | Dec 11 |
+| **Carrier Global** | [Data Center Program Manager H/F](https://carrier.wd5.myworkdayjobs.com/jobs/job/fra3655-route-de-thilmontluel01120france/dc-kam-program-leader-h-f_30223441)<br>**France** · listed in Montluel · 5+ years | €52K to €104K | Dec 10 |
+| **Shopmacher** | [Senior Project Manager E-Commerce (m/w/d)](https://shopmacher.jobs.personio.de/job/2929339)<br>**Germany** · listed in Gescher | €60K to €72K | Dec 10 |
 | **Syneos Health** | [Project Manager I/II (Early Phase experience required)](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/aus-remote/project-manager-i-ii--early-phase-experience-required-_25115612)<br>**Australia** · up to 25% travel |  | Dec 10 |
 | **Align HCM** | [Dayforce Project Manager](https://recruiting.ultipro.ca/ali5100alig/JobBoard/72dabddf-6329-484d-9726-79be83ad46c0/OpportunityDetail?opportunityId=65af3c5d-0091-4ca4-a590-01a734b242fb)<br>**US or Canada** · 8+ years |  | Dec 10 |
 | **Bitfocus** | [Project Manager, Professional Services](https://boards.greenhouse.io/bitfocus/jobs/5323098007)<br>**US** · 3+ years |  | Dec 10 |
@@ -440,9 +444,9 @@ Project and program managers, coordinators and scrum masters.
 | **Thermo Fisher Scientific** | [Sr. Project Manager, Clinical Supplies](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-indiana-usa/sr-project-manager--clinical-supplies_r-01357448)<br>**US (Indiana)** · 8+ years |  | Dec 10 |
 | **Southwire** | [Project Manager - Trades, Field & Construction](https://careers.southwire.com/job/RemoteOther-Project-Manager-Trades%2C-Field-&-Construction-Remo-RemoteOth/1457644200)<br>**US** · up to 25% travel · 8+ years |  | Dec 10 |
 | **Acxiom** | [Director, Program Management - Identity Solutions Ecosystem](https://acxiomllc.wd5.myworkdayjobs.com/acxiomusa/job/remotehomebased/director--program-management---identity-solutions-ecosystem_jr014799)<br>**US** · 10+ years |  | Dec 10 |
+| **Fortrea** | [Assistant Project Manager](https://fortrea.wd1.myworkdayjobs.com/fortrea/job/kiev/assistant-project-manager_267135)<br>**Ukraine** · 2+ years |  | Dec 10 |
+| **Lead Exposure Elimination Project** | [Program Manager (Francophone)](https://leadelimination.pinpointhq.com/en/postings/d268c0cf-606c-48e2-8fbf-396ab37b114a)<br>**UK** |  | Dec 10 |
 | **Northrop Grumman** | [Project Management Level 2 / 3 (Technical Leadership Development)](https://ngc.eightfold.ai/careers/job/1340075820632)<br>**US** · up to 25% travel · 2+ years | $71K to $133K | Dec 10 |
-| **Carrier Global** | [Data Center Program Manager H/F](https://carrier.wd5.myworkdayjobs.com/jobs/job/fra3655-route-de-thilmontluel01120france/dc-kam-program-leader-h-f_30223441)<br>**France** · listed in Montluel · 5+ years | €52K to €104K | Dec 10 |
-| **Shopmacher** | [Senior Project Manager E-Commerce (m/w/d)](https://shopmacher.jobs.personio.de/job/2929339)<br>**Germany** · listed in Gescher | €60K to €72K | Dec 10 |
 | **Identity Digital Inc.** | [Standards Program Lead](https://apply.clearcompany.com/donuts?jobId=7d948dad-8e37-8b35-91bc-9059b8f97cc6)<br>**US (some states)** · 10+ years | $150K to $180K | Dec 9 |
 | **Eastern Communi­cations** | [Project Manager \| Eastern Communi­cations](https://jobs.lever.co/eastern-communications/e3a0e0ec-0230-4d38-aa23-b77831d42bb0)<br>**US** · listed in Long Island City, NY · 5+ years | $80K to $115K | Dec 9 |
 | **Tri-County Care** | [Project Manager](https://secure3.saashr.com/ta/t1531.careers?ShowJob=755228805)<br>**US (New York)** · 2+ years | $55K to $60K | Dec 9 |
@@ -456,8 +460,7 @@ Project and program managers, coordinators and scrum masters.
 | **Dropbox** | [Strategic Program Manager, GTM Growth](https://jobs.dropbox.com/listing/8430522?gh_jid=8430522)<br>**Canada** · also [US (some states)](https://jobs.dropbox.com/listing/8430521?gh_jid=8430521) · 8+ years | C$148K to C$200K | Dec 9 |
 | **Ember** | [Asia Programme Director](https://apply.workable.com/j/6B9A0BEF06)<br>**Thailand** · listed in Bangkok Noi · 5+ years | £60K to £63K | Dec 9 |
 | **Vituity** | [Project Coordinator](https://medamerica.taleo.net/careersection/vit_external_nonclinical/jobdetail.ftl?job=260003UN&lang=en)<br>**US** · listed in Sacramento, CA · 2+ years | $23 to $29 an hour | Dec 9 |
-| **Fortrea** | [Assistant Project Manager](https://fortrea.wd1.myworkdayjobs.com/fortrea/job/kiev/assistant-project-manager_267135)<br>**Ukraine** · 2+ years |  | Dec 10 |
-| **Lead Exposure Elimination Project** | [Program Manager (Francophone)](https://leadelimination.pinpointhq.com/en/postings/d268c0cf-606c-48e2-8fbf-396ab37b114a)<br>**UK** |  | Dec 10 |
+| **Medline Industries** | [Project Manager - Capital](https://medline.wd5.myworkdayjobs.com/medline/job/remote--illinois/project-manager---capital_r2623918-1)<br>**US (Illinois)** · 2+ years | $79K to $119K | Dec 9 |
 | **Molina Healthcare** | [Program Director, Tribal Affairs- (Remote in WA)](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2040339)<br>**US (Washington)** · 8+ years |  | Dec 9 |
 | **Helm Operations** | [Project Manager](https://volarisgroup.wd3.myworkdayjobs.com/helmoperations/job/united-kingdom---remote-englandwales/project-manager_r73285-1)<br>**UK** · listed in Wales · 5+ years |  | Dec 9 |
 | **mci group** | [Project Manager - (Maternity Leave Replacement)](https://career2.successfactors.eu/career?career_job_req_id=2545&career_ns=job_listing&company=mcisuisses&rcm_site_locale=en_GB)<br>**Canada** · 3+ years |  | Dec 9 |
@@ -465,11 +468,12 @@ Project and program managers, coordinators and scrum masters.
 | **Echelon Risk + Cyber** | [Project Manager (IT or Cyberse­curity) - Remote (Mexico)](https://echeloncyber.applicantpro.com/jobs/4301227)<br>**Mexico** · 5+ years |  | Dec 9 |
 | **Carlisle** | [Strategic Accounts Program Manager I - CAM](https://jobs.smartrecruiters.com/Carlisle/3743990017340016)<br>**US** · 5+ years |  | Dec 9 |
 | **Recare Deutschland GmbH** | [Strategic Project Manager - für Großprojekte bei Krankenha­uskunden (m/w/d)](https://recaregmbh.recruitee.com/o/strategic-project-manager-fur-groprojekte-bei-krankenhauskunden-mwd)<br>**Germany** |  | Dec 9 |
-| **Medline Industries** | [Project Manager - Capital](https://medline.wd5.myworkdayjobs.com/medline/job/remote--illinois/project-manager---capital_r2623918-1)<br>**US (Illinois)** · 2+ years | $79K to $119K | Dec 9 |
+| **CoorB** | [Program Manager](https://coorb.zohorecruit.com/jobs/Careers/788027000010542025/Program-Manager)<br>**Country not stated** · 10+ years |  | Dec 9 |
+| **Lingaro** | [Project Manager](https://jobs.lever.co/lingarogroup/43260811-0526-4c72-b77c-d77d27f685b9)<br>**Philippines** · 3+ years |  | Dec 9 |
+| **Thermo Fisher Scientific** | [Project Coordinator-FSP](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-bulgaria/project-coordinator-fsp_r-01377782)<br>**Bulgaria** |  | Dec 9 |
 | **Wpromote** | [Senior Creative Digital Project Manager](https://jobs.lever.co/wpromote/93a24bf1-723a-4285-97f2-e6e8c9b4e4cc)<br>**US** · 5+ years | $105K to $120K | Dec 8 |
 | **Petauri Health** | [Project Manager](https://secure6.saashr.com/ta/6200315.careers?ShowJob=772170141)<br>**US** · 2+ years | $70K to $90K | Dec 8 |
 | **Oruka Therapeutics** | [Senior Associate/​Manager - CMC Project Management & Operations](https://boards.greenhouse.io/oruka/jobs/5505966008)<br>**US** · 2+ years | $130K to $161K | Dec 8 |
-| **Modea** | [Senior Project Manager](https://modea.applytojob.com/apply/ukmvryrcCH/Senior-Project-Manager)<br>**US** · 7+ years | $99K to $170K | Dec 8 |
 | **Georgetown University Medical Center** | [Disease Group Project Coordinator 1](https://georgetown.wd1.myworkdayjobs.com/georgetown_admin_careers/job/medical-center/disease-group-project-coordinator-1_jr28394)<br>**US** · 2+ years | $44K to $73K | Dec 8 |
 | **Arcadia** | [Fed Ramp Program Manager](https://ats.rippling.com/arcadiacareers/jobs/5331515b-e4b1-4861-b860-c7b97463f5be)<br>**US** · 5+ years | $130K to $185K | Dec 8 |
 | **VivSoft Technologies** | [Task Order Project Manager](https://vivsofttechnologiesfa.applytojob.com/apply/z6taH1vX5Z/Task-Order-Project-Manager)<br>**US** · 7+ years | $140K to $150K | Dec 8 |
@@ -477,9 +481,7 @@ Project and program managers, coordinators and scrum masters.
 | **SOLV Energy** | [HV Preconst­ruction Project Manager (Remote)](https://solvenergy.wd1.myworkdayjobs.com/solv_external_career/job/remote---ca/hv-preconstruction-project-manager--remote-_j14370)<br>**US** · listed in New Castle and 1 more · 7+ years | $111K to $139K | Dec 8 |
 | **JLL** | [ATM Installation Project Manager](https://jll.wd1.myworkdayjobs.com/jllcareers/job/new-york-ny/atm-installation-project-manager_req552518)<br>**US** · listed in New York, NY · 5+ years | $85K to $128K | Dec 8 |
 | **Velera** | [Senior Client Delivery Project Manager (Debit) - Remote](https://velera.wd5.myworkdayjobs.com/veleracareers/job/remote-usa/senior-client-delivery-project-manager--debit----remote_9882)<br>**US** · 7+ years | $85K to $132K | Dec 8 |
-| **Thermo Fisher Scientific** | [Project Coordinator-FSP](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-bulgaria/project-coordinator-fsp_r-01377782)<br>**Bulgaria** |  | Dec 9 |
-| **CoorB** | [Program Manager](https://coorb.zohorecruit.com/jobs/Careers/788027000010542025/Program-Manager)<br>**Country not stated** · 10+ years |  | Dec 9 |
-| **Lingaro** | [Project Manager](https://jobs.lever.co/lingarogroup/43260811-0526-4c72-b77c-d77d27f685b9)<br>**Philippines** · 3+ years |  | Dec 9 |
+| **Rootstock Software** | [Project Manager](https://rootstock-software.breezy.hr/p/874cb0220d77-project-manager)<br>**US** · 3+ years | $110K to $140K | Dec 8 |
 | **Baptist Health** | [Project Manager - Transfo­rmation](https://bhs.wd1.myworkdayjobs.com/careers/job/kentucky/healthcare-business-intelligence-analyst-iii--solution-development_r26100627-1)<br>**US (Kentucky)** · 2+ years |  | Dec 8 |
 | **Optiv** | [Project Manager \| Remote, USA](https://optiv.wd5.myworkdayjobs.com/optiv_careers/job/overland-park-kansas/project-manager---ces_2026-14071)<br>**US** · 2+ years |  | Dec 8 |
 | **Acxiom** | [Project Manager](https://acxiomllc.wd5.myworkdayjobs.com/acxiomusa/job/remotehomebased/project-manager_jr014780-1)<br>**US** |  | Dec 8 |
@@ -488,9 +490,13 @@ Project and program managers, coordinators and scrum masters.
 | **Marrina Decisions** | [REMOTE (INDIA): Project Coordinator](https://marrinadecisions.bamboohr.com/careers/772)<br>**India** · 6+ years |  | Dec 8 |
 | **Alpaca** | [Project Manager - LATAM](https://boards.greenhouse.io/alpaca/jobs/6277381004)<br>**Americas** · 2+ years |  | Dec 8 |
 | **UnityTec** | [Interna­tional Security Assistance Program Manager](https://unitytec.catsone.com/careers/93288/jobs/16879931)<br>**Country not stated** · 5+ years |  | Dec 8 |
+| **Oxford PharmaG­enesis** | [Project Manager](https://pharmagenesisweb.eploy.net/vacancies/1469/project-manager.html)<br>**US** |  | Dec 8 |
+| **Nvidia** | [Senior Technical Customer Program Manager - AI Datacenter](https://nvidia.eightfold.ai/careers/job/893399160133)<br>**UK** · 8+ years |  | Dec 8 |
+| **Netrix Global** | [Project Manager](https://netrix-global.breezy.hr/p/a41df86bc7bf-project-manager)<br>**Bulgaria** · 3+ years |  | Dec 8 |
+| **Fluent Trade Technologies** | [Project Manager](https://www.comeet.com/jobs/fluenttech/E5.00E/project-manager/90.657)<br>**Ukraine** · 3+ years |  | Dec 8 |
+| **NextGen Healthcare** | [Program Manager, Client Services](https://nextgen.wd5.myworkdayjobs.com/nextgen_careers/job/work-from-anywhere-india/program-manager--client-services_r-101856)<br>**India** · 10+ years |  | Dec 8 |
 | **Petauri Health** | [Senior Project Manager, Medical Communi­cations](https://secure6.saashr.com/ta/6200315.careers?ShowJob=772170139)<br>**US** · 2+ years | $90K to $108K | Dec 8 |
 | **Marrina Decisions** | [REMOTE (INDIA): Project Manager/​Business Operations Manager](https://marrinadecisions.bamboohr.com/careers/773)<br>**India** · 7+ years |  | Dec 8 |
-| **Rootstock Software** | [Project Manager](https://rootstock-software.breezy.hr/p/874cb0220d77-project-manager)<br>**US** · 3+ years | $110K to $140K | Dec 8 |
 | **Nerd Ninjas** | [Associate Producer / Scrum Master (remote)](https://nerdninjas.applytojob.com/apply/V54MCw9vwY/Associate-Producer-Scrum-Master-remote)<br>**US** · 1+ years | $75K to $95K | Dec 7 |
 | **Procore** | [Software Project Manager, Professional Services (Remote)](https://procore.wd12.myworkdayjobs.com/procore_external_careers/job/us---texas---austin/software-project-manager--professional-services--remote-_r0019224)<br>**US** · listed in Austin, TX · 8+ years | $110K to $151K | Dec 7 |
 | **GitLab** | [Senior Program Manager, Enterprise Technology & AI](https://boards.greenhouse.io/gitlab/jobs/8974092002)<br>**US** · 8+ years | $92K to $214K | Dec 7 |
@@ -499,11 +505,7 @@ Project and program managers, coordinators and scrum masters.
 | **Spok** | [Leader, Program Management Office - Remote (26-34)](https://jobs.jobvite.com/spok/job/oxHbBfwK)<br>**US** · up to 30% travel · 3+ years | $160K to $170K | Dec 7 |
 | **Aadmi** | [Project Coordinator, Global Client Operations](https://aadmi.applytojob.com/apply/fTEdZw1XKk/Project-Coordinator-Global-Client-Operations)<br>**Philippines** · 2+ years | ₱30K to ₱45K a month | Dec 7 |
 | **Five Sigma** | [Project Manager / Claims Platform](https://www.comeet.com/jobs/fivesigma/07.008/project-manager--claims-platform/E2.677)<br>**US** · 5+ years | $160K to $180K | Dec 7 |
-| **Oxford PharmaG­enesis** | [Project Manager](https://pharmagenesisweb.eploy.net/vacancies/1469/project-manager.html)<br>**US** |  | Dec 8 |
-| **Nvidia** | [Senior Technical Customer Program Manager - AI Datacenter](https://nvidia.eightfold.ai/careers/job/893399160133)<br>**UK** · 8+ years |  | Dec 8 |
-| **Netrix Global** | [Project Manager](https://netrix-global.breezy.hr/p/a41df86bc7bf-project-manager)<br>**Bulgaria** · 3+ years |  | Dec 8 |
-| **Fluent Trade Technologies** | [Project Manager](https://www.comeet.com/jobs/fluenttech/E5.00E/project-manager/90.657)<br>**Ukraine** · 3+ years |  | Dec 8 |
-| **NextGen Healthcare** | [Program Manager, Client Services](https://nextgen.wd5.myworkdayjobs.com/nextgen_careers/job/work-from-anywhere-india/program-manager--client-services_r-101856)<br>**India** · 10+ years |  | Dec 8 |
+| **Samsara** | [Sr. Program Manager, Partner Operations & Experience](https://www.samsara.com/company/careers/roles/8412704?gh_jid=8412704)<br>**US** · 8+ years | $116K to $195K | Dec 7 |
 | **Masabi** | [Project Manager](https://jobs.ashbyhq.com/masabi/092386d7-1e12-441f-9c52-781d51faeb42)<br>**US (some states)** · also [Canada](https://jobs.ashbyhq.com/masabi/0ab5c97f-2621-4b9d-9ebd-37a0c6e7fb41) |  | Dec 7 |
 | **Stripe** | [GTM Program Manager, Pricing & Product Changes](https://stripe.com/jobs/search?gh_jid=8397979)<br>**Country not stated** · 7+ years |  | Dec 7 |
 | **The Red Gate Group** | [Contract Program Manager](https://secure7.saashr.com/ta/6199162.careers?ShowJob=654810143)<br>**US (Virginia)** · 10+ years |  | Dec 7 |
@@ -515,9 +517,8 @@ Project and program managers, coordinators and scrum masters.
 | **Innovas** | [Project Manager I](https://ats.rippling.com/innovas/jobs/aaea9d2e-e643-4369-a6bf-60b7fcdb9a0b)<br>**US** · 1+ years |  | Dec 7 |
 | **Effective People** | [Senior SAP SucessF­actors Project Manager (Europe, remote) 1 1](https://careers.effectivepeople.com/job/Poland-Senior-SAP-SucessFactors-Project-Manager-%28Europe%2C-remote%29-1-1/1463895733)<br>**Europe** · 8+ years |  | Dec 7 |
 | **Indigo Slate** | [Talent Transfo­rmation Program Manager](https://indigoslate.applytojob.com/apply/hMDmE4m4Nd/Talent-Transformation-Program-Manager)<br>**Country not stated** · 5+ years |  | Dec 7 |
-| **Turner & Townsend** | [Project Manager-Medical Clinic Renovations](https://jobs.smartrecruiters.com/TurnerTownsend/744000165810189)<br>**US** · listed in Dallas, TX and 1 more · up to 25% travel · 5+ years |  | Dec 7 |
-| **Samsara** | [Sr. Program Manager, Partner Operations & Experience](https://www.samsara.com/company/careers/roles/8412704?gh_jid=8412704)<br>**US** · 8+ years | $116K to $195K | Dec 7 |
 | **Ensono** | [Senior Project Manager, Automation & AI Transfo­rmation](https://ensono.com/company/careers/jobs-board?gh_jid=4760951005)<br>**Poland** · 5+ years |  | Dec 7 |
+| **Turner & Townsend** | [Project Manager-Medical Clinic Renovations](https://jobs.smartrecruiters.com/TurnerTownsend/744000165810189)<br>**US** · listed in Dallas, TX and 1 more · up to 25% travel · 5+ years |  | Dec 7 |
 | **Unity** | [Gestionnaire de projet, Conception et construction / Project Manager, Design and Construction](https://unitytech.wd1.myworkdayjobs.com/unity/job/montreal-canada/gestionnaire-de-projet--conception-et-construction---project-manager--design-and-construction_jobreq-2616804)<br>**US or Canada** |  | Dec 6 |
 | **ZBETA Consulting** | [Physical Security Project Manager, Design](https://recruiting.paylocity.com/recruiting/jobs/Details/4713338/d6ee0d4c-6382-4d75-9546-626af3683b50)<br>**US** · 3+ years | $100K to $115K | Dec 4 |
 | **Terawatt Infrast­ructure** | [Construction Project Manager (Texas)](https://jobs.lever.co/terawattinfrastructure/778d3814-51bc-4d2e-96ec-bad44b48262c)<br>**US (Texas), near Dallas/​Houston** · 7+ years | $120K to $155K | Dec 4 |
@@ -531,24 +532,24 @@ Project and program managers, coordinators and scrum masters.
 | **GreenFirst Forest Products** | [IT Project Manager](https://greenfirst.betterteam.com/it-project-manager)<br>**Canada** · listed in North Bay · 5+ years | C$124K to C$161K | Dec 4 |
 | **Vikta Energy Technologies LLC** | [Project Manager, EV Charging and Battery Storage](https://vikta-energy-technologies-llc.breezy.hr/p/43beccac81e3-project-manager-ev-charging-and-battery-storage)<br>**US** · 5+ years | $100K to $130K | Dec 4 |
 | **Forsite** | [Project Manager and Business Development Lead, Utilities](https://forsite.bamboohr.com/careers/333)<br>**US (some states)** · listed in Conroe, TX · up to 30% travel · 3+ years | $90K to $125K | Dec 4 |
-| **Definium Therapeutics** | [Director, Development Program Management](https://boards.greenhouse.io/definiumtherapeutics/jobs/6280919004)<br>**US** · 8+ years | $162K to $219K | Dec 4 |
 | **USA TODAY Co.** | [Senior Program Manager, AI-Enabled Delivery](https://jobs.dayforcehcm.com/en-US/gannett/LocalIQ/jobs/92734)<br>**US** | $90K to $105K | Dec 4 |
-| **Elite Technology** | [Senior Project Manager](https://boards.greenhouse.io/elitetechnology/jobs/5502862008)<br>**UK (some provinces)** · also [US (some provinces)](https://boards.greenhouse.io/elitetechnology/jobs/5502838008) · up to 25% travel · 6+ years |  | Dec 4 |
+| **Digital Forms** | [Project Manager (Mid)](https://digitalforms.recruitee.com/o/project-manager-mid)<br>**Country not stated** · Contract | PLN 100 to PLN 120 an hour | Dec 4 |
+| **Elite Technology** | [Senior Project Manager](https://boards.greenhouse.io/elitetechnology/jobs/5502862008)<br>**UK (some provinces)** · up to 25% travel · 6+ years |  | Dec 4 |
 | **OneSource Virtual** | [Project Manager I](https://vhr-osvhr.wd1.myworkdayjobs.com/osv_external_career_site/job/us-remote/project-manager-i_req-2026-432)<br>**US** |  | Dec 4 |
 | **Alliance Clinical Network** | [Clinical Project Manager](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bc0850b0-2752-4aca-a5c8-7826b357ce38&jobId=599045)<br>**US (Georgia)** |  | Dec 4 |
 | **Ferrilli** | [Sr Project Manager- Banner](https://apply.clearcompany.com/ferrilli?jobId=d282e7ba-c467-ebf5-6ddb-e22171bcb663)<br>**US** · 5+ years |  | Dec 4 |
 | **Cencora** | [Program Manager](https://myhrabc.wd5.myworkdayjobs.com/global/job/remote-on/program-manager_r2620939-1)<br>**Canada** · listed in Ontario |  | Dec 4 |
 | **Redwire** | [Lunar Proposal & Capture, Technical Project Manager (willing to consider all levels)](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a78859fa152cc4201a17a42d11117d9)<br>**US** · 8+ years |  | Dec 4 |
-| **Digital Forms** | [Project Manager (Mid)](https://digitalforms.recruitee.com/o/project-manager-mid)<br>**Country not stated** · Contract | PLN 100 to PLN 120 an hour | Dec 4 |
 | **Meta** | [Program Manager, Data Center Fleet Operations](https://www.metacareers.com/profile/job_details/2777534669351461/)<br>**US** · 5+ years | $133K to $188K | Dec 3 |
 | **Foundation for California Community Colleges** | [Project Coordinator, Advancement](https://foundationccc.wd1.myworkdayjobs.com/fccc-careers/job/california-remote/project-coordinator--advancement_jr101416)<br>**US (California)** · 2+ years | $24 to $28 an hour | Dec 3 |
 | **MCD Global Health** | [Digital Health Project Coordinator](https://mcdglobalhealth.recruitee.com/o/digital-health-project-coordinator)<br>**US (Maine)** | $65K to $85K | Dec 3 |
 | **Voyager Technologies** | [Senior IT Project Manager](https://boards.greenhouse.io/voyagertechnologiesinc/jobs/4522096009)<br>**US** · 8+ years | $125K to $155K | Dec 3 |
-| **Fleet Data Centers** | [Senior Program Manager, Utility Infrast­ructure and Energy](https://boards.greenhouse.io/fleet/jobs/4531325009)<br>**Country not stated** · 7+ years | $120K to $160K | Dec 3 |
 | **OpenAI** | [Program Manager, Critical Harm Operations - Toronto](https://jobs.ashbyhq.com/openai/3c273445-0166-4d79-9a09-355629b43cc5)<br>**Canada** · listed in Ontario · 8+ years | C$170K to C$188K | Dec 3 |
 | **Network Wireless Solutions** | [Sr. IT Project Manager](https://nwsnext.isolvedhire.com/jobs/1916036)<br>**US (Oregon)** · 7+ years | $145K to $155K | Dec 3 |
 | **Resource Innovations** | [Program Coordinator](https://resourceinnovations.wd504.myworkdayjobs.com/ri/job/collinsville-ct/program-coordinator_jr168)<br>**US** · listed in Collinsville, CT · 1+ years | $40K to $55K | Dec 3 |
 | **Northrop Grumman** | [Sr Principal Project Management](https://ngc.eightfold.ai/careers/job/1340075627438)<br>**US** · 8+ years | $111K to $166K | Dec 3 |
+| **Celestica** | [Customer Program Manager 1](https://careers.celestica.com/job/Remote-Employee-US-Customer-Program-Manager-1-NH/1462970633)<br>**US** · listed in New Hampshire · 9+ years | $128K to $200K | Dec 3 |
+| **Eaton** | [Project Manager, Data Center](https://eaton.eightfold.ai/careers/job/687240368368)<br>**US** · listed in Dallas, TX and 6 more · up to 25% travel · 5+ years | $99K to $145K | Dec 3 |
 | **Swyfft** | [Project Manager (P&C Insurance)](https://swyfft.bamboohr.com/careers/1128)<br>**US (some states)** · 5+ years |  | Dec 3 |
 | **Data Ideology** | [Senior SAFe Scrum Master](https://dataideology.applytojob.com/apply/ZJ40LJF6ik/Senior-SAFe-Scrum-Master)<br>**US** · 5+ years · Contract |  | Dec 3 |
 | **Fairbanks Morse Defense** | [Director Program Management Office (PMO)](https://jobs.dayforcehcm.com/en-US/fairbanksmorse/CANDIDATEPORTAL/jobs/9024)<br>**US** · listed in Beloit, WI · up to 35% travel · 10+ years |  | Dec 3 |
@@ -558,18 +559,19 @@ Project and program managers, coordinators and scrum masters.
 | **Wire IT** | [Project Manager (French Speaker)](https://www.careers-page.com/wire-it/job/93V69VYY)<br>**Europe** |  | Dec 3 |
 | **Lead Exposure Elimination Project** | [Senior Program Manager (Anglophone Africa)](https://leadelimination.pinpointhq.com/en/postings/88305cce-d444-4e4c-b729-d082f077f661)<br>**UK (some time zones)** · 5+ years |  | Dec 3 |
 | **BioScript Solutions** | [Associate Program Manager (Contract, 12-Months) / d’adjoint(e) au gestionnaire de programme (Contrat, 12 mois)](https://recruiting.ultipro.ca/bio5000bios/JobBoard/84b6fcd6-8994-4eef-b83b-3debe9cdc52b/OpportunityDetail?opportunityId=49d7ad81-814e-4032-a292-a70781adba44)<br>**Canada** · 3+ years · Temporary |  | Dec 3 |
+| **Computer Services, Inc. (CSI)** | [Sr Project Manager, Onboarding, Qolo](https://csiweb.wd1.myworkdayjobs.com/csi_careers/job/remote-usa/sr-project-manager--onboarding--qolo_r-100795)<br>**US** · 5+ years |  | Dec 3 |
+| **Governikus** | [Scrum Master (m/w/d)](https://governikus.jobs.personio.de/job/2919443)<br>**Germany** · listed in Bremen |  | Dec 3 |
+| **Milence** | [Project Manager - Construction m/w/d](https://cvchargingeurope.recruitee.com/o/project-manager-construction-4)<br>**Germany** |  | Dec 3 |
 | **BusPatrol** | [Impleme­ntation Project Manager](https://jobs.ashbyhq.com/buspatrol/ff93386e-36b5-447e-903b-d1a8009ae6f6)<br>**US** · 8+ years |  | Dec 3 |
-| **Celestica** | [Customer Program Manager 1](https://careers.celestica.com/job/Remote-Employee-US-Customer-Program-Manager-1-NH/1462970633)<br>**US** · listed in New Hampshire · 9+ years | $128K to $200K | Dec 3 |
-| **Eaton** | [Project Manager, Data Center](https://eaton.eightfold.ai/careers/job/687240368368)<br>**US** · listed in Dallas, TX and 6 more · up to 25% travel · 5+ years | $99K to $145K | Dec 3 |
 | **Stark Enterprises, Inc.** | [Construction Project Manager](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4705953)<br>**US** · listed in Grimes, IA · 3+ years | $120K to $140K | Dec 2 |
 | **Nor-Cal Controls** | [Project Manager (Remote)](https://norcalcontrols.bamboohr.com/careers/223)<br>**US** · listed in El Dorado Hills, CA · 1+ years | $85K to $105K | Dec 2 |
 | **Pantheon Data** | [Senior Software Project Manager](https://pantheondata.isolvedhire.com/jobs/1915715)<br>**US** · listed in Reston, VA · 8+ years | $135K to $180K | Dec 2 |
 | **DSV** | [Programme Manager](https://career2.successfactors.eu/career?career_job_req_id=134748&career_ns=job_listing&company=dsvas&rcm_site_locale=en_US)<br>**US** · listed in Austin, TX | $83K to $103K | Dec 2 |
 | **SOLV Energy** | [Energy Storage Senior Preconst­ruction Project Manager (Remote)](https://solvenergy.wd1.myworkdayjobs.com/solv_external_career/job/remote---ca/senior-energy-storage-project-manager---preconstruction--remote-_j14394)<br>**US** · listed in New Castle and 1 more · up to 25% travel · 5+ years | $142K to $177K | Dec 2 |
 | **Haugland Group** | [Senior Project Manager - Electrical](https://jobs.miter.com/haugland-group-llc/senior-project-manager-electrical-remote)<br>**US** · 10+ years | $180K to $200K | Dec 2 |
-| **Computer Services, Inc. (CSI)** | [Sr Project Manager, Onboarding, Qolo](https://csiweb.wd1.myworkdayjobs.com/csi_careers/job/remote-usa/sr-project-manager--onboarding--qolo_r-100795)<br>**US** · 5+ years |  | Dec 3 |
-| **Governikus** | [Scrum Master (m/w/d)](https://governikus.jobs.personio.de/job/2919443)<br>**Germany** · listed in Bremen |  | Dec 3 |
-| **Milence** | [Project Manager - Construction m/w/d](https://cvchargingeurope.recruitee.com/o/project-manager-construction-4)<br>**Germany** |  | Dec 3 |
+| **Applied Information Sciences** | [Senior Project Manager](https://appliedis.wd5.myworkdayjobs.com/ais_careers/job/senior-project-manager_jr2026001480)<br>**US** · 10+ years | $137K to $207K | Dec 2 |
+| **KLDiscovery** | [Project Manager](https://ekug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/2093)<br>**US** · 6+ years | $100K to $125K | Dec 2 |
+| **Advanced Bio-Logic Solutions Corp** | [Project Manager](https://ablscorp.catsone.com/careers/9277/jobs/16878109)<br>**US** · listed in Thousand Oaks, CA · 2+ years · Contract | $42 to $48 an hour | Dec 2 |
 | **Indigrators** | [Project Manager - SAP SCM](https://indigrators.keka.com/careers/jobdetails/98903)<br>**US** · 15+ years · Temporary |  | Dec 2 |
 | **Harbor** | [Intapp Project Manager](https://boards.greenhouse.io/harborglobal/jobs/5314421007)<br>**UK** · 3+ years |  | Dec 2 |
 | **Turner & Townsend** | [Construction Program Management Manager](https://jobs.smartrecruiters.com/TurnerTownsend/744000164897650)<br>**US** · listed in Chicago, IL and 3 more · 15+ years |  | Dec 2 |
@@ -583,26 +585,9 @@ Project and program managers, coordinators and scrum masters.
 | **Centric Consulting** | [IT Project Manager - Life Sciences](https://phg.tbe.taleo.net/phg02/ats/careers/requisition.jsp?cws=38&org=CENTCONS&rid=7020)<br>**Country not stated** · 5+ years · Temporary |  | Dec 2 |
 | **Milo's Tea Company, Inc.** | [Commercia­lization Project Manager](https://drinkmilos.wd1.myworkdayjobs.com/drinkmilos/job/remote---al/commercialization-project-manager_jr-2026-2119)<br>**US (Alabama)** · 5+ years |  | Dec 2 |
 | **Anchor Bridge Consulting** | [Senior Civil/​Structural Engineer - Construction Project Manager](https://anchorbridgeconsulting.zohorecruit.com/jobs/Careers/849764000001811001/Senior-CivilStructural-Engineer-Construction-Project-Manager)<br>**Country not stated** · 7+ years |  | Dec 2 |
-| **WellHive** | [Director of Program Management Office](https://wellhive.applytojob.com/apply/Ag0KbAVecI/Director-Of-Program-Management-Office)<br>**Country not stated** · 10+ years |  | Dec 2 |
-| **Applied Information Sciences** | [Senior Project Manager](https://appliedis.wd5.myworkdayjobs.com/ais_careers/job/senior-project-manager_jr2026001480)<br>**US** · 10+ years | $137K to $207K | Dec 2 |
-| **KLDiscovery** | [Project Manager](https://ekug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/2093)<br>**US** · 6+ years | $100K to $125K | Dec 2 |
-| **Advanced Bio-Logic Solutions Corp** | [Project Manager](https://ablscorp.catsone.com/careers/9277/jobs/16878109)<br>**US** · listed in Thousand Oaks, CA · 2+ years · Contract | $42 to $48 an hour | Dec 2 |
-| **SimpsonSc­arborough LLC** | [Senior Project Manager (Contract-to-Hire)](https://simpsonscarborough.bamboohr.com/careers/175)<br>**US** · listed in Alexandria, VA · 5+ years · Temporary | $40 to $60 an hour | Dec 1 |
-| **Net at Work** | [Sage X3 Project Manager](https://ats.rippling.com/netatwork/jobs/f6b3e327-81eb-4509-9d66-59c196246481)<br>**US** · 4+ years | $115K to $120K | Dec 1 |
-| **Cushman & Wakefield** | [Sr Project Manager](https://cw.wd1.myworkdayjobs.com/external/job/flexible-location-usa/sr-project-manager_r345541)<br>**US** · listed in Tampa, FL · 7+ years | $98K to $115K | Dec 1 |
-| **University of Notre Dame Mendoza College of Business** | [Grants Program Manager](https://jobs.smartrecruiters.com/UniversityOfNotreDame/3743990017162836)<br>**US** · listed in Notre Dame, IN · 5+ years | $70K to $100K | Dec 1 |
-| **FreedomCare** | [State Licensure & Accredi­tations Program Manager](https://freedomcare.com/jobs/8214410003?gh_jid=8214410003)<br>**Country not stated** · 3+ years | $68K to $80K | Dec 1 |
-| **Voyager Technologies** | [IT Project Manager](https://boards.greenhouse.io/voyagertechnologiesinc/jobs/4521941009)<br>**US** · 5+ years | $105K to $185K | Dec 1 |
-| **Magna Tech Website Job Board** | [Consultant - Project Manager](https://magnatech.io/technology-careers?gh_jid=4742477005)<br>**Canada** | $75K to $80K | Dec 1 |
-| **Terrestris LLC** | [Worldwide Logistics Support Program Manager](https://terrestris-global-solutions.breezy.hr/p/8f4534304c2001-worldwide-logistics-support-program-manager)<br>**US** · listed in Washington, DC | $110K to $130K | Dec 1 |
 | **ICON plc** | [Clinical System Support Project Manager](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/poland-gdansk/clinical-system-support-project-manager_jr165081)<br>**Poland** · listed in Gdańsk and 1 more · 3+ years |  | Dec 2 |
 | **Dover** | [Engineering Project Manager - Packaging & Automation](https://dover.wd103.myworkdayjobs.com/dover/job/manchester-manchester-uk/project-manager_jr103195)<br>**UK** · listed in Manchester · 5+ years |  | Dec 2 |
 | **MMS Holdings Inc.** | [Project Manager II - Regulatory Submissions (Remote - US)](https://mmsholdingsinc.applytojob.com/apply/QJaGm1Iyrl/Project-Manager-II-Regulatory-Submissions-Remote-US)<br>**US** · 5+ years |  | Dec 2 |
-| **Mitsubishi Electric Power Products, Inc.** | [Field Project Manager II](https://meppi.clearcompany.com/careers/jobs/ebf5c509-38f4-728a-3d4c-a50a1fd60c1a?source=CJB-0)<br>**US** · up to 25% travel · 3+ years |  | Dec 1 |
-| **Convergint** | [Program Manager (Hyperscale Accounts-Global Cloud & Data Centers) Americas](https://convergint.wd501.myworkdayjobs.com/gbl/job/remote-chicago-il/program-manager--hyperscale-accounts-global-cloud---data-centers--americas_r-1202)<br>**US** · listed in Chicago, IL · 5+ years |  | Dec 1 |
-| **CoVolt Power** | [Engineering Project Manager](https://recruiting.ultipro.com/SIG1007SGEN/JobBoard/1d63bc67-2233-4c90-b4e5-2ebdcffb3021/OpportunityDetail?opportunityId=100b9cd0-a566-419f-83f1-de11aade68a7)<br>**US** |  | Dec 1 |
-| **Workana** | [Regional Program Manager (Telecommu­nications)](https://apply.workable.com/j/3B060BBA2D)<br>**Latin America** · 5+ years · Contract |  | Dec 1 |
-| **Aledade** | [Program Manager, Strategy & Operations (Remote)](https://jobs.lever.co/aledade/430e3661-5722-42dc-857a-2f5a2a48ac3a)<br>**US** · 5+ years |  | Dec 1 |
-| **Thermo Fisher Scientific** | [Sr. Project Manager - FSP](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-bulgaria/sr-project-manager--fsp_r-01373159-1)<br>**UK, Bulgaria, Romania and 5 more** · listed in Sofia · 8+ years |  | Dec 1 |
+| **WellHive** | [Director of Program Management Office](https://wellhive.applytojob.com/apply/Ag0KbAVecI/Director-Of-Program-Management-Office)<br>**Country not stated** · 10+ years |  | Dec 2 |
 
 [Back to all remote jobs](../README.md)

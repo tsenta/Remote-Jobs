@@ -1,0 +1,80 @@
+name: Update
+
+on:
+  # GitHub starts a scheduled run only a few times a day in most accounts, so each run also starts the next one (the job
+  # "next"). This schedule starts it all again when that chain has ever stopped.
+  schedule:
+    - cron: '14,47 * * * *'
+  workflow_dispatch:
+    inputs:
+      allow_shorter:
+        description: Publish the list even when it is less than half as long as the one here
+        type: boolean
+        default: false
+
+permissions: {}
+
+jobs:
+  update:
+    if: github.repository == 'tsenta/Remote-Jobs'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: update
+    permissions:
+      contents: write
+    outputs:
+      started: ${{ steps.clock.outputs.started }}
+    steps:
+      - name: Note the time
+        id: clock
+        run: echo "started=$(date +%s)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Fetch the pages
+        run: python3 .github/update.py
+        env:
+          ALLOW_SHORTER: ${{ inputs.allow_shorter }}
+
+      - name: Commit what changed
+        run: |
+          git add --all -- '*.md'
+          if git diff --cached --quiet; then
+            echo 'No change.'
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit --quiet --message 'Update jobs'
+          git push
+
+  next:
+    needs: update
+    if: ${{ !cancelled() && github.repository == 'tsenta/Remote-Jobs' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      # Only the newest run waits to start the next one.
+      group: next
+      cancel-in-progress: true
+    permissions:
+      actions: write
+    environment:
+      # Its wait timer (Settings > Environments) is the pause before the next update, and holds no machine.
+      name: hourly
+      deployment: false
+    steps:
+      - name: Start the next update
+        run: |
+          now=$(date +%s)
+          if [ $((now - ${STARTED:-$now})) -lt 900 ]; then
+            echo 'The environment "hourly" has no wait timer, so the schedule starts the next update.'
+            exit 0
+          fi
+          for pause in 0 30 120 300; do
+            sleep "$pause"
+            if gh workflow run update.yml --repo "$GITHUB_REPOSITORY"; then exit 0; fi
+          done
+          exit 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STARTED: ${{ needs.update.outputs.started }}

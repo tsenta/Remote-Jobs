@@ -4,7 +4,7 @@
 
 Even the low end of the pay in the posting is $100,000 a year or more. Other currencies are turned into dollars.
 
-**6,114 jobs** from the last 30 days, the 1,999 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 6.
+**5,987 jobs** from the last 30 days, the 1,940 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 5.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,6 +12,21 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
+| **Coinbase** | [Senior Technical Program Manager, CDP & Coinbase for Agents](https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111)<br>**US** · 5+ years | $149K to $175K | Dec 12 |
+| **Twilio** | [Machine Learning Engineer L3](https://jobs.twilio.com/careers/job/1099557675238)<br>**US** · 5+ years | $159K to $211K | Dec 12 |
+| **Twilio** | [Machine Learning Engineer L2](https://jobs.twilio.com/careers/job/1099557675240)<br>**US** · 5+ years | $131K to $193K | Dec 12 |
+| **General Dynamics Information Technology** | [Product Systems Engineer Sr. Principal](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/product-systems-engineer-sr-principal_rq233525-1)<br>**US** · up to 25% travel · 10+ years | $140K to $190K | Dec 12 |
+| **Backblaze** | [VP, Solutions Engineering](https://boards.greenhouse.io/backblaze/jobs/5509255008)<br>**US** · 10+ years | $245K to $280K | Dec 11 |
+| **Optum** | [Principal Cloud Field Architect - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2401058&lang=en)<br>**US** · 10+ years | $135K to $231K | Dec 11 |
+| **Censys** | [Senior Detection and Deception Engineer, Applied AI, Intelligence](https://boards.greenhouse.io/censys/jobs/8982830002)<br>**US or Canada** · 7+ years | $167K to $221K | Dec 11 |
+| **Overflow** | [Sr. Engineering Manager, Platform](https://jobs.ashbyhq.com/overflow/63dcfc48-bc78-4376-99e8-99bdb69f9f28)<br>**US** · 8+ years | $136K to $220K | Dec 11 |
+| **Muon Space** | [Senior Technical Program Manager - Commercial Payloads](https://boards.greenhouse.io/muonspace/jobs/5325132007)<br>**US** · 5+ years | $155K to $220K | Dec 11 |
+| **Nvidia** | [DSX Delivery Technical Program Manager](https://nvidia.eightfold.ai/careers/job/893399249486)<br>**US (California)** · 15+ years | $255K to $488K | Dec 11 |
+| **Spring Health** | [Lead IT Innovations Engineer](https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/e5fb50c8-cb9f-4013-98ae-a718ba3e644e)<br>**US** | $147K to $164K | Dec 11 |
+| **Pair Team** | [Principal Product Manager](https://boards.greenhouse.io/pairteam/jobs/8984293002)<br>**US** · 7+ years | $225K to $260K | Dec 11 |
+| **EarnIn** | [Senior Product Manager (Payroll)](https://boards.greenhouse.io/earnin/jobs/8458857)<br>**US** · 4+ years | $184K to $225K | Dec 11 |
+| **BigPanda** | [Senior Technical Program Manager](https://jobs.gem.com/bigpanda/am9icG9zdDrPgV6cUshLDlfzZFzXZZgM)<br>**US** · 6+ years | $162K to $190K | Dec 11 |
+| **Axos Bank** | [Lead, AI Offensive Security Engineer](https://axos.wd5.myworkdayjobs.com/axos/job/hq---san-diego-ca/lead--ai-offensive-security-engineer_jr6116)<br>**US** · listed in San Diego, CA · 8+ years | $120K to $200K | Dec 11 |
 | **Visionary Integration Profess­ionals** | [UFT Senior Test Automation Engineer](https://trustvip.clearcompany.com/careers/jobs/05cb3a93-0ccd-c774-20e0-d6c7e860b88f?source=CJB-0)<br>**US** · 6+ years | $65 to $75 an hour | Dec 11 |
 | **Guidehouse** | [ServiceNow Senior Developer](https://guidehouse.wd1.myworkdayjobs.com/external/job/us---remote-any-location/servicenow-senior-developer_47239)<br>**US** · up to 25% travel · 6+ years | $106K to $176K | Dec 11 |
 | **American Arbitration Association** | [Senior Product Analyst, NYSI](https://adr.wd504.myworkdayjobs.com/externalcareers/job/new-york-ny/senior-product-analyst--nysi_r-100163)<br>**US** · 4+ years | $117K to $146K | Dec 11 |
@@ -81,6 +96,9 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **HYPR** | [Senior Software Engineer - AgentPass](https://www.hypr.com/open-positions?gh_jid=8981817002)<br>**US** · 7+ years | $150K to $180K | Dec 11 |
 | **Fetch** | [Senior Engineering Manager, Surfaces](https://jobs.gem.com/fetch/am9icG9zdDrd6Bie4Yb2UzQ5QJTE1ZsO)<br>**US** · 3+ years | $212K to $249K | Dec 11 |
 | **Coterie Insurance** | [Principal Architect](https://ats.rippling.com/coterie-careers/jobs/4ba6ceab-62f9-490e-aa2e-9327fef2c1af)<br>**US** · 9+ years | $195K to $230K | Dec 11 |
+| **MOCA Systems, Inc.** | [Principal DevOps Engineer](https://mocasystems.applytojob.com/apply/7jXAc0s5P3/Principal-DevOps-Engineer)<br>**US** · 7+ years | $145K to $170K | Dec 11 |
+| **Formati­vGroup, LLC** | [Business Analyst - Salesforce](https://boards.greenhouse.io/formativgroup/jobs/4546998009)<br>**US (some states)** · 5+ years | $100K to $130K | Dec 11 |
+| **Accellor** | [Senior Software Engineer - Frontend/​Full Stack](https://jobs.gem.com/accellor/am9icG9zdDr9n62DKgKBGDHs5gG2-p33)<br>**US** · 5+ years | $120K to $140K | Dec 11 |
 | **American Arbitration Association** | [Senior Product Manager, NYSI](https://adr.wd504.myworkdayjobs.com/externalcareers/job/new-york-ny/senior-product-manager--nysi_r-100164)<br>**US** · 7+ years | $127K to $158K | Dec 11 |
 | **Censys** | [Senior Staff Frontend Engineer](https://boards.greenhouse.io/censys/jobs/8983324002)<br>**US or Canada** · 15+ years | $210K to $260K | Dec 11 |
 | **Zeta Global** | [Senior QA Engineer, Data Analytics](https://boards.greenhouse.io/zetaglobal/jobs/6290630004)<br>**US** | $160K to $180K | Dec 11 |
@@ -96,11 +114,13 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Nvidia** | [Senior Vulnera­bility Management Engineer](https://nvidia.eightfold.ai/careers/job/893398258481)<br>**US (California)** · 6+ years | $173K to $416K | Dec 11 |
 | **Temporal Technologies** | [Manager, Platform Architecture](https://jobs.ashbyhq.com/temporal/b69a5cca-fc99-40a0-92f8-6f8616369a8e)<br>**US** · 7+ years | $165K to $217K | Dec 11 |
 | **World Wide Technology Holding, LLC** | [Principal Architect - HPC & AI (NVidia Ecosystem)](https://myjobs.adp.com/wwtexternalcareersite/cx/job-details?reqId=5001241732500)<br>**US** · 10+ years | $215K to $245K | Dec 11 |
+| **Optum** | [VP of Product- Risk, Quality & Afforda­bility - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2407281&lang=en)<br>**US** · up to 25% travel · 10+ years | $200K to $344K | Dec 11 |
 | **Zeta Global** | [Senior Full Stack Engineer](https://boards.greenhouse.io/zetaglobal/jobs/6290616004)<br>**US** · 10+ years | $170K to $190K | Dec 11 |
 | **Censys** | [Staff FinOps Engineer](https://boards.greenhouse.io/censys/jobs/8982898002)<br>**US or Canada** · 10+ years | $208K to $264K | Dec 11 |
 | **Blue Acorn iCi** | [Lead AEM Product Owner](https://infosys.wd103.myworkdayjobs.com/blueacorn_careers/job/remote---united-states/lead-aem-product-owner_req-0000000247)<br>**US** · 8+ years | $150K to $180K | Dec 11 |
 | **CrowdStrike** | [Principal Consultant, Cloud Incident Response (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/principal-consultant--cloud-incident-response--remote-_r31165)<br>**US** | $140K to $200K | Dec 11 |
 | **General Dynamics Information Technology** | [Senior MS Power Platform Engineer/​Adminis­trator](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/senior-ms-power-platform-engineer-administrator_rq233867)<br>**US** · 12+ years | $128K to $173K | Dec 11 |
+| **Optum** | [Sr Manager, Technical Product Management- Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2400700&lang=en)<br>**US** · 5+ years | $113K to $193K | Dec 11 |
 | **Zeta Global** | [Lead Full Stack Engineer](https://boards.greenhouse.io/zetaglobal/jobs/6290587004)<br>**US** · 10+ years | $190K to $230K | Dec 11 |
 | **CrowdStrike** | [Incident Response Principal Consultant (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/incident-response-principal-consultant--remote-_r31168)<br>**US** · up to 30% travel | $140K to $200K | Dec 11 |
 | **Zeta Global** | [Senior Frontend Engineer](https://boards.greenhouse.io/zetaglobal/jobs/6290563004)<br>**US** · 8+ years | $170K to $190K | Dec 11 |
@@ -108,10 +128,6 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Zeta Global** | [Senior Data Scientist](https://boards.greenhouse.io/zetaglobal/jobs/6290551004)<br>**US** | $150K to $160K | Dec 11 |
 | **CrowdStrike** | [Incident Response Sr. Consultant - Weekend Shift Team (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/incident-response-sr-consultant---weekend-shift-team--remote-_r31172)<br>**US** · up to 30% travel | $115K to $165K | Dec 11 |
 | **Zeta Global** | [Senior Data Engineer](https://boards.greenhouse.io/zetaglobal/jobs/6290539004)<br>**US** · 5+ years | $160K to $175K | Dec 11 |
-| **MOCA Systems, Inc.** | [Principal DevOps Engineer](https://mocasystems.applytojob.com/apply/7jXAc0s5P3/Principal-DevOps-Engineer)<br>**US** · 7+ years | $145K to $170K | Dec 11 |
-| **Formati­vGroup, LLC** | [Business Analyst - Salesforce](https://boards.greenhouse.io/formativgroup/jobs/4546998009)<br>**US (some states)** · 5+ years | $100K to $130K | Dec 11 |
-| **Optum** | [VP of Product- Risk, Quality & Afforda­bility - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2407281&lang=en)<br>**US** · up to 25% travel · 10+ years | $200K to $344K | Dec 11 |
-| **Accellor** | [Senior Software Engineer - Frontend/​Full Stack](https://jobs.gem.com/accellor/am9icG9zdDr9n62DKgKBGDHs5gG2-p33)<br>**US** · 5+ years | $120K to $140K | Dec 11 |
 | **Purdue University** | [Purdue Global Data Architect / Data Engineer - Temporary Support \| Remote, Grant-Funded Position](https://career8.successfactors.com/career?career_job_req_id=45347&career_ns=job_listing&company=purdueuniv&rcm_site_locale=en_US)<br>**US** · 5+ years · Contract | $138 an hour | Dec 10 |
 | **Zing Health Holdings Inc** | [Manager, Quality & Stars Analytics](https://recruiting.paylocity.com/recruiting/jobs/Details/4727280/3f063a23-f88b-4c56-9243-66bc39eb97f6)<br>**US (Illinois)** · 7+ years | $125K to $155K | Dec 10 |
 | **Invoca** | [Site Reliability Engineer I/II](https://careers.kula.ai/invoca/70687)<br>**US** · listed in California and 5 more · 1+ years | $127K to $173K | Dec 10 |
@@ -122,6 +138,7 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **SentinelOne** | [Senior Staff Application Security Engineer, AI Security](https://www.sentinelone.com/jobs?gh_jid=8222197003)<br>**US** · 10+ years | $144K to $238K | Dec 10 |
 | **Wrapbook** | [Senior Product Manager II, Payroll Calculation & Experience (Remote, USA / Canada)](https://jobs.ashbyhq.com/wrapbook/045e722c-082d-4cec-8b91-4476c2e5f56b)<br>**US or Canada** · 5+ years | $157K to $242K | Dec 10 |
 | **Guardant Health** | [Partnership Integration Sr. Product Manager](https://gh.wd1.myworkdayjobs.com/gh/job/remote---open-position-usa/partnership-integration-sr-product-manager_r-101625-1)<br>**US** · up to 25% travel · 8+ years | $154K to $212K | Dec 10 |
+| **Optum** | [Sr. Director of Product Management, AI & Product Office - Remote in Houston. TX](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2404957&lang=en)<br>**US, near Houston, TX** · up to 25% travel · 7+ years | $159K to $273K | Dec 10 |
 | **Mindgrub** | [Quality Assurance Manual Tester (contract)](https://boards.greenhouse.io/mindgrub/jobs/8232231003?gh_jid=8232231003)<br>**US** · listed in Baltimore, MD · 2+ years · Contract | $50 to $60 an hour | Dec 10 |
 | **GitLab** | [Senior Backend Engineer](https://boards.greenhouse.io/gitlab/jobs/8952874002)<br>**US** | $139K to $235K | Dec 10 |
 | **Vimo** | [Telecom Engineer](https://www.paycomonline.net/v4/ats/web.php/portal/2E727AF600C4769254B0A3364169E514/jobs/557258)<br>**US** · 4+ years | $130K to $150K | Dec 10 |
@@ -186,32 +203,31 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Kimberly-Clark** | [Automation Technical Leader, Blue Yonder WMS](https://kimberlyclark.wd1.myworkdayjobs.com/global/job/usa-remote/automation-technical-leader--blue-yonder-wms_888632-2)<br>**US** · 5+ years | $106K to $131K | Dec 10 |
 | **Dana-Farber Cancer Institute** | [Senior Workday Security Adminis­trator](https://danafarber.wd5.myworkdayjobs.com/dana-farber/job/boston-job-posting-location/senior-workday-security-administrator_jr-9877-1)<br>**US** · listed in Boston, MA · 5+ years | $136K to $153K | Dec 10 |
 | **Affirm** | [Staff Machine Learning Engineer (Credit Interna­tional ML)](https://boards.greenhouse.io/affirm/jobs/8231491003)<br>**UK** · also [Spain](https://boards.greenhouse.io/affirm/jobs/8231488003) · 8+ years | £142K to £190K | Dec 10 |
-| **Optum** | [Sr Manager, Technical Product Management- Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2400700&lang=en)<br>**US** · 5+ years | $113K to $193K | Dec 11 |
-| **TaskRay** | [Director of Product](https://jobs.ashbyhq.com/taskray/72aaa5cb-9aef-427b-888d-6225a337062e)<br>**US** · 4+ years | $190K to $220K | Dec 10 |
-| **SentinelOne** | [Staff Application Security Engineer, AI Security](https://www.sentinelone.com/jobs?gh_jid=8222146003)<br>**US** · 6+ years | $144K to $198K | Dec 10 |
-| **CDW** | [Managing Advisory Consultant - ServiceNow](https://cdw.wd5.myworkdayjobs.com/careers/job/remote--usa/managing-advisory-consultant---servicenow_r26_00003487)<br>**US** · 7+ years | $128K to $193K | Dec 10 |
-| **Axon** | [Senior Electrical Engineer, RF & Wireless Hardware (Chip-Down Design) \| Remote-Eligible or Relocation...](https://boards.greenhouse.io/axon/jobs/8232193003)<br>**US (North Dakota)** · also [US](https://boards.greenhouse.io/axon/jobs/8232192003), [US (Florida)](https://boards.greenhouse.io/axon/jobs/8232190003) · up to 40% travel · 7+ years | $113K to $171K | Dec 10 |
-| **Omada Health** | [Technical Program Manager, Data](https://boards.greenhouse.io/omadahealth/jobs/8464628)<br>**US** · 5+ years | $136K to $196K | Dec 10 |
-| **Engine** | [Senior Product Manager, Content](https://boards.greenhouse.io/engine/jobs/8230027003)<br>**Country not stated** · 6+ years | $154K to $213K | Dec 10 |
-| **CVS Health** | [Principal Software Development Engineer - iOS](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/il---work-from-home/principal-software-development-engineer---ios_r1115215)<br>**US** · 10+ years | $144K to $288K | Dec 10 |
-| **Dropbox** | [Principal Product Manager, Dropbox Agent Cloud](https://jobs.dropbox.com/listing/8469734?gh_jid=8469734)<br>**Canada** · 10+ years | C$196K to C$266K | Dec 10 |
-| **Twilio** | [Staff Platform Engineer](https://boards.greenhouse.io/twilio/jobs/8400404)<br>**US** · 8+ years | $175K to $232K | Dec 10 |
-| **Capital One** | [Site Reliability Engineer 5, Shopping Tech (Remote - Eligible)](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/mclean-va/site-reliability-engineer-5--shopping-tech--remote---eligible-_r1007351)<br>**US** · listed in McLean, VA · 10+ years | $230K to $262K | Dec 10 |
-| **HHA eXchange** | [Principal Software AI Engineer - Integrations](https://jobs.lever.co/hhaexchange/a03a17ce-6771-4d20-b2d2-2d81ece9ffe9)<br>**US (some time zones)** · 8+ years | $165K to $180K | Dec 10 |
-| **Optum** | [Sr. Director of Product Management, AI & Product Office - Remote in Houston. TX](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2404957&lang=en)<br>**US, near Houston, TX** · up to 25% travel · 7+ years | $159K to $273K | Dec 10 |
-| **Axon** | [Principal Wireless Systems Architect, Radio Frequency (RF) \| Remote-Eligible or Relocation Assistance Provided](https://boards.greenhouse.io/axon/jobs/8232191003)<br>**US (Florida)** · also [US](https://boards.greenhouse.io/axon/jobs/8232186003) · up to 40% travel · 10+ years | $137K to $211K | Dec 10 |
-| **Engine** | [Senior Product Manager, API](https://boards.greenhouse.io/engine/jobs/8229810003)<br>**Country not stated** · 6+ years | $181K to $251K | Dec 10 |
-| **Twilio** | [Senior Platform Engineer](https://boards.greenhouse.io/twilio/jobs/8400397)<br>**US** · 5+ years | $145K to $192K | Dec 10 |
-| **Engine** | [Head of Product, Growth](https://boards.greenhouse.io/engine/jobs/8017121003)<br>**Country not stated** · 10+ years | $270K to $350K | Dec 10 |
-| **Engine** | [Head of Product, Travel](https://boards.greenhouse.io/engine/jobs/8198911003)<br>**Country not stated** · 10+ years | $270K to $350K | Dec 10 |
-| **Engine** | [Senior Product Manager, Identity & Trust](https://boards.greenhouse.io/engine/jobs/8229916003)<br>**Country not stated** · 5+ years | $154K to $213K | Dec 10 |
-| **Engine** | [Sr. Product Manager, Travel Programs Data Products](https://boards.greenhouse.io/engine/jobs/8222764003)<br>**Country not stated** · 8+ years | $181K to $213K | Dec 10 |
 | **Netlify** | [Senior Software Engineer (Accounts and Access)](https://boards.greenhouse.io/buildwithus/jobs/8980947002)<br>**Country not stated** | $148K to $180K | Dec 10 |
 | **0x** | [Senior Smart Contract Engineer](https://jobs.ashbyhq.com/0x/2e757d9e-0ecc-4720-a505-c632360fe54f)<br>**US** | $175K to $280K | Dec 10 |
 | **Everpure** | [Regional Partner Solutions Architect, Central](https://boards.greenhouse.io/purestorage/jobs/8448120)<br>**US** · listed in Minnesota and 1 more · 8+ years | $176K to $215K | Dec 10 |
 | **DoorLoop** | [Director of Product Growth](https://jobs.ashbyhq.com/doorloop/99fe986c-35ec-4f54-abe1-b4dd200c2222)<br>**US** · 10+ years | $200K | Dec 10 |
 | **PingCAP** | [Principal Product Manager - Database](https://boards.greenhouse.io/pingcap/jobs/4546054009)<br>**US** · 8+ years | $200K to $290K | Dec 10 |
 | **Mondelez Interna­tional** | [Platform Manager - IAM NHI](https://mdlz.wd3.myworkdayjobs.com/external/job/remote-worker---new-jersey-usa/platform-manager---iam-nhi_r-182782)<br>**US** · listed in New Jersey · 7+ years | $122K to $168K | Dec 10 |
+| **TaskRay** | [Director of Product](https://jobs.ashbyhq.com/taskray/72aaa5cb-9aef-427b-888d-6225a337062e)<br>**US** · 4+ years | $190K to $220K | Dec 10 |
+| **SentinelOne** | [Staff Application Security Engineer, AI Security](https://www.sentinelone.com/jobs?gh_jid=8222146003)<br>**US** · 6+ years | $144K to $198K | Dec 10 |
+| **CDW** | [Managing Advisory Consultant - ServiceNow](https://cdw.wd5.myworkdayjobs.com/careers/job/remote--usa/managing-advisory-consultant---servicenow_r26_00003487)<br>**US** · 7+ years | $128K to $193K | Dec 10 |
+| **Axon** | [Senior Electrical Engineer, RF & Wireless Hardware (Chip-Down Design) \| Remote-Eligible or Relocation...](https://boards.greenhouse.io/axon/jobs/8232193003)<br>**US (North Dakota)** · also [US](https://boards.greenhouse.io/axon/jobs/8232192003), [US (Florida)](https://boards.greenhouse.io/axon/jobs/8232190003) · up to 40% travel · 7+ years | $113K to $171K | Dec 10 |
+| **Omada Health** | [Technical Program Manager, Data](https://boards.greenhouse.io/omadahealth/jobs/8464628)<br>**US** · 5+ years | $136K to $196K | Dec 10 |
+| **CVS Health** | [Principal Software Development Engineer - iOS](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/il---work-from-home/principal-software-development-engineer---ios_r1115215)<br>**US** · 10+ years | $144K to $288K | Dec 10 |
+| **Engine** | [Senior Product Manager, API](https://boards.greenhouse.io/engine/jobs/8229810003)<br>**Country not stated** · 6+ years | $181K to $251K | Dec 10 |
+| **Dropbox** | [Principal Product Manager, Dropbox Agent Cloud](https://jobs.dropbox.com/listing/8469734?gh_jid=8469734)<br>**Canada** · 10+ years | C$196K to C$266K | Dec 10 |
+| **Twilio** | [Staff Platform Engineer](https://boards.greenhouse.io/twilio/jobs/8400404)<br>**US** · 8+ years | $175K to $232K | Dec 10 |
+| **Capital One** | [Site Reliability Engineer 5, Shopping Tech (Remote - Eligible)](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/mclean-va/site-reliability-engineer-5--shopping-tech--remote---eligible-_r1007351)<br>**US** · listed in McLean, VA · 10+ years | $230K to $262K | Dec 10 |
+| **HHA eXchange** | [Principal Software AI Engineer - Integrations](https://jobs.lever.co/hhaexchange/a03a17ce-6771-4d20-b2d2-2d81ece9ffe9)<br>**US (some time zones)** · 8+ years | $165K to $180K | Dec 10 |
+| **Mondelez Interna­tional** | [Platform Engineer - IAM NHI](https://mdlz.wd3.myworkdayjobs.com/external/job/remote-worker---new-jersey-usa/platform-engineer---iam-nhi_r-182784)<br>**US** · listed in New Jersey · 4+ years | $109K to $150K | Dec 10 |
+| **Axon** | [Principal Wireless Systems Architect, Radio Frequency (RF) \| Remote-Eligible or Relocation Assistance Provided](https://boards.greenhouse.io/axon/jobs/8232191003)<br>**US (Florida)** · also [US](https://boards.greenhouse.io/axon/jobs/8232186003) · up to 40% travel · 10+ years | $137K to $211K | Dec 10 |
+| **Engine** | [Head of Product, Growth](https://boards.greenhouse.io/engine/jobs/8017121003)<br>**Country not stated** · 10+ years | $270K to $350K | Dec 10 |
+| **Twilio** | [Senior Platform Engineer](https://boards.greenhouse.io/twilio/jobs/8400397)<br>**US** · 5+ years | $145K to $192K | Dec 10 |
+| **Mondelez Interna­tional** | [Security Infrast­ructure Engineer](https://mdlz.wd3.myworkdayjobs.com/external/job/remote-worker---alabama-usa/security-infrastructure-engineer_r-182550)<br>**US** · listed in Ohio City · 6+ years | $122K to $168K | Dec 10 |
+| **Engine** | [Head of Product, Travel](https://boards.greenhouse.io/engine/jobs/8198911003)<br>**Country not stated** · 10+ years | $270K to $350K | Dec 10 |
+| **Engine** | [Senior Product Manager, Identity & Trust](https://boards.greenhouse.io/engine/jobs/8229916003)<br>**Country not stated** · 5+ years | $154K to $213K | Dec 10 |
+| **Engine** | [Sr. Product Manager, Travel Programs Data Products](https://boards.greenhouse.io/engine/jobs/8222764003)<br>**Country not stated** · 8+ years | $181K to $213K | Dec 10 |
 | **Engine** | [Senior Product Manager, Omni](https://boards.greenhouse.io/engine/jobs/8229778003)<br>**Country not stated** · 5+ years | $154K to $213K | Dec 9 |
 | **Coinbase** | [Lead Analyst, Insider Threat](https://www.coinbase.com/careers/positions/8439393?gh_jid=8439393)<br>**US** · 8+ years | $194K to $228K | Dec 9 |
 | **Donorbox** | [Solutions Architect](https://boards.greenhouse.io/donorbox/jobs/4753795005)<br>**US** · 4+ years | $100K | Dec 9 |
@@ -288,7 +304,12 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **insights­oftware** | [Director of DevOps/​Cloudops](https://magnitudesoftware.wd1.myworkdayjobs.com/external/job/usa---north-carolina---raleigh/director-of-devops-cloudops_req001451)<br>**US** · listed in Raleigh, NC · 10+ years | $184K to $231K | Dec 9 |
 | **All Your BI** | [Data Engineering Manager](https://allyourbi.recruitee.com/o/data-engineering-manager)<br>**Germany** | €92 to €105 an hour | Dec 9 |
 | **CDW** | [Principal Solutions Architect - Platform Engineering](https://cdw.wd5.myworkdayjobs.com/careers/job/remote--usa/principal-solutions-architect---platform-engineering_r26_00003632)<br>**US** · 10+ years | $159K to $231K | Dec 9 |
-| **Mondelez Interna­tional** | [Platform Engineer - IAM NHI](https://mdlz.wd3.myworkdayjobs.com/external/job/remote-worker---new-jersey-usa/platform-engineer---iam-nhi_r-182784)<br>**US** · listed in New Jersey · 4+ years | $109K to $150K | Dec 10 |
+| **iFIT** | [Director, Digital Analytics, Experime­ntation, & Automation](http://www.ifit.com/careers?gh_jid=4544287009)<br>**US** · 8+ years | $150K | Dec 9 |
+| **Pearson** | [Senior Specialist, Product Management](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26744)<br>**US** · 4+ years | $110K to $130K | Dec 9 |
+| **Reed.co.uk** | [Head of Business Systems](https://reed.wd3.myworkdayjobs.com/reed_in_partnership_careers/job/rinp-remote-working/head-of-business-systems_jr10007328)<br>**UK** · Temporary | £80K to £90K | Dec 9 |
+| **Grafana Labs** | [AI Staff Application Security Engineer \| Germany \| Remote](https://boards.greenhouse.io/grafanalabs/jobs/6285000004)<br>**Germany** | €128K to €160K | Dec 9 |
+| **Affirm** | [Senior Software Engineer, Backend (Identity Interna­tional)](https://boards.greenhouse.io/affirm/jobs/8229177003)<br>**UK** · 4+ years | £120K to £168K | Dec 9 |
+| **Lexitas** | [NetSuite Adminis­trator](https://jobs.dayforcehcm.com/en-US/lexitas/LEXITAS/jobs/2907)<br>**US** · listed in Houston, TX · 5+ years | $125K | Dec 9 |
 | **Nvidia** | [Senior Security Engineer - NVIDIA Mission Control](https://nvidia.eightfold.ai/careers/job/893399196708)<br>**US** · also [US (California)](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-remote/senior-security-engineer---nvidia-mission-control_jr2031337) · 8+ years | $173K to $416K | Dec 9 |
 | **Coinbase** | [Site Reliability Engineer - Client Platform](https://www.coinbase.com/careers/positions/8460910?gh_jid=8460910)<br>**US** · 3+ years | $152K to $179K | Dec 9 |
 | **Prosci** | [Principal, Security Architect - United States](https://apply.workable.com/j/0E1063509C)<br>**US** · 7+ years | $150K to $190K | Dec 9 |
@@ -297,22 +318,17 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Dropbox** | [Staff Infrast­ructure Software Engineer, Tigris Agent Cloud](https://jobs.dropbox.com/listing/8469718?gh_jid=8469718)<br>**Canada** · also [US](https://jobs.dropbox.com/listing/8469714?gh_jid=8469714) · 12+ years | C$205K to C$277K | Dec 9 |
 | **EY** | [Cyber - SOAR (Security Orchest­ration, Automation and Response) Engineer - Senior - Consulting](https://career5.successfactors.eu/career?career_job_req_id=1744582&career_ns=job_listing&company=EYHRISPRD1&rcm_site_locale=en_US)<br>**US or UK** · listed in New York, NY and 78 more · 2+ years | $126K to $210K | Dec 9 |
 | **MatX** | [Design Verification Engineer - SoC](https://jobs.ashbyhq.com/matx/10b3e231-d535-44af-8f43-9447ce5508c2)<br>**US** | $160K to $600K | Dec 9 |
-| **CVS Health** | [Staff Software Development Engineer - Application Architecture](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/nj---work-from-home/staff-software-development-engineer---application-architecture_r1124931)<br>**US (New Jersey)** · 10+ years | $130K to $261K | Dec 9 |
 | **YipitData** | [Senior Security Operations Analyst](https://boards.greenhouse.io/yipitdata/jobs/8407696)<br>**US** · 5+ years | $175K | Dec 9 |
+| **CVS Health** | [ServiceNow Platform Product Owner](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/ct---work-from-home/servicenow-platform-product-owner_r1108808)<br>**US** · listed in Atlanta, GA · 7+ years | $130K to $261K | Dec 9 |
 | **Ensono** | [Manager, AI Ops & Platform Engineering](https://ensono.com/company/careers/jobs-board?gh_jid=4761224005)<br>**US, UK or India** · 7+ years | $156K to $210K | Dec 9 |
 | **NBCUniversal** | [Staff Software Engineer (Python, Azure, Enterprise AI Agents)](https://jobs.smartrecruiters.com/NBCUniversal3/744000166239571)<br>**US** · listed in Universal City, CA · 7+ years | $130K to $170K | Dec 9 |
-| **Mondelez Interna­tional** | [Security Infrast­ructure Engineer](https://mdlz.wd3.myworkdayjobs.com/external/job/remote-worker---alabama-usa/security-infrastructure-engineer_r-182550)<br>**US** · listed in Ohio City · 6+ years | $122K to $168K | Dec 10 |
+| **Grafana Labs** | [AI Staff Application Security Engineer \| Spain \| Remote](https://boards.greenhouse.io/grafanalabs/jobs/6283240004)<br>**Spain** | €110K to €137K | Dec 9 |
 | **Coinbase** | [Staff Software Engineer, Data Platform](https://www.coinbase.com/careers/positions/8243697?gh_jid=8243697)<br>**US** · 8+ years | $218K to $257K | Dec 9 |
 | **Prosci** | [Microsoft 365 Senior Specialist Engineer - United States](https://apply.workable.com/j/12678553B5)<br>**US** · 6+ years | $100K to $130K | Dec 9 |
 | **EY** | [FSO - Tech Consulting - TSD - Life Insurance Technology SPM Technical Architect - Manager](https://career5.successfactors.eu/career?career_job_req_id=1762300&career_ns=job_listing&company=EYHRISPRD1&rcm_site_locale=en_US)<br>**US or UK** · listed in Boston, MA and 78 more · 10+ years | $128K to $257K | Dec 9 |
-| **CVS Health** | [ServiceNow Platform Product Owner](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/ct---work-from-home/servicenow-platform-product-owner_r1108808)<br>**US** · listed in Atlanta, GA · 7+ years | $130K to $261K | Dec 9 |
 | **Ensono** | [Platform Engineer, AI Ops](https://ensono.com/company/careers/jobs-board?gh_jid=4761230005)<br>**US, UK or Poland** · 5+ years | $107K to $152K | Dec 9 |
-| **iFIT** | [Director, Digital Analytics, Experime­ntation, & Automation](http://www.ifit.com/careers?gh_jid=4544287009)<br>**US** · 8+ years | $150K | Dec 9 |
-| **Pearson** | [Senior Specialist, Product Management](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26744)<br>**US** · 4+ years | $110K to $130K | Dec 9 |
-| **Reed.co.uk** | [Head of Business Systems](https://reed.wd3.myworkdayjobs.com/reed_in_partnership_careers/job/rinp-remote-working/head-of-business-systems_jr10007328)<br>**UK** · Temporary | £80K to £90K | Dec 9 |
-| **Grafana Labs** | [AI Staff Application Security Engineer \| Germany \| Remote](https://boards.greenhouse.io/grafanalabs/jobs/6285000004)<br>**Germany** | €128K to €160K | Dec 9 |
-| **Affirm** | [Senior Software Engineer, Backend (Identity Interna­tional)](https://boards.greenhouse.io/affirm/jobs/8229177003)<br>**UK** · 4+ years | £120K to £168K | Dec 9 |
-| **Lexitas** | [NetSuite Adminis­trator](https://jobs.dayforcehcm.com/en-US/lexitas/LEXITAS/jobs/2907)<br>**US** · listed in Houston, TX · 5+ years | $125K | Dec 9 |
+| **Grafana Labs** | [AI Staff Application Security Engineer \| Ireland \| Remote](https://boards.greenhouse.io/grafanalabs/jobs/6284998004)<br>**Ireland** | €137K to €172K | Dec 9 |
+| **Grafana Labs** | [AI Staff Application Security Engineer \| UK \| Remote](https://boards.greenhouse.io/grafanalabs/jobs/6283238004)<br>**UK** | £121K to £152K | Dec 9 |
 | **Invaluable** | [Senior Backend Engineer](https://invaluable.applytojob.com/apply/Sm0wcsoPYD/Senior-Backend-Engineer)<br>**US** · 5+ years | $160K to $175K | Dec 8 |
 | **Subway** | [US Remote - Guest Engineering - Dir- Guest Engineering, Mobile & Web](https://us-3.fountain.com/subway/apply/us-remote-guest-engineering-dir-guest-engineering-mobile-web)<br>**US** · 10+ years | $185K to $231K | Dec 8 |
 | **Life360** | [Staff Technical Program Manager (AI Native)](https://boards.greenhouse.io/life360/jobs/8977552002)<br>**US or Canada** · 10+ years | $113K to $209K | Dec 8 |
@@ -374,6 +390,7 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Bertelsmann** | [Senior Developer, .NET/C#, Penguin Random House (Open to Remote)](https://jobsearch.createyourowncareer.com/PRH_US/job/New-York-Senior-Developer%2C-_NETC%2C-Penguin-Random-House-%28Open-to-Remote%29/1464377833)<br>**US** · listed in New York and 1 more · 5+ years | $130K to $150K | Dec 8 |
 | **Pivotal Health** | [Staff Infrast­ructure Engineer](https://jobs.ashbyhq.com/pivotal-health/ccef17d0-772c-40ab-941b-3da95e1a96b8)<br>**US** · 5+ years | $190K to $205K | Dec 8 |
 | **General Motors** | [Staff Software Systems Engineer - Autonomous Vehicles Validation Confidence](https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/sunnyvale-california-united-states-of-america/staff-software-systems-engineer---autonomous-vehicles-validation-confidence_jr-202624455)<br>**US** · listed in Sunnyvale, CA · 8+ years | $189K to $291K | Dec 8 |
+| **LineLeap** | [Senior Software Engineer](https://ats.rippling.com/lineleap/jobs/a49e06ea-8ad4-4da5-bc35-93d253c79457)<br>**US** · listed in New York, NY · 4+ years | $200K to $300K | Dec 8 |
 | **Twilio** | [Senior/Staff Engineer - Agent Shield](https://jobs.twilio.com/careers/job/1099557575349)<br>**US** | $145K to $258K | Dec 8 |
 | **Pindrop** | [Senior Security Governance Analyst](https://boards.greenhouse.io/pindropsecurity/jobs/8416548)<br>**US** · 5+ years | $105K to $127K | Dec 8 |
 | **Walker & Dunlop** | [Senior Network Engineer](https://walkerdunlop.wd1.myworkdayjobs.com/wd/job/remote---usa/senior-network-engineer_req-2030)<br>**US** · up to 25% travel · 7+ years | $135K to $150K | Dec 8 |
@@ -385,7 +402,8 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Shields Health Solutions Holdings, LLC.** | [Senior Learning Management System Adminis­trator](https://boards.greenhouse.io/shieldshealthsolutions/jobs/8221296003)<br>**Country not stated** · 5+ years | $105K to $115K | Dec 8 |
 | **ClassLink** | [Agentic Data Engineer, IC3](https://recruiting.paylocity.com/recruiting/jobs/Details/4717540/13331849-87b2-4cc9-a4bf-5880f11fe8ab)<br>**US** · 5+ years | $120K to $135K | Dec 8 |
 | **Help Scout** | [Sr. Solutions Engineer](https://jobs.ashbyhq.com/helpscout/7d4370c5-7757-474d-b94f-f57f0ee1ebf3)<br>**US** · 5+ years | $172K to $180K | Dec 8 |
-| **Grafana Labs** | [AI Staff Application Security Engineer \| Spain \| Remote](https://boards.greenhouse.io/grafanalabs/jobs/6283240004)<br>**Spain** | €110K to €137K | Dec 9 |
+| **Northrop Grumman** | [Principal Procore Adminis­trator](https://ngc.eightfold.ai/careers/job/1340075743937)<br>**US** · up to 25% travel · 5+ years | $118K to $177K | Dec 8 |
+| **CareFirst** | [Product & Engineering Supervisor (Remote)](https://carefirstcareers.ttcportals.com/jobs/18532946)<br>**US** · 3+ years | $102K to $210K | Dec 8 |
 | **Bigcommerce** | [Senior Software Engineer (Scala)](https://bigcommerce.wd12.myworkdayjobs.com/commerce/job/united-states---remote/senior-software-engineer--scala-_jr102798)<br>**US** · 5+ years | $116K to $195K | Dec 8 |
 | **Zuora** | [Customer Solution Engineer, Zuora + Workday Financial Management (FINS)](https://boards.greenhouse.io/zuora/jobs/8460558?gh_jid=8460558)<br>**US** · 7+ years | $110K to $193K | Dec 8 |
 | **Revvity** | [Senior Software Development Engineer (Scala 2/3 FP, Spark, SQL/RDB, AI/Agentic Development) - Remote US/EST](https://revvity.wd103.myworkdayjobs.com/external/job/us-remote---ma/senior-software-development-engineer--scala-2-3-fp--spark--sql-rdb--ai-agentic-development----remote-us-est_jr-046013)<br>**US** · 5+ years | $118K to $140K | Dec 8 |
@@ -397,10 +415,6 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Reddit** | [Senior Android Engineer, Android Platform](https://boards.greenhouse.io/reddit/jobs/8318903)<br>**US** · 5+ years | $191K to $267K | Dec 8 |
 | **NICE Systems** | [Solution Engineer](https://boards.eu.greenhouse.io/nice/jobs/5072754101?gh_jid=5072754101)<br>**US** | $110K to $140K | Dec 8 |
 | **CACI** | [DevSecOps Engineer - ICAM](https://caci.eightfold.ai/careers/job/1443154978814)<br>**US** · up to 25% travel · 12+ years | $115K to $252K | Dec 8 |
-| **Grafana Labs** | [AI Staff Application Security Engineer \| Ireland \| Remote](https://boards.greenhouse.io/grafanalabs/jobs/6284998004)<br>**Ireland** | €137K to €172K | Dec 9 |
-| **Grafana Labs** | [AI Staff Application Security Engineer \| UK \| Remote](https://boards.greenhouse.io/grafanalabs/jobs/6283238004)<br>**UK** | £121K to £152K | Dec 9 |
-| **Northrop Grumman** | [Principal Procore Adminis­trator](https://ngc.eightfold.ai/careers/job/1340075743937)<br>**US** · up to 25% travel · 5+ years | $118K to $177K | Dec 8 |
-| **CareFirst** | [Product & Engineering Supervisor (Remote)](https://carefirstcareers.ttcportals.com/jobs/18532946)<br>**US** · 3+ years | $102K to $210K | Dec 8 |
 | **Intus Care, Inc.** | [AI Forward Engineer](https://jobs.ashbyhq.com/intus/581a77c3-e828-4b75-b445-a9fad11055fd)<br>**US** · 8+ years | $179K to $210K | Dec 7 |
 | **Gainsight** | [Product Manager, AI Scaled Customer Success](https://jobs.ashbyhq.com/gainsight/c36f7d67-51a3-470d-8d3b-8a5f41855846)<br>**US (Tennessee)** · 10+ years | $220K to $250K | Dec 7 |
 | **Commence** | [Solution Architect](https://recruiting.paylocity.com/recruiting/jobs/Details/4716353/9900928c-281f-44fc-acbb-7eefed2c4e24)<br>**US** · listed in Virginia Beach, VA · 5+ years | $150K to $180K | Dec 7 |
@@ -485,12 +499,12 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **SitusAMC** | [Lead Site Reliability Engineer - Gen AI Team - Remote](https://situsamc.wd1.myworkdayjobs.com/situsamc/job/remote/lead-site-reliability-engineer---gen-ai-team---remote_jr03283)<br>**US** · 8+ years | $150K to $180K | Dec 7 |
 | **Agero** | [Principal DevOps Engineer](https://www.agero.com/available-jobs?gh_jid=8940992002)<br>**US** · 7+ years | $180K to $215K | Dec 7 |
 | **Westinghouse Electric Company, LLC** | [Senior Manager, Supply Chain Analytics & Technology](https://career4.successfactors.com/career?career_job_req_id=36287&career_ns=job_listing&company=WestinghouseP&rcm_site_locale=en_US)<br>**US** · listed in Cranberry Township, PA · 10+ years | $126K to $158K | Dec 7 |
+| **Partnerize** | [Site Reliability Engineer (Remote - US, Eastern Time)](https://partnerize.com/company/jobs?gh_jid=8226561003)<br>**US (some states)** | $105K to $115K | Dec 7 |
 | **Amplify** | [Product Manager, 6-12 Core Math](https://jobs.ashbyhq.com/amplify/8d82bf99-5226-4d08-adfb-b722f02a06e1)<br>**US** · 5+ years | $125K to $140K | Dec 7 |
 | **Meridianlink** | [Sr. GTM Systems Architect](https://jobs.ashbyhq.com/meridianlink/6767b6b6-e6a2-4d43-b2a6-fafa9e35e851)<br>**US** · 10+ years | $126K to $197K | Dec 7 |
 | **Armstrong World Industries** | [Machine Learning Engineer](https://career4.successfactors.com/career?career_job_req_id=45897&career_ns=job_listing&company=Armstrong&rcm_site_locale=en_US)<br>**US** · 4+ years | $115K to $145K | Dec 7 |
 | **Gridunity** | [Senior Cloud Engineer](https://jobs.ashbyhq.com/gridunity/f9e550c5-3cc3-4fa5-898b-fc029127eaa4)<br>**US** · 5+ years | $138K to $170K | Dec 7 |
 | **Agile Defense** | [Software Engineer III](https://jobs.lever.co/agile-defense/0c06216a-c9f8-49c4-928d-6931cbbfd04e)<br>**US** · 5+ years | $110K to $120K | Dec 7 |
-| **Partnerize** | [Site Reliability Engineer (Remote - US, Eastern Time)](https://partnerize.com/company/jobs?gh_jid=8226561003)<br>**US (some states)** | $105K to $115K | Dec 7 |
 | **UFG Insurance** | [Product Owner](https://recruiting2.ultipro.com/UNI1092UFCC/JobBoard/25af2729-2f58-49d2-85e2-908a41d9535e/OpportunityDetail?opportunityId=97275812-5247-4bc1-8781-601c7d716f10)<br>**US** · 3+ years | $103K to $136K | Dec 6 |
 | **MCA Connect** | [Microsoft Data & AI Senior Consultant](https://jobs.lever.co/mcaconnect/33682889-afb4-4eb0-8873-57717777b313)<br>**US** · up to 25% travel · 5+ years | $110K to $145K | Dec 6 |
 | **Ammortal** | [Senior Frontend Engineer](https://apply.workable.com/j/3CFF8D0AB9)<br>**US** · listed in Austin, TX | $154K to $186K | Dec 6 |
@@ -564,6 +578,13 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Gradient AI** | [Senior Advisor, Health Analytics](https://boards.greenhouse.io/gradientai/jobs/8225509003)<br>**US** · 5+ years | $125K to $175K | Dec 4 |
 | **Climavision** | [Data Platform Engineer](https://climavision.breezy.hr/p/19906d44038a-data-platform-engineer)<br>**US** · 2+ years | $100K to $130K | Dec 4 |
 | **Fortra** | [Sr. Product Manager](https://fortra.wd12.myworkdayjobs.com/fortracareers/job/united-states/sr-product-manager_r26-0543)<br>**US** · 5+ years | $135K to $175K | Dec 4 |
+| **Centric Software** | [Principal Software Engineer](https://centricsoftware.wd501.myworkdayjobs.com/centric/job/campbell-ca/principal-software-engineer_jr468)<br>**US or Canada** · listed in Campbell, CA · 10+ years | $160K to $170K | Dec 4 |
+| **Arcadia** | [Manager, Infrast­ructure and Site Reliability](https://ats.rippling.com/arcadiacareers/jobs/66a8afdd-6bf0-43b2-9315-dc3ec743bd75)<br>**US** · 8+ years | $130K to $180K | Dec 4 |
+| **Datavant** | [Senior Machine Learning Platform Engineer](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5481046008)<br>**US** · 6+ years | $190K to $220K | Dec 4 |
+| **Medrina** | [Senior Full Stack Developer](https://portal.brightmove.com/jb.do?companyGK=49897&portalGK=40275&reqGK=27790040)<br>**US** · 10+ years | $130K | Dec 4 |
+| **Cisco** | [Senior Product Manager, Campus Switching Management Platforms (Remote)](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/san-jose-california-us/senior-product-manager--campus-switching-management-platforms---remote-_2028003-1)<br>**US** · 12+ years | $195K to $286K | Dec 4 |
+| **World Wide Technology Holding, LLC** | [Senior SOC Analyst - 3rd Shift (Mon-Fri)](https://myjobs.adp.com/wwtexternalcareersite/cx/job-details?reqId=5001241247200)<br>**US** · 3+ years | $130K to $135K | Dec 4 |
+| **FICO** | [Senior Director - Product Management - Platform Composa­bility](https://fico.wd1.myworkdayjobs.com/external/job/work-from-home-united-states/senior-director---product-management---platform-composability_32438)<br>**US** | $165K to $259K | Dec 4 |
 | **Serve Robotics** | [Staff Information Security Engineer](https://jobs.ashbyhq.com/serverobotics/8d3291c3-e8f6-4ebb-b8a2-736cfa8969bc)<br>**US or Canada** · 10+ years | $210K to $250K | Dec 4 |
 | **ArcLight Consulting** | [Senior Consultant, Oracle ERP Cloud](https://jobs.ashbyhq.com/arclight-consulting/aa3225e1-1c7a-436b-9fdc-ccd666462e1a)<br>**US or Canada** · up to 25% travel · 4+ years | $125K to $150K | Dec 4 |
 | **Twilio** | [Senior Web UX Designer](https://jobs.twilio.com/careers/job/1099557478412)<br>**US** · 6+ years | $120K to $176K | Dec 4 |
@@ -573,21 +594,18 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Affirm** | [Staff Software Engineer, Full Stack (App Experience)](https://boards.greenhouse.io/affirm/jobs/8216747003)<br>**Canada (some provinces)** · also [US](https://boards.greenhouse.io/affirm/jobs/8216745003) · 8+ years | C$181K to C$241K | Dec 4 |
 | **CVS Health** | [Principal Architect](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/work-at-home-connecticut/principal-architect_r1091636)<br>**US** · 15+ years | $144K to $288K | Dec 4 |
 | **NBCUniversal** | [Senior Data (Software) Engineer, Cyber Security](https://jobs.smartrecruiters.com/NBCUniversal3/744000165257947)<br>**US** · listed in New York, NY · 5+ years | $115K to $145K | Dec 4 |
+| **Optum** | [Sr. Director - AI/ML Engineering- Applied AI - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403066&lang=en)<br>**US** · 15+ years | $203K to $348K | Dec 4 |
+| **World Wide Technology Holding, LLC** | [Senior SOC Analyst - 3rd Shift (Weekends)](https://myjobs.adp.com/wwtexternalcareersite/cx/job-details?reqId=5001241253200)<br>**US** · 3+ years | $130K to $135K | Dec 4 |
 | **Serve Robotics** | [Staff Cloud Security Engineer](https://jobs.ashbyhq.com/serverobotics/05b97d79-b3d2-453d-b505-e5a5e20ddfa6)<br>**US or Canada** · 8+ years | $210K to $250K | Dec 4 |
 | **Twilio** | [Staff Software Engineer, Developer Success](https://boards.greenhouse.io/twilio/jobs/8447760)<br>**US** · 6+ years | $175K to $258K | Dec 4 |
 | **ECS FEDERAL LLC** | [Senior Oracle Cloud Infrast­ructure (OCI) Security & Zero Trust Architect](https://myjobs.adp.com/ecsfederal/cx/job-details?reqId=5001240390006)<br>**Country not stated** · 6+ years | $170K to $215K | Dec 4 |
 | **Affirm** | [Manager, Software Engineering (Capacity Modeling)](https://boards.greenhouse.io/affirm/jobs/8216741003)<br>**Canada (some provinces)** · 7+ years | C$181K to C$241K | Dec 4 |
+| **Optum** | [Lead AI/ML Applied Scientist - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2365547&lang=en)<br>**US** · 2+ years | $113K to $193K | Dec 4 |
 | **Serve Robotics** | [Sr. Site Reliability Engineer](https://jobs.ashbyhq.com/serverobotics/20fffc61-3b67-4c43-8999-4544110fdd23)<br>**US or Canada** · 5+ years | $171K to $215K | Dec 4 |
 | **Affirm** | [Senior Software Engineer, Backend (Interna­tional Payments)](https://boards.greenhouse.io/affirm/jobs/8201467003)<br>**UK** · 4+ years | £120K to £168K | Dec 4 |
-| **Centric Software** | [Principal Software Engineer](https://centricsoftware.wd501.myworkdayjobs.com/centric/job/campbell-ca/principal-software-engineer_jr468)<br>**US or Canada** · listed in Campbell, CA · 10+ years | $160K to $170K | Dec 4 |
-| **Arcadia** | [Manager, Infrast­ructure and Site Reliability](https://ats.rippling.com/arcadiacareers/jobs/66a8afdd-6bf0-43b2-9315-dc3ec743bd75)<br>**US** · 8+ years | $130K to $180K | Dec 4 |
-| **Datavant** | [Senior Machine Learning Platform Engineer](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5481046008)<br>**US** · 6+ years | $190K to $220K | Dec 4 |
-| **Medrina** | [Senior Full Stack Developer](https://portal.brightmove.com/jb.do?companyGK=49897&portalGK=40275&reqGK=27790040)<br>**US** · 10+ years | $130K | Dec 4 |
-| **Cisco** | [Senior Product Manager, Campus Switching Management Platforms (Remote)](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/san-jose-california-us/senior-product-manager--campus-switching-management-platforms---remote-_2028003-1)<br>**US** · 12+ years | $195K to $286K | Dec 4 |
-| **Optum** | [Sr. Director - AI/ML Engineering- Applied AI - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403066&lang=en)<br>**US** · 15+ years | $203K to $348K | Dec 4 |
-| **World Wide Technology Holding, LLC** | [Senior SOC Analyst - 3rd Shift (Mon-Fri)](https://myjobs.adp.com/wwtexternalcareersite/cx/job-details?reqId=5001241247200)<br>**US** · 3+ years | $130K to $135K | Dec 4 |
-| **FICO** | [Senior Director - Product Management - Platform Composa­bility](https://fico.wd1.myworkdayjobs.com/external/job/work-from-home-united-states/senior-director---product-management---platform-composability_32438)<br>**US** | $165K to $259K | Dec 4 |
+| **Optum** | [Lead AI/ML Engineer - Minneapolis or Chicago Preferred, Remote Considered](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2406051&lang=en)<br>**US** · 4+ years | $146K to $250K | Dec 4 |
 | **Zillow Group** | [Software Development Engineer, Big Data](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/remote-usa/software-development-engineer--big-data_p751676-1)<br>**US** · 3+ years | $132K to $223K | Dec 4 |
+| **Medrina** | [Senior Database Engineer](https://portal.brightmove.com/jb.do?companyGK=49897&portalGK=40275&reqGK=27790039)<br>**US (Illinois)** · 7+ years | $140K | Dec 4 |
 | **Future** | [Lead Security Engineer](https://boards.greenhouse.io/future/jobs/4760737005)<br>**US** · 7+ years | $200K to $250K | Dec 3 |
 | **Thatch** | [Product Manager: Brokers](https://thatch.com/jobs/5501889008?gh_jid=5501889008)<br>**US** · 4+ years | $160K to $210K | Dec 3 |
 | **BeOne** | [Associate Director, Market Access Analytics](https://beigene.wd5.myworkdayjobs.com/beigene/job/remote-us/associate-director--market-access-analytics_r38113)<br>**US** · 8+ years | $146K to $196K | Dec 3 |
@@ -650,19 +668,17 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Instructure** | [Sr. Software Engineer-1 (REMOTE)](https://jobs.ashbyhq.com/instructure/4c1d17ad-80cc-4f21-862b-002882f3558d)<br>**US** · 5+ years | $155K to $185K | Dec 3 |
 | **OneDigital** | [Group Product Manager - Remote](https://onedigital.wd504.myworkdayjobs.com/onedigital/job/remote/group-product-manager---remote_r9753)<br>**US** · 8+ years | $160K to $190K | Dec 3 |
 | **Greystar** | [Data Operations Manager](https://greystar.wd1.myworkdayjobs.com/external/job/remote-united-states/data-operations-manager_r1226_0207825)<br>**US (some states)** · 5+ years | $110K to $130K | Dec 3 |
-| **Optum** | [Lead AI/ML Applied Scientist - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2365547&lang=en)<br>**US** · 2+ years | $113K to $193K | Dec 4 |
-| **World Wide Technology Holding, LLC** | [Senior SOC Analyst - 3rd Shift (Weekends)](https://myjobs.adp.com/wwtexternalcareersite/cx/job-details?reqId=5001241253200)<br>**US** · 3+ years | $130K to $135K | Dec 4 |
-| **Medrina** | [Senior Database Engineer](https://portal.brightmove.com/jb.do?companyGK=49897&portalGK=40275&reqGK=27790039)<br>**US (Illinois)** · 7+ years | $140K | Dec 4 |
+| **Formati­vGroup, LLC** | [Senior Oracle EPM Cloud Developer - Planning (PBCS/EPBCS)](https://boards.greenhouse.io/formativgroup/jobs/4531634009)<br>**US (some states)** · 4+ years · Contract | $70 to $90 an hour | Dec 3 |
+| **Stealth Solutions** | [Salesforce Integration Developer](https://stealth-solutions-inc.careerplug.com/jobs/3719074)<br>**US** · 3+ years | $145K to $165K | Dec 3 |
+| **Lunon** | [Forward Deployed Engineer](https://jobs.ashbyhq.com/Lunon/200419ec-eb12-463a-beef-49e0175b3fee)<br>**US** | $170K to $200K | Dec 3 |
 | **Docker** | [Senior Security Engineer, Detection and Response](https://jobs.ashbyhq.com/docker/166f31aa-c1c1-4fd0-ad9d-959ee5ac121c)<br>**US, Canada, UK and 4 more** · listed in England, AR · 3+ years | €119K to €170K | Dec 3 |
 | **Reddit** | [Engineering Manager, Reddit Perspectives](https://boards.greenhouse.io/reddit/jobs/8373909)<br>**US** · 8+ years | $217K to $303K | Dec 3 |
 | **Coinbase** | [Cyber Defense & Response Engineer](https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388)<br>**US** · 2+ years | $145K to $170K | Dec 3 |
 | **Gen** | [Lead Machine Learning Engineer, Real-Time Bidding](https://jobs.ashbyhq.com/gen-digital/a5602d38-4238-41a5-aed2-e7a92389b329)<br>**US** · 10+ years | $210K to $280K | Dec 3 |
 | **Leidos** | [Senior Test Automation Engineer](https://leidos.wd5.myworkdayjobs.com/external/job/6314-remoteteleworker-us/senior-test-automation-engineer_r-00197835)<br>**US** · 6+ years | $108K to $195K | Dec 3 |
-| **Optum** | [Lead AI/ML Engineer - Minneapolis or Chicago Preferred, Remote Considered](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2406051&lang=en)<br>**US** · 4+ years | $146K to $250K | Dec 4 |
+| **Formati­vGroup, LLC** | [Solution Architect; Senior EPBCS / Oracle EPM Technical Delivery Lead](https://boards.greenhouse.io/formativgroup/jobs/4531643009)<br>**US (some states)** · 7+ years · Contract | $120 to $140 an hour | Dec 3 |
+| **Stealth Solutions** | [Document Management Developer](https://stealth-solutions-inc.careerplug.com/jobs/3719059)<br>**US** · 5+ years | $145K to $165K | Dec 3 |
 | **Reddit** | [Senior Privacy Engineer, Compliance Engineering](https://boards.greenhouse.io/reddit/jobs/8439166)<br>**US** · 5+ years | $191K to $267K | Dec 3 |
-| **Formati­vGroup, LLC** | [Senior Oracle EPM Cloud Developer - Planning (PBCS/EPBCS)](https://boards.greenhouse.io/formativgroup/jobs/4531634009)<br>**US (some states)** · 4+ years · Contract | $70 to $90 an hour | Dec 3 |
-| **Stealth Solutions** | [Salesforce Integration Developer](https://stealth-solutions-inc.careerplug.com/jobs/3719074)<br>**US** · 3+ years | $145K to $165K | Dec 3 |
-| **Lunon** | [Forward Deployed Engineer](https://jobs.ashbyhq.com/Lunon/200419ec-eb12-463a-beef-49e0175b3fee)<br>**US** | $170K to $200K | Dec 3 |
 | **Optum** | [Principal I O Engineering - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2381904&lang=en)<br>**US** · 9+ years | $113K to $193K | Dec 3 |
 | **Medrina** | [Senior QA Engineer](https://portal.brightmove.com/jb.do?companyGK=49897&portalGK=40275&reqGK=27790042)<br>**US (Illinois)** · 6+ years | $130K | Dec 3 |
 | **Dropbox** | [Senior Solutions Engineer, DBX Agent Cloud](https://jobs.dropbox.com/listing/8411560?gh_jid=8411560)<br>**US** · 6+ years | $172K to $292K | Dec 2 |
@@ -723,8 +739,9 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Chainalysis** | [Manager Engineering, Aggregation & Search](https://jobs.ashbyhq.com/chainalysis-careers/a07ed8e9-6054-4307-9ea2-e78b22baaf99)<br>**US** | $200K to $265K | Dec 2 |
 | **Affirm** | [Staff Software Engineer, Frontend (Marketing and Privacy Engineering)](https://boards.greenhouse.io/affirm/jobs/8208590003)<br>**Canada (some provinces)** · 8+ years | C$181K to C$241K | Dec 2 |
 | **RevenueCat** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6)<br>**EMEA** · 5+ years | $230K | Dec 2 |
-| **Formati­vGroup, LLC** | [Solution Architect; Senior EPBCS / Oracle EPM Technical Delivery Lead](https://boards.greenhouse.io/formativgroup/jobs/4531643009)<br>**US (some states)** · 7+ years · Contract | $120 to $140 an hour | Dec 3 |
-| **Stealth Solutions** | [Document Management Developer](https://stealth-solutions-inc.careerplug.com/jobs/3719059)<br>**US** · 5+ years | $145K to $165K | Dec 3 |
+| **UnityTec** | [Senior DevSecOps & Cloud Security Engineer](https://unitytec.catsone.com/careers/93288/jobs/16878208)<br>**Country not stated** · 5+ years · Contract | $150K to $170K | Dec 2 |
+| **insights­oftware** | [Senior Product Owner, Reporting Intelligence](https://magnitudesoftware.wd1.myworkdayjobs.com/external/job/usa---north-carolina---raleigh/senior-product-owner--reporting-intelligence_req001379)<br>**US** · listed in Raleigh, NC · 5+ years | $124K to $156K | Dec 2 |
+| **tem** | [Technical Lead](https://jobs.ashbyhq.com/tem/dab2956e-3f1a-4d7c-9ac3-8953c07660ea)<br>**UK** | £208K | Dec 2 |
 | **Reddit** | [Full-Stack Software Engineer, Signals](https://boards.greenhouse.io/reddit/jobs/8415139)<br>**US** | $191K to $267K | Dec 2 |
 | **Ping Identity** | [Senior Site Reliability Engineer](https://boards.greenhouse.io/pingidentity/jobs/8950766002)<br>**US** · 6+ years | $120K to $160K | Dec 2 |
 | **Revvity** | [Senior Full Stack Software Engineer - AI/ML & MaaS (Remote - US)](https://revvity.wd103.myworkdayjobs.com/external/job/us-remote---ma/senior-full-stack-software-engineer---ai-ml---maas--remote---us-_jr-042930)<br>**US** · 3+ years | $130K to $220K | Dec 2 |
@@ -732,88 +749,102 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Dropbox** | [Senior Product Manager, Web Experience](https://jobs.dropbox.com/listing/8430062?gh_jid=8430062)<br>**US (some states)** · 7+ years | $123K to $187K | Dec 2 |
 | **Zillow Group** | [Principal Product Manager, Quote-to-Cash](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/remote-usa/principal-product-manager--quote-to-cash_p751935)<br>**US** · 10+ years | $173K to $291K | Dec 2 |
 | **Gifthealth** | [Product Manager, Patient Portal (Patient Experience)](https://recruiting.paylocity.com/recruiting/jobs/Details/4703888/a341e991-6fa2-40f7-b961-8a5b22284904)<br>**US** · listed in Columbus, OH · 4+ years | $106K to $140K | Dec 2 |
-| **UnityTec** | [Senior DevSecOps & Cloud Security Engineer](https://unitytec.catsone.com/careers/93288/jobs/16878208)<br>**Country not stated** · 5+ years · Contract | $150K to $170K | Dec 2 |
-| **insights­oftware** | [Senior Product Owner, Reporting Intelligence](https://magnitudesoftware.wd1.myworkdayjobs.com/external/job/usa---north-carolina---raleigh/senior-product-owner--reporting-intelligence_req001379)<br>**US** · listed in Raleigh, NC · 5+ years | $124K to $156K | Dec 2 |
 | **CACI** | [Hardware ServiceNow Architect](https://caci.eightfold.ai/careers/job/1443153373785)<br>**US** · 15+ years | $115K to $252K | Dec 2 |
 | **Allied Benefit Systems** | [Director, Data Strategy and AI Readiness](https://www.paycomonline.net/v4/ats/web.php/portal/518A90CE68B712867516B5A3986512DA/jobs/276735)<br>**US** · 10+ years | $150K to $190K | Dec 2 |
-| **tem** | [Technical Lead](https://jobs.ashbyhq.com/tem/dab2956e-3f1a-4d7c-9ac3-8953c07660ea)<br>**UK** | £208K | Dec 2 |
-| **The Voleon Group** | [Senior Agentic Security Engineer](https://jobs.ashbyhq.com/voleon/132671bc-4b35-4300-ac33-310c35020907)<br>**US** · 7+ years | $240K to $270K | Dec 1 |
-| **Kovo** | [Product Manager - Growth (technical or ex-product engineer)](https://jobs.ashbyhq.com/kovo/97739dc1-3dda-416f-907d-5157dbec6af7)<br>**US** · 4+ years | $150K to $230K | Dec 1 |
-| **Nvidia** | [Senior Software Engineer - DGX Cloud Production Engineering](https://nvidia.eightfold.ai/careers/job/893395177095)<br>**US (California)** · 8+ years | $188K to $442K | Dec 1 |
-| **Ringcentral** | [Director of AI Engineering, ACE (Remote; Full Time; Multiple Openings)](https://ringcentral.wd1.myworkdayjobs.com/ringcentral_careers/job/remote-usa/director-of-ai-engineering--ace--remote--full-time--multiple-openings-_r078849)<br>**US** · 2+ years | $289K | Dec 1 |
-| **Coinbase** | [Sr. Manager, Platform and Detection Engineering](https://www.coinbase.com/careers/positions/8431808?gh_jid=8431808)<br>**US** · 12+ years | $254K to $299K | Dec 1 |
-| **Shortcut** | [Senior Product Engineer](https://shortcut.bamboohr.com/careers/42)<br>**US** · 5+ years | $150K to $195K | Dec 1 |
-| **Lockheed Martin** | [RF EMI Engineer, Staff](https://lockheedmartin.eightfold.ai/careers/job/996478246197)<br>**US** · listed in Florida · 5+ years | $121K to $224K | Dec 1 |
-| **Augment Markets** | [Software Engineer - Backend](https://app.dover.com/apply/augment-markets/fdb73293-d1d9-4811-a4d1-0cf13769f683)<br>**Country not stated** | $120K to $220K | Dec 1 |
-| **Form Health** | [Senior Data Analyst](https://boards.greenhouse.io/formhealth/jobs/5494617008)<br>**US** · 3+ years | $125K to $165K | Dec 1 |
-| **OpenSesame** | [Applied AI Engineer, Internal Automation](https://boards.greenhouse.io/opensesame/jobs/8435728?gh_jid=8435728)<br>**US** | $150K to $170K | Dec 1 |
-| **Skillable** | [Senior Product Security Engineer](https://ats.rippling.com/skillable-careers/jobs/551e886b-ebff-4f10-9a37-dc63ebaf25d5)<br>**US (some states)** · 8+ years | $140K to $170K | Dec 1 |
-| **CrowdStrike** | [Vice President, Business Technology Engineering (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/vice-president--business-technology-engineering--remote-_r30430)<br>**US** · 15+ years | $325K to $375K | Dec 1 |
-| **The Fedcap Group** | [Director, Security Engineering and Operations](https://eckb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/103829)<br>**US** · 8+ years | $175K to $205K | Dec 1 |
-| **Snowflake** | [RVP, Solution Engineering - Southwest](https://jobs.ashbyhq.com/snowflake/1a7e63f5-8805-4424-b6c8-8158f6c69f7c)<br>**US (California)** | $207K to $272K | Dec 1 |
-| **First Due** | [Senior Engineering Manager](https://boards.greenhouse.io/localitymediallcdbafirstdue/jobs/4519945009)<br>**US** | $200K | Dec 1 |
-| **Trilogy Innovations** | [Senior Software Developer (Security Clearance Required)](https://trilogyinnovations.applytojob.com/apply/ZnY83JMMHJ/Senior-Software-Developer-Security-Clearance-Required)<br>**US** · 5+ years | $140K to $144K | Dec 1 |
-| **Actionet** | [Software Engineer III (Business Intelligence/​Database Development) \| Req#4794](https://jobs.jobvite.com/actionet/job/ouO9BfwM)<br>**US** · listed in Germantown, MD · 5+ years | $106K | Dec 1 |
-| **6sense** | [VP, Product Management](https://boards.greenhouse.io/6sense/jobs/8403276?gh_jid=8403276)<br>**US** · 10+ years | $236K to $347K | Dec 1 |
-| **Twilio** | [Machine Learning Engineer 4](https://jobs.twilio.com/careers/job/1099557271272)<br>**US** · 5+ years | $212K to $312K | Dec 1 |
-| **Tebra** | [Senior Software Engineer](https://boards.greenhouse.io/tebra/jobs/4759623005)<br>**US** · 5+ years | $180K to $205K | Dec 1 |
-| **Dave** | [Senior Software Engineer, Fullstack](https://jobs.ashbyhq.com/dave/857794a6-81c9-42eb-bd68-6c2bae88d45d)<br>**US (some states)** · 4+ years | $150K to $224K | Dec 1 |
-| **Temporal Technologies** | [Director, Solutions Architecture](https://jobs.ashbyhq.com/temporal/fe3c3ac8-fa60-421c-a58f-97337480605b)<br>**US** | $215K to $283K | Dec 1 |
-| **ECS FEDERAL LLC** | [Sr. Executive Director, AI & Application Moderni­zation](https://myjobs.adp.com/ecsfederal/cx/job-details?reqId=5001239282406)<br>**Country not stated** · 20+ years | $220K to $280K | Dec 1 |
-| **Bankjoy** | [Senior Data Engineer](https://jobs.ashbyhq.com/bankjoy/7825ba08-c26e-42f8-844e-2055ee02134e)<br>**US or Canada** | C$140K to C$165K | Dec 1 |
-| **Dexcom** | [Senior Software Developer Engineer](https://dexcom.wd1.myworkdayjobs.com/dexcom/job/san-diego-california/senior-software-developer-engineer_jr122089-1)<br>**US** · listed in San Diego, CA · 5+ years | $106K to $176K | Dec 1 |
-| **BeOne** | [Director, Product & Pipeline Communi­cations, Solid Tumors](https://beigene.wd5.myworkdayjobs.com/beigene/job/remote-us/director--product---pipeline-communications--solid-tumors_r38069)<br>**US** · 10+ years | $169K to $229K | Dec 1 |
-| **Talkdesk** | [Applied AI Engineer](https://boards.greenhouse.io/talkdesk2/jobs/8400416)<br>**US** · 1+ years | $126K to $189K | Dec 1 |
-| **TrueTandem** | [Power Platform Developer/​Copilot Subject Matter Expert (SME)](https://jobs.lever.co/truetandem/13d6065a-d029-4bbd-a7e9-e0cb70e1a08f)<br>**US** · 10+ years | $135K to $155K | Dec 1 |
-| **Alteryx** | [Sr. Director, Product Management (AI)](https://alteryx.wd108.myworkdayjobs.com/alteryxcareers/job/us---remote/director--product-management--ai-_r12526)<br>**US** · 10+ years | $200K to $250K | Dec 1 |
-| **SmithRx** | [Forecasting & Trend Analytics Director](https://boards.greenhouse.io/smithrx/jobs/8967498002)<br>**US** · 8+ years | $166K to $234K | Dec 1 |
-| **FICO** | [Sr. Director - Financial Crime Product Management - Transaction Monitoring, Investi­gations & SAR Filing](https://fico.wd1.myworkdayjobs.com/external/job/work-from-home-united-states/sr-director---financial-crime-product-management---transaction-monitoring--investigations---sar-filing_32441)<br>**US** | $165K to $259K | Dec 1 |
-| **Smartsheet** | [Sr. Software Engineer II, AI Experience (Remote Eligible)](https://boards.greenhouse.io/smartsheet/jobs/8434679)<br>**US** · 7+ years | $175K to $245K | Dec 1 |
-| **Insight Enterprises, Inc.** | [Senior Field Architect - Northern CA Market](https://career4.successfactors.com/career?career_job_req_id=106189&career_ns=job_listing&company=insight&rcm_site_locale=en_US)<br>**US (California)** | $150K to $180K | Dec 1 |
-| **CDW** | [Principal Consulting Snowflake Architect](https://cdw.wd5.myworkdayjobs.com/careers/job/remote--usa/principal-consulting-snowflake-architect_r26_00003564)<br>**US** · 10+ years | $156K to $241K | Dec 1 |
-| **Diverge Health** | [AI Product Architect](http://divergehealth.org/jobs/5307114007?gh_jid=5307114007)<br>**US (some states)** · 8+ years | $190K to $210K | Dec 1 |
-| **ZenBusiness Inc.** | [Director of Engineering - Platform & Integrations](https://boards.greenhouse.io/zenbusiness/jobs/5313344007)<br>**US** | $215K to $269K | Dec 1 |
-| **n8n** | [Senior Solutions Engineer \| West Coast - Remote](https://jobs.ashbyhq.com/n8n/124a2198-cd7f-4df8-8a55-b648a8601d85)<br>**US (California)** · 6+ years | $275K to $295K | Dec 1 |
-| **Bonterra** | [EA- Forward Deployed Engineer](https://bonterra.wd1.myworkdayjobs.com/ngpvan/job/remote-united-states/ea--forward-deployed-engineer_r2026-0490-1)<br>**US** · 3+ years | $130K to $145K | Dec 1 |
-| **AlphaSense** | [Head of People AI & Automation](https://boards.greenhouse.io/alphasense/jobs/8965497002)<br>**EMEA or US** | $148K to $203K | Dec 1 |
-| **Affirm** | [Software Engineer II, Fullstack (Zero to One Labs)](https://boards.greenhouse.io/affirm/jobs/8207833003)<br>**US** · 1+ years | $146K to $225K | Dec 1 |
-| **Northrop Grumman** | [Business Capability Architect - Mission Focused](https://ngc.eightfold.ai/careers/job/1340074813455)<br>**US** · 8+ years | $161K to $241K | Dec 1 |
-| **SentiLink** | [Founding Mobile Software Engineer](https://jobs.ashbyhq.com/sentilink/0ccde7e2-654c-4a86-ab82-d74eb445582c)<br>**US** · 5+ years | $210K to $240K | Dec 1 |
-| **Juniper Square** | [Senior Product Manager, GPX](https://jobs.ashbyhq.com/junipersquare/001c1727-ca24-4a8e-beaa-2fd9e5df1d21)<br>**US** · 3+ years | $170K to $210K | Dec 1 |
-| **Pathstream** | [Senior Product Manager, Authoring](https://boards.greenhouse.io/pathstream/jobs/8221094003)<br>**US** · 5+ years | $142K to $205K | Dec 1 |
-| **Democratic Data Exchange Inc** | [Chief Product and Technology Officer](https://jobs.gusto.com/postings/democratic-data-exchange-inc-chief-product-and-technology-officer-6f9cbf9b-ea16-45cf-88b4-203c9191f95c)<br>**US** | $185K to $210K | Dec 1 |
-| **Boston Globe Media** | [Senior Full-Stack Engineer - .NET & JavaScript](https://globe.rec.pro.ukg.net/bos1501bgmp/JobBoard/3ebc7d47-2d31-4b8d-817d-db673315517a/OpportunityDetail?opportunityId=75c35564-6447-49ae-98c1-e9759d4c912f)<br>**US** · 5+ years | $115K to $140K | Dec 1 |
-| **Polymarket** | [Staff Security Engineer - Application Security](https://jobs.ashbyhq.com/polymarket/4c39c946-27cd-474b-bbc3-a6b21571a1f4)<br>**US** | $220K to $300K | Dec 1 |
-| **NBCUniversal** | [Cyber Incident Responder](https://jobs.smartrecruiters.com/NBCUniversal3/744000164610457-cyber-incident-responder)<br>**US** · listed in Orlando, FL · 5+ years | $115K to $140K | Dec 1 |
-| **Celestial Innovations Group** | [Multi-Cloud Incident Response Engineer](https://celestial-innovations-group-llc.careerplug.com/jobs/3715305)<br>**US** · listed in Washington · 5+ years | $130K to $150K | Dec 1 |
-| **Henry Schein** | [Manager, Application Management, Global EPM Cloud Systems COE](https://henryschein.wd1.myworkdayjobs.com/external_careers/job/united-states---remote/manager--application-management--global-epm-cloud-systems-coe_r136001)<br>**US** · 10+ years | $115K to $179K | Dec 1 |
-| **Veeva** | [Senior Product Manager - Medical Grants Management](https://jobs.lever.co/veeva/5c69834f-4711-4f4d-bf52-1f90cdf105b9)<br>**US or Canada (some time zones)** · listed in Boston, MA · 8+ years | $120K to $200K | Dec 1 |
-| **Ascertain** | [Senior Product Manager](https://jobs.ashbyhq.com/ascertain/e6be1760-d17e-4270-bd0b-1194926c56f7)<br>**US** · 4+ years | $160K to $205K | Dec 1 |
-| **First Gen Financial** | [DevOps Engineer](https://ats.rippling.com/first-gen-careers/jobs/29b78cfe-8540-4fa4-8445-e37b57a7c4ff)<br>**US** · listed in McLean, VA · 4+ years | $150K to $160K | Dec 1 |
-| **Mount Sinai Health System** | [Cyberse­curity AI Monitoring Analyst - Digital and Technology Partners - Remote](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3044902)<br>**US** | $120K to $180K | Dec 1 |
-| **Inovalon** | [Staff Software Engineer (Full Stack Java)](https://jobs.ashbyhq.com/Inovalon/3e71e3e3-314d-4cc6-a607-7cc4894251c9)<br>**US** · 8+ years | $152K to $195K | Dec 1 |
-| **Tines** | [Engineering Manager - Government Cloud](https://boards.greenhouse.io/tines/jobs/6275425004)<br>**US** | $215K to $230K | Dec 1 |
-| **SmartSuite** | [Senior Software Engineer (Remote)](https://ats.rippling.com/smartsuite/jobs/2f2cc3d2-baf3-4b61-88cb-ea4167bb490b)<br>**US** · 6+ years | $140K to $150K | Dec 1 |
-| **Agero** | [Senior DevOps Engineer](https://www.agero.com/available-jobs?gh_jid=8903003002)<br>**US** · 5+ years | $120K to $145K | Dec 1 |
-| **Honeycomb** | [Forward Deploy Engineer - EMEA](https://boards.greenhouse.io/honeycomb/jobs/5497620008)<br>**Ireland** · 3+ years | £96K to £109K | Dec 1 |
-| **Redhorse** | [Data Scientist](https://jobs.lever.co/redhorsecorp/cb2ca356-a7f6-4091-81b0-1c7963273af8)<br>**US** · 3+ years | $130K to $150K | Dec 1 |
-| **The Home Depot** | [Senior AI Engineer (Remote)](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/store-support-center-atlanta---9090/senior-ai-engineer--remote-_req200384)<br>**US** · listed in ATLANTA, GA · 8+ years | $100K to $250K | Dec 1 |
-| **Rain** | [Engineering Manager - Banking](https://jobs.ashbyhq.com/rain-technologies/f7bcb62b-3eb1-4743-9eb0-90a9824b1d43)<br>**US** · 7+ years | $260K to $280K | Dec 1 |
-| **Muck Rack** | [Senior Software Engineer, Search & AI](https://boards.greenhouse.io/muckrackire/jobs/8966882002)<br>**Ireland** · 5+ years | €95K to €110K | Dec 1 |
-| **Black Airplane** | [Staff Product Designer (UI/UX)](https://black-airplane.breezy.hr/p/8f03edad2d6a-staff-product-designer-ui-ux)<br>**US** · 5+ years | $108K to $131K | Dec 1 |
-| **Clarium** | [Staff Product Manager](https://jobs.ashbyhq.com/clarium/b530b339-da06-45d6-b037-aa4cdd51d1dc)<br>**US** | $150K to $190K | Dec 1 |
 | **UnityTec** | [Senior Cloud Platform & DevOps Engineer](https://unitytec.catsone.com/careers/93288/jobs/16878148)<br>**Country not stated** · 5+ years · Contract | $150K to $170K | Dec 2 |
-| **Nvidia** | [Senior Software Engineer, Core Infrast­ructure Services - DGX Cloud](https://nvidia.eightfold.ai/careers/job/893396867645)<br>**US** · 8+ years | $173K to $416K | Dec 1 |
-| **OpenSesame** | [AI Automation Engineer](https://boards.greenhouse.io/opensesame/jobs/8435659?gh_jid=8435659)<br>**US** | $150K to $170K | Dec 1 |
-| **Temporal Technologies** | [Manager, Solutions Architecture](https://jobs.ashbyhq.com/temporal/6b4e4186-d480-4e8d-8897-c068b7240d82)<br>**US (some time zones)** · 2+ years | $168K to $220K | Dec 1 |
-| **ECS FEDERAL LLC** | [AI Developer - Model Creation & Full Stack](https://myjobs.adp.com/ecsfederal/cx/job-details?reqId=5001239271200)<br>**Country not stated** · 3+ years | $130K to $145K | Dec 1 |
-| **Affirm** | [Senior Software Engineer, Fullstack (Capital Orchest­ration)](https://boards.greenhouse.io/affirm/jobs/8208580003)<br>**US** · 4+ years | $173K to $255K | Dec 1 |
-| **Mount Sinai Health System** | [Cyberse­curity AI Data Security Analyst - Digital and Technology Partners - Remote](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3044900)<br>**US** · 4+ years | $132K to $198K | Dec 1 |
-| **Affirm** | [Analytics Manager, Full Stack](https://boards.greenhouse.io/affirm/jobs/8039111003)<br>**US** · 5+ years | $195K to $280K | Dec 1 |
-| **ECS FEDERAL LLC** | [Senior Data Governance Architect](https://myjobs.adp.com/ecsfederal/cx/job-details?reqId=5001239300800)<br>**Country not stated** · 3+ years | $120K to $135K | Dec 1 |
+| **General Dynamics Information Technology** | [EHRM Clinical Change Management SME](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/ehrm-clinical-change-management-sme_rq234183)<br>**US** · up to 25% travel · 8+ years | $128K to $173K | Jan 1 |
+| **Huel** | [Head of US Quality & Food Safety](https://careers.huel.com/jobs/8942670-head-of-us-quality-food-safety)<br>**US** · listed in Salt Lake City, UT · 10+ years | $175K to $200K | Dec 31 |
+| **Zones** | [Advanced Technology Executive - New Logo Acquisition (Carolinas)](https://jobs.jobvite.com/zones/job/o7ehBfwX)<br>**US** · listed in Raleigh, NC and 4 more | $110K to $120K | Dec 31 |
+| **Thrive Market** | [Senior Food Safety & Supplier Qualifi­cation Manager](https://thrivemarketjobs.com/job_posting.html?gh_jid=4573839009&id=4573839009)<br>**US** · up to 25% travel · 6+ years | $110K to $115K | Dec 31 |
+| **AAA Auto Club Enterprises** | [Claims Unit Manager](https://ace.wd5.myworkdayjobs.com/careers/job/escondido-ca-remote/claims-unit-manager_jr202640823-1)<br>**US** · listed in Escondido, CA · 7+ years | $121K to $161K | Dec 31 |
+| **LIBERTY Dental Plan** | [Dental Director, Grievance & Appeals](https://www.paycomonline.net/v4/ats/web.php/portal/FA85C9F98D78F8540353D8E367B0B6BC/jobs/562101)<br>**US** · 10+ years | $171K to $196K | Dec 31 |
+| **MOBE** | [Marketing Automation Consultant (Contract)](https://www.appone.com/MainInfoReq.asp?R_ID=7236597&B_ID=44&fid=1&SearchScreenID=3906)<br>**Country not stated** · 6+ years · Contract | $55 to $70 an hour | Dec 31 |
+| **Habitat Health** | [Market President, California](https://boards.greenhouse.io/habitathealth/jobs/5522442008)<br>**US (California)** · up to 40% travel · 10+ years | $240K to $280K | Dec 31 |
+| **Amira Learning** | [General Manager, Studio & Story of America](https://boards.greenhouse.io/amiralearning/jobs/4573823009)<br>**US** · 10+ years | $230K to $265K | Dec 31 |
+| **Humana** | [AD, Provider Engagement](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/remote-indiana/ad--provider-engagement_r-438833-1)<br>**US (Indiana)** · 6+ years | $115K to $158K | Dec 31 |
+| **The Aspen Group** | [Director, Provider Enrollment Operations and Process Assurance](https://aspendental.wd1.myworkdayjobs.com/careers_the_aspen_group/job/remote-illinois/director--provider-enrollment-operations-and-process-assurance_r2026-015815)<br>**US (Illinois)** · 7+ years | $150K to $175K | Dec 31 |
+| **CVS Health** | [Medical Director - Ortho/Total Joint](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/ct---work-from-home/medical-director---ortho-total-joint_r1141878-1)<br>**US** · 2+ years | $174K to $375K | Dec 31 |
+| **JumpstartMD** | [Medical Director](https://ats.rippling.com/jumpstartmd-careers/jobs/3e04b9b7-dce6-4f2f-a2bd-99086815bedc)<br>**US** · 5+ years | $75 to $90 an hour | Dec 31 |
+| **SAIC** | [Senior Contracts Principal](https://saiccareers.ttcportals.com/jobs/18613403)<br>**US** · 10+ years | $120K to $160K | Dec 31 |
+| **TechInsights** | [Compliance Specialist (US Export Controls and Sanctions Compliance) - Remote USA](https://techinsights.applytojob.com/apply/g9REPpoo9O/Compliance-Specialist-US-Export-Controls-And-Sanctions-Compliance-Remote-USA)<br>**US** · 3+ years | $107K to $120K | Dec 31 |
+| **Lighthouse Lab Services** | [Controller](https://lighthouselabservices.applytojob.com/apply/jCEm1S531a/Controller)<br>**US** · 10+ years | $170K to $185K | Dec 31 |
+| **Meade Engineering** | [Electrical Engineer (PE Required)](https://boards.greenhouse.io/meadeengineeringinc/jobs/4573655009)<br>**US** · 4+ years | $117K to $146K | Dec 31 |
+| **Apollo MedFlight** | [RW Pilot - National Float - $25K Geo Modifier - $46K Retention Bonus - Company-Paid Travel - 14/14](https://secure10.saashr.com/ta/6182986.careers?ShowJob=738880641)<br>**US** | $111K | Dec 31 |
+| **Atlas Copco Group** | [Service Manager](https://career5.successfactors.eu/career?career_job_req_id=179425&career_ns=job_listing&company=atlascopcoP&rcm_site_locale=en_US)<br>**US** · 5+ years | $105K to $120K | Dec 31 |
+| **Qualcomm** | [Senior Marketing Manager, Windows Category & Surface Marketing](https://qualcomm.eightfold.ai/careers/job/446723073190)<br>**US (Washington)** · 4+ years | $170K to $255K | Dec 31 |
+| **Nvidia** | [Senior Technical Marketing Engineer, Quantum Computing Applications](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-remote/senior-technical-marketing-engineer--quantum-computing-applications_jr2032635)<br>**US (California)** · 5+ years | $139K to $312K | Dec 31 |
+| **UnitedHealth Group** | [Program Manager VACCN Dental Contract - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2394537&lang=en)<br>**US** · 4+ years | $135K to $231K | Dec 31 |
+| **Oura** | [Accounts Receivable Manager](https://boards.greenhouse.io/oura/jobs/4566150009)<br>**US (some states)** · 7+ years | $117K to $177K | Dec 31 |
+| **Klinedinst PC** | [Financial Services & Commercial Litigation Attorney (26-015)](https://klinedinstpc.applytojob.com/apply/Xt1TNtw0Sn/Financial-Services-Commercial-Litigation-Attorney-26015)<br>**US (California)** · 3+ years | $145K to $170K | Dec 31 |
+| **Exante360, Inc.** | [Marketing Director](https://www.paycomonline.net/v4/ats/web.php/portal/287C459C28BBAFB69ED671B619F5AD56/jobs/153750)<br>**US** · 10+ years | $160K to $190K | Dec 31 |
+| **Infosys** | [Senior Practice Engagement Manager](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?jobid=2255786&PageType=JobDetails&partnerid=25633&siteid=5531)<br>**US** · 14+ years | $128K to $250K | Dec 31 |
+| **Maximus** | [Director - Operations Support](https://maximus.avature.net/careers/FolderDetail?folderId=45838)<br>**US** · 10+ years | $109K to $125K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatric Nurse Practitioner (PMHNP) - New York](https://jobs.ashbyhq.com/talkiatry/51c89cd9-8f24-4987-abfa-046b82616c89)<br>**US (New York)** · 3+ years | $180K to $215K | Dec 31 |
+| **Johnson & Johnson** | [L&D Sr Specialist](https://jj.wd5.myworkdayjobs.com/jj/job/santa-clara-california-united-states-of-america/l-d-sr-specialist_r-117851-1)<br>**US** · listed in Santa Clara, CA and 1 more · 5+ years | $111K to $178K | Dec 31 |
+| **Radiology Partners** | [Remote Overnight General Radiologist - Radiology Alliance](https://radpartners.wd108.myworkdayjobs.com/radpartners_careers/job/remote---usa/remote-overnight-general-radiologist---radiology-alliance_18913-1)<br>**US** | $550K | Dec 31 |
+| **Cisco** | [Splunk Customer Success Technical Leader](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/allen-texas-us/splunk-customer-success-technical-leader_2030498)<br>**US** · listed in Allen, TX · 5+ years | $165K to $209K | Dec 31 |
+| **Dana-Farber Cancer Institute** | [Program Manager, Research Compliance](https://danafarber.wd5.myworkdayjobs.com/dana-farber/job/brookline-job-posting-location/program-manager--research-compliance_jr-9914-1)<br>**US** · listed in Brookline, MA · 7+ years | $108K to $119K | Dec 31 |
+| **Cardinal Health** | [Sr. Manager, Global Presource Sourcing](https://cardinalhealth.wd1.myworkdayjobs.com/ext/job/us-nationwide-field/sr-manager--global-presource-sourcing_20193140)<br>**US** · 10+ years | $107K to $152K | Dec 31 |
+| **O'Connell Digital Media Group** | [Head of Paid Media - 100% Remote](https://oconnelldigitalmediagroup-demo.na.teamtailor.com/jobs/768976-head-of-paid-media-100-remote)<br>**US** · 5+ years | $150K | Dec 31 |
+| **Marqeta** | [Staff Technical Recruiter](https://jobs.ashbyhq.com/marqeta-inc/c6cf59f9-f138-4b2a-ba38-f0edf095da5d)<br>**US** · 8+ years | $136K to $197K | Dec 31 |
+| **Revive** | [Founding Account Executive, Home Services & Multi-Location](https://apply.workable.com/j/EE5C7C5820)<br>**US** · 5+ years | $130K to $135K | Dec 31 |
+| **AAMC** | [Constituent Engagement Leader](https://aamc.wd5.myworkdayjobs.com/aamc/job/washington-dc/constituent-engagement-leader_10009480)<br>**US (some states)** · 8+ years | $128K to $150K | Dec 31 |
+| **Rise8** | [Senior Staff Customer Success Manager - Veterans Affairs](https://boards.greenhouse.io/rise8/jobs/5341731007)<br>**US** · up to 25% travel · 15+ years | $205K to $257K | Dec 31 |
+| **Midas Hospitality** | [VP of Hotel Operations - Midas Hospitality](https://secure2.saashr.com/ta/midas.careers?ShowJob=922902721)<br>**US** · 8+ years | $180K | Dec 31 |
+| **ManTech** | [U.S Air Force Business Development](https://careers.mantech.com/en_US/careers/JobDetail/U-S-Air-Force-Business-Development/67755)<br>**US** · up to 30% travel · 10+ years | $140K to $251K | Dec 31 |
+| **Empower Brands** | [Director of Franchise Development](https://boards.greenhouse.io/empowerbrands/jobs/5522157008)<br>**US** · 3+ years | $100K | Dec 31 |
+| **DuckDuckGo** | [Controller, Techncial Accounting](https://jobs.ashbyhq.com/duck-duck-go/290c31dd-5397-45dc-a67d-6fc96f0f2ed7)<br>**US** · 8+ years | $215K | Dec 31 |
 | **Neo4j** | [Engagement Manager, Professional Services' US (East)](https://boards.greenhouse.io/neo4j/jobs/4739249006?gh_jid=4739249006)<br>**US (some states)** · 5+ years | $120K to $165K | Dec 31 |
 | **Trace3** | [Federal Account Executive - FedCiv](https://boards.greenhouse.io/trace3/jobs/8522984?gh_jid=8522984)<br>**US** · 7+ years | $110K to $130K | Dec 31 |
 | **Hiver** | [Onboarding & Impleme­ntation Specialist](https://hiverhq.pinpointhq.com/en/postings/896a989e-4fe4-4d91-8866-ff9c48c33842)<br>**US** · 4+ years | $120K to $140K | Dec 31 |
+| **Nvidia** | [Senior Technical Marketing Engineer, Quantum Computing](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-remote/senior-technical-marketing-engineer--quantum-computing_jr2032634)<br>**US (California)** · 5+ years | $139K to $312K | Dec 31 |
+| **UnitedHealth Group** | [Dentist - Analytics Patient Safety Dental Consultant - Veterans Adminis­tration CCS - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2407977&lang=en)<br>**US** · 7+ years | $160K to $300K | Dec 31 |
+| **Klinedinst PC** | [Complex Litigation Attorney (26-013)](https://klinedinstpc.applytojob.com/apply/QXRa46bPHG/Complex-Litigation-Attorney-26013)<br>**US** · 3+ years | $145K to $170K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - California](https://jobs.ashbyhq.com/talkiatry/07699056-5b12-4600-9061-fc08c16735b1)<br>**US (California)** | $325K to $375K | Dec 31 |
+| **Rise8** | [Senior Customer Success Manager - Federal Civilian Agency](https://boards.greenhouse.io/rise8/jobs/5341704007)<br>**US** · up to 25% travel · 5+ years | $149K to $186K | Dec 31 |
+| **Klinedinst PC** | [Complex Litigation Attorney (26-009)](https://klinedinstpc.applytojob.com/apply/J2WO8ff96n/Complex-Litigation-Attorney-26009)<br>**US** · 5+ years | $165K to $190K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatric Nurse Practitioner (PMHNP) - California](https://jobs.ashbyhq.com/talkiatry/d16066fe-20d6-47d0-9378-ee561c517b35)<br>**US (California)** · listed in San Francisco, CA · 3+ years | $180K to $215K | Dec 31 |
+| **Klinedinst PC** | [Complex Litigation Attorney (26-014)](https://klinedinstpc.applytojob.com/apply/yXD0CeSRF7/Complex-Litigation-Attorney-26014)<br>**US (California)** · 3+ years | $145K to $170K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Virginia](https://jobs.ashbyhq.com/talkiatry/a499a1f0-0394-4487-83fb-d0420f9c16b3)<br>**US (Virginia)** · 3+ years | $180K to $215K | Dec 31 |
+| **Klinedinst PC** | [Complex Litigation Attorney (26-018)](https://klinedinstpc.applytojob.com/apply/XRC8ARCldL/Complex-Litigation-Attorney-26018)<br>**US** · 8+ years | $185K to $215K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Iowa](https://jobs.ashbyhq.com/talkiatry/b881ea08-e6e8-4040-89ae-70fc6eae898e)<br>**US (Iowa)** · 3+ years | $180K to $215K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Rhode Island](https://jobs.ashbyhq.com/talkiatry/98dc5136-e405-4ca9-ad92-4c378c2ea6ba)<br>**US (Rhode Island)** · 3+ years | $180K to $215K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Maine](https://jobs.ashbyhq.com/talkiatry/953216a2-cc41-4c5b-ab86-fa408f067e69)<br>**US (Maine)** · 3+ years | $180K to $215K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Massach­usettes](https://jobs.ashbyhq.com/talkiatry/fe2d0737-b271-42fe-9f7d-87f5d6505210)<br>**US (Massach­usetts)** · 3+ years | $180K to $215K | Dec 31 |
+| **Talkiatry** | [Senior Growth Marketing Manager, Offline/​Emerging Channels](https://jobs.ashbyhq.com/talkiatry/f91a8c84-8cd4-41fd-8355-d17df606cd50)<br>**US** · 5+ years | $150K to $185K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Vermont](https://jobs.ashbyhq.com/talkiatry/694fe8c1-da41-456c-823e-03b98ad729c9)<br>**US (Vermont)** · 3+ years | $180K to $215K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Oregon](https://jobs.ashbyhq.com/talkiatry/f6b0caed-d8d2-40f9-93ce-2987deede8d4)<br>**US (Oregon)** · 3+ years | $180K to $215K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatric Nurse Practitioner (PMHNP) - South Dakota](https://jobs.ashbyhq.com/talkiatry/6906e6ec-d928-44a7-82ab-39b7bd7d01c7)<br>**US (South Dakota)** · 3+ years | $180K to $215K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Kentucky](https://jobs.ashbyhq.com/talkiatry/294c57b0-e985-413e-8a6c-43129eda139b)<br>**US (Kentucky)** · 3+ years | $180K to $215K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Minnesota](https://jobs.ashbyhq.com/talkiatry/5837ff55-1804-4399-8f22-65a818c0226d)<br>**US (Minnesota)** · 3+ years | $180K to $215K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Nevada](https://jobs.ashbyhq.com/talkiatry/4c868d59-a5fc-4da3-8a12-c05aa060e80d)<br>**US (Nevada)** · 3+ years | $180K to $215K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Idaho](https://jobs.ashbyhq.com/talkiatry/45c7ebba-da31-4bea-a4df-0a398776a4de)<br>**US (Idaho)** · 4+ years | $180K to $215K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatric Nurse Practitioner (PMHNP) - New Hampshire](https://jobs.ashbyhq.com/talkiatry/589000cb-a364-4788-8b9b-0c8d7f7ff063)<br>**US (New Hampshire)** · 4+ years | $180K to $215K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Connecticut](https://jobs.ashbyhq.com/talkiatry/4ce3b902-9cca-49a5-ab8a-d3aa8650c2a8)<br>**US (Connecticut)** · 3+ years | $180K to $215K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Montana](https://jobs.ashbyhq.com/talkiatry/fdb39d96-9c22-4a13-9b68-5a4980298a23)<br>**US (Montana)** · 3+ years | $180K to $215K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Wisconsin](https://jobs.ashbyhq.com/talkiatry/5f7c03b1-0390-42ae-b392-89b5a54d4d6e)<br>**US (Wisconsin)** · 3+ years | $180K to $215K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Vermont](https://jobs.ashbyhq.com/talkiatry/941986fa-c85a-4695-bf70-6bda5422c107)<br>**US (Vermont)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Washington](https://jobs.ashbyhq.com/talkiatry/e07cbc48-d753-41de-847a-3cdbfd91aa98)<br>**US (Washington)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Washington, D.C.](https://jobs.ashbyhq.com/talkiatry/d402f928-7aad-48b4-9587-cec5d9337c3b)<br>**US (District of Columbia)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Tennessee](https://jobs.ashbyhq.com/talkiatry/e7fc3ecf-43e3-4c75-a674-3450d533fd74)<br>**US (Tennessee)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Missouri](https://jobs.ashbyhq.com/talkiatry/a4a83459-cbc3-448f-889b-6aed07a0f215)<br>**US (Missouri)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - South Carolina](https://jobs.ashbyhq.com/talkiatry/2cf7a025-c3db-4410-b33c-51293ef296c4)<br>**US (South Carolina)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - North Carolina](https://jobs.ashbyhq.com/talkiatry/94df70c4-ef6b-48f1-8ae8-18b75adfb271)<br>**US (North Carolina)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Colorado](https://jobs.ashbyhq.com/talkiatry/85378f9a-dc92-41ba-a127-6be54cd444e8)<br>**US (Colorado)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Nebraska](https://jobs.ashbyhq.com/talkiatry/49f1a268-7ae0-4c42-93ef-7caf7f89f507)<br>**US (Nebraska)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Mississippi](https://jobs.ashbyhq.com/talkiatry/f74aa601-ffa9-4bb1-a2da-59737d22968c)<br>**US (Mississippi)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Iowa](https://jobs.ashbyhq.com/talkiatry/5575f912-0b43-43de-ad07-57d60500336d)<br>**US (Iowa)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Arkansas](https://jobs.ashbyhq.com/talkiatry/e280ad9c-6a0b-437d-aefe-0d0dde85a196)<br>**US (Arkansas)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - North Dakota](https://jobs.ashbyhq.com/talkiatry/7feb02bf-3d03-4d6d-8a9b-1df660116d3a)<br>**US (North Dakota)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Montana](https://jobs.ashbyhq.com/talkiatry/03fbdc79-66c9-413c-96e7-d5d6c5673663)<br>**US (Montana)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Wyoming](https://jobs.ashbyhq.com/talkiatry/7a0e0e49-3eef-4630-afb3-18aea688061e)<br>**US (Wyoming)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Alaska](https://jobs.ashbyhq.com/talkiatry/2e5070dd-9bbc-45e9-98b4-e91bc27e4d5c)<br>**US (Alaska)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Connecticut](https://jobs.ashbyhq.com/talkiatry/6bda0ead-b63c-4e18-bb47-11691d897baf)<br>**US (Connecticut)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Georgia](https://jobs.ashbyhq.com/talkiatry/1c7ea7ef-1e38-4955-863f-fa666b2f9602)<br>**US (Georgia)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Oklahoma](https://jobs.ashbyhq.com/talkiatry/a102711b-4261-4aec-b68c-ab7ee21c33c2)<br>**US (Oklahoma)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Idaho](https://jobs.ashbyhq.com/talkiatry/df553907-05cc-4690-8f90-74004f226cb2)<br>**US (Idaho)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Hawaii](https://jobs.ashbyhq.com/talkiatry/066c2e97-4e81-4bdc-ab90-afd6a7dd639f)<br>**US (Hawaii)** | $325K to $375K | Dec 31 |
+| **Talkiatry** | [Remote Psychiatrist (MD/DO) - Deleware](https://jobs.ashbyhq.com/talkiatry/6b32415b-ffc5-4073-94b6-be4626b096b3)<br>**US (Delaware)** | $325K to $375K | Dec 31 |
 | **Optiv** | [Director, Total Rewards \| Remote, USA](https://optiv.wd5.myworkdayjobs.com/optiv_careers/job/denver-colorado/director--total-rewards_2026-14288)<br>**US** · 10+ years | $153K to $204K | Dec 30 |
 | **Wisepath Financial Group** | [Enterprise Account Executive - Life Sciences](https://wisepathgroup.applytojob.com/apply/FociMhCf9Q/Enterprise-Account-Executive-Life-Sciences)<br>**US** | $130K to $150K | Dec 30 |
 | **Gas Technology Institute** | [Project Manager III/IV - (Fully Remote - California)](https://recruiting.ultipro.com/gas1003/JobBoard/6eb19b1f-4963-9bbd-eff5-d321e7265519/OpportunityDetail?opportunityId=9157213f-6961-40e6-9e16-b86e33cd5c3a)<br>**US (California)** · listed in Des Plaines, IL · 5+ years | $130K to $160K | Dec 30 |
@@ -845,12 +876,10 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **RGA Reinsurance Company** | [Director, Change Management & Communi­cations](https://rgare.wd1.myworkdayjobs.com/careers/job/remote-missouri-united-states-of-america/director--change-management---communications_j29745-1)<br>**US (Missouri)** · 8+ years | $107K to $159K | Dec 30 |
 | **Sutter Health** | [Nurse Practitioner, PATH Program](https://sutterhealth.wd1.myworkdayjobs.com/sh/job/sacramento/nurse-practitioner--path-program_r-150311)<br>**US** · listed in Sacramento, CA · 5+ years | $186K to $260K | Dec 30 |
 | **Engine** | [Sr. Revenue Enablement Manager](https://boards.greenhouse.io/engine/jobs/8243962003)<br>**Country not stated** · 4+ years | $116K to $160K | Dec 30 |
-| **DZYNE Technologies** | [Engineering Fellow - Flight Sciences](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0843a56f5018444553020079d&id=8a7887a1a2397e2501a2c8af4b74127d)<br>**US** · listed in Irvine, CA | $220K to $255K | Dec 30 |
 | **Harmonic** | [Digital Marketing Specialist](https://egmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260185)<br>**US** · listed in Chicago, IL · 3+ years | $105K to $115K | Dec 30 |
 | **NYU Grossman School of Medicine** | [ED Radiologist Remote Faculty Position: Evenings Only](https://apply.interfolio.com/199638)<br>**Country not stated** | $400K to $550K | Dec 30 |
 | **Built In** | [Enterprise Account Manger](https://boards.greenhouse.io/builtin/jobs/8522591)<br>**US** · listed in Chicago · 7+ years | $100K to $115K | Dec 30 |
 | **Ledgebrook** | [Senior Accountant](https://www.comeet.com/jobs/ledgebrook/D9.006/senior-accountant/E9.77A)<br>**US or Canada** · 5+ years | $130K to $150K | Dec 30 |
-| **Monogram Health** | [Remote Cardiologist](https://apply.workable.com/j/60F67290FE)<br>**US (Georgia)** | $291K to $381K | Dec 30 |
 | **Bidgely** | [CMO - Chief Marketing Officer](https://jobs.ashbyhq.com/bidgely-inc/2af8ffdd-eb4a-4ea0-a280-3ccfd0d71f29)<br>**US** | $225K to $250K | Dec 30 |
 | **Outmarket AI** | [Marketing Engineer](https://jobs.ashbyhq.com/outmarket/c50d5ea0-d4a3-4f53-a6e9-4073ecec2177)<br>**US** · 5+ years | $166K to $185K | Dec 30 |
 | **Cision** | [Sr. People Partner](https://job-boards.eu.greenhouse.io/cision/jobs/5090196101)<br>**US** · 6+ years | $105K to $110K | Dec 30 |
@@ -903,6 +932,7 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Impiricus** | [Group Account Director, Client Services](https://boards.greenhouse.io/impiricus/jobs/5510354008)<br>**US** · 8+ years | $168K to $225K | Dec 30 |
 | **Sprezzatura Management Consulting** | [Salesforce Release Manager](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1e214623-c126-4ee7-a61f-d40253fd1123&jobId=28084)<br>**US** · 5+ years | $110K to $130K | Dec 30 |
 | **Artemis** | [Field Marketing Manager](https://jobs.ashbyhq.com/artemis/d0a041d5-6416-4d0a-a110-d5d3a5efd32d)<br>**Country not stated** · 4+ years | $180K to $220K | Dec 30 |
+| **Riipen** | [Director of Partnerships, US Higher-Education Sales (US - Remote)](https://riipen.pinpointhq.com/en/postings/3195af96-e6ec-4acd-8bbd-0b3e92a9f1c5)<br>**US** | $135K to $250K | Dec 30 |
 | **Unrivaled Teamwear** | [Sourcing Manager](https://secure5.saashr.com/ta/spomgmt.careers?ShowJob=554037440)<br>**US** · 7+ years | $100K | Dec 30 |
 | **Xylem** | [Business Development Manager](https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/tewksbury-massachusetts/business-development-manager_r52328)<br>**US** · listed in Tewksbury, MA and 6 more · 5+ years | $110K to $120K | Dec 30 |
 | **Block** | [Enterprise Account Executive, Remote US](http://block.xyz/careers/jobs/5514110008?gh_jid=5514110008)<br>**US** · up to 40% travel · 8+ years | $224K to $395K | Dec 30 |
@@ -910,6 +940,12 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **6sense** | [Senior Advertising Account Executive](https://boards.greenhouse.io/6sense/jobs/8512948?gh_jid=8512948)<br>**US** · 10+ years | $120K to $176K | Dec 30 |
 | **TE Connectivity** | [MANAGER II GENERAL ACCOUNTING - (Remote)](https://careers.te.com/job/MANAGER-II-GENERAL-ACCOUNTING-%28Remote%29/164442-en_US)<br>**US** · 12+ years | $126K to $189K | Dec 30 |
 | **Privia Health** | [Assistant Controller](https://priviahealth.wd504.myworkdayjobs.com/priviahealth/job/remote-usa/assistant-controller_jr100074)<br>**US** · 10+ years | $140K to $175K | Dec 30 |
+| **Christiana Care Health Systems** | [Nocturnist Radiologist - 100% Remote 7 on 14 off schedule \| Earn $850,000+ annually w/ Sign-On Bonus!](https://christianacare.wd5.myworkdayjobs.com/cchs/job/christiana---finance-location/ed-radiologist-100--remote-nocturnist_jr69900)<br>**US** · listed in Christiana, TN | $500K to $850K | Dec 30 |
+| **Boston Medical Center (BMC)** | [WellSense Compliance Officer](https://bmc.wd1.myworkdayjobs.com/bmc/job/remote/wellsense-compliance-officer_52998)<br>**US** · 8+ years | $153K to $222K | Dec 30 |
+| **Proliance Surgeons** | [Manager of Benefits and Leave of Absence](https://jobs.dayforcehcm.com/en-US/proliance/PROLIANCECAREERSITE/jobs/16530)<br>**US (Washington)** · listed in Seattle, WA · also [US](https://jobs.dayforcehcm.com/en-US/proliance/PROLIANCECAREERSITE/jobs/16496) · 5+ years | $125K to $145K | Dec 30 |
+| **DailyPay** | [Manager - Technical Engagement](https://jobs.ashbyhq.com/dailypay/b1508b65-7f34-47f5-bf97-06ccba65be44)<br>**US** · 5+ years | $114K to $180K | Dec 30 |
+| **Gartner** | [Client Executive, LE, GTS](https://gartner.wd5.myworkdayjobs.com/ext/job/remote---california/client-executive--le--gts_116967)<br>**US (California)** · 10+ years | $144K to $184K | Dec 30 |
+| **CrowdStrike** | [Sr. Analyst, Falcon Complete (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/sr-analyst--falcon-complete--remote-_r31531)<br>**US** | $125K to $180K | Dec 30 |
 | **Omnicell** | [Counsel II](https://omnicell.eightfold.ai/careers/job/1133917366157)<br>**US** · listed in Pittsburgh, PA · 5+ years | $160K to $180K | Dec 30 |
 | **CSAA Insurance Group** | [Senior Manager, Commercial Product Development and Innovation - Remote](https://aaaie.wd1.myworkdayjobs.com/csaacareers/job/arizona---home-teleworkers/senior-manager--commercial-product-development-and-innovation---remote_r8173)<br>**US** · 10+ years | $160K to $214K | Dec 30 |
 | **BeOne** | [Senior Director, Regulatory Affairs, CMC](https://beigene.wd5.myworkdayjobs.com/beigene/job/remote-us/senior-director-regulatory-affairs--cmc_r33421)<br>**US** · 12+ years | $211K to $281K | Dec 30 |
@@ -923,12 +959,6 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **SHI Interna­tional** | [Manager - Security Advisors](https://shi.wd12.myworkdayjobs.com/shicareers/job/us---remote/manager---security-advisors_jr4234)<br>**US** | $150K to $200K | Dec 30 |
 | **Ledgebrook** | [Claims Training Manager](https://www.comeet.com/jobs/ledgebrook/D9.006/claims-training-manager/E9.771)<br>**US** · 7+ years | $120K to $180K | Dec 30 |
 | **Ledgebrook** | [Claims Audit Manager](https://www.comeet.com/jobs/ledgebrook/D9.006/claims-audit-manager/E9.770)<br>**US** · 7+ years | $120K to $180K | Dec 30 |
-| **Christiana Care Health Systems** | [Nocturnist Radiologist - 100% Remote 7 on 14 off schedule \| Earn $850,000+ annually w/ Sign-On Bonus!](https://christianacare.wd5.myworkdayjobs.com/cchs/job/christiana---finance-location/ed-radiologist-100--remote-nocturnist_jr69900)<br>**US** · listed in Christiana, TN | $500K to $850K | Dec 30 |
-| **Boston Medical Center (BMC)** | [WellSense Compliance Officer](https://bmc.wd1.myworkdayjobs.com/bmc/job/remote/wellsense-compliance-officer_52998)<br>**US** · 8+ years | $153K to $222K | Dec 30 |
-| **Proliance Surgeons** | [Manager of Benefits and Leave of Absence](https://jobs.dayforcehcm.com/en-US/proliance/PROLIANCECAREERSITE/jobs/16530)<br>**US (Washington)** · listed in Seattle, WA · also [US](https://jobs.dayforcehcm.com/en-US/proliance/PROLIANCECAREERSITE/jobs/16496) · 5+ years | $125K to $145K | Dec 30 |
-| **DailyPay** | [Manager - Technical Engagement](https://jobs.ashbyhq.com/dailypay/b1508b65-7f34-47f5-bf97-06ccba65be44)<br>**US** · 5+ years | $114K to $180K | Dec 30 |
-| **Gartner** | [Client Executive, LE, GTS](https://gartner.wd5.myworkdayjobs.com/ext/job/remote---california/client-executive--le--gts_116967)<br>**US (California)** · 10+ years | $144K to $184K | Dec 30 |
-| **CrowdStrike** | [Sr. Analyst, Falcon Complete (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/sr-analyst--falcon-complete--remote-_r31531)<br>**US** | $125K to $180K | Dec 30 |
 | **VIATechnik** | [VDC Manager, M&P](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741638)<br>**US** · listed in Chicago, IL | $100K to $130K | Dec 29 |
 | **Cobalt Benefits Group** | [Healthcare TPA - Senior Director of Client Services](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761644)<br>**US** · listed in Hartford, CT · 10+ years | $125K to $175K | Dec 29 |
 | **The Trevor Project** | [Senior Director, TrevorSpace](https://jobs.lever.co/thetrevorproject/05a47345-3681-4cfd-8081-d6bfb338b5f9)<br>**US** · 10+ years | $135K to $170K | Dec 29 |
@@ -989,6 +1019,7 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Motive** | [Director of Operational Excellence, Installation Services](https://boards.greenhouse.io/gomotive/jobs/9002595002)<br>**US** · 8+ years | $150K to $184K | Dec 29 |
 | **Oura** | [Senior Technical Support Lead (6 Month Fixed-Term)](https://boards.greenhouse.io/oura/jobs/4570702009)<br>**US (some states)** · 7+ years · Temporary | $104K to $158K | Dec 29 |
 | **WSP** | [Senior Transmission Line Engineer (Pacific) - Remote](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/101930)<br>**US** · listed in San Diego, CA and 5 more · 10+ years | $125K to $244K | Dec 29 |
+| **Christiana Care Health Systems** | [Full-time Inboxologist, NP/PA Primary Care](https://christianacare.wd5.myworkdayjobs.com/cchs/job/wilmington-de/full-time-inboxologist--np-pa-primary-care_jr95504-1)<br>**US** · listed in Wilmington, DE · 5+ years | $113K to $148K | Dec 29 |
 | **Dynatrace** | [Enterprise Expansion Account Executive (Remote, Nebraska)](https://apply.careers.dynatrace.com/job/Omaha-Enterprise-Expansion-Account-Executive-%28Remote%2C-Nebraska%29-Nebr/1461653800)<br>**US (Nebraska)** · listed in Omaha, NE · 1+ years | $128K to $160K | Dec 29 |
 | **Brown & Root** | [Operations Support Manager](https://myjobs.adp.com/brownandrootexternal/cx/job-details?reqId=5001245613406)<br>**US** · 5+ years | $170K to $195K | Dec 29 |
 | **Oscilar** | [People Business Partner](https://jobs.ashbyhq.com/oscilar/e107a2b1-ca72-4eeb-b553-81f6772fe965)<br>**US** · 8+ years | $200K to $250K | Dec 29 |
@@ -1028,34 +1059,36 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Amgen** | [Global Marketing Sr Mgr, Obesity and Related Conditions](https://amgen.wd1.myworkdayjobs.com/careers/job/united-states---remote/global-marketing-sr-mgr--obesity-and-related-conditions_r-263571-1)<br>**US** · 2+ years | $144K to $195K | Dec 29 |
 | **Maximus** | [Director IT Project Management -Integrated Cutover Planning](https://maximus.avature.net/careers/FolderDetail?folderId=45809)<br>**US** · 10+ years | $170K to $190K | Dec 29 |
 | **Hawkins Parnell & Young** | [Associate Attorney (Napa - 100% Remote)](https://apply.clearcompany.com/hptylaw?jobId=9e35f482-4129-43bd-1e23-d30972e04917)<br>**US** · listed in Santa Ana · 2+ years | $130K to $165K | Dec 29 |
+| **GFiber** | [Revenue Accounting Manager](https://gfiber.com/careers/job?gh_jid=6304187004)<br>**Country not stated** · 7+ years | $103K to $167K | Dec 29 |
+| **Pearson** | [Senior Specialist, Technology Solutions](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26961)<br>**US** · 4+ years | $100K to $115K | Dec 29 |
+| **CovertSwarm** | [Specialist Hive Member - US](https://covertswarm.bamboohr.com/careers/107)<br>**US** | $140K | Dec 29 |
+| **CareFirst** | [AI Governance Principal (Remote)](https://carefirstcareers.ttcportals.com/jobs/18601836)<br>**US** · 10+ years | $156K to $278K | Dec 29 |
+| **Gigamon** | [Sr. Product Marketing Manager - Remote](https://jobs.jobvite.com/gigamon/job/oSvgBfwY)<br>**US** | $155K to $194K | Dec 29 |
+| **Mindbloom** | [Psychiatric Clinician (PMHNP/PA) South Carolina Licensed](https://jobs.gem.com/mindbloom/am9icG9zdDrzBFD5Cd6KWwqOOTtSTqR-)<br>**Country not stated** | $120K to $180K | Dec 29 |
+| **HighLevel** | [FP&A Systems Manager](https://jobs.lever.co/gohighlevel/f59aece3-0669-442a-9bc9-1fac4b65e9a0)<br>**US** · 8+ years | $134K to $168K | Dec 29 |
+| **Armada** | [Director, Product Marketing, AI Factory](https://boards.greenhouse.io/armada/jobs/5518624008)<br>**US** · 10+ years | $164K to $205K | Dec 29 |
+| **Customer.io** | [Senior Demand Generation Manager, Post Sales - Q42026 - 730](https://boards.greenhouse.io/customerio/jobs/8518376)<br>**Americas** | $140K to $165K | Dec 29 |
 | **VIATechnik** | [Senior VDC Manager, M&P](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731408)<br>**US** | $118K to $139K | Dec 29 |
 | **The AI Education Project** | [Senior Lead, Finance and Operations](https://boards.greenhouse.io/aiedu/jobs/5340239007)<br>**US** · 7+ years | $135K to $142K | Dec 29 |
 | **ABB OPTICAL GROUP** | [Senior Manager, Strategic Accounts Business Development](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882674faaeb6e014faf31dcd9011e&id=8a78839fa2397dff01a2c3a0c15d15a2)<br>**US** · up to 25% travel · 5+ years | $120K to $140K | Dec 29 |
 | **Comfrt** | [Director, Retail Marketing](https://boards.greenhouse.io/comfrt/jobs/4571664009)<br>**US** · 8+ years | $150K to $180K | Dec 29 |
 | **VivSoft Technologies** | [Application Support Specialist (Tier 2)](https://vivsofttechnologiesfa.applytojob.com/apply/63MT5YPGYS/Application-Support-Specialist-Tier-2)<br>**US** · 3+ years | $110K to $120K | Dec 29 |
-| **Christiana Care Health Systems** | [Full-time Inboxologist, NP/PA Primary Care](https://christianacare.wd5.myworkdayjobs.com/cchs/job/wilmington-de/full-time-inboxologist--np-pa-primary-care_jr95504-1)<br>**US** · listed in Wilmington, DE · 5+ years | $113K to $148K | Dec 29 |
 | **WSP** | [Senior Transmission Line Engineer (Central) - Remote](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/101938)<br>**US** · listed in Ann Arbor, MI · 10+ years | $126K to $214K | Dec 29 |
 | **Cushman & Wakefield** | [Director, Project Controls, Project & Development Services](https://cw.wd1.myworkdayjobs.com/external/job/remote-cw-site---usa---flexible-united-states/director--project-controls--project---development-services_r348055)<br>**US** · 15+ years | $162K to $190K | Dec 29 |
 | **Centura Wealth Advisory** | [Business Development Manager](https://apply.clearcompany.com/centurawealth?jobId=efc3d489-ff45-5dc9-23e8-e9da182b1e0e)<br>**US** · 5+ years | $140K to $157K | Dec 29 |
 | **JLL** | [Construction Services Category Director](https://jll.wd1.myworkdayjobs.com/jllcareers/job/chicago-il/construction-services-category-director_req555500)<br>**US** · listed in Chicago, IL and 3 more · 5+ years | $150K to $180K | Dec 29 |
 | **Wex** | [Client Management](https://wexinc.wd5.myworkdayjobs.com/wexinc/job/us---remote/client-management_r23493)<br>**US** · 8+ years | $130K to $151K | Dec 29 |
+| **Cloud Software Group** | [Principal Security Technology Strategist](https://tibco.wd5.myworkdayjobs.com/cloud_software_group/job/san-ramon-ca/principal-security-technology-strategist_r104764-1)<br>**US** · 5+ years | $208K to $312K | Dec 29 |
+| **Mindbloom** | [Psychiatric Clinician (PMHNP/PA) New York Licensed](https://jobs.gem.com/mindbloom/am9icG9zdDqXN2rbxTwLYmJn6OzjwGIa)<br>**Country not stated** | $120K to $180K | Dec 29 |
+| **Karman Space & Defense** | [Senior/​Principal Enterprise Strategic Sourcing Manager - Facilities & CapEx](https://boards.greenhouse.io/karmanspacedefense/jobs/4571070009)<br>**US** · up to 25% travel · 6+ years | $141K to $264K | Dec 29 |
 | **VivSoft Technologies** | [Configu­ration and Data Manager](https://vivsofttechnologiesfa.applytojob.com/apply/vuOkeVFbta/Configuration-And-Data-Manager)<br>**US** · 3+ years | $110K to $120K | Dec 29 |
 | **WSP** | [Senior Transmission Line Engineer (Southeast) - Remote](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/101933)<br>**US** · listed in Fort Mill, SC · 10+ years | $126K to $214K | Dec 29 |
+| **Karman Space & Defense** | [Senior/​Principal Enterprise Strategic Sourcing Manager - IT Software & Hardware](https://boards.greenhouse.io/karmanspacedefense/jobs/4571069009)<br>**US** · up to 25% travel · 6+ years | $141K to $264K | Dec 29 |
 | **VivSoft Technologies** | [Technical Writer](https://vivsofttechnologiesfa.applytojob.com/apply/pWBzi0fBg3/Technical-Writer)<br>**US** · 3+ years | $115K to $125K | Dec 29 |
 | **VivSoft Technologies** | [Scrum Master](https://vivsofttechnologiesfa.applytojob.com/apply/2zYWzOaQnp/Scrum-Master)<br>**US** · 3+ years | $115K to $125K | Dec 29 |
 | **VivSoft Technologies** | [Project Manager - Migration Team Lead](https://vivsofttechnologiesfa.applytojob.com/apply/876TyrY0be/Project-Manager-Migration-Team-Lead)<br>**US** · 5+ years | $145K to $165K | Dec 29 |
 | **VivSoft Technologies** | [Project Manager - Software Delivery](https://vivsofttechnologiesfa.applytojob.com/apply/I2AjwPpfdX/Project-Manager-Software-Delivery)<br>**US** · 5+ years | $130K to $145K | Dec 29 |
 | **VivSoft Technologies** | [Mission Architect](https://vivsofttechnologiesfa.applytojob.com/apply/rndLAzj86d/Mission-Architect)<br>**US** · 5+ years | $170K to $190K | Dec 29 |
-| **GFiber** | [Revenue Accounting Manager](https://gfiber.com/careers/job?gh_jid=6304187004)<br>**Country not stated** · 7+ years | $103K to $167K | Dec 29 |
-| **Pearson** | [Senior Specialist, Technology Solutions](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26961)<br>**US** · 4+ years | $100K to $115K | Dec 29 |
-| **CovertSwarm** | [Specialist Hive Member - US](https://covertswarm.bamboohr.com/careers/107)<br>**US** | $140K | Dec 29 |
-| **CareFirst** | [AI Governance Principal (Remote)](https://carefirstcareers.ttcportals.com/jobs/18601836)<br>**US** · 10+ years | $156K to $278K | Dec 29 |
-| **Cloud Software Group** | [Principal Security Technology Strategist](https://tibco.wd5.myworkdayjobs.com/cloud_software_group/job/san-ramon-ca/principal-security-technology-strategist_r104764-1)<br>**US** · 5+ years | $208K to $312K | Dec 29 |
-| **Mindbloom** | [Psychiatric Clinician (PMHNP/PA) South Carolina Licensed](https://jobs.gem.com/mindbloom/am9icG9zdDrzBFD5Cd6KWwqOOTtSTqR-)<br>**Country not stated** | $120K to $180K | Dec 29 |
-| **HighLevel** | [FP&A Systems Manager](https://jobs.lever.co/gohighlevel/f59aece3-0669-442a-9bc9-1fac4b65e9a0)<br>**US** · 8+ years | $134K to $168K | Dec 29 |
-| **Armada** | [Director, Product Marketing, AI Factory](https://boards.greenhouse.io/armada/jobs/5518624008)<br>**US** · 10+ years | $164K to $205K | Dec 29 |
-| **Karman Space & Defense** | [Senior/​Principal Enterprise Strategic Sourcing Manager - Facilities & CapEx](https://boards.greenhouse.io/karmanspacedefense/jobs/4571070009)<br>**US** · up to 25% travel · 6+ years | $141K to $264K | Dec 29 |
-| **Customer.io** | [Senior Demand Generation Manager, Post Sales - Q42026 - 730](https://boards.greenhouse.io/customerio/jobs/8518376)<br>**Americas** | $140K to $165K | Dec 29 |
 | **Aligned Labs** | [Senior Program Manager, Strategic Projects](https://apply.workable.com/j/5C617E35FF)<br>**Canada** · also [US](https://apply.workable.com/j/31D601AAF1) · 5+ years | C$150K | Dec 28 |
 | **Motive** | [Category Manager, Travel & Events](https://boards.greenhouse.io/gomotive/jobs/8995515002)<br>**US** · 5+ years | $115K to $182K | Dec 28 |
 | **BetterHelp** | [Licensed Mental Health Therapist - Remote](https://boards.greenhouse.io/betterhelp/jobs/4570902009)<br>**US** · 3+ years · Contract | $60 to $85 an hour | Dec 28 |
@@ -1066,6 +1099,7 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Harbor Compute** | [Project Lead, Data Delivery](https://jobs.ashbyhq.com/harborcompute/ec708d28-82da-4e8a-87c8-6467d2dd034d)<br>**US** | $180K to $240K | Dec 28 |
 | **Chainguard** | [Senior India GSI Partner Manager - West](https://boards.greenhouse.io/chainguard/jobs/4738967006)<br>**US (California, Colorado and 1 more)** · 5+ years | $145K to $170K | Dec 28 |
 | **UnitedHealth Group** | [Director Actuarial Consulting - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403771&lang=en)<br>**US** · 8+ years | $135K to $231K | Dec 28 |
+| **Karman Space & Defense** | [Senior/​Principal Enterprise Strategic Sourcing Manager - Metallics](https://boards.greenhouse.io/karmanspacedefense/jobs/4570857009)<br>**US** · up to 25% travel · 6+ years | $141K to $264K | Dec 28 |
 | **NexGen Steel** | [Director of Technical Project Delivery - Structural Engineering (CFS)](https://nexgen.bamboohr.com/careers/46)<br>**US** · 8+ years | $150K to $175K | Dec 28 |
 | **Augeo** | [Senior Market Research & Insights Strategist (Contract)](https://recruiting.paylocity.com/recruiting/jobs/Details/4759059/bbb7ef82-fe4e-45d2-acc1-c18505da0567)<br>**US** · listed in St. Paul, MN · Temporary | $75 to $85 an hour | Dec 28 |
 | **Deephaven Mortgage** | [Mortgage Underwriter](https://pretiumenterpriseservices.wd1.myworkdayjobs.com/deephaven/job/remote---open/mortgage-underwriter_jr117871)<br>**US** · 12+ years | $53 an hour | Dec 28 |
@@ -1099,6 +1133,7 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Bright Horizons** | [Compensation Director](https://brighthorizons.wd5.myworkdayjobs.com/external-northamerica/job/newton-massachusetts-02459/compensation-director_jr-148822)<br>**US** · listed in Newton · 8+ years | $115K to $145K | Dec 28 |
 | **Fieldguide** | [Senior Account-Based Marketing (ABM) Manager](https://jobs.ashbyhq.com/fieldguide/36d74389-c0db-42a1-ac9e-44d183617abb)<br>**US** | $175K to $215K | Dec 28 |
 | **Deckers Outdoor Corporation** | [Director, Stores - UGG NA](https://deckers.wd5.myworkdayjobs.com/deckers/job/new-york-new-york-remote/director--stores---ugg-na_22302)<br>**US** · listed in Chicago, IL and 1 more · 12+ years | $155K to $209K | Dec 28 |
+| **Cloud Software Group** | [Lead Partner Manager](https://tibco.wd5.myworkdayjobs.com/cloud_software_group/job/illinois---home-office/lead-partner-manager_r105308-1)<br>**US** | $129K to $194K | Dec 28 |
 | **System** | [Senior Research Engineer](https://boards.greenhouse.io/system/jobs/6307231004)<br>**US** · listed in New York City, NY | $180K to $240K | Dec 28 |
 | **Capstone Connectors, L.L.C.** | [Remote Consultative Sales Specialist - Investor Funding - Atlanta Team](https://capstoneconnectors.applicantpro.com/jobs/4319050)<br>**US** · listed in Atlanta, GA | $2,229 to $3,429 a week | Dec 28 |
 | **Ethos Technologies** | [Creative Director, Offline](https://boards.greenhouse.io/ethoslife/jobs/8992868002)<br>**US** · 10+ years | $150K to $266K | Dec 28 |
@@ -1109,6 +1144,7 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **AltaMed Health Services** | [Site Medical Director PACE](https://altamed.wd1.myworkdayjobs.com/careers/job/los-angeles-ca-90262/site-medical-director-pace_jr11531)<br>**US** · listed in Los Angeles, CA | $311K to $373K | Dec 28 |
 | **FundThrough** | [Marketing Director (Remote Canada)](https://fundthrough.bamboohr.com/careers/31)<br>**Canada** · listed in Toronto · 8+ years | C$140K to C$180K | Dec 28 |
 | **The RealReal** | [Senior Director, Talent Acquisition](https://therealreal.wd1.myworkdayjobs.com/careers/job/remote---new-jersey/senior-director--talent-acquisition_r13818)<br>**US (New Jersey)** · listed in San Francisco, CA and 1 more · 10+ years | $215K to $240K | Dec 28 |
+| **Customer.io** | [Contract Accounting Manager](https://boards.greenhouse.io/customerio/jobs/8517826)<br>**Americas** · 5+ years · Temporary | $75 to $90 an hour | Dec 28 |
 | **Rise8** | [Principal Program Director, Veterans Affairs](https://boards.greenhouse.io/rise8/jobs/5338781007)<br>**US** · 15+ years | $241K to $302K | Dec 28 |
 | **Talkiatry** | [Senior Copywriter](https://jobs.ashbyhq.com/talkiatry/74a77a85-e037-4df9-825a-e8791155a27e)<br>**US** · 6+ years | $110K to $130K | Dec 28 |
 | **Medimpact** | [Clinical Operations Pharmacist](https://medimpact.wd5.myworkdayjobs.com/medimpact/job/san-diego-ca/clinical-operations-pharmacist_jr103094-1)<br>**US** · listed in San Diego, CA · 3+ years | $109K to $196K | Dec 28 |
@@ -1134,13 +1170,11 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Smartsheet** | [Senior Manager, Indirect Tax](https://boards.greenhouse.io/smartsheet/jobs/8517571)<br>**US** · 10+ years | $150K to $190K | Dec 28 |
 | **EdenPath ABA** | [Lead BCBA/​Clinical Director](https://apply-jobs.apploi.com/job/2049772)<br>**US** · listed in Baltimore, MD | $100K to $120K | Dec 28 |
 | **Gallagher & Associates** | [Director of Program Management (Architecture and Construction)](https://gallagherassociatesllc.applytojob.com/apply/pE2ju2AaSU/Director-Of-Program-Management-Architecture-And-Construction)<br>**US** · 5+ years | $125K to $165K | Dec 28 |
-| **Maximus** | [Senior Project Manager](https://maximus.avature.net/careers/FolderDetail?folderId=45799)<br>**US** · 7+ years | $150K to $170K | Dec 28 |
 | **ECS FEDERAL LLC** | [Project Manager](https://myjobs.adp.com/ecsfederal/cx/job-details?reqId=5001244828700)<br>**Country not stated** · 5+ years | $120K to $125K | Dec 28 |
 | **Pharmac­eutical Strategies Group** | [Business Solutions Consultant, Pharmacy Benefit Management](https://boards.greenhouse.io/psgconsults/jobs/9000750002)<br>**US** · 5+ years | $130K to $150K | Dec 28 |
 | **EPIC Insurance Brokers & Consultants** | [Business Solutions Consultant, Pharmacy Benefit Management](https://boards.greenhouse.io/edgewoodpartnersinsurancecenter/jobs/8987663002)<br>**US** · 5+ years | $130K to $150K | Dec 28 |
 | **Salas O'Brien** | [Business Development/​Proposals Manager](https://recruiting2.ultipro.com/sal1016salo/JobBoard/3347ce03-ba60-4bdc-8af2-26369c80b18f/OpportunityDetail?opportunityId=175b4343-eaac-4e88-88f8-e7d5db6a4be3)<br>**US** · 10+ years | $125K to $135K | Dec 28 |
 | **Westinghouse Electric Company, LLC** | [Category Manager Logistics](https://career4.successfactors.com/career?career_job_req_id=36535&career_ns=job_listing&company=WestinghouseP&rcm_site_locale=en_US)<br>**US** · listed in Hopkins, SC and 2 more · 5+ years | $112K to $141K | Dec 28 |
-| **GuidePoint Security** | [Go-To-Market Director](https://boards.greenhouse.io/guidepointsecurity/jobs/6306869004?gh_jid=6306869004)<br>**US** · up to 30% travel · 10+ years | $150K to $215K | Dec 28 |
 | **BCD Travel** | [CSS TSSM Travel Technology Specialist](https://career2.successfactors.eu/career?career_job_req_id=11101&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**UK, India, Germany and 4 more** | €110K to €130K | Dec 28 |
 | **ACS Publications** | [VP Health and Life Sciences Partnerships - Remote](https://acs.wd5.myworkdayjobs.com/acscareers/job/ga-atlanta/vp-health-and-life-sciences-partnerships---remote_jr4067)<br>**US** · 10+ years | $175K to $185K | Dec 28 |
 | **MGT Insurance** | [Technical Underwriting Manager](https://jobs.ashbyhq.com/mgtinsurance/db7c8920-56f4-4af6-8cd3-479d681699cf)<br>**US** · 10+ years | $110K to $160K | Dec 28 |
@@ -1155,40 +1189,10 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **DeepJudge** | [Senior Product Marketing Manager](https://jobs.ashbyhq.com/deepjudge/c2c2a2e4-d974-4dd9-980d-4205deee2663)<br>**US (New York)** · 8+ years | $160K to $210K | Dec 28 |
 | **Rittal North America LLC** | [Business Development Manager - Rittal Automation Systems (Busbar Processing)](https://rittal.applytojob.com/apply/NKCpNMIIBA/Business-Development-Manager-Rittal-Automation-Systems-Busbar-Processing)<br>**US** · 5+ years | $120K to $140K | Dec 28 |
 | **JETSET Pilates** | [Director of Sales](https://jobs.lever.co/jetsetpilates/66ede08e-bbea-4aa5-9234-e5ba15182bb3)<br>**US** · 5+ years | $120K | Dec 28 |
-| **Mindbloom** | [Psychiatric Clinician (PMHNP/PA) New York Licensed](https://jobs.gem.com/mindbloom/am9icG9zdDqXN2rbxTwLYmJn6OzjwGIa)<br>**Country not stated** | $120K to $180K | Dec 29 |
-| **Karman Space & Defense** | [Senior/​Principal Enterprise Strategic Sourcing Manager - IT Software & Hardware](https://boards.greenhouse.io/karmanspacedefense/jobs/4571069009)<br>**US** · up to 25% travel · 6+ years | $141K to $264K | Dec 29 |
-| **Aligned Labs** | [Head of Talent Acquisition](https://apply.workable.com/j/33AC602461)<br>**Canada** · also [US](https://apply.workable.com/j/B99857BB4D) · 5+ years | C$170K | Dec 28 |
-| **nVent** | [Configu­ration HR Technology Sr Analyst - PATT](https://nvent.wd5.myworkdayjobs.com/nvent/job/st-louis-park-mn-us/configuration-hr-technology-sr-analyst---patt_r24974)<br>**US** · listed in St Louis Park, MN · 7+ years | $105K to $234K | Dec 28 |
-| **Chainguard** | [Senior GSI Partner Manager - AMER](https://boards.greenhouse.io/chainguard/jobs/4738970006)<br>**US** · 5+ years | $145K to $170K | Dec 28 |
-| **Centene** | [Manager, Data Protection](https://centene.wd5.myworkdayjobs.com/centene_external/job/remote-oh/manager--data-protection_1680951)<br>**US (Ohio)** · 5+ years | $108K to $199K | Dec 28 |
-| **Axonius** | [Enterprise Account Executive](https://www.axonius.com/company/careers/open-jobs?gh_jid=8244048003)<br>**US (Texas, Arkansas and 1 more)** · 5+ years | $272K to $308K | Dec 28 |
-| **UnitedHealth Group** | [Associate Director, Credit Operations - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2407299&lang=en)<br>**US** · 7+ years | $113K to $193K | Dec 28 |
-| **Hartford Financial Services** | [Staff or Senior Staff Attorney, Insurance Defense](https://thehartford.wd5.myworkdayjobs.com/careers_external/job/brea-ca/staff-or-senior-staff-attorney--insurance-defense_r2628213)<br>**US (California)** · listed in Brea, CA · 3+ years | $119K to $199K | Dec 28 |
-| **Octave** | [Mental Health Therapist, 1099 - Maryland](https://boards.greenhouse.io/octave/jobs/9000843002?gh_jid=9000843002)<br>**US (Maryland)** · Contract | $90 to $140 an hour | Dec 28 |
-| **Cloud Software Group** | [Lead Partner Manager](https://tibco.wd5.myworkdayjobs.com/cloud_software_group/job/illinois---home-office/lead-partner-manager_r105308-1)<br>**US** | $129K to $194K | Dec 28 |
-| **Customer.io** | [Contract Accounting Manager](https://boards.greenhouse.io/customerio/jobs/8517826)<br>**Americas** · 5+ years · Temporary | $75 to $90 an hour | Dec 28 |
-| **Oscar** | [Bilingual (Spanish) Advanced Practice Provider - Virtual Urgent Care](https://oscarhealth.com/careers/jobs?gh_jid=8517774)<br>**US (Arizona, Arkansas and 18 more)** · 3+ years | $130K to $140K | Dec 28 |
-| **Humana** | [IFG Associate Director, Carrier Compliance](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/remote-nationwide/ifg-associate-director--carrier-compliance_r-440359)<br>**US** · 5+ years | $139K to $191K | Dec 28 |
-| **EverCommerce** | [EverPro - Senior Growth Marketing Manager - Fieldpoint Marketing Leader (ABM)(Remote, US)](https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/remote--us/everpro---senior-growth-marketing-manager---fieldpoint-marketing-leader--abm--remote--us-_r-106836)<br>**US** · 7+ years | $120K to $160K | Dec 28 |
-| **Aligned Labs** | [Senior Program Manager (Finance)](https://apply.workable.com/j/CEE1C5BFAD)<br>**Canada** · also [US](https://apply.workable.com/j/5C799A1EC2) · 5+ years | C$150K | Dec 28 |
-| **nVent** | [Configu­ration HR Technology Sr. Analyst - Recruiting](https://nvent.wd5.myworkdayjobs.com/nvent/job/st-louis-park-mn-us/configuration-hr-technology-sr-analyst---recruiting_r24975)<br>**US** · listed in St Louis Park, MN · 7+ years | $105K to $234K | Dec 28 |
-| **Karman Space & Defense** | [Senior/​Principal Enterprise Strategic Sourcing Manager - Metallics](https://boards.greenhouse.io/karmanspacedefense/jobs/4570857009)<br>**US** · up to 25% travel · 6+ years | $141K to $264K | Dec 28 |
-| **Centene** | [Senior Director, Workforce Management](https://centene.wd5.myworkdayjobs.com/centene_external/job/remote-mo/senior-director--workforce-management_1680986)<br>**US** · 10+ years | $146K to $270K | Dec 28 |
-| **Octave** | [Mental Health Therapist, 1099 - Illinois](https://boards.greenhouse.io/octave/jobs/9000962002?gh_jid=9000962002)<br>**US (Illinois)** · Contract | $85 to $130 an hour | Dec 28 |
-| **Oscar** | [Physician - Virtual Health Assessment](https://oscarhealth.com/careers/jobs?gh_jid=8517734)<br>**US (Arizona, Arkansas and 18 more)** · 3+ years | $240K to $250K | Dec 28 |
-| **Humana** | [Medical Director - Physical Health](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/remote-nationwide/medical-director---physical-health_r-438765)<br>**US** · 5+ years | $224K to $313K | Dec 28 |
-| **Axonius** | [Marketing Events Manager](https://www.axonius.com/company/careers/open-jobs?gh_jid=8243593003)<br>**US** · 4+ years | $104K to $116K | Dec 28 |
-| **Aligned Labs** | [Director, Legal AI Programs (Attorney)](https://apply.workable.com/j/58942C2795)<br>**US** · 5+ years | $175K | Dec 28 |
-| **Karman Space & Defense** | [Senior/​Principal Enterprise Strategic Sourcing Manager - Composites](https://boards.greenhouse.io/karmanspacedefense/jobs/4563205009)<br>**US** · up to 25% travel · 6+ years | $141K to $264K | Dec 28 |
-| **Centene** | [Senior Director, Sales (Prescriber Sales)](https://centene.wd5.myworkdayjobs.com/centene_external/job/remote-mo/senior-director--sales--prescriber-sales-_1680909)<br>**US** · 8+ years | $135K to $249K | Dec 28 |
-| **nVent** | [HR Technology Sr. Analyst - Integrations](https://nvent.wd5.myworkdayjobs.com/nvent/job/st-louis-park-mn-us/hr-technology-sr-analyst---integrations_r24996-1)<br>**US** · listed in Saint Louis Park, MN · 7+ years | $105K to $234K | Dec 28 |
-| **Oscar** | [Bilingual Physician - Virtual Health Assessment](https://oscarhealth.com/careers/jobs?gh_jid=8517729)<br>**US (Arizona, Arkansas and 18 more)** · 3+ years | $240K to $250K | Dec 28 |
-| **Aligned Labs** | [Strategic Project Lead](https://apply.workable.com/j/FB8DB94272)<br>**Canada** · also [US](https://apply.workable.com/j/3B3761C5E3) · 5+ years | C$150K | Dec 28 |
 | **WIN Reality** | [VP of Growth](https://jobs.gusto.com/postings/win-reality-llc-vp-of-growth-9b5924f6-8aa0-4193-9378-33ae12682ee6)<br>**Country not stated** · 8+ years | $175K to $250K | Dec 28 |
 | **Instacart** | [Senior Manager, GL Accounting](https://instacart.careers/job?gh_jid=8510160)<br>**US** · 8+ years | $155K to $196K | Dec 28 |
 | **Alcedis** | [Senior Business Development Manager (Clinical Research / CRO)](https://alcedis.softgarden.io/job/69633836/Senior-Business-Development-Manager-Clinical-Research-CRO-?l=en)<br>**US** · listed in New York City, NY · 3+ years | $100K to $140K | Dec 28 |
 | **Salsify** | [Senior Network Program Manager](https://www.salsify.com/careers/current-listings?gh_jid=8989094002)<br>**US** · 5+ years | $100K to $118K | Dec 28 |
-| **EverCommerce** | [EverHealth - Senior Product Marketing Manager (Remote, US)](https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/remote--us/everhealth---senior-product-marketing-manager--remote--us-_r-106790)<br>**US** · 5+ years | $135K to $145K | Dec 28 |
 | **Capgemini** | [Gestor de Operaciones e incidencias de Edificios y oficinas](https://career5.successfactors.eu/career?career_job_req_id=619756&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=es_ES)<br>**Spain** · listed in Madrid | €19K a month | Dec 28 |
 | **CannonDesign** | [Director, Human Resources Business Partnerships](http://www.cannondesign.com/careers?gh_jid=9000412002)<br>**US** · 10+ years | $137K to $171K | Dec 28 |
 | **Workiva** | [Senior HRIS Analyst](https://workiva.wd503.myworkdayjobs.com/careers/job/usa---remote/senior-hris-analyst_r12946)<br>**US** · 6+ years | $106K to $185K | Dec 28 |
@@ -1196,21 +1200,17 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **cargill** | [Advisor, Strategic Account Manager (Open to remote)](https://career2.successfactors.eu/career?career_job_req_id=339255&career_ns=job_listing&company=cargill&rcm_site_locale=en_US)<br>**US** · listed in Wichita, KS · up to 30% travel · 6+ years | $135K to $160K | Dec 28 |
 | **Alignment Health** | [Remote Nurse Practitioner/ Physician Assistant - Virtual Care (Must have CA License)](https://alignmenthealthcare.wd12.myworkdayjobs.com/ahc_external/job/anywhere-in-the-us/remote-nurse-practitioner--physician-assistant---virtual-care--must-have-ca-license-_r3003)<br>**US** · 1+ years | $113K to $170K | Dec 28 |
 | **M&T Bank** | [Environ­mental Finance - Senior Underwriter](https://mtb.wd5.myworkdayjobs.com/mtb/job/remote-usa/environmental-finance---senior-underwriter_r92854)<br>**US** · 7+ years | $108K to $179K | Dec 28 |
-| **Eli Lilly and Company** | [Associate Director, Unified Experience Measurement: Web Data Foundation & Web Analytics Platforms](https://lilly.wd115.myworkdayjobs.com/lly/job/us-usa-remote/associate-director--web-data-foundation---web-analytics-platforms_r-117208)<br>**US** · 7+ years | $132K to $213K | Dec 28 |
-| **CVS Health** | [Senior Manager , Security Operations Center ( SOC )](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/work-at-home-massachusetts/senior-manager---security-operations-center---soc--_r1118315)<br>**US (Massach­usetts)** · listed in Atlanta, GA · 7+ years | $107K to $284K | Dec 27 |
-| **INS Engineering** | [Project Manager - Power Delivery Engineering](https://ins-engineering.com/careers?gh_jid=4567621009)<br>**US** · 7+ years | $120K to $160K | Dec 27 |
-| **INS Engineering** | [Project Manager - Grid Intercon­nection](https://ins-engineering.com/careers?gh_jid=4567586009)<br>**US** · 7+ years | $120K to $160K | Dec 27 |
-| **Rankings.io** | [Law Firm Digital Strategist](https://careers.rankings.io/jobs/762817-law-firm-digital-strategist)<br>**US** · 5+ years | $100K | Dec 26 |
-| **BlueSky Telepsych** | [Psychoth­erapist](https://boards.greenhouse.io/blueskytelepsych/jobs/5337445007)<br>**US** | $65 to $70 an hour | Dec 25 |
-| **Avion ABA** | [Remote Board Certified Behavior Analyst](https://apply-jobs.apploi.com/job/2049250)<br>**US (Alaska)** · also [US (Missouri)](https://apply-jobs.apploi.com/job/2049248) | $70 to $110 an hour | Dec 25 |
-| **SWARM** | [Sales Account Executive (Ag/​Agrifood/​Animal Protein/​Grain)](https://jobs.gusto.com/postings/swarm-sales-account-executive-ag-agrifood-animal-protein-grain-ecf167dd-73c2-4e20-996e-4c04782edffb)<br>**US** | $140K to $160K | Dec 25 |
-| **MASS Tech LLC** | [Senior Manager GTM & Business Development](https://masstechllc.zohorecruit.com/jobs/Careers/736952000002401012/Senior-Manager-GTM-Business-Development)<br>**US** · 5+ years | $150K | Dec 25 |
-| **Sargent & Lundy** | [Electrical Engineering Consultant 2 - Nuclear](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote-va/electrical-engineering-consultant-2---nuclear_jr-2026-27336)<br>**US (Virginia)** · also [US](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/electrical-engineering-consultant-2---nuclear_jr-2026-28009) · 10+ years | $145K to $222K | Dec 25 |
-| **Cisco** | [Program Manager](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/rtp-north-carolina-us/program-manager_2032906-1)<br>**US** · listed in San Jose, CA and 2 more · 5+ years | $128K to $162K | Dec 25 |
-| **Meadow** | [GRC & Security Lead](https://jobs.ashbyhq.com/Meadow/74a6403c-cb9f-40c3-9617-36928b81834e)<br>**US** | $150K to $197K | Dec 24 |
-| **Comfrt** | [Senior Designer - Denim](https://boards.greenhouse.io/comfrt/jobs/4568791009)<br>**US** · 8+ years | $105K to $145K | Dec 24 |
-| **UnitedHealth Group** | [Telepsy­chiatry Behavioral Health Nurse Practitioner (PMHNP) - D.C. licensure required](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2409908&lang=en)<br>**US** | $110K to $164K | Dec 24 |
-| **Cumula 3 Group** | [NetSuite Account Executive](https://cumula3.breezy.hr/p/9cd0c39daa61-netsuite-account-executive)<br>**US** · 5+ years | $100K | Dec 24 |
-| **SEH** | [Senior Community Development Planner](https://sehinc.wd12.myworkdayjobs.com/seh/job/remote-wisconsin/senior-community-development-planner_jr100844-1)<br>**US (Wisconsin)** · 10+ years | $115K to $140K | Dec 24 |
+| **Aligned Labs** | [Head of Talent Acquisition](https://apply.workable.com/j/33AC602461)<br>**Canada** · also [US](https://apply.workable.com/j/B99857BB4D) · 5+ years | C$170K | Dec 28 |
+| **nVent** | [Configu­ration HR Technology Sr Analyst - PATT](https://nvent.wd5.myworkdayjobs.com/nvent/job/st-louis-park-mn-us/configuration-hr-technology-sr-analyst---patt_r24974)<br>**US** · listed in St Louis Park, MN · 7+ years | $105K to $234K | Dec 28 |
+| **Chainguard** | [Senior GSI Partner Manager - AMER](https://boards.greenhouse.io/chainguard/jobs/4738970006)<br>**US** · 5+ years | $145K to $170K | Dec 28 |
+| **Karman Space & Defense** | [Senior/​Principal Enterprise Strategic Sourcing Manager - Composites](https://boards.greenhouse.io/karmanspacedefense/jobs/4563205009)<br>**US** · up to 25% travel · 6+ years | $141K to $264K | Dec 28 |
+| **Axonius** | [Enterprise Account Executive](https://www.axonius.com/company/careers/open-jobs?gh_jid=8244048003)<br>**US (Texas, Arkansas and 1 more)** · 5+ years | $272K to $308K | Dec 28 |
+| **Centene** | [Senior Director, Sales (Prescriber Sales)](https://centene.wd5.myworkdayjobs.com/centene_external/job/remote-mo/senior-director--sales--prescriber-sales-_1680909)<br>**US** · 8+ years | $135K to $249K | Dec 28 |
+| **UnitedHealth Group** | [Associate Director, Credit Operations - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2407299&lang=en)<br>**US** · 7+ years | $113K to $193K | Dec 28 |
+| **Hartford Financial Services** | [Staff or Senior Staff Attorney, Insurance Defense](https://thehartford.wd5.myworkdayjobs.com/careers_external/job/brea-ca/staff-or-senior-staff-attorney--insurance-defense_r2628213)<br>**US (California)** · listed in Brea, CA · 3+ years | $119K to $199K | Dec 28 |
+| **Octave** | [Mental Health Therapist, 1099 - Maryland](https://boards.greenhouse.io/octave/jobs/9000843002?gh_jid=9000843002)<br>**US (Maryland)** · Contract | $90 to $140 an hour | Dec 28 |
+| **Oscar** | [Bilingual (Spanish) Advanced Practice Provider - Virtual Urgent Care](https://oscarhealth.com/careers/jobs?gh_jid=8517774)<br>**US (Arizona, Arkansas and 18 more)** · 3+ years | $130K to $140K | Dec 28 |
+| **Humana** | [IFG Associate Director, Carrier Compliance](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/remote-nationwide/ifg-associate-director--carrier-compliance_r-440359)<br>**US** · 5+ years | $139K to $191K | Dec 28 |
+| **EverCommerce** | [EverPro - Senior Growth Marketing Manager - Fieldpoint Marketing Leader (ABM)(Remote, US)](https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/remote--us/everpro---senior-growth-marketing-manager---fieldpoint-marketing-leader--abm--remote--us-_r-106836)<br>**US** · 7+ years | $120K to $160K | Dec 28 |
 
 [Newer jobs](pays-100k-or-more.md) · [Older jobs](pays-100k-or-more-3.md)
