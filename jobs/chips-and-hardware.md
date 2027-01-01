@@ -4,7 +4,7 @@
 
 Chip design and verification, embedded software, electronics and semiconductor process.
 
-**58 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
+**57 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -50,7 +50,6 @@ Chip design and verification, embedded software, electronics and semiconductor p
 | **Aquatech** | [Microele­ctronics Systems Integration Engineer](https://www.paycomonline.net/v4/ats/web.php/portal/B45C70C713207250801DE26150470097/jobs/294517)<br>**US** · 10+ years |  | Dec 11 |
 | **Axon** | [Senior Electrical Engineer, RF Schematic and Circuit Board Design \| Remote-Eligible or Relocation...](https://boards.greenhouse.io/axon/jobs/8232216003)<br>**US** · listed in Scottsdale, AZ and 4 more · also [US (North Dakota)](https://boards.greenhouse.io/axon/jobs/8232214003), [US (Florida)](https://boards.greenhouse.io/axon/jobs/8232211003) · up to 40% travel · 7+ years | $113K to $171K | Dec 10 |
 | **SQUAD** | [C Embedded Engineer](https://squad.tech/careers?gh_jid=8473766)<br>**Poland** · also [Ukraine](https://squad.tech/careers?gh_jid=8473505) · 4+ years |  | Dec 10 |
-| **Inspire Semicon­ductor** | [SoC Design Verification Engineer](https://jobs.gem.com/inspiresemi-com/am9icG9zdDr3uJSDUTLvPUpd36ok8FHu)<br>**Country not stated** · 7+ years |  | Dec 10 |
 | **Axon** | [Senior Electrical Engineer, RF & Wireless Hardware (Chip-Down Design) \| Remote-Eligible or Relocation...](https://boards.greenhouse.io/axon/jobs/8232193003)<br>**US (North Dakota)** · also [US](https://boards.greenhouse.io/axon/jobs/8232192003), [US (Florida)](https://boards.greenhouse.io/axon/jobs/8232190003) · up to 40% travel · 7+ years | $113K to $171K | Dec 10 |
 | **Axon** | [Principal Wireless Systems Architect, Radio Frequency (RF) \| Remote-Eligible or Relocation Assistance Provided](https://boards.greenhouse.io/axon/jobs/8232191003)<br>**US (Florida)** · also [US](https://boards.greenhouse.io/axon/jobs/8232186003) · up to 40% travel · 10+ years | $137K to $211K | Dec 10 |
 | **Eaton** | [Field Application Engineer](https://eaton.eightfold.ai/careers/job/687240679002)<br>**US** · listed in Houston, TX · up to 40% travel · 5+ years | $128K to $191K | Dec 9 |

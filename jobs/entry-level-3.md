@@ -4,7 +4,7 @@
 
 New grad roles, internships, and jobs that ask for a year of experience or less. Tech jobs come first.
 
-**2,444 jobs** from the last 30 days, the 170 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
+**2,442 jobs** from the last 30 days, the 170 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,7 +12,6 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Reliable Medical** | [Scheduler](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d091ab20180191b9e27a0d0454&id=8a7887a1a1ccdd3201a1d28a4edd55bb)<br>**US** · listed in Aurora, IL |  | Dec 2 |
 | **AnewHealth** | [Retention Specialist](https://exactcare.wd1.myworkdayjobs.com/anewhealth_career_site/job/oh---remote/retention-specialist_r-109215)<br>**US (Ohio)** · 1+ years |  | Dec 2 |
 | **Owner** | [App Onboarding Associate, Costa Rica](https://jobs.ashbyhq.com/owner/5302a69d-a764-4f99-b2b5-7037f866f63f)<br>**Costa Rica, Colombia or Mexico** |  | Dec 2 |
 | **TripleTen** | [Asesor/a Junior de Ventas Educativas \| Inicia tu carrera en TripleTen](https://www.comeet.com/jobs/tripleten/98.008/asesora-junior-de-ventas-educativas--inicia-tu-carrera-en-tripleten/41.678)<br>**Colombia** · listed in Bogota · also [Mexico](https://www.comeet.com/jobs/tripleten/98.008/asesora-junior-de-ventas-educativas--inicia-tu-carrera-en-tripleten/41.678-69.40C) |  | Dec 2 |
@@ -41,7 +40,6 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **Zeely** | [Video Editor](https://jobs.ashbyhq.com/zeely/cd4d5800-dd23-4d2b-aa08-5fe64bd9a08a)<br>**Country not stated** · 1+ years |  | Dec 2 |
 | **Peak Support LLC** | [Compensation and Benefits Specialist \| Philippines](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4703328)<br>**Philippines** · 1+ years |  | Dec 2 |
 | **Cyient DLM** | [VMC - Operator](https://cyientdlm.zohorecruit.com/jobs/Careers/710042000014399003/VMC-Operator)<br>**Country not stated** |  | Dec 2 |
-| **Kata.ai** | [GTM & Business Operations Associate - UK/EU](https://jobs.smartrecruiters.com/Kataai/744000164726179)<br>**Indonesia** · listed in South Jakarta · 1+ years · Contract |  | Dec 2 |
 | **BCA Financial Services, Inc.** | [Remote Bilingual Collections Specialist](https://recruiting.paylocity.com/recruiting/jobs/Details/4698626/cc64f397-38a9-40db-8766-d64fc8f3d4ff)<br>**US (some states)** · listed in Orlando, FL and 1 more · 1+ years | $17 to $21 an hour | Dec 2 |
 | **Owner** | [App Onboarding Associate, Mexico](https://jobs.ashbyhq.com/owner/b858d083-e8ba-4ff2-9f87-c2f50158aceb)<br>**Mexico, Colombia or Costa Rica** | MXN 460K | Dec 2 |
 | **Johns Hopkins University** | [Research Assistant, Consults & Grants (SOM - Neurology)](https://career4.successfactors.com/career?career_job_req_id=123118&career_ns=job_listing&company=jhu&rcm_site_locale=en_US)<br>**Country not stated** · also [US](https://hiring.jhu.edu/careers/job/1133916968288) | $18 to $31 an hour | Dec 2 |

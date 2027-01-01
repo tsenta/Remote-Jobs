@@ -152,8 +152,6 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **TransPerfect** | [Junior Instruc­tional Designer](https://tgs.recruitee.com/o/junior-instructional-designer-1)<br>**Country not stated** · 1+ years · Contract |  | Dec 17 |
 | **Tus Media** | [Profesor de Inteligencia Artificial \| Con o Sin Experiencia Docente](https://tusclasesparticulares.teamtailor.com/jobs/8900878-profesor-de-inteligencia-artificial-con-o-sin-experiencia-docente)<br>**Spain** |  | Dec 17 |
 | **Fullmind** | [Virtual Math Educator (Certifi­cation Required)](https://apply.workable.com/j/D4331D07D6)<br>**US** · listed in Charlotte, NC · 3+ years · Contract |  | Dec 17 |
-| **Fullmind** | [Virtual Extensive Support Needs Educator (CA Certified)](https://apply.workable.com/j/F2480259A8)<br>**US** · listed in Sacramento, CA · 3+ years · Contract |  | Dec 17 |
-| **Fullmind** | [Virtual Moderate/​Severe SPED Educator (CA Certified)](https://apply.workable.com/j/21039692E0)<br>**US** · listed in Los Angeles, CA · 3+ years · Contract |  | Dec 17 |
 | **The AI Education Project** | [Lead, Professional Learning](https://boards.greenhouse.io/aiedu/jobs/5329451007)<br>**US** · 5+ years | $110K to $120K | Dec 16 |
 | **Aceable** | [Instructor of Record / School Director (Contract)](https://boards.greenhouse.io/aceable/jobs/8989661002)<br>**Country not stated** · Contract | $300 a month | Dec 16 |
 | **American Medical Association** | [Sr. Training & Quality Specialist (Remote)](https://ama-assn.csod.com/ux/ats/careersite/2/home/requisition/4232?c=ama-assn)<br>**US** · listed in Chicago, IL · 5+ years | $87K to $116K | Dec 16 |
@@ -163,6 +161,7 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **Stride** | [High School Intervention Specialist](https://strideinc.wd1.myworkdayjobs.com/sk/job/us---oh---remote/high-school-intervention-specialist_jr117221-1)<br>**US (Ohio)** · 1+ years | $42K | Dec 16 |
 | **Ensemble Health Partners** | [Instruc­tional Designer](https://ensemblehp.wd5.myworkdayjobs.com/ensemblehealthpartnerscareers/job/remote---nationwide/instructional-designer_r055748-1)<br>**US** · 2+ years | $63K to $88K | Dec 16 |
 | **Code.org** | [Curriculum Content Developer](https://boards.greenhouse.io/codeorg/jobs/4764269005)<br>**US** · listed in Seattle, WA · 4+ years | $88K to $111K | Dec 16 |
+| **Fullmind** | [Virtual Extensive Support Needs Educator (CA Certified)](https://apply.workable.com/j/F2480259A8)<br>**US** · listed in Sacramento, CA · 3+ years · Contract |  | Dec 17 |
 | **ABC Financial** | [Client Training Specialist](https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/australia/client-training-specialist_req-1699)<br>**Australia** |  | Dec 16 |
 | **ActiveP­rospect** | [GTM Trainer & Enablement](https://activeprospect.applytojob.com/apply/5831anEC5z/GTM-Trainer-Enablement)<br>**Country not stated** · 3+ years |  | Dec 16 |
 | **Baptist Health South Florida** | [Clinical Learning Educator 2, RN, Remote, Clinical Learning, FT,08A-4:30P](https://baptisthlth.taleo.net/careersection/1/jobdetail.ftl?job=165074&lang=en)<br>**US** · listed in Boynton Beach, FL · 6+ years |  | Dec 16 |
@@ -177,6 +176,7 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **StartSteps Digital Education GmbH** | [Trainer - SAP Production Planning (PP) - full-time](https://join.com/companies/startsteps/17045177-trainer-sap-production-planning-pp-full-time)<br>**Germany** · 2+ years · Contract |  | Dec 16 |
 | **Cloud Software Group** | [Senior Education Content Developer](https://tibco.wd5.myworkdayjobs.com/cloud_software_group/job/france---home-office/senior-education-content-developer_r105303-1)<br>**France** · 3+ years |  | Dec 16 |
 | **KodeKloud** | [Manager, Curriculum (Cloud)](https://kodekloud.careers.hibob.com/jobs/a8baa73d-0b22-42af-a244-15e256a944ab)<br>**Country not stated** · 5+ years |  | Dec 16 |
+| **Fullmind** | [Virtual Moderate/​Severe SPED Educator (CA Certified)](https://apply.workable.com/j/21039692E0)<br>**US** · listed in Los Angeles, CA · 3+ years · Contract |  | Dec 17 |
 | **ActiveP­rospect** | [Product Trainer & Enablement](https://activeprospect.applytojob.com/apply/Tx9tcaevQb/Product-Trainer-Enablement)<br>**Country not stated** · 3+ years |  | Dec 16 |
 | **University of Wisconsin-Madison** | [Lecturer at SASLI (South Asia Summer Language Institute)](https://wisconsin.wd1.myworkdayjobs.com/uw_madison/job/madison-wi/lecturer-at-sasli--south-asia-summer-language-institute-_jr10017560)<br>**US** · listed in Madison · Temporary |  | Dec 16 |
 | **KodeKloud** | [Manager, Curriculum (AI)](https://kodekloud.careers.hibob.com/jobs/91bc0418-c771-4ca5-a899-e438247fc323)<br>**Country not stated** · 5+ years |  | Dec 16 |

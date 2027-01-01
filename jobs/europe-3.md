@@ -4,7 +4,7 @@
 
 Remote jobs open to people in one or more European countries. Those only for the UK have their own page.
 
-**2,613 jobs** from the last 30 days, the 724 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
+**2,611 jobs** from the last 30 days, the 724 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,7 +12,6 @@ Remote jobs open to people in one or more European countries. Those only for the
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **BCD Travel** | [Senior Travel Consultant Airbus Europe](https://career2.successfactors.eu/career?career_job_req_id=10651&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**UK, France, Germany and 2 more** | €25K to €52K | Dec 4 |
 | **Oxford Economics** | [Analyst, Europe Healthcare Strategic Insights](https://oxfordeconomics.pinpointhq.com/en/postings/0cfd6a4e-b9f1-42f4-9d1a-0872af06e41e)<br>**Austria, Germany or Switzerland** · 2+ years |  | Dec 4 |
 | **homewise GmbH** | [Buchhalter:​in mit Perspektive Teamleitung Finanzen & Recht 2027](https://homewise.zohorecruit.com/jobs/Careers/781174000006679223/Buchhalterin-mit-Perspektive-Teamleitung-Finanzen-Recht-2027)<br>**Germany** |  | Dec 4 |
 | **Constructor** | [Head of Talent](https://jobs.ashbyhq.com/constructor/f46a4e59-a937-4afe-a575-f1c6fbd13b80)<br>**US or Germany** · 8+ years |  | Dec 4 |
@@ -131,7 +130,6 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Invia Group** | [Reiseberater (m/w/d) mit Berufser­fahrung \| Niederl­ändisch & Deutsch \| Remote](https://invia-group.jobs.personio.de/job/2917253)<br>**Netherlands** |  | Dec 3 |
 | **360Volt GmbH** | [Bilanzbu­chhalter\*in (m/w/d)](https://360volt-gmbh.jobs.personio.de/job/2919290)<br>**Germany** · listed in Bochum |  | Dec 3 |
 | **Karriere Tutor GmbH** | [Freiber­ufliche Lehrkraft (m/w/d) für Vertretung im Professional Agile Leadership Kurs](https://karrieretutor-de.jobs.personio.de/job/2919293)<br>**Germany** |  | Dec 3 |
-| **Valdera** | [Senior Manager, Value Creation (Europe)](https://jobs.lever.co/valdera/b3a147e1-5e66-4b4e-9d9b-17d860fdf2c2)<br>**Europe** · 6+ years |  | Dec 3 |
 | **ARS Logistics** | [Booking Lead - Truckload (OTR)](https://ars3pl.zohorecruit.com/jobs/Careers/759444000005835003/Booking-Lead-Truckload-OTR)<br>**Ukraine** · 5+ years | $1,275 to $1,485 a month | Dec 3 |
 | **Rewoso** | [Praktikum / Masterarbeit - Commercial Excellence & Go-to-Market im Digital Health (50-100%)](https://rewoso.jobs.personio.de/job/2921009)<br>**Switzerland** |  | Dec 3 |
 | **InspHire** | [Graphic Designer (Remote)](https://recruiterflow.com/insphire/jobs/124)<br>**Ukraine** · listed in Kyiv and 2 more · 2+ years |  | Dec 3 |
@@ -145,7 +143,6 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **TENTENS Tech** | [Legal Counsel (Compliance)](https://jobs.ashbyhq.com/TENTENS-Tech/ff2bd946-80f7-458f-a21c-704895b40472)<br>**Ukraine, Spain or Poland** · 3+ years |  | Dec 3 |
 | **NATURTREU** | [Performance Marketing Manager (m/w/d) - Fokus Meta](https://naturtreu.jobs.personio.de/job/2919429)<br>**Germany** · 2+ years |  | Dec 3 |
 | **OKX** | [Social & Motion Brand Designer](https://boards.greenhouse.io/okx/jobs/8223101003)<br>**EMEA** · 5+ years |  | Dec 3 |
-| **Valdera** | [Customer Success Manager (Europe)](https://jobs.lever.co/valdera/b5a9eeeb-7d5c-4e53-8182-d87f7aa6f46d)<br>**Europe** · 3+ years |  | Dec 3 |
 | **InspHire** | [Operations & Finance Coordinator (Remote)](https://recruiterflow.com/insphire/jobs/1317)<br>**Moldova, Georgia, Serbia and 2 more** · listed in Bălți and 10 more |  | Dec 3 |
 | **Wire IT** | [Packet Core Technical Lead](https://www.careers-page.com/wire-it/job/7X76VXWX)<br>**Europe** · 3+ years |  | Dec 3 |
 | **ICON plc** | [Principal Medical Writer](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/france-paris/principal-medical-writer_jr165404)<br>**France, Spain, Denmark and 7 more** · listed in Paris and 7 more |  | Dec 3 |
@@ -170,6 +167,7 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Genpact** | [Front Line Manager - F&A - AP 4A](https://genpact.wd108.myworkdayjobs.com/external_careers/job/6001-genpact-pl-sp-zooo3-business-park-krakow/front-line-manager---f-a---ap-4a_jr10038577)<br>**Poland** | PLN 10K a month | Dec 2 |
 | **www⁠.​polarise.​eu** | [Procurement Manager (m/w/d) IT Hardware](https://polarise.jobs.personio.de/job/2917108)<br>**Germany** · 6+ years | €100K to €120K | Dec 2 |
 | **Interna­tional Centre for Missing and Exploited Children** | [Finance and Adminis­tration Manager - Romania (Contract Position)](https://icmec.breezy.hr/p/d73d08691972-finance-and-administration-manager-romania-contract-position)<br>**Romania** · 5+ years · Temporary | €2,550 a month | Dec 2 |
+| **Valdera** | [Senior Manager, Value Creation (Europe)](https://jobs.lever.co/valdera/b3a147e1-5e66-4b4e-9d9b-17d860fdf2c2)<br>**Europe** · 6+ years |  | Dec 3 |
 | **eBay** | [eBay Live Onboarding & Activation](https://ebay.wd5.myworkdayjobs.com/apply/job/remote-germany/ebay-live-onboarding---activation_r0077664)<br>**Germany** |  | Dec 2 |
 | **fme Life Sciences** | [Senior Sales Executive - Life Sciences - EU](https://apply.workable.com/j/C64DBC0560)<br>**Europe** · 10+ years |  | Dec 2 |
 | **Red Hat** | [Learning Architect](https://redhat.wd5.myworkdayjobs.com/jobs/job/remote-france/learning-architect_r-060413)<br>**France** · 3+ years |  | Dec 2 |
@@ -181,7 +179,6 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Mr. Marine** | [Junior Sales & Account Manager based in Bucharest](https://mrmarinegroup.recruitee.com/o/junior-sales-account-manager-based-in-bucharest)<br>**Romania** |  | Dec 2 |
 | **Crosslake** | [Transfo­rmation and Change Management Consultant](https://jobs.lever.co/crosslaketech/095cff61-bd36-4602-8ba4-72f1cb26a398)<br>**Europe** · 10+ years · Contract |  | Dec 2 |
 | **leitspalt GmbH** | [Verantwo­rtliche Elektrof­achkraft/​Entwickler](https://leitspalt.jobs.personio.de/job/2915542)<br>**Germany** · listed in Aachen |  | Dec 2 |
-| **Zip** | [Manager, Enterprise Sales - Germany](https://jobs.ashbyhq.com/zip/54dc691e-507b-4a0a-9dd0-2c749815c64b)<br>**Germany** · 7+ years |  | Dec 2 |
 | **Boosta** | [User Acquisition Manager](https://job-boards.eu.greenhouse.io/boosta/jobs/5055787101)<br>**Europe** · 2+ years |  | Dec 2 |
 | **Momentum Biotechn­ologies EU (former OmicScouts GmbH)** | [Manager for Accounting and Controlling (m/f/d)](https://omicscouts.jobs.personio.de/job/1858720)<br>**Germany** · listed in Freising · 5+ years |  | Dec 2 |
 | **StudySmarter** | [Senior Finance Manager (m/w/d), remote](https://studysmarter.jobs.personio.de/job/2918314)<br>**Germany** · listed in Berlin |  | Dec 2 |
@@ -199,6 +196,7 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Kodland** | [Poland \| Trial Class Manager](https://kodland.recruitee.com/o/poland-trial-class-manager)<br>**Poland** · Contract |  | Dec 2 |
 | **Full Fabric** | [Platform Specialist (French Speaker is a Plus)](https://fullfabricspoonsixlimited.teamtailor.com/jobs/8825725-platform-specialist-french-speaker-is-a-plus)<br>**Portugal** |  | Dec 2 |
 | **Precoro** | [Delivery Manager](https://precoroinc.recruitee.com/o/delivery-manager)<br>**Ukraine** · 3+ years |  | Dec 2 |
+| **AIRS Medical** | [Senior Business Development Manager (Italy)](https://apply.workable.com/airs-medical-inc/j/35DB6EEBFA)<br>**Italy** · 4+ years |  | Dec 2 |
 | **TRG** | [Marketing Team Lead (B2G & B2B Enterprise)](https://trgintelligencerdsrl.applytojob.com/apply/cs0ucAdus8/Marketing-Team-Lead-B2G-B2B-Enterprise)<br>**Europe** · 6+ years |  | Dec 2 |
 | **GR8 Tech** | [Senior Payment Performance Manager](https://jobs.ashbyhq.com/GR8-TECH/2eea917d-8d9e-45eb-9163-26f423b9b35c)<br>**Europe** · 3+ years |  | Dec 2 |
 | **Naphora Games Group** | [Senior Finance Associate](https://job-boards.eu.greenhouse.io/alemnafora/jobs/5056907101)<br>**Europe** · 5+ years |  | Dec 2 |
@@ -212,8 +210,8 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **SysEleven** | [Senior Agile People Lead (m/w/d)](https://syseleven.jobs.personio.de/job/2917199)<br>**Germany** · listed in Berlin |  | Dec 2 |
 | **Nitrobox GmbH** | [Finance Manager / Senior Controller (m/w/d)](https://nitrobox.factorialhr.de/job_posting/finance-manager-senior-controller-m-w-d-313735)<br>**Germany** |  | Dec 2 |
 | **Jedox** | [(Senior) Account Executive (m/w/d)](https://jedox.jobs.personio.de/job/2916510)<br>**Germany** · 5+ years |  | Dec 2 |
-| **AIRS Medical** | [Senior Business Development Manager (Italy)](https://apply.workable.com/j/35DB6EEBFA)<br>**Italy** · 4+ years |  | Dec 2 |
 | **TREUREAL Property Management** | [Assistenz WEG-Verwaltung / Immobilien­verwaltung (m/w/d) - Berlin](https://property.recruitee.com/o/assistenz-weg-verwaltung-immobilienverwaltung-mwd-berlin)<br>**Germany** | €2,800 to €3,000 a month | Dec 2 |
+| **Valdera** | [Customer Success Manager (Europe)](https://jobs.lever.co/valdera/b5a9eeeb-7d5c-4e53-8182-d87f7aa6f46d)<br>**Europe** · 3+ years |  | Dec 3 |
 | **Mr. Marine** | [Sales & Account Manager based in Athens](https://mrmarinegroup.recruitee.com/o/sales-account-manager-based-in-athens)<br>**Greece** |  | Dec 2 |
 | **ICON plc** | [Site Activation Lead\_Study Site Management Specialist](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/denmark-copenhagen/site-activation-lead-study-site-management-specialist_jr165188)<br>**Denmark** · listed in Copenhagen · 5+ years |  | Dec 2 |
 | **TransPerfect** | [Language Champion - French](https://tgs.recruitee.com/o/language-champion-french)<br>**Europe** · Temporary |  | Dec 2 |

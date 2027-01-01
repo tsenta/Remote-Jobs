@@ -4,7 +4,7 @@
 
 Even the low end of the pay in the posting is $100,000 a year or more. Other currencies are turned into dollars.
 
-**5,987 jobs** from the last 30 days, the 1,940 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 5.
+**5,986 jobs** from the last 30 days, the 1,942 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 5.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -15,6 +15,8 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Coinbase** | [Senior Technical Program Manager, CDP & Coinbase for Agents](https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111)<br>**US** · 5+ years | $149K to $175K | Dec 12 |
 | **Twilio** | [Machine Learning Engineer L3](https://jobs.twilio.com/careers/job/1099557675238)<br>**US** · 5+ years | $159K to $211K | Dec 12 |
 | **Twilio** | [Machine Learning Engineer L2](https://jobs.twilio.com/careers/job/1099557675240)<br>**US** · 5+ years | $131K to $193K | Dec 12 |
+| **Dycom Industries** | [Technical Project Manager - Dark Fiber Characte­rization, Optical Testing & Carrier Acceptance](https://dycomind.jobs.hr.cloud.sap/job/Technical-Project-Manager-Dark-Fiber-Characterization%2C-Optical-Testing-&amp;amp;-Carrier-Acceptance/17282-en_US)<br>**US** · listed in Brownsville, TX | $110K to $120K | Dec 12 |
+| **ChowNow** | [Senior Product Manager, Platform](https://jobs.lever.co/chownow/76bc2b90-8cf5-4f39-b71b-373d54bdd39e)<br>**US** · 5+ years | $158K to $200K | Dec 12 |
 | **General Dynamics Information Technology** | [Product Systems Engineer Sr. Principal](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/product-systems-engineer-sr-principal_rq233525-1)<br>**US** · up to 25% travel · 10+ years | $140K to $190K | Dec 12 |
 | **Backblaze** | [VP, Solutions Engineering](https://boards.greenhouse.io/backblaze/jobs/5509255008)<br>**US** · 10+ years | $245K to $280K | Dec 11 |
 | **Optum** | [Principal Cloud Field Architect - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2401058&lang=en)<br>**US** · 10+ years | $135K to $231K | Dec 11 |
@@ -796,7 +798,6 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **DuckDuckGo** | [Controller, Techncial Accounting](https://jobs.ashbyhq.com/duck-duck-go/290c31dd-5397-45dc-a67d-6fc96f0f2ed7)<br>**US** · 8+ years | $215K | Dec 31 |
 | **Neo4j** | [Engagement Manager, Professional Services' US (East)](https://boards.greenhouse.io/neo4j/jobs/4739249006?gh_jid=4739249006)<br>**US (some states)** · 5+ years | $120K to $165K | Dec 31 |
 | **Trace3** | [Federal Account Executive - FedCiv](https://boards.greenhouse.io/trace3/jobs/8522984?gh_jid=8522984)<br>**US** · 7+ years | $110K to $130K | Dec 31 |
-| **Hiver** | [Onboarding & Impleme­ntation Specialist](https://hiverhq.pinpointhq.com/en/postings/896a989e-4fe4-4d91-8866-ff9c48c33842)<br>**US** · 4+ years | $120K to $140K | Dec 31 |
 | **Nvidia** | [Senior Technical Marketing Engineer, Quantum Computing](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-remote/senior-technical-marketing-engineer--quantum-computing_jr2032634)<br>**US (California)** · 5+ years | $139K to $312K | Dec 31 |
 | **UnitedHealth Group** | [Dentist - Analytics Patient Safety Dental Consultant - Veterans Adminis­tration CCS - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2407977&lang=en)<br>**US** · 7+ years | $160K to $300K | Dec 31 |
 | **Klinedinst PC** | [Complex Litigation Attorney (26-013)](https://klinedinstpc.applytojob.com/apply/QXRa46bPHG/Complex-Litigation-Attorney-26013)<br>**US** · 3+ years | $145K to $170K | Dec 31 |
@@ -845,6 +846,7 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Talkiatry** | [Remote Psychiatrist (MD/DO) - Idaho](https://jobs.ashbyhq.com/talkiatry/df553907-05cc-4690-8f90-74004f226cb2)<br>**US (Idaho)** | $325K to $375K | Dec 31 |
 | **Talkiatry** | [Remote Psychiatrist (MD/DO) - Hawaii](https://jobs.ashbyhq.com/talkiatry/066c2e97-4e81-4bdc-ab90-afd6a7dd639f)<br>**US (Hawaii)** | $325K to $375K | Dec 31 |
 | **Talkiatry** | [Remote Psychiatrist (MD/DO) - Deleware](https://jobs.ashbyhq.com/talkiatry/6b32415b-ffc5-4073-94b6-be4626b096b3)<br>**US (Delaware)** | $325K to $375K | Dec 31 |
+| **Hiver** | [Onboarding & Impleme­ntation Specialist](https://hiverhq.pinpointhq.com/en/postings/896a989e-4fe4-4d91-8866-ff9c48c33842)<br>**US** · 4+ years | $120K to $140K | Dec 31 |
 | **Optiv** | [Director, Total Rewards \| Remote, USA](https://optiv.wd5.myworkdayjobs.com/optiv_careers/job/denver-colorado/director--total-rewards_2026-14288)<br>**US** · 10+ years | $153K to $204K | Dec 30 |
 | **Wisepath Financial Group** | [Enterprise Account Executive - Life Sciences](https://wisepathgroup.applytojob.com/apply/FociMhCf9Q/Enterprise-Account-Executive-Life-Sciences)<br>**US** | $130K to $150K | Dec 30 |
 | **Gas Technology Institute** | [Project Manager III/IV - (Fully Remote - California)](https://recruiting.ultipro.com/gas1003/JobBoard/6eb19b1f-4963-9bbd-eff5-d321e7265519/OpportunityDetail?opportunityId=9157213f-6961-40e6-9e16-b86e33cd5c3a)<br>**US (California)** · listed in Des Plaines, IL · 5+ years | $130K to $160K | Dec 30 |
@@ -1196,10 +1198,6 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Capgemini** | [Gestor de Operaciones e incidencias de Edificios y oficinas](https://career5.successfactors.eu/career?career_job_req_id=619756&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=es_ES)<br>**Spain** · listed in Madrid | €19K a month | Dec 28 |
 | **CannonDesign** | [Director, Human Resources Business Partnerships](http://www.cannondesign.com/careers?gh_jid=9000412002)<br>**US** · 10+ years | $137K to $171K | Dec 28 |
 | **Workiva** | [Senior HRIS Analyst](https://workiva.wd503.myworkdayjobs.com/careers/job/usa---remote/senior-hris-analyst_r12946)<br>**US** · 6+ years | $106K to $185K | Dec 28 |
-| **TD Bank** | [Project Mgr II (US)](https://td.wd3.myworkdayjobs.com/td_bank_careers/job/greenville-north-carolina/project-mgr-ii--us-_r_1528539)<br>**US** · listed in Greenville, NC · 5+ years | $115K to $173K | Dec 28 |
-| **cargill** | [Advisor, Strategic Account Manager (Open to remote)](https://career2.successfactors.eu/career?career_job_req_id=339255&career_ns=job_listing&company=cargill&rcm_site_locale=en_US)<br>**US** · listed in Wichita, KS · up to 30% travel · 6+ years | $135K to $160K | Dec 28 |
-| **Alignment Health** | [Remote Nurse Practitioner/ Physician Assistant - Virtual Care (Must have CA License)](https://alignmenthealthcare.wd12.myworkdayjobs.com/ahc_external/job/anywhere-in-the-us/remote-nurse-practitioner--physician-assistant---virtual-care--must-have-ca-license-_r3003)<br>**US** · 1+ years | $113K to $170K | Dec 28 |
-| **M&T Bank** | [Environ­mental Finance - Senior Underwriter](https://mtb.wd5.myworkdayjobs.com/mtb/job/remote-usa/environmental-finance---senior-underwriter_r92854)<br>**US** · 7+ years | $108K to $179K | Dec 28 |
 | **Aligned Labs** | [Head of Talent Acquisition](https://apply.workable.com/j/33AC602461)<br>**Canada** · also [US](https://apply.workable.com/j/B99857BB4D) · 5+ years | C$170K | Dec 28 |
 | **nVent** | [Configu­ration HR Technology Sr Analyst - PATT](https://nvent.wd5.myworkdayjobs.com/nvent/job/st-louis-park-mn-us/configuration-hr-technology-sr-analyst---patt_r24974)<br>**US** · listed in St Louis Park, MN · 7+ years | $105K to $234K | Dec 28 |
 | **Chainguard** | [Senior GSI Partner Manager - AMER](https://boards.greenhouse.io/chainguard/jobs/4738970006)<br>**US** · 5+ years | $145K to $170K | Dec 28 |
@@ -1212,5 +1210,7 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Oscar** | [Bilingual (Spanish) Advanced Practice Provider - Virtual Urgent Care](https://oscarhealth.com/careers/jobs?gh_jid=8517774)<br>**US (Arizona, Arkansas and 18 more)** · 3+ years | $130K to $140K | Dec 28 |
 | **Humana** | [IFG Associate Director, Carrier Compliance](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/remote-nationwide/ifg-associate-director--carrier-compliance_r-440359)<br>**US** · 5+ years | $139K to $191K | Dec 28 |
 | **EverCommerce** | [EverPro - Senior Growth Marketing Manager - Fieldpoint Marketing Leader (ABM)(Remote, US)](https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/remote--us/everpro---senior-growth-marketing-manager---fieldpoint-marketing-leader--abm--remote--us-_r-106836)<br>**US** · 7+ years | $120K to $160K | Dec 28 |
+| **Aligned Labs** | [Senior Program Manager (Finance)](https://apply.workable.com/j/CEE1C5BFAD)<br>**Canada** · also [US](https://apply.workable.com/j/5C799A1EC2) · 5+ years | C$150K | Dec 28 |
+| **nVent** | [Configu­ration HR Technology Sr. Analyst - Recruiting](https://nvent.wd5.myworkdayjobs.com/nvent/job/st-louis-park-mn-us/configuration-hr-technology-sr-analyst---recruiting_r24975)<br>**US** · listed in St Louis Park, MN · 7+ years | $105K to $234K | Dec 28 |
 
 [Newer jobs](pays-100k-or-more.md) · [Older jobs](pays-100k-or-more-3.md)

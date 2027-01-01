@@ -4,7 +4,7 @@
 
 Software engineers and developers of every kind, cloud, security, testing, architects and IT systems.
 
-**3,759 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 4 of 4.
+**3,758 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 4 of 4.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,6 +12,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
+| **Grace Hill** | [Director, GTM Systems](https://gracehill.applytojob.com/apply/16NbY1VaE8/Director-GTM-Systems)<br>**US** · 7+ years | $180K to $200K | Dec 2 |
 | **PTC** | [Principal Software Engineer](https://ptc.wd1.myworkdayjobs.com/ptc/job/remote-usa/principal-software-engineer_jr113130)<br>**US** · 10+ years | $130K to $190K | Dec 2 |
 | **Zapier** | [Sr. Backend Engineer](https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8)<br>**India** | ₹6,410K to ₹9,615K | Dec 2 |
 | **Freenome** | [Staff Software Engineer](https://boards.greenhouse.io/freenome/jobs/8950631002)<br>**US** · 12+ years | $188K to $270K | Dec 2 |
@@ -67,7 +68,6 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **LawnStarter** | [Senior Quality Engineer](https://apply.workable.com/j/FB65B0DA30)<br>**Mexico, Peru, Colombia and 1 more** · also [Brazil](https://apply.workable.com/j/C9CA43609B) | $60K to $80K | Dec 2 |
 | **UnityTec** | [Senior DevSecOps & Cloud Security Engineer](https://unitytec.catsone.com/careers/93288/jobs/16878208)<br>**Country not stated** · 5+ years · Contract | $150K to $170K | Dec 2 |
 | **tem** | [Technical Lead](https://jobs.ashbyhq.com/tem/dab2956e-3f1a-4d7c-9ac3-8953c07660ea)<br>**UK** | £208K | Dec 2 |
-| **Huntington Ingalls Industries, Inc.** | [Computer System Security Analyst (remote) (Computer Sys Security Anlyst 3) 31098](https://career4.successfactors.com/career?career_job_req_id=31098&career_ns=job_listing&company=hiitechnic&rcm_site_locale=en_US)<br>**US** · listed in Fairfax, VA · 5+ years | $91K to $125K | Dec 2 |
 | **Stella-Jones** | [SAP Data Management Specialist 1](https://jobs.dayforcehcm.com/en-US/stellajones/STELLAJONESINC/jobs/29605)<br>**Canada** · listed in British Columbia · 3+ years |  | Dec 3 |
 | **StarTree** | [Software Engineer, Data](https://boards.greenhouse.io/startree/jobs/6182426004)<br>**India** |  | Dec 2 |
 | **Echelon Risk + Cyber** | [CrowdStrike Falcon Platform Services Senior Cyberse­curity Engineer - Cloud and Identity Focus - Remote (USA)](https://echeloncyber.applicantpro.com/jobs/4294237)<br>**US** |  | Dec 2 |
@@ -132,7 +132,6 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Embrace Software Inc.** | [Senior QA Automation Engineer](https://embracesoftwareinc.zohorecruit.com/jobs/careers/720166000054036018/Senior-QA-Automation-Engineer)<br>**Country not stated** · 5+ years |  | Dec 2 |
 | **Resilinc** | [Senior Site Reliability Engineer (Night Shift)](https://boards.greenhouse.io/resilinc/jobs/4516591009)<br>**India** · 6+ years |  | Dec 2 |
 | **TD Bank** | [Information Security Specialist - Penetration Testing](https://td.wd3.myworkdayjobs.com/td_bank_careers/job/singapore-singapore/information-security-specialist---penetration-testing_r_1523969)<br>**Singapore** · 10+ years |  | Dec 2 |
-| **Red Hat** | [Senior Specialist Solution Architect](https://redhat.wd5.myworkdayjobs.com/jobs/job/remote-us-ga/senior-specialist-solution-architect_r-060213-1)<br>**US** |  | Dec 2 |
 | **Reddit** | [Full-Stack Software Engineer, Signals](https://boards.greenhouse.io/reddit/jobs/8415139)<br>**US** | $191K to $267K | Dec 2 |
 | **SimSpace** | [Senior Site Reliability Engineer - Public Cloud](https://jobs.ashbyhq.com/simspace-corporation/20af2627-bd11-4779-8862-06cd0a2fd2fd)<br>**US** · 5+ years | $145K to $195K | Dec 2 |
 | **CACI** | [Senior ServiceNow Developer](https://caci.eightfold.ai/careers/job/1443154887448)<br>**US** · 15+ years | $105K to $231K | Dec 2 |

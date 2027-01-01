@@ -4,7 +4,7 @@
 
 Remote jobs open to people in Canada.
 
-**1,437 jobs** from the last 30 days, the 402 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
+**1,436 jobs** from the last 30 days, the 402 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -209,7 +209,6 @@ Remote jobs open to people in Canada.
 | **Zen Educate** | [Customer Support Represe­ntative](https://jobs.lever.co/zeneducate/a53c510c-6f13-4950-90c4-8ecff4646afd)<br>**Canada** · listed in Nova Scotia | C$53K | Dec 2 |
 | **Crawford & Company** | [Property Desk Adjuster](https://fa-esau-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5852)<br>**Canada** · 3+ years | C$50K to C$76K | Dec 2 |
 | **Remote Safety Services** | [Remote Chief Operating Officer (COO)](https://careerspage.io/remotesafetyservice/remote-chief-operating-officer-coo-re102)<br>**Canada** · listed in Calgary · 7+ years | C$110K to C$150K | Dec 2 |
-| **Revolution Medicines** | [Associate Director, Human Resources Business Partner](https://www.revmed.com/careers-list?gh_jid=8221658003)<br>**Canada** · 8+ years | C$148K to C$185K | Dec 2 |
 | **Pellera Technologies** | [Managed Services Account Executive](https://jobs.dayforcehcm.com/en-US/converge/CANDIDATEPORTAL/jobs/3500)<br>**Canada** |  | Dec 3 |
 | **Syneos Health** | [Sponsor Dedicated Senior Medical Writer- Canada Remote Based](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/can-remote/sponsor-dedicated-senior-medical-writer--canada-remote-based_25114110)<br>**Canada** · 3+ years |  | Dec 2 |
 | **EverCommerce** | [EverHealth: Head of Revenue (Behavioral Health)](https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/remote-canada/everhealth--head-of-revenue--behavioral-health-_r-106734)<br>**Canada** · 8+ years |  | Dec 2 |

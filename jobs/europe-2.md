@@ -4,7 +4,7 @@
 
 Remote jobs open to people in one or more European countries. Those only for the UK have their own page.
 
-**2,613 jobs** from the last 30 days, the 724 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 3.
+**2,611 jobs** from the last 30 days, the 724 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 3.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,8 +12,6 @@ Remote jobs open to people in one or more European countries. Those only for the
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Resend** | [Recruiter](https://jobs.ashbyhq.com/resend/404cec1c-35bb-4a66-8778-a47f93521724)<br>**Europe (some time zones)** · 5+ years | $125K to $200K | Dec 21 |
-| **Scalingo** | [Sales Engineer - Cloud Solutions - Remote - F/H](https://join.com/companies/scalingo/17024970-sales-engineer-cloud-solutions-remote-f-h)<br>**Germany** | €45K to €55K | Dec 21 |
 | **Edurino GmbH** | [Senior CRM Manager (m/f/d) - 12-month fixed-term contract](https://edurino.jobs.personio.de/job/2945632)<br>**Germany** · 3+ years · Temporary | €55K to €73K | Dec 21 |
 | **Ledgebrook** | [Underwriting Excellence Associate](https://www.comeet.com/jobs/ledgebrook/D9.006/underwriting-excellence-associate/82.77A)<br>**Poland** | PLN 11K to PLN 13K a month | Dec 21 |
 | **Bitsight** | [Account Executive](https://bitsight.wd1.myworkdayjobs.com/bitsight/job/remote-italy/account-executive_jr101561-1)<br>**Italy** · 3+ years | €40K to €50K | Dec 21 |
@@ -26,6 +24,8 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **uMotif** | [Scientific Advisor / Senior Scientific Advisor (remote-based)](https://umotif.jobs.personio.de/job/2944962)<br>**UK or Ireland** · listed in Wales | £70K to £100K | Dec 21 |
 | **MailerLite** | [Senior Product Marketing Manager](https://mailerlite.recruitee.com/o/sr-product-marketing-manager)<br>**Europe** · 4+ years | $55K to $75K | Dec 21 |
 | **Profitroom SA** | [SEO Specialist](https://profitroom.traffit.com/public/an/f4942e7b405f0772ffcb5c229ec443a77946593d)<br>**Poland** · 2+ years | PLN 7,400 to PLN 11K a month | Dec 21 |
+| **Coinscope** | [Smart Contract Auditor / Blockchain Developer (Remote)](https://jobs.smartrecruiters.com/Coinscope/743999961866934-smart-contract-auditor-blockchain-developer-remote-)<br>**Greece** · listed in Rhodes · 3+ years |  | Dec 22 |
+| **Data Edge** | [Principal Quality Engineer](https://www.careers-page.com/data-edge/job/Y6366565)<br>**EU** · Contract |  | Dec 22 |
 | **Real-Time Innovations** | [Sales Team Lead, Aerospace & Defense](https://boards.greenhouse.io/rti/jobs/8508360)<br>**UK, Germany or Spain** · 10+ years |  | Dec 21 |
 | **Reliaquest** | [Sales Engineer](https://reliaquest.wd5.myworkdayjobs.com/reliaquest_careers/job/remote---germany/sales-engineer_r15348)<br>**Germany** · also [Netherlands](https://reliaquest.wd5.myworkdayjobs.com/reliaquest_careers/job/remote---amsterdam-nl/sales-engineer_r15347) · up to 40% travel · 5+ years |  | Dec 21 |
 | **Dune Analytics** | [Demand Gen Associate](https://jobs.ashbyhq.com/dune/d2bf4f66-e4ec-41f6-888e-7486f794b7b8)<br>**Europe or US (some states)** · 2+ years |  | Dec 21 |
@@ -349,8 +349,6 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **SKELAR** | [Reputation Manager](https://jobs.ashbyhq.com/skelar/c0734f1c-a1cb-4510-a0a5-7c898d40a9c5)<br>**Ukraine** · 2+ years |  | Dec 17 |
 | **IKEA** | [Remote Partner Operations Leader (Malmö, Sweden)](https://ikea.avature.net/en_IN/External/JobDetail?jobId=380599)<br>**Sweden** |  | Dec 17 |
 | **Nagarro SE** | [Service Management Office Consultant (m/w/d)](https://jobs.smartrecruiters.com/Nagarro1/744000167605749)<br>**Germany** |  | Dec 17 |
-| **Hamilton** | [OEM Area Sales Manager - based in Germany](https://wd3.myworkdaysite.com/recruiting/hamilton/hamilton_jobs/job/home-office-germany/oem-area-sales-manager---based-in-germany_jr-6363)<br>**Germany** |  | Dec 17 |
-| **Better Sell Online GmbH** | [Sales Manager E-Commerce (all genders)](https://join.com/companies/bettersellonline/17045601-sales-manager-e-commerce-all-genders)<br>**Germany** · 2+ years |  | Dec 17 |
 | **Genpact** | [Specialist - F&A - R2R - External Reporting 4B](https://genpact.wd108.myworkdayjobs.com/external_careers/job/6004-g-poland-spolka-chorzowska-6-street-katowice-poland/specialist---f-a---r2r---external-reporting-4b_jr10041678)<br>**Poland** · listed in Katowice | PLN 10K a month | Dec 17 |
 | **Digistore24** | [Account Executive - 100% Remote (m/w/d)](https://join.com/companies/digistore24/17049338-account-executive-100-remote-m-w-d)<br>**Germany** | €40K to €60K | Dec 17 |
 | **Red Sky** | [Concierge / Opiekun/ka Pacjentki : zdrowie hormonalne kobiet](https://redsky.recruitee.com/o/concierge-opiekunka-pacjentki-zdrowie-hormonalne-kobiet)<br>**Poland** | PLN 7,000 to PLN 8,000 a month | Dec 17 |
@@ -395,6 +393,8 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **CLARK** | [Sales Consultant - Fokus Private Krankenver­sicherung (m/w/d)](https://clark.jobs.personio.de/job/2938175)<br>**Germany** | €30K | Dec 16 |
 | **Edurino GmbH** | [Senior Accountant (m/w/d) - Finanzbuc­hhaltung und Abschluss](https://edurino.jobs.personio.de/job/2938197)<br>**Germany** · 3+ years | €50K to €70K | Dec 16 |
 | **Verisk** | [KfZ-Schaden­experte Belegprüfung (m/w/d) Full Remote](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5283)<br>**Germany** · listed in Saarwel­lingen | €39K to €45K | Dec 16 |
+| **Hamilton** | [OEM Area Sales Manager - based in Germany](https://wd3.myworkdaysite.com/recruiting/hamilton/hamilton_jobs/job/home-office-germany/oem-area-sales-manager---based-in-germany_jr-6363)<br>**Germany** |  | Dec 17 |
+| **Better Sell Online GmbH** | [Sales Manager E-Commerce (all genders)](https://join.com/companies/bettersellonline/17045601-sales-manager-e-commerce-all-genders)<br>**Germany** · 2+ years |  | Dec 17 |
 | **Rewind** | [Partner Account Manager (Europe)](https://jobs.ashbyhq.com/rewind/4945f6e5-ec94-4bee-915f-b1aaf779547e)<br>**Europe** · 3+ years |  | Dec 16 |
 | **Körber** | [Remote Automation Support Specialist (SPS) (m/w/d)](https://jobs.koerber.com/supplychain/job/Remote-work-Remote-Automation-Support-Specialist-%28SPS%29-%28mwd%29/1466870433)<br>**Germany** · listed in Dahn |  | Dec 16 |
 | **Rootly** | [Technical Support Engineer](https://jobs.gem.com/rootly/am9icG9zdDrznlanf4taCUDqI6YQQFNu)<br>**Greece** · 3+ years |  | Dec 16 |
@@ -498,7 +498,6 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Luscii** | [Lifecycle Marketing & Brand Specialist](https://luscii.recruitee.com/o/lifecycle-marketing-brand-specialist)<br>**Netherlands** | €5,750 to €6,650 a month | Dec 15 |
 | **Maternal Newborn Health Innovations** | [Account Manager (m/w/d) Medizin­technik (Geburtshilfe)](https://mnhi.recruitee.com/o/account-manager-medizintechnik-geburtshilfe)<br>**Germany** | €50K to €65K | Dec 15 |
 | **Check Point Software Technologies** | [Territory Account Manager, Exposure Management-DACH Region (Remote)](https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000167100770)<br>**Germany** · listed in Munich · also [Switzerland](https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000167097519) · 5+ years | $125K to $175K | Dec 15 |
-| **TREUREAL Property Management GmbH** | [Assistenz Immobilien­verwaltung / WEG-Verwaltung (m/w/d) - Mannheim](https://trp.recruitee.com/o/assistenz-immobilienverwaltung-weg-verwaltung-mwd-mannheim)<br>**Germany** | €3,000 to €3,500 a month | Dec 15 |
 | **GoGlobal** | [Business Support Executive - Spain](https://apply.workable.com/j/ED7DAF0804)<br>**Spain** · listed in Madrid · 3+ years |  | Dec 16 |
 | **Go1** | [HR Generalist (Fluent French and English)](https://boards.greenhouse.io/go1eu/jobs/4762916005)<br>**France** · listed in Paris |  | Dec 15 |
 | **GitLab** | [Recruiter, Sales (EMEA) - German Speaking](https://boards.greenhouse.io/gitlab/jobs/8986265002)<br>**UK, Netherlands or Ireland** |  | Dec 15 |
@@ -605,6 +604,7 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **GR8 Tech** | [M&A and Corporate Transaction Senior Lawyer](https://jobs.ashbyhq.com/GR8-TECH/db6f267a-ba36-4759-86d0-4dd8ee555e20)<br>**Europe** · 4+ years |  | Dec 15 |
 | **GitLab** | [Senior Renewals Manager - France](https://boards.greenhouse.io/gitlab/jobs/8985127002)<br>**UK, France, Germany and 2 more** |  | Dec 15 |
 | **Abusix** | [Senior Content & Customer Marketing Specialist in Cyberse­cuirty (Remote in EU or UK) - Germany](https://jobs.ashbyhq.com/abusix/39c67db1-53a0-415f-8c6d-26daf2bfc8d1)<br>**EU** · 10+ years |  | Dec 15 |
+| **TREUREAL Property Management GmbH** | [Assistenz Immobilien­verwaltung / WEG-Verwaltung (m/w/d) - Mannheim](https://trp.recruitee.com/o/assistenz-immobilienverwaltung-weg-verwaltung-mwd-mannheim)<br>**Germany** | €3,000 to €3,500 a month | Dec 15 |
 | **Young Life** | [Youth Ministry Director at Ansbach, U.S. Military Installation, Germany](https://apply.clearcompany.com/younglife?jobId=0b1d13c1-fcbb-2115-d498-9e6b844677e2)<br>**Germany** | $45K to $60K | Dec 14 |
 | **Multiplier** | [Sales Director - SMB - UK/I](https://careers.kula.ai/usemultiplier/70849)<br>**UK or Ireland** · listed in London · up to 25% travel | £180K to £230K | Dec 14 |
 | **Pebl** | [Account Manager](https://jobs.ashbyhq.com/pebl/9eb3650c-2f5a-42ad-a286-e84d51811043)<br>**South Africa or Portugal** · 5+ years | ZAR 600K to ZAR 800K | Dec 14 |
@@ -629,7 +629,6 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **PriceLabs** | [Solutions Consultant (Sales-Focused) - France (Remote)](https://apply.workable.com/j/59EB5402B9)<br>**France, Italy, Spain and 1 more** · 4+ years | €35K to €45K | Dec 14 |
 | **The Magnum Ice Cream Company** | [Praktikant\*in Consumer Experience Ice Cream DACH (d/w/m)](https://tmicc.wd502.myworkdayjobs.com/magnum_external_career_site/job/remote-germany---hamburg/praktikant-in-consumer-experience-ice-cream-dach--d-w-m-_r-1928)<br>**Germany** · listed in Hamburg · Temporary | €1,300 to €2,409 a month | Dec 14 |
 | **AssessFirst** | [GTM Engineer](https://assessfirst.teamtailor.com/jobs/8879447-gtm-engineer)<br>**France** · listed in Paris · 1+ years | €60K to €75K | Dec 14 |
-| **Xolo** | [Customer Success Specialist](https://apply.workable.com/j/849C13C588)<br>**Spain** · 3+ years | €25K to €29K | Dec 14 |
 | **Adhoq** | [Senior Account Manager / Affiliate Manager \| Remote (Europe, ±3h CET overlap)](https://join.com/companies/adhoq/17041585-senior-account-manager-affiliate-manager-dating-or-remote-europe-3h-cet-overlap)<br>**Europe** · 3+ years · Contract |  | Dec 14 |
 | **Green Tomato Media** | [Sales & Partnership Manager: Finance, Crypto & Tech](https://greentomatomedialimited.bamboohr.com/careers/290)<br>**France** · 2+ years |  | Dec 14 |
 | **Spectro Cloud** | [Account Executive DACH, EMEA Commercial](https://ats.rippling.com/spectrocloud/jobs/4a3f0793-6456-4231-b6e7-32edb54c3702)<br>**EMEA** · 10+ years |  | Dec 14 |
@@ -773,12 +772,12 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Eumedical** | [Médico/a Especialista en Dermatología - Telemedicina](https://apply.workable.com/j/DA392E64DF)<br>**Spain** · Contract |  | Dec 14 |
 | **Thermo Fisher Scientific** | [FSP Manager, Medical Writing](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-serbia/fsp-manager--medical-writing_r-01378965)<br>**Serbia or Greece** · 5+ years |  | Dec 14 |
 | **GFN GmbH** | [Trainer/​Dozent (m/w/x) für Microsoft Office Kurse (remote)](https://join.com/companies/gfn/17023365-trainer-dozenten-m-w-x-fuer-microsoft-office-kurse-remote)<br>**Germany** · Contract |  | Dec 14 |
-| **Thermo Fisher Scientific** | [Clinical Trial Coordinator I](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/prague-czechia/clinical-trial-coordinator-i_r-01377762-1)<br>**Czechia** · listed in Prague |  | Dec 14 |
 | **GFN GmbH** | [Microsoft Certified Trainer (MCT) als Dozent (m/w/x) (remote)](https://join.com/companies/gfn/17025112-microsoft-certified-trainer-mct-als-dozent-m-w-x-remote)<br>**Germany** · Contract |  | Dec 14 |
-| **GFN GmbH** | [Microsoft Certified Trainer (MCT) als Dozenten (m/w/x)](https://join.com/companies/gfn/17008808-microsoft-certified-trainer-mct-als-dozent-m-w-x)<br>**Germany** |  | Dec 14 |
 | **Thermo Fisher Scientific** | [Contract Specialist I](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/prague-czechia/contract-specialist-i_r-01378211)<br>**Czechia** · listed in Prague |  | Dec 14 |
+| **GFN GmbH** | [Microsoft Certified Trainer (MCT) als Dozenten (m/w/x)](https://join.com/companies/gfn/17008808-microsoft-certified-trainer-mct-als-dozent-m-w-x)<br>**Germany** |  | Dec 14 |
 | **GFN GmbH** | [Trainer/​Dozent (m/w/x) für KI im Büro - Automati­sierung/​Digitali­sierung (remote)](https://join.com/companies/gfn/17006098-trainer-dozent-m-w-x-fuer-ki-im-buero-automatisierung-digitalisierung-remote)<br>**Germany** · Contract |  | Dec 14 |
 | **GFN GmbH** | [Trainer/​Dozent (m/w/x) für ITIL 5 Foundation Kurse (remote)](https://join.com/companies/gfn/17019007-trainer-dozent-m-w-x-fuer-itil-5-r-foundation-kurse-remote)<br>**Germany** · Contract |  | Dec 14 |
+| **Xolo** | [Customer Success Specialist](https://apply.workable.com/j/849C13C588)<br>**Spain** · 3+ years | €25K to €29K | Dec 14 |
 | **WorkMotion** | [Business Development Team Lead](https://apply.workable.com/j/83BF2562F8)<br>**Greece, Bulgaria, Romania and 2 more** · 4+ years | €65K | Dec 13 |
 | **Afina** | [Head of Growth - Europe](https://afina.applytojob.com/apply/GOVnHDQb5M/Head-Of-Growth-Europe)<br>**Germany** · 3+ years |  | Dec 13 |
 | **Sine Engineering** | [Investor Relations Manager](https://jobs.ashbyhq.com/Sine%20Engineering/28315d48-53ab-44cd-8cf3-3323caffa3f8)<br>**Ukraine** · listed in Kyiv · 2+ years |  | Dec 13 |
@@ -1037,7 +1036,6 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **ClassPass** | [Field Account Executive - Norwegian Speaking (Remote)](https://jobs.ashbyhq.com/ClassPass/d31338bc-8af5-404b-acb2-c6f1ca9aecd5)<br>**Netherlands** · listed in Amsterdam · 1+ years |  | Dec 9 |
 | **Vimachem** | [Business Development Represe­ntative - Track & Trace (German-speaking)](https://ats.rippling.com/vimachem/jobs/0172d837-a3e4-4dc8-8e58-6c2ea0bcba16)<br>**Germany** · 2+ years |  | Dec 9 |
 | **Impower GmbH** | [Sales Executive - Software Immobilien­verwaltung - 100% Remote](https://impower.jobs.personio.com/job/2927238)<br>**Germany** |  | Dec 9 |
-| **Binance** | [General Manager, Ukraine](https://job-boards.eu.greenhouse.io/binance/jobs/5072877101)<br>**Ukraine** · 5+ years |  | Dec 9 |
 | **KittySpout** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9)<br>**India, Philippines, Pakistan and 3 more** · listed in Manila | $1,500 to $3,000 a month | Dec 9 |
 | **Summit Therapeutics** | [Medical Director](https://boards.greenhouse.io/summittherapeutics/jobs/4539630009)<br>**UK or Ireland** · listed in Oxford · 3+ years | $10 to $20 an hour | Dec 9 |
 | **Ensono** | [Technical Programe Manager](https://ensono.com/company/careers/jobs-board?gh_jid=4762110005)<br>**US, UK or Poland** |  | Dec 9 |
@@ -1066,6 +1064,7 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Impact Brands, LLC** | [Brand Owner (REMOTE) - Experience in Dietary Supplements](https://impactbrands.recruitee.com/o/brand-owner-remote-experience-in-dietary-supplements)<br>**Lithuania** · listed in Vilnius · 2+ years | €2,000 a month | Dec 8 |
 | **Kaer** | [Facharzt für Arbeits­medizin oder FA + Zusatzbez­eichnung Betriebs­medizin (m/w/d) Hessen Remote](https://kaer.jobs.personio.de/job/1290771)<br>**Germany** | €90K to €140K | Dec 8 |
 | **LITIT** | [GERMAN SPEAKING SENIOR PAYROLL SPECIALIST (SAP HCM)](https://litit.recruitee.com/o/german-speaking-senior-payroll-specialist-sap-hcm)<br>**Lithuania** | €2,500 to €3,500 a month | Dec 8 |
+| **Binance** | [General Manager, Ukraine](https://job-boards.eu.greenhouse.io/binance/jobs/5072877101)<br>**Ukraine** · 5+ years |  | Dec 9 |
 | **Rime** | [Member of Technical Team, Infrast­ructure](https://jobs.ashbyhq.com/rime/5f4fbb85-0a57-4620-9643-938a3432aa5c)<br>**Anywhere** |  | Dec 8 |
 | **Colab** | [Appointment Setter](https://colab.applytojob.com/apply/l0RqyZBm8q/Appointment-Setter)<br>**Poland** |  | Dec 8 |
 | **GoGlobal** | [Legal Counsel](https://apply.workable.com/j/0438A337D9)<br>**Poland, Spain, Lithuania and 3 more** · 3+ years |  | Dec 8 |
@@ -1116,7 +1115,6 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Mindly** | [User Acquisition Lead](https://jobs.ashbyhq.com/mindly/b082de59-7e44-4fbf-9d52-b2bdaefee1a5)<br>**Ukraine** · 3+ years |  | Dec 8 |
 | **Fluent Trade Technologies** | [Project Manager](https://www.comeet.com/jobs/fluenttech/E5.00E/project-manager/90.657)<br>**Ukraine** · 3+ years |  | Dec 8 |
 | **Forrester** | [Sr Account Executive](https://forrester.wd501.myworkdayjobs.com/careers/job/germany-remote/sr-account-executive_r-101652)<br>**Germany** · 5+ years |  | Dec 8 |
-| **PerkinElmer** | [Senior HR Operations & Payroll Specialist](https://newperkinelmer.wd1.myworkdayjobs.com/external/job/spain---remote-home-based/senior-hr-operations---payroll-specialist_req-059122-1)<br>**Spain** |  | Dec 8 |
 | **SweetSpot Heating and Cooling** | [Direct Response Video Editor](https://jobs.ashbyhq.com/sweetspot/513604b6-e4ee-4993-a687-15c70f5a6537)<br>**Anywhere** | $2,000 a month | Dec 8 |
 | **Carazo Enterprise SL** | [B2C Sales manager (Remote)](https://apply.workable.com/j/2C9682DCD7)<br>**Romania** · 5+ years | $3,000 a month | Dec 8 |
 | **Colgate Palmolive** | [Konsultant/​ka ds. Higieny Jamy Ustnej](https://career4.successfactors.com/career?career_job_req_id=177839&career_ns=job_listing&company=colgate&rcm_site_locale=en_GB)<br>**Poland** · listed in Bydgoszcz | PLN 7,700 to PLN 10K a month | Dec 8 |
@@ -1135,6 +1133,7 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Intercept** | [Finance Officer](https://werkenbijintercept.recruitee.com/o/finance-officer-1)<br>**Netherlands** | €2,700 to €3,400 a month | Dec 7 |
 | **Parexel** | [Site Start Up EUCTR II - Poland/​Spain/​Romania/​Serbia - FSP](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/poland-remote/site-start-up-euctr-ii---poland---fsp_r0000048427)<br>**Poland, Spain, Romania and 1 more** · up to 25% travel · 4+ years | PLN 150K to PLN 160K | Dec 7 |
 | **Baltic Assist** | [Customer Success Specialist (Various Seniorities)](https://baltic-assist.talentlyft.com/jobs/customer-success-specialist-various-seniorities-cmC2)<br>**Lithuania or Poland** · 1+ years | €1,800 a month | Dec 7 |
+| **PerkinElmer** | [Senior HR Operations & Payroll Specialist](https://newperkinelmer.wd1.myworkdayjobs.com/external/job/spain---remote-home-based/senior-hr-operations---payroll-specialist_req-059122-1)<br>**Spain** |  | Dec 8 |
 | **Cisco** | [Business Development Analyst](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/warsaw-poland/business-development-analyst_2029444)<br>**Poland** · listed in Warsaw and 1 more · 3+ years |  | Dec 7 |
 | **green flexibility** | [Team Lead Electrical Systems & Grid Integration (m/w/d) - Batteriesp­eicherproj­ekte](https://green-flexibility.jobs.personio.de/job/2924983)<br>**Germany** · listed in Kempten |  | Dec 7 |
 | **Cimpress** | [Cimpress Corporate Staff Accountant - Spain Remote](https://jobs.vista.com/Cimpress-Services/job/Cimpress-Corporate-Staff-Accountant-Spain-Remote/1456567800)<br>**Spain** · 2+ years |  | Dec 7 |
@@ -1212,5 +1211,6 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Cosuno** | [SDR Team Lead - General Contractors (f/m/d)](https://jobs.ashbyhq.com/cosuno/5095e02c-1a02-4d22-a810-6ea1d2e1c229)<br>**Germany** · listed in Berlin | €100K to €120K | Dec 4 |
 | **Under Armour** | [Sales Represe­ntative, Wholesale - Gran Canaria (Remote)](https://career8.successfactors.com/career?career_job_req_id=168409&career_ns=job_listing&company=ua&rcm_site_locale=en_US)<br>**Spain** · 2+ years | €35K to €40K | Dec 4 |
 | **Coverflex** | [Customer Success Manager](https://coverflex.teamtailor.com/jobs/8841190-customer-success-manager)<br>**Portugal** · listed in Braga | €33K to €40K | Dec 4 |
+| **BCD Travel** | [Senior Travel Consultant Airbus Europe](https://career2.successfactors.eu/career?career_job_req_id=10651&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**UK, France, Germany and 2 more** | €25K to €52K | Dec 4 |
 
 [Newer jobs](europe.md) · [Older jobs](europe-3.md)

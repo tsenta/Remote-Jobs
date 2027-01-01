@@ -4,7 +4,7 @@
 
 Account executives, sales development and partnerships. No jobs that pay only a commission, as far as we can see.
 
-**4,059 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 4 of 4.
+**4,056 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 4 of 4.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,8 +12,6 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Dropbox** | [Strategic Account Executive, DBX Agent Cloud](https://jobs.dropbox.com/listing/8430106?gh_jid=8430106)<br>**US** · 10+ years | $245K to $414K | Dec 4 |
-| **One Model** | [Senior Account Executive](https://boards.greenhouse.io/onemodel/jobs/5316732007)<br>**US** · 7+ years | $150K to $155K | Dec 4 |
 | **Aptem** | [Business Development Manager (Further Education)](https://aptem.pinpointhq.com/en/postings/36c64e22-4d33-4820-ba4c-72b6405275be)<br>**UK** | £40K to £45K | Dec 4 |
 | **Universidade Comercial** | [Closer B2B \| American Steak Brasil](https://universidadecomercial.vagas.solides.com.br/vaga/962571)<br>**Brazil** · listed in Barueri · Contract | R$4,000 a month | Dec 4 |
 | **Cornerstone OnDemand** | [Regional Sales Manager](https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/11891?c=cornerstone)<br>**Germany** | €61K to €97K | Dec 4 |
@@ -99,7 +97,6 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **OpenObserve** | [Partners and Alliances Manager](https://jobs.ashbyhq.com/openobserve-careers/739c82a8-7a19-444d-b142-d06df82ecea1)<br>**US or India** · 4+ years |  | Dec 4 |
 | **CRIF** | [Sales Manager (m/w/d) - 100% remote](https://careers.crif.com/job/M%C3%BCnchen-Sales-Manager-%28mwd%29-100-remote/1463272333)<br>**Germany** |  | Dec 4 |
 | **RegASK** | [Account Executive (EU)](https://regask.applytojob.com/apply/tlZ09D3rYA/Account-Executive-EU)<br>**Country not stated** · 3+ years |  | Dec 4 |
-| **CrowdStrike** | [Regional Sales Manager, Digital Native (Remote, NZD)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/new-zealand---remote-auk/regional-sales-manager--digital-native_r31144)<br>**New Zealand** |  | Dec 4 |
 | **Puma Biotech­nology Inc** | [Sr. Oncology Sales Specialist - Syracuse, NY](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711945)<br>**US (New York)** · listed in Syracuse, NY · up to 40% travel · 6+ years | $180K to $210K | Dec 4 |
 | **U.S. Bancorp** | [Producing Mortgage Sales Supervisor](https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/remote-ut/producing--mortgage-sales-supervisor_2026-0037697)<br>**US (Utah)** · 2+ years | $20 an hour | Dec 4 |
 | **Super Dispatch** | [Sales Development Represe­ntative](https://superdispatch.breezy.hr/p/3723eeafbe18-sales-development-representative)<br>**US** · 1+ years | $40K | Dec 4 |
@@ -194,6 +191,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Rapid Data GmbH** | [Account Executive (m/wd)](https://rapid-data.jobs.personio.de/job/2919379)<br>**Germany** · listed in Hamburg · 2+ years | €65K to €75K | Dec 3 |
 | **Legends EOR** | [Sales Development Represe­ntative (SDR)](https://recruiterflow.com/thelegendsagency/jobs/2506)<br>**South Africa** | ZAR 22K to ZAR 28K a month | Dec 3 |
 | **Genpact** | [Specialist - Sales Support 4B](https://genpact.wd108.myworkdayjobs.com/external_careers/job/3409-g-llc-new-jersey-virtual/specialist---sales-support-4b_jr10039305)<br>**US** · listed in New Jersey | $55K to $69K | Dec 3 |
+| **CrowdStrike** | [Regional Sales Manager, Digital Native (Remote, NZD)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/new-zealand---remote-auk/regional-sales-manager--digital-native_r31144)<br>**New Zealand** |  | Dec 4 |
 | **Fieldbee** | [Business Development Manager, UK (AgTech & Precision Farming)](https://fieldbee.bamboohr.com/careers/107)<br>**UK** |  | Dec 3 |
 | **Dynascale Technologies** | [Growth Sales Advisor \[Remote\]](https://dynascale.applytojob.com/apply/v2ZK2Rt8Ju/Growth-Sales-Advisor)<br>**New Caledonia** |  | Dec 3 |
 | **Veeam Software** | [Sales Systems Engineer II](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5057344101)<br>**US** · 5+ years |  | Dec 3 |
@@ -410,7 +408,6 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Z1 Tech** | [Director/​Vice President, App-Install Campaigns](https://jobs.lever.co/z1tech/fc278191-bf33-4549-bc0b-2877e912be39)<br>**US** · 5+ years |  | Dec 2 |
 | **Modernizing Medicine** | [Associate Account Executive](https://modmed.wd501.myworkdayjobs.com/modmed12/job/remote---usa/job-posting-title-associate-account-executive_r5420)<br>**US** · 1+ years |  | Dec 2 |
 | **Buzzmonitor** | [Closer Sênior \| Executivo(a) de Novos Negócios](https://buzzmonitor.gupy.io/jobs/12973870)<br>**Brazil** |  | Dec 2 |
-| **Zip** | [Manager, Enterprise Sales - Germany](https://jobs.ashbyhq.com/zip/54dc691e-507b-4a0a-9dd0-2c749815c64b)<br>**Germany** · 7+ years |  | Dec 2 |
 | **Almo** | [Director - Public Sector Solutions](https://www.paycomonline.net/v4/ats/web.php/portal/DD15BD97E2AEA3F288EDF0B15149E569/jobs/480849)<br>**US** · up to 25% travel · 7+ years |  | Dec 2 |
 | **Matia** | [Account Executive](https://jobs.ashbyhq.com/matia/1493f508-6e33-40da-87b4-ff8bbf394636)<br>**US** · 5+ years |  | Dec 2 |
 | **Hometouch** | [Care Advisor](https://hometouch.recruitee.com/o/sales-executive-4)<br>**UK** |  | Dec 2 |
@@ -432,6 +429,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Chaos** | [License Compliance Manager (m/f/d)](https://chaos.recruitee.com/o/license-compliance-manager-mfd-1)<br>**China** |  | Dec 2 |
 | **InterOp** | [Especialista de Negócios - Ciberse­gurança \| Remoto](https://interop.inhire.app/vagas/5ad85053-5629-46d0-9d56-34fc888f91fd/especialista-de-negocios-ciberseguranca-remoto)<br>**Brazil** |  | Dec 2 |
 | **Form3** | [Account Director - Global Strategic Brands](https://boards.greenhouse.io/541/jobs/8968223002)<br>**UK** |  | Dec 2 |
+| **AIRS Medical** | [Senior Business Development Manager (Italy)](https://apply.workable.com/airs-medical-inc/j/35DB6EEBFA)<br>**Italy** · 4+ years |  | Dec 2 |
 | **HFM** | [Business Development Manager](https://hfeu.zohorecruit.eu/jobs/Careers/50710000034541014/Business-Development-Manager)<br>**Country not stated** · 3+ years |  | Dec 2 |
 | **Parent ApS** | [Sales Development Represe­ntative-SDR](https://parent.recruitee.com/o/sales-development-representative-sdr-15)<br>**Country not stated** |  | Dec 2 |
 | **ChainGPT** | [Head of Sales HeyBrain - North America](https://apply.workable.com/j/3497511A98)<br>**US or Canada** |  | Dec 2 |
@@ -446,7 +444,6 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Jedox** | [(Senior) Account Executive (m/w/d)](https://jedox.jobs.personio.de/job/2916510)<br>**Germany** · 5+ years |  | Dec 2 |
 | **Saphetor** | [Business Development Manager, Genomics \| Based in Mexico](https://saphetor.bamboohr.com/careers/127)<br>**Mexico** · 3+ years |  | Dec 2 |
 | **Cohesity** | [Senior Sales Engineer, Melbourne, Australia](https://cohesity.wd5.myworkdayjobs.com/cohesity_careers/job/australia---victoria---remote/senior-sales-engineer--melbourne--australia_r05334-1)<br>**Australia** |  | Dec 2 |
-| **AIRS Medical** | [Senior Business Development Manager (Italy)](https://apply.workable.com/j/35DB6EEBFA)<br>**Italy** · 4+ years |  | Dec 2 |
 | **Capital One** | [Director of Business Development - Gift Card Partnerships - Capital One Ad Solutions (Remote)](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/richmond-va/director-of-business-development---gift-card-partnerships---capital-one-ad-solutions--remote-_r1006822-1)<br>**US** · listed in Richmond · 12+ years | $187K to $214K | Dec 2 |
 | **BCA Financial Services, Inc.** | [Remote Bilingual Collections Specialist](https://recruiting.paylocity.com/recruiting/jobs/Details/4698626/cc64f397-38a9-40db-8766-d64fc8f3d4ff)<br>**US (some states)** · listed in Orlando, FL and 1 more · 1+ years | $17 to $21 an hour | Dec 2 |
 | **Acceleration Academies** | [Business Development Represe­ntative](https://ats.rippling.com/acceleration-academies/jobs/b1fa1a39-e18c-4b15-b332-3d8c58a661d0)<br>**US** · 3+ years | $55K to $65K | Dec 2 |

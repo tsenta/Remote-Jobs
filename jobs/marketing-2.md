@@ -4,7 +4,7 @@
 
 Growth, content, brand, social media and communications.
 
-**1,793 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
+**1,788 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,9 +12,6 @@ Growth, content, brand, social media and communications.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Bitrise** | [Platform Product Marketing Manager](https://bitrise.bamboohr.com/careers/176)<br>**Country not stated** · 6+ years |  | Dec 11 |
-| **CloudPay** | [Campaign Manager](https://cloudpay.wd3.myworkdayjobs.com/cloudpay_external/job/krakow-poland/campaign-manager_jr1001403)<br>**Poland or Hungary** · listed in Budapest |  | Dec 11 |
-| **Cimpress** | [Paid Media Specialist (Search & Shopping)](https://career4.successfactors.com/career?career_job_req_id=21209&career_ns=job_listing&company=vistaprintP&rcm_site_locale=en_US)<br>**Tunisia** · listed in Tunis · 3+ years |  | Dec 11 |
 | **Atolls** | [Junior Editor (m/f/x) - Dutch Speaking - Remote Spain](https://atolls.com/careers/application?gh_jid=8419185)<br>**Spain** · listed in Madrid |  | Dec 11 |
 | **WIN Home Inspection** | [Performance Marketing Specialist (Fully Remote)](https://boards.greenhouse.io/winhomeinspection/jobs/4735710006)<br>**India** · listed in Noida · 4+ years |  | Dec 11 |
 | **Qualtrics** | [Senior Product Marketing Manager, Technology & Telecommu­nications](https://www.qualtrics.com/careers/us/en/job/8477859?gh_jid=8477859)<br>**US** · 12+ years | $175K to $231K | Dec 11 |
@@ -88,7 +85,6 @@ Growth, content, brand, social media and communications.
 | **Gravity Global** | [Copywriter](https://gravityglobal.pinpointhq.com/en/postings/ce46e632-d5f5-4e5b-a21f-6440ad76d5ef)<br>**US** · 5+ years |  | Dec 10 |
 | **Stripe** | [Paid Media Lead, OpenRouter](https://stripe.com/jobs/search?gh_jid=8440115)<br>**US** · 7+ years |  | Dec 10 |
 | **RTS** | [Product Marketing Director](https://ats.rippling.com/rts/jobs/681cc14c-d4ba-4639-aea1-42abbddfd8e5)<br>**US** · listed in Greater Los Angeles Area, CA · 8+ years |  | Dec 10 |
-| **Roadrunner** | [Field Marketing Lead](https://jobs.ashbyhq.com/Roadrunner/5404e9e1-aec8-4f3d-a8ea-19c0a0cc4f19)<br>**US** · 5+ years |  | Dec 10 |
 | **Cint** | [Growth Manager](https://jobs.ashbyhq.com/Cint/fa9d55f7-6500-460e-a383-8b7a6203ec1d)<br>**Germany** · 5+ years |  | Dec 10 |
 | **Ledn** | [Director of Performance Marketing](https://jobs.deel.com/ledn/job-details/1f7f32df-df35-4c8f-b804-18c0693ce188/overview)<br>**US** · 8+ years |  | Dec 10 |
 | **Felix Health** | [Associate Director of Growth Marketing](https://jobs.ashbyhq.com/Felix/c7d4f1ef-76da-48c1-a122-384009acfd2e)<br>**Canada** · 6+ years |  | Dec 10 |
@@ -160,7 +156,6 @@ Growth, content, brand, social media and communications.
 | **MultiplyMii** | [Paid Ads Manager (Lowes & Home Depot)](https://jobs.ashbyhq.com/multiplymii/f1f38da5-3529-43e0-9e23-6b74b9b083fe)<br>**Philippines** · 3+ years | ₱90K to ₱110K a month | Dec 9 |
 | **Mediboost** | [Senior SEO Specialist](https://mediboost.breezy.hr/p/122c076ef443-senior-seo-specialist)<br>**India** · 4+ years | ₹270K a month | Dec 9 |
 | **WaitWhat** | [Head of Marketing and Audience Growth](https://jobs.lever.co/waitwhat/36a68235-968d-4edd-8eb7-af3db4c5b905)<br>**US** · 12+ years | $165K to $195K | Dec 9 |
-| **GR0** | [Senior Client Strategist, Media Services](https://jobs.lever.co/gr0/d63cf46d-53e3-48c5-9f60-b2e8b27f466d)<br>**US (some states)** · 5+ years | $100K to $115K | Dec 9 |
 | **Holafly** | [Affiliate Marketing Executive - Japan](https://holafly.teamtailor.com/jobs/8864190-affiliate-marketing-executive-japan)<br>**Japan** · 2+ years |  | Dec 10 |
 | **Pika** | [Community Manager](https://jobs.ashbyhq.com/pika/3d0094fc-aa9c-47a2-95e9-f60c0a190993)<br>**US** · 2+ years |  | Dec 9 |
 | **Enhanced** | [VP of Growth Marketing](https://enhanced.bamboohr.com/careers/64)<br>**US** · listed in New York City, NY · 8+ years |  | Dec 9 |
@@ -201,7 +196,6 @@ Growth, content, brand, social media and communications.
 | **JobLeads** | [Technical SEO Specialist - fully remote within Europe (m/f/d)](https://jobleads.jobs.personio.de/job/2927766)<br>**Europe** · 5+ years |  | Dec 9 |
 | **Apothékary** | [VP of Brand & Commerce](https://apply.workable.com/apothekary/j/EE8C061013)<br>**US** · 10+ years |  | Dec 9 |
 | **Snapscale** | [Brand Developer Specialist](https://www.comeet.com/jobs/snapscale/C9.006/brand-developer-specialist/A4.675)<br>**India** · 3+ years |  | Dec 9 |
-| **Meraki Labs** | [Performance Marketing Manager](https://jobs.ashbyhq.com/Meraki-Labs/c334481f-2e7f-45e6-90c8-0bb74cc33b00)<br>**India** · listed in Bengaluru · 4+ years |  | Dec 9 |
 | **Protect Democracy** | [Deputy Director, Communi­cations](https://protectdemocracy.recruitee.com/o/deputy-director-communications)<br>**US** · 12+ years | $141K to $166K | Dec 9 |
 | **Thrive Digital** | [Performance Strategist (Ecommerce) (Performance Marketing) (Canada)](https://boards.greenhouse.io/thrivedigital/jobs/8917838002?gh_jid=8917838002)<br>**Canada** | C$82K to C$99K | Dec 9 |
 | **American College of Education** | [Vice President, Performance Marketing](https://ats.rippling.com/ace/jobs/62ee6be3-a3af-4029-88db-0ca5de98b46b)<br>**US (some states)** | $200K | Dec 9 |
@@ -214,15 +208,14 @@ Growth, content, brand, social media and communications.
 | **Evolving Web** | [Spécialiste en contenu et médias sociaux / Content & Social Media Marketer](https://apply.workable.com/j/B0B39B1073)<br>**Canada** · listed in Montreal · 3+ years · Temporary |  | Dec 9 |
 | **Growth Agency** | [Head of PPC Performance & Growth - Türkiye](https://www.careers-page.com/growth-agency/job/V67X5736)<br>**Turkey** · 5+ years |  | Dec 9 |
 | **CrazyGames** | [\[REMOTE\] Social Media & Content Manager](https://jobs.crazygames.com/o/remote-social-media-content-manager)<br>**Belgium** · listed in Leuven · 3+ years |  | Dec 9 |
-| **Meraki Labs** | [Marketing Director, Fermi University](https://jobs.ashbyhq.com/Meraki-Labs/2b95ae93-928a-4140-a8f2-04e2a2213514)<br>**US** · 8+ years |  | Dec 9 |
 | **Protect Democracy** | [Digital Director](https://protectdemocracy.recruitee.com/o/digital-director)<br>**US** · 12+ years | $141K to $166K | Dec 9 |
 | **Bloom** | [Sr. Performance Marketing Manager \| Uresta](https://jobs.lever.co/bloom/869034a6-8120-4934-8341-2aee9d2a86fe)<br>**Country not stated** · 5+ years |  | Dec 9 |
 | **Growth Agency** | [Head of PPC Performance & Growth - Morocco](https://www.careers-page.com/growth-agency/job/8XR6WR3V)<br>**Morocco** · 5+ years |  | Dec 9 |
+| **GR0** | [Senior Client Strategist, Media Services](https://jobs.lever.co/gr0/d63cf46d-53e3-48c5-9f60-b2e8b27f466d)<br>**US (some states)** · 5+ years | $100K to $115K | Dec 9 |
 | **Camp Kesem National** | [Development Marketing & Stewardship Coordinator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4721118)<br>**Country not stated** · 2+ years | $58K to $63K | Dec 8 |
 | **Bausch + Lomb** | [Manager, Marketing & Pricing (Generics)](https://careers.bauschlomb.com/job/USA-Remote-Manager%2C-Marketing-&-Pricing-%28Generics%29/1379607657)<br>**US (Oregon)** · also [US](https://career2.successfactors.eu/career?career_job_req_id=20323&career_ns=job_listing&company=BauschLomb&rcm_site_locale=en_US) · 5+ years | $120K to $150K | Dec 8 |
 | **Bullseye Strategy** | [VP of Performance Marketing and Strategy](https://bullseye-strategy.breezy.hr/p/6d77ee18c02c-vp-of-performance-marketing-and-strategy)<br>**US** · 8+ years | $120K to $150K | Dec 8 |
 | **Hargrove Firm** | [Marketing Specialist](https://jobs.ashbyhq.com/hargrove/a2de5902-114a-4da8-8ffc-139d86ded0c1)<br>**US** · 4+ years | $65K to $85K | Dec 8 |
-| **Seattle Children's** | [Senior Marketing and Communi­cations Specialist, Clinical](https://seattlechildrens.wd5.myworkdayjobs.com/external/job/seattle-wa/senior-marketing-and-communications-specialist--clinical_r265501)<br>**US** · listed in Seattle, WA · 5+ years | $91K to $137K | Dec 8 |
 | **Credit Acceptance** | [Marketing Communi­cations Manager](https://creditacceptance.wd5.myworkdayjobs.com/credit_acceptance/job/usa---remote/marketing-communications-manager_r14286)<br>**US** · 7+ years | $118K to $138K | Dec 8 |
 | **Instacart** | [Senior Manager, Integrated Growth Marketing: GTM Lead](https://instacart.careers/job?gh_jid=8465746)<br>**Canada (some provinces)** · listed in Ontario · also [US](https://instacart.careers/job?gh_jid=8465676) · 10+ years | C$140K to C$148K | Dec 8 |
 | **Cision** | [Field Marketing Manager](https://job-boards.eu.greenhouse.io/cision/jobs/5049706101)<br>**US** · 4+ years | $80K to $90K | Dec 8 |
@@ -258,6 +251,7 @@ Growth, content, brand, social media and communications.
 | **Tribute Technology** | [Marketing Account Manager](https://recruit.hirebridge.com/v3/application/AppLink.aspx?bid=1&cid=8268&jid=613209)<br>**US** · 5+ years | $70K to $85K | Dec 8 |
 | **Impact Brands, LLC** | [Brand Owner (REMOTE) - Experience in Dietary Supplements](https://impactbrands.recruitee.com/o/brand-owner-remote-experience-in-dietary-supplements)<br>**Lithuania** · listed in Vilnius · 2+ years | €2,000 a month | Dec 8 |
 | **Future** | [Senior Social Media Manager, PC Gamer US](https://apply.workable.com/j/98E5C7D5A1)<br>**US** | $70K to $85K | Dec 8 |
+| **Meraki Labs** | [Performance Marketing Manager](https://jobs.ashbyhq.com/Meraki-Labs/c334481f-2e7f-45e6-90c8-0bb74cc33b00)<br>**India** · listed in Bengaluru · 4+ years |  | Dec 9 |
 | **Addify** | [Digital Marketing Manager](https://apply.workable.com/j/232182DA83)<br>**US** · 4+ years |  | Dec 8 |
 | **Volaris Group** | [Marketing Specialist](https://wd3.myworkdaysite.com/recruiting/volarisgroup/aislelabs/job/canada---ontario/marketing-specialist_r73483-1)<br>**Canada** · listed in Ontario · 3+ years |  | Dec 8 |
 | **BiOptimizers** | [Director, Influencer & Affiliate Marketing](https://jobs.ashbyhq.com/BIOptimizers/78003cd5-25f4-477a-a54b-85e1ae400971)<br>**US** · 7+ years |  | Dec 8 |
@@ -293,6 +287,7 @@ Growth, content, brand, social media and communications.
 | **Splitero** | [Content Strategist](https://boards.greenhouse.io/splitero/jobs/5505905008)<br>**Country not stated** · 2+ years | $95K to $115K | Dec 8 |
 | **SweetSpot Heating and Cooling** | [Direct Response Video Editor](https://jobs.ashbyhq.com/sweetspot/513604b6-e4ee-4993-a687-15c70f5a6537)<br>**Anywhere** | $2,000 a month | Dec 8 |
 | **Marrina Decisions** | [REMOTE: Sr. Marketing Automation Consultant](https://marrinadecisions.bamboohr.com/careers/764)<br>**US** · listed in Texas City, TX and 5 more · 3+ years | $70K to $120K | Dec 8 |
+| **Meraki Labs** | [Marketing Director, Fermi University](https://jobs.ashbyhq.com/Meraki-Labs/2b95ae93-928a-4140-a8f2-04e2a2213514)<br>**US** · 8+ years |  | Dec 9 |
 | **Forbes Advisor** | [SEM Strategist (Remote)](https://ats.rippling.com/forbes-advisor/jobs/43457f63-6b1d-4ef2-b7ed-7792c0276d95)<br>**Israel** · listed in Tel Aviv · 8+ years |  | Dec 8 |
 | **Arista Networks** | [Event Marketing Specialist - Remote](https://jobs.smartrecruiters.com/AristaNetworks/744000166009909)<br>**Europe** · 3+ years · Contract |  | Dec 8 |
 | **Loadsmart** | [Marketing Demand Generation Manager, Europe](https://jobs.lever.co/loadsmart/cd15092d-d78b-425b-ac3c-d5300bf2e5da)<br>**UK** · 5+ years · Contract |  | Dec 8 |
@@ -361,13 +356,13 @@ Growth, content, brand, social media and communications.
 | **Texas Hotel Management** | [Director of Amazon Brand Management](https://texashotelmanagement9b.applytojob.com/apply/HHzMcWl8w4/Director-Of-Amazon-Brand-Management)<br>**Country not stated** · 8+ years |  | Dec 7 |
 | **CVEDIA** | [Marketing Manager - Remote - Full Time](https://cvedia.breezy.hr/p/ce82a4c807d5-marketing-manager-remote-full-time)<br>**Poland (some time zones)** · listed in Warsaw · 4+ years |  | Dec 7 |
 | **OACE Exclusive GmbH** | [Growth Manager Netherlands (m/f/d) - OACE (Cologne HQ and/or remote from the Netherlands)](https://oace.jobs.personio.de/job/2917678)<br>**Germany** · listed in Köln |  | Dec 7 |
-| **Forbes Advisor** | [Social Media Executive](https://ats.rippling.com/forbes-advisor/jobs/5b2d3791-f204-45ec-81aa-ff223de0d2d9)<br>**India** · listed in Mumbai and 1 more · 2+ years |  | Dec 7 |
-| **Casepoint Private Limited** | [Proposal Specialist (Remote)](https://casepoint.keka.com/careers/jobdetails/125097)<br>**Country not stated** · 5+ years |  | Dec 7 |
 | **American College of Education** | [Director, Paid Search](https://ats.rippling.com/ace/jobs/b626fc82-a97d-42cd-bd37-a1fa3239d996)<br>**US (some states)** · 8+ years | $155K | Dec 7 |
 | **Rwazi, Inc.** | [Director of Marketing](https://jobs.ashbyhq.com/rwazi/3bd5e239-6646-4120-81ad-dd8fc58a0a6d)<br>**Anywhere** · 8+ years |  | Dec 7 |
 | **Linx Security** | [Director, Revenue Marketing](https://www.comeet.com/jobs/linxsecurity/99.00C/director-revenue-marketing/A0.679)<br>**US** |  | Dec 7 |
 | **RocketAMS** | [Brand Manager, Social Commerce: Remote - Australia](https://apply.workable.com/j/5AEF2F0AD9)<br>**Australia** · 3+ years | A$100K | Dec 6 |
 | **Addepar** | [Senior Marketing Campaign Manager](https://boards.greenhouse.io/addepar1/jobs/8968280002)<br>**US** · 6+ years | $164K to $205K | Dec 6 |
+| **Forbes Advisor** | [Social Media Executive](https://ats.rippling.com/forbes-advisor/jobs/5b2d3791-f204-45ec-81aa-ff223de0d2d9)<br>**India** · listed in Mumbai and 1 more · 2+ years |  | Dec 7 |
+| **Casepoint Private Limited** | [Proposal Specialist (Remote)](https://casepoint.keka.com/careers/jobdetails/125097)<br>**Country not stated** · 5+ years |  | Dec 7 |
 | **Evolve Digital GmbH** | [E-Commerce Marketing Manager (m/w/d) · Remote](https://evolvedigital.recruitee.com/o/e-commerce-marketing-manager-remote)<br>**Germany** · 2+ years |  | Dec 6 |
 | **FYI.LTD** | [Community Manager DACH - Proptraders.​de](https://app.dover.com/apply/fyi/a7fe7f15-58ef-49a1-8f4d-6429660f7583)<br>**Europe** |  | Dec 6 |
 | **Evolve Digital GmbH** | [Growth Marketing Manager E-Commerce (m/w/d) · Remote](https://evolvedigital.recruitee.com/o/growth-marketing-manager-e-commerce)<br>**Germany** |  | Dec 6 |
@@ -434,7 +429,6 @@ Growth, content, brand, social media and communications.
 | **Progress Partners** | [Senior Social Media Manager](https://jobs.ashbyhq.com/progress-partners/3d4a60ae-426c-4031-a324-d08130ed8449)<br>**EU** |  | Dec 4 |
 | **Evolve Digital GmbH** | [Junior E-Commerce Manager (CRO & Funnel) (m/w/d) · Remote](https://evolvedigital.recruitee.com/o/junior-e-commerce-manager-mwd-remote)<br>**Germany** |  | Dec 4 |
 | **SKELAR** | [Product Marketing Manager](https://jobs.ashbyhq.com/SKELAR/b8e75a85-e1f1-4ad3-beec-76a847ef01cf)<br>**Anywhere** |  | Dec 4 |
-| **STAFFVIRTUAL** | [Copywriter (Remote)](https://www.careers-page.com/staffvirtualph/job/3W793RY8)<br>**Philippines** · 2+ years |  | Dec 4 |
 | **JustFood­ForDogs** | [Retention Marketing Manager](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1552530b-dcd3-4da2-a5ef-55c7f1c242d2&jobId=956488)<br>**US** · 5+ years | $110K to $125K | Dec 4 |
 | **Atos** | [Social Media & Employee Advocacy Program Manager](https://career5.successfactors.eu/career?career_job_req_id=553131&career_ns=job_listing&company=Atos&rcm_site_locale=en_US)<br>**Mexico or Spain** · listed in Aguasca­lientes and 7 more · 5+ years |  | Dec 4 |
 | **Whatnot** | [Interim Senior Communi­cations Manager, Germany (Fixed-Term)](https://jobs.ashbyhq.com/whatnot/52232c62-92ac-4b3e-b5fb-6f5ac858a60d)<br>**US** · 7+ years · Contract | €128K to €150K | Dec 3 |
@@ -473,7 +467,7 @@ Growth, content, brand, social media and communications.
 | **Employmate** | [Digital Marketing Account Manager - EMPBLSS01](https://www.careers-page.com/employmate/job/X98XR4VY)<br>**South Africa** · 2+ years · Temporary | ZAR 29K a month | Dec 3 |
 | **Farber Debt Solutions** | [Performance Marketing Specialist](https://afarber.catsone.com/careers/33050/jobs/16877888)<br>**Canada** · 2+ years | C$70K to C$80K | Dec 3 |
 | **Tracebit** | [Director of Marketing](https://jobs.ashbyhq.com/tracebit/b82a48c0-a7e8-42c1-b349-a9b7d5283733)<br>**US** | $150K to $250K | Dec 3 |
-| **Omnicom** | [VP, Managing Editor](https://interpublic.wd5.myworkdayjobs.com/omc/job/new-york-new-york-united-states-of-america/vp--managing-editor_r18372)<br>**US** · listed in New York, NY · 5+ years | $124K to $165K | Dec 3 |
+| **STAFFVIRTUAL** | [Copywriter (Remote)](https://www.careers-page.com/staffvirtualph/job/3W793RY8)<br>**Philippines** · 2+ years |  | Dec 4 |
 | **HG Insights** | [Senior Partner and Field Marketing Manager](https://hginsights.com/hg-insights-careers/current-opportunities?gh_jid=8215443003)<br>**US** · 7+ years |  | Dec 3 |
 | **Forbes Advisor** | [Creative Director, Paid Social (Remote)](https://ats.rippling.com/forbes-advisor/jobs/f78e4462-6fa5-4dcd-9dc6-61c5ba7697b7)<br>**US** · listed in Wilmington, DE · 10+ years |  | Dec 3 |
 | **Brighterly** | [SMM Manager](https://jobs.ashbyhq.com/Brighterly/ab4af5ae-c988-4f05-b116-76645e03d7cd)<br>**Country not stated** · 2+ years |  | Dec 3 |
@@ -528,6 +522,7 @@ Growth, content, brand, social media and communications.
 | **Percona** | [Product Marketing Manager, MySQL (Remote)](https://jobs.ashbyhq.com/percona/bd4ba8c4-0c13-4ac3-86c6-c4b502bf0a79)<br>**Anywhere** |  | Dec 3 |
 | **Wishup** | [Content Writer/Sr. Content Writer](https://recruiterflow.com/wishup/jobs/62)<br>**India** · listed in Bengaluru · 5+ years |  | Dec 3 |
 | **Wishup** | [Performance Marketing Manager](https://recruiterflow.com/wishup/jobs/85)<br>**India** · 1+ years |  | Dec 3 |
+| **Omnicom** | [VP, Managing Editor](https://interpublic.wd5.myworkdayjobs.com/omc/job/new-york-new-york-united-states-of-america/vp--managing-editor_r18372)<br>**US** · listed in New York, NY · 5+ years | $124K to $165K | Dec 3 |
 | **THE EMPLOYEE CONNECT** | [Senior Digital Marketing Specialist I (San Diego, CA) 904-1](https://www.careers-page.com/the-employee-connect-2/job/5W73R84R)<br>**US (California)** · 7+ years · Temporary | $72 an hour | Dec 2 |
 | **Capital One** | [Senior Project Manager, Event Marketing - Capital One Ad Solutions (Remote)](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/richmond-va/senior-project-manager--event-marketing---capital-one-ad-solutions--remote-_r1006681-1)<br>**US** · listed in Richmond, VA · 7+ years | $162K to $184K | Dec 2 |
 | **Owner** | [Manager, Creator Partnerships & Influencer Growth](https://jobs.ashbyhq.com/owner/4c4db5f8-328a-4c59-a232-1db526ca78ea)<br>**US or Canada** · 4+ years | $130K to $155K | Dec 2 |

@@ -4,25 +4,26 @@
 
 Remote jobs from around the world, each with where you can live and a link to the company's own page. Updated several times a day. Star it to find it again.
 
-**24,227 remote jobs**, 5,716 of them in tech · **550 new** since yesterday · **8,761 companies**
+**24,207 remote jobs**, 5,714 of them in tech · **545 new** since yesterday · **8,749 companies**
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
 | | |
 |---|---|
-| **Most wanted** | [Work from anywhere](jobs/work-from-anywhere.md) 78 · [Pays $100K or more](jobs/pays-100k-or-more.md) 5,987 · [Entry level and internships](jobs/entry-level.md) 2,444 · [Companies hiring remotely now](jobs/companies-hiring-remotely.md) 2,653 |
-| **By place** | [United States](jobs/united-states.md) 16,069 · [Canada](jobs/canada.md) 1,437 · [United Kingdom](jobs/united-kingdom.md) 1,372 · [Europe](jobs/europe.md) 2,613 · [India](jobs/india.md) 682 · [Latin America](jobs/latin-america.md) 1,456 |
-| **Tech** | [Software engineering](jobs/software.md) 3,759 · [AI and data science](jobs/ai-and-data-science.md) 558 · [Data and analytics](jobs/data-and-analytics.md) 531 · [Product and design](jobs/product-and-design.md) 782 · [Chips and hardware](jobs/chips-and-hardware.md) 58 |
-| **Other fields** | [Customer support](jobs/customer-support.md) 889 · [Marketing](jobs/marketing.md) 1,793 · [Sales](jobs/sales.md) 4,059 · [Finance and accounting](jobs/finance.md) 1,632 · [HR and recruiting](jobs/hr-and-recruiting.md) 656 · [Healthcare](jobs/healthcare.md) 2,369 · [Project management](jobs/project-management.md) 577 · [Operations and administration](jobs/operations.md) 2,329 · [Legal and compliance](jobs/legal.md) 844 · [Teaching and training](jobs/education.md) 342 · [Everything else](jobs/everything-else.md) 2,828 |
+| **Most wanted** | [Work from anywhere](jobs/work-from-anywhere.md) 78 · [Pays $100K or more](jobs/pays-100k-or-more.md) 5,986 · [Entry level and internships](jobs/entry-level.md) 2,442 · [Companies hiring remotely now](jobs/companies-hiring-remotely.md) 2,650 |
+| **By place** | [United States](jobs/united-states.md) 16,056 · [Canada](jobs/canada.md) 1,436 · [United Kingdom](jobs/united-kingdom.md) 1,370 · [Europe](jobs/europe.md) 2,611 · [India](jobs/india.md) 682 · [Latin America](jobs/latin-america.md) 1,457 |
+| **Tech** | [Software engineering](jobs/software.md) 3,758 · [AI and data science](jobs/ai-and-data-science.md) 558 · [Data and analytics](jobs/data-and-analytics.md) 530 · [Product and design](jobs/product-and-design.md) 783 · [Chips and hardware](jobs/chips-and-hardware.md) 57 |
+| **Other fields** | [Customer support](jobs/customer-support.md) 888 · [Marketing](jobs/marketing.md) 1,788 · [Sales](jobs/sales.md) 4,056 · [Finance and accounting](jobs/finance.md) 1,631 · [HR and recruiting](jobs/hr-and-recruiting.md) 654 · [Healthcare](jobs/healthcare.md) 2,369 · [Project management](jobs/project-management.md) 576 · [Operations and administration](jobs/operations.md) 2,328 · [Legal and compliance](jobs/legal.md) 843 · [Teaching and training](jobs/education.md) 342 · [Everything else](jobs/everything-else.md) 2,825 |
 
 The newest tech jobs are below. The last 24 hours come first, and each day starts with the jobs that show their pay. [How this list works](#how-this-list-works) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 
 ## Software engineering
 
-Software engineers and developers of every kind, cloud, security, testing, architects and IT systems. [See all 3,759](jobs/software.md).
+Software engineers and developers of every kind, cloud, security, testing, architects and IT systems. [See all 3,758](jobs/software.md).
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
+| **Workiva** | [Senior Software Engineer, Growth Engineering](https://workiva.wd503.myworkdayjobs.com/careers/job/usa---remote/senior-software-engineer--growth-engineering_r12849-1)<br>**US** · 4+ years | $111K to $180K | Jan 1 |
 | **Remarcable** | [Solutions Architect (Post-Sales)](https://jobs.ashbyhq.com/remarcable-inc/18990f00-0ebe-4221-bba8-1958d1740115)<br>**US** · 3+ years | $135K to $165K | Dec 31 |
 | **DYOPATH** | [Cyberse­curity Analyst (Mexico)](https://boards.greenhouse.io/dyopath/jobs/4739153006)<br>**Mexico** · 5+ years | MXN 35K a month | Dec 31 |
 | **Donorbox** | [Business Automation Engineer](https://boards.greenhouse.io/donorbox/jobs/4765563005)<br>**Latin America** · 3+ years | $52K to $64K | Dec 31 |
@@ -122,9 +123,8 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Ciklum** | [Senior Kinaxis Engineer](https://ialmme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5444)<br>**Poland** |  | Dec 21 |
 | **Visa** | [Director, Site Reliability Engineering](https://visa.wd5.myworkdayjobs.com/visa/job/br---remote---brazil/director--site-reliability-engineering_ref091221w)<br>**Brazil** · 10+ years |  | Dec 21 |
 | **Future Media** | [Senior Full-Stack Engineer](https://jobs.ashbyhq.com/futuremedia/97cc7d56-816c-4ae2-84bc-fd27ea1924a6)<br>**Europe** · 5+ years |  | Dec 21 |
-| **Sporty Group** | [Senior Android Engineer](https://job-boards.eu.greenhouse.io/sportygroup/jobs/5084627101)<br>**Latin America** · 6+ years |  | Dec 21 |
 
-[See all 3,759](jobs/software.md) · [Back to the top](#remote-jobs)
+[See all 3,758](jobs/software.md) · [Back to the top](#remote-jobs)
 
 ## AI and data science
 
@@ -191,7 +191,7 @@ Machine learning and AI engineers, data scientists and applied scientists. [See 
 
 ## Data and analytics
 
-Data engineers, data analysts and business intelligence. [See all 531](jobs/data-and-analytics.md).
+Data engineers, data analysts and business intelligence. [See all 530](jobs/data-and-analytics.md).
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
@@ -241,8 +241,8 @@ Data engineers, data analysts and business intelligence. [See all 531](jobs/data
 | **EULER** | [Data Analyst](https://euler.breezy.hr/p/f7135dcf55cf-data-analyst)<br>**Anywhere** · 5+ years |  | Dec 11 |
 | **LawnStarter** | [Analytics Engineering Manager, Data Platform & Governance](https://apply.workable.com/j/B8FB1E8E8E)<br>**Brazil** · also [Mexico, Colombia, Peru and 1 more](https://apply.workable.com/j/086A3FA120) | $75K to $120K | Dec 10 |
 | **JD Power** | [Data Engineer](https://jdpa.wd501.myworkdayjobs.com/jdpower/job/spain---remote/data-engineer_r-100614)<br>**Spain** · 5+ years | €50K to €77K | Dec 9 |
-| **MicroSo­urcing** | [Data Strategy & Analytics Specialist II](https://www.careers-page.com/microsourcing-3/job/8XRR6X93)<br>**Philippines** · 2+ years |  | Dec 9 |
 | **Reddit** | [Staff People Analytics Engineer](https://boards.greenhouse.io/reddit/jobs/8444915)<br>**US** | $195K to $272K | Dec 8 |
+| **MicroSo­urcing** | [Data Strategy & Analytics Specialist II](https://www.careers-page.com/microsourcing-3/job/8XRR6X93)<br>**Philippines** · 2+ years |  | Dec 9 |
 | **Datavail** | [Senior Data Architect](https://eifn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/2031)<br>**US** · up to 25% travel · 10+ years | $180K to $220K | Dec 7 |
 | **KMRG, LLC** | [AWS Databricks Database Engineer](https://kmrgllc.applytojob.com/apply/wYUpjknAcn/AWS-Databricks-Database-Engineer)<br>**US** · 7+ years | $140K to $175K | Dec 7 |
 | **Twoconnect** | [FP&A & Reporting Analyst (Power BI) \| Work from Home](https://apply.workable.com/j/90954BD854)<br>**Philippines** |  | Dec 7 |
@@ -253,11 +253,11 @@ Data engineers, data analysts and business intelligence. [See all 531](jobs/data
 | **Pipe** | [Data Engineer](https://boards.greenhouse.io/pipetechnologies/jobs/4531128009)<br>**North America** | $150K to $180K | Dec 2 |
 | **HighLevel** | [Sr. GTM Insights Analyst](https://jobs.lever.co/gohighlevel/fa30a2e2-5813-4295-b3a7-450b6c852ec5)<br>**India** · 5+ years |  | Dec 2 |
 
-[See all 531](jobs/data-and-analytics.md) · [Back to the top](#remote-jobs)
+[See all 530](jobs/data-and-analytics.md) · [Back to the top](#remote-jobs)
 
 ## Product and design
 
-Product managers, technical program managers and product designers. [See all 782](jobs/product-and-design.md).
+Product managers, technical program managers and product designers. [See all 783](jobs/product-and-design.md).
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
@@ -332,7 +332,7 @@ Product managers, technical program managers and product designers. [See all 782
 | **FOCUS** | [Senior Technical Product Manager (Cloud)](https://jobs.ashbyhq.com/focus/869b46da-087d-465f-b6e6-b943c86990ed)<br>**US** · up to 25% travel · 10+ years | $135K to $175K | Dec 2 |
 | **Onebrief** | [Senior Product Manager](https://jobs.ashbyhq.com/onebrief/b57402f5-e29d-4d41-8c3e-15a6eadb58ad)<br>**US** | $180K to $210K | Dec 2 |
 
-[See all 782](jobs/product-and-design.md) · [Back to the top](#remote-jobs)
+[See all 783](jobs/product-and-design.md) · [Back to the top](#remote-jobs)
 
 ## How this list works
 
