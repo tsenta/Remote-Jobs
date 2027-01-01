@@ -4,7 +4,7 @@
 
 The posting says people in any country can take the job. That is rare, so this page is short. Some still ask for hours close to a time zone.
 
-**79 jobs** from the last 30 days, the 21 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay.
+**78 jobs** from the last 30 days, the 20 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -21,7 +21,6 @@ The posting says people in any country can take the job. That is rare, so this p
 | **Trust Wallet** | [Senior Data Engineer](https://jobs.ashbyhq.com/trust-wallet/aec7dcb2-241d-4e76-a876-a45db14a1851)<br>**Anywhere** · 3+ years |  | Dec 16 |
 | **Topdeck Travel** | [Product Manager - Cycling & Adventure Travel (Grasshopper Adventures)](https://topdecktravel.applytojob.com/apply/r42z1DH16R/Product-Manager-Grasshopper-Adventures)<br>**Anywhere** · 3+ years · Temporary |  | Dec 15 |
 | **Supabase** | [Product Lead - Analytics & OLAP](https://jobs.ashbyhq.com/supabase/0cb7cb9d-adf2-4820-975e-f4ddd2028b01)<br>**Anywhere** · 8+ years |  | Dec 15 |
-| **Sysdig** | [Senior Infrast­ructure Engineer](https://jobs.lever.co/sysdig/76a2d621-e8aa-443f-965d-aef6af4d48a5)<br>**Anywhere** · 5+ years |  | Dec 15 |
 | **Supabase** | [SecOps Engineer (New Zealand/​Australia/​Japan)](https://jobs.ashbyhq.com/supabase/92ed13d7-60f9-47e4-b952-bceae9f74230)<br>**Anywhere** |  | Dec 14 |
 | **EULER** | [Data Analyst](https://euler.breezy.hr/p/f7135dcf55cf-data-analyst)<br>**Anywhere** · 5+ years |  | Dec 11 |
 | **Genesis** | [Middle/​Senior Product Analyst](https://gen-tech.breezy.hr/p/bfe72c078981-middle-senior-product-analyst)<br>**Anywhere** · 3+ years |  | Dec 11 |
@@ -58,17 +57,19 @@ The posting says people in any country can take the job. That is rare, so this p
 | **Escala 24x7** | [AWS Sales Account Manager - SUR FLORIDA](https://escala24x7.careers.hibob.com/jobs/18c0236c-f8b7-4e17-bbab-25a67aa1057e)<br>**Anywhere** · 3+ years |  | Dec 15 |
 | **Boosta** | [Middle Project Manager \| Traffic7](https://job-boards.eu.greenhouse.io/boosta/jobs/5072925101)<br>**Anywhere** |  | Dec 15 |
 | **AJ Media** | [Senior Meta Media Buyer - DTC](https://apply.workable.com/j/E662B04BA5)<br>**Anywhere** · 3+ years · Contract |  | Dec 14 |
+| **Elizabeth Glaser Pediatric AIDS Foundation** | [Copywriter Consultant (multiple)](https://jobs.smartrecruiters.com/HealthXPartners/3743990017434206)<br>**Anywhere** · Temporary |  | Dec 14 |
+| **Texas Sports Academy** | [AI-Forward Video Editor](https://apply.workable.com/j/7DD0B65088)<br>**Anywhere** |  | Dec 14 |
 | **Chapters** | [Opportunity for Curious Students](https://jobs.ashbyhq.com/Chapters/aeb37bd9-f785-435e-b050-4335fee6a22a)<br>**Anywhere** |  | Dec 11 |
 | **Rwazi, Inc.** | [Finance Manager](https://jobs.ashbyhq.com/rwazi/af3900b1-9390-449e-b722-e5c61ccbd082)<br>**Anywhere** · 5+ years |  | Dec 10 |
 | **Cochrane** | [Community and Methods Co-ordinator](https://jobs.deel.com/Cochrane/job-details/ed29815b-cafb-458f-b6eb-0fb8eb118c21/overview)<br>**Anywhere** · Temporary | £40K | Dec 9 |
 | **SweetSpot Heating and Cooling** | [Senior Direct Response Video Editor](https://jobs.ashbyhq.com/sweetspot/f4fe97dd-72c1-45d7-921f-3572e6aa26fe)<br>**Anywhere** | $3,000 to $5,000 a month | Dec 8 |
 | **Mapon** | [Head of Sales Development & New Markets \| remote (EU)](https://mapon.breezy.hr/p/54826e17daea-head-of-sales-development-new-markets-remote-eu)<br>**Anywhere** · 2+ years | €4,500 a month | Dec 8 |
 | **Rime** | [Member of Technical Team, Infrast­ructure](https://jobs.ashbyhq.com/rime/5f4fbb85-0a57-4620-9643-938a3432aa5c)<br>**Anywhere** |  | Dec 8 |
-| **Boosta** | [Middle Creative Marketing Manager \| Brainer](https://job-boards.eu.greenhouse.io/boosta/jobs/5072195101)<br>**Anywhere** · 1+ years |  | Dec 8 |
 | **SweetSpot Heating and Cooling** | [Direct Response Video Editor](https://jobs.ashbyhq.com/sweetspot/513604b6-e4ee-4993-a687-15c70f5a6537)<br>**Anywhere** | $2,000 a month | Dec 8 |
-| **Boosta** | [Senior Creative Marketing Manager \| Brainer](https://job-boards.eu.greenhouse.io/boosta/jobs/5072167101)<br>**Anywhere** · 3+ years |  | Dec 8 |
 | **Trivium Group** | [Head of Client Operations](https://apply.workable.com/j/FD751C39EF)<br>**Anywhere** · 4+ years · Contract | $4,000 to $5,000 a month | Dec 7 |
+| **Boosta** | [Middle Creative Marketing Manager \| Brainer](https://job-boards.eu.greenhouse.io/boosta/jobs/5072195101)<br>**Anywhere** · 1+ years |  | Dec 8 |
 | **Rwazi, Inc.** | [Quality Assurance Manager (AI Datasets)](https://jobs.ashbyhq.com/rwazi/5bd84902-9aca-48b4-9cfe-ac06fd66240c)<br>**Anywhere** · 4+ years |  | Dec 7 |
+| **Boosta** | [Senior Creative Marketing Manager \| Brainer](https://job-boards.eu.greenhouse.io/boosta/jobs/5072167101)<br>**Anywhere** · 3+ years |  | Dec 8 |
 | **Rwazi, Inc.** | [Project Manager (AI Datasets)](https://jobs.ashbyhq.com/rwazi/d944ea07-8523-4091-bbe5-fae75cfc0d1d)<br>**Anywhere** · 3+ years |  | Dec 7 |
 | **Rwazi, Inc.** | [Supply and Acquisition Lead](https://jobs.ashbyhq.com/rwazi/80746e2e-8e5c-4c43-aa5c-cca211c169c5)<br>**Anywhere** · 5+ years |  | Dec 7 |
 | **Rwazi, Inc.** | [Head of Supply and Delivery](https://jobs.ashbyhq.com/rwazi/2309fb2a-5ef6-4808-9f36-a920171433bc)<br>**Anywhere** · 8+ years |  | Dec 7 |
@@ -76,7 +77,6 @@ The posting says people in any country can take the job. That is rare, so this p
 | **Rwazi, Inc.** | [Sales Director](https://jobs.ashbyhq.com/rwazi/0af98d2a-c467-4637-a4fd-150b9203714e)<br>**Anywhere** · 8+ years |  | Dec 7 |
 | **Rwazi, Inc.** | [GTM Engineering Lead](https://jobs.ashbyhq.com/rwazi/4538a33f-563f-4ca2-bed2-f20d86942fee)<br>**Anywhere** · 3+ years |  | Dec 7 |
 | **Rwazi, Inc.** | [Director of Marketing](https://jobs.ashbyhq.com/rwazi/3bd5e239-6646-4120-81ad-dd8fc58a0a6d)<br>**Anywhere** · 8+ years |  | Dec 7 |
-| **Rwazi, Inc.** | [Director of Business Development, Government Programs](https://jobs.ashbyhq.com/rwazi/a06c9ba0-8f79-4f25-98ac-a9eb6b690232)<br>**Anywhere** · 8+ years |  | Dec 7 |
 | **Rwazi, Inc.** | [Customer Success Manager](https://jobs.ashbyhq.com/rwazi/bd68f005-9e48-4243-9dc3-b5d2aff5dcee)<br>**Anywhere** · 3+ years |  | Dec 7 |
 | **iLogos** | [2D UI Motion Designer / Spine Animator](https://careers.ilogos.biz/jobs/8845655-2d-ui-motion-designer-spine-animator)<br>**Anywhere** · 3+ years · Contract |  | Dec 6 |
 | **The Restaurant Zone** | [Recruiting Sourcing Specialist (Remote)](https://therestaurantzone.catsone.com/careers/97918/jobs/15626033)<br>**Anywhere** · 5+ years |  | Dec 5 |
@@ -84,12 +84,11 @@ The posting says people in any country can take the job. That is rare, so this p
 | **The Restaurant Zone** | [Business Development (Remote)](https://therestaurantzone.catsone.com/careers/97918/jobs/15626021)<br>**Anywhere** | $40K to $50K | Dec 5 |
 | **Whiskey Library** | [Creative Strategist, Direct Response Ads](https://jobs.ashbyhq.com/whiskeylibrary/9a7ecf96-273e-461a-afb0-69b0b1716c52)<br>**Anywhere** · Temporary | $5,000 to $10,000 a month | Dec 4 |
 | **Ruby Labs** | [Senior AI Designer](https://jobs.ashbyhq.com/ruby-labs/38e2c20f-22cd-41ab-a04d-585e1b8ca5cc)<br>**Anywhere (some time zones)** · 2+ years |  | Dec 4 |
-| **SKELAR** | [Product Marketing Manager](https://jobs.ashbyhq.com/SKELAR/b8e75a85-e1f1-4ad3-beec-76a847ef01cf)<br>**Anywhere** |  | Dec 4 |
 | **Ruby Labs** | [Creative Producer](https://jobs.ashbyhq.com/ruby-labs/cca54173-7886-4324-bc30-1ef836525a92)<br>**Anywhere (some time zones)** · 2+ years |  | Dec 4 |
 | **The Nature Conservancy** | [Senior Technical Policy Associate](https://nature.wd108.myworkdayjobs.com/externalcareers/job/remote-united-kingdom/senior-technical-policy-associate_jr104478-1)<br>**Anywhere** · 4+ years | $78K to $103K | Dec 3 |
+| **SKELAR** | [Product Marketing Manager](https://jobs.ashbyhq.com/SKELAR/b8e75a85-e1f1-4ad3-beec-76a847ef01cf)<br>**Anywhere** |  | Dec 4 |
 | **Supabase** | [Detection & Response Lead](https://jobs.ashbyhq.com/supabase/b6a9e6ac-ec33-4cc6-9942-14626b80e0a2)<br>**Anywhere** |  | Dec 3 |
 | **Percona** | [Product Marketing Manager - MongoDB (Remote)](https://jobs.ashbyhq.com/percona/01fe8a03-ba07-4419-b8d5-42c3c74c0b4b)<br>**Anywhere** · 5+ years |  | Dec 3 |
-| **UMAEZ - Universidad Multicu­ltural Agroeco­lógica Emiliano...** | [Creative Strategist - US Market (Health & Wellness DTC)](https://apply.workable.com/j/A8F8BB4D31)<br>**Anywhere** |  | Dec 2 |
 | **Percona** | [Product Marketing Manager, MySQL (Remote)](https://jobs.ashbyhq.com/percona/bd4ba8c4-0c13-4ac3-86c6-c4b502bf0a79)<br>**Anywhere** |  | Dec 3 |
 
 [Back to all remote jobs](../README.md)

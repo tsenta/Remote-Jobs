@@ -4,7 +4,7 @@
 
 Remote jobs open to people in India.
 
-**678 jobs** from the last 30 days, the 265 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay.
+**677 jobs** from the last 30 days, the 264 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -50,8 +50,8 @@ Remote jobs open to people in India.
 | **Meera A.I.** | [Senior QA Engineer - Convers­ational AI (Voice, Chat & Video)](https://meeraai.bamboohr.com/careers/171)<br>**India** · listed in Bengaluru · 5+ years | ₹1,500K to ₹1,700K | Dec 24 |
 | **Parexel** | [RPA-CoPilot Automation Developer and Support Engineer](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/india-hyderabad-remote/rpa-copilot-automation-developer-and-support-engineer_r0000048902-2)<br>**India** · listed in Hyderabad · 3+ years |  | Dec 24 |
 | **PriceLabs** | [GTM Engineer (Sales Ops)](https://apply.workable.com/j/87C512509B)<br>**India** · listed in Delhi · 2+ years |  | Dec 24 |
-| **Genpact** | [Lead Data Engineer 4C](https://genpact.wd108.myworkdayjobs.com/external_careers/job/1401-gipl-prestige-technology-park-iv-bangalore/lead-data-engineer-4c_jr10042972)<br>**India** · listed in Bengaluru · 12+ years |  | Dec 24 |
 | **360Dialog** | [Senior AI-Native Engineer \| Remote](https://apply.workable.com/j/625EEA839D)<br>**Anywhere** · Contract | €4,000 to €10K a month | Dec 23 |
+| **Genpact** | [Lead Data Engineer 4C](https://genpact.wd108.myworkdayjobs.com/external_careers/job/1401-gipl-prestige-technology-park-iv-bangalore/lead-data-engineer-4c_jr10042972)<br>**India** · listed in Bengaluru · 12+ years |  | Dec 24 |
 | **PriceLabs** | [Product Manager - AI (Listing Optimizer)](https://apply.workable.com/j/F7AF71DF4C)<br>**India** · listed in Delhi · 8+ years |  | Dec 24 |
 | **Syneos Health** | [Pr Statistical Programmer](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/ind-remote/pr-statistical-programmer_25115736)<br>**India** |  | Dec 24 |
 | **Alpaca** | [Product Manager, Global Stocks (APAC)](https://boards.greenhouse.io/alpaca/jobs/6295605004)<br>**Asia Pacific** · 5+ years |  | Dec 24 |
@@ -62,9 +62,9 @@ Remote jobs open to people in India.
 | **Empower Retirement** | [Architect Security](https://empower.wd12.myworkdayjobs.com/empower/job/ka-bangalore/architect-security_r0064346)<br>**India** · listed in Bengaluru |  | Dec 23 |
 | **Arista Networks** | [IT Business Analyst II](https://jobs.smartrecruiters.com/AristaNetworks/744000168790995)<br>**India** · listed in Bengaluru · 7+ years |  | Dec 23 |
 | **Acclaro** | [Lead Product Manager, Community & Back Office](https://acclaro.bamboohr.com/careers/509)<br>**India** · 10+ years |  | Dec 23 |
-| **BrowserStack** | [Associate Technical Program Manager](https://browserstack.wd3.myworkdayjobs.com/external/job/india-remote/associate-technical-program-manager_jr103862)<br>**India** · 5+ years |  | Dec 23 |
 | **Eurofins** | [Infrast­ructure IT Database Engineer](https://jobs.smartrecruiters.com/Eurofins/744000168864230)<br>**India** · listed in Bengaluru · 10+ years |  | Dec 24 |
 | **SyncVR Medical B.V. / GmbH / ApS / Ltd.** | [Engineering Manager & Technical Lead](https://join.com/companies/syncvr/17061032-engineering-manager-and-technical-lead)<br>**India** · 2+ years · Contract | €2,000 to €4,500 a month | Dec 22 |
+| **BrowserStack** | [Associate Technical Program Manager](https://browserstack.wd3.myworkdayjobs.com/external/job/india-remote/associate-technical-program-manager_jr103862)<br>**India** · 5+ years |  | Dec 23 |
 | **PlayPower Labs** | [Product Owner](https://jobs.ashbyhq.com/playpowerlabs/0d3f00c0-de86-40a9-9237-25f286fa4efa)<br>**India** · 3+ years |  | Dec 23 |
 | **Deltek** | [System Engineer III](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?jobid=623790&PageType=JobDetails&partnerid=25397&siteid=5259)<br>**India** · 6+ years |  | Dec 23 |
 | **Computer Aid, Inc.** | [DevOps Engineer - AI Platform Operations & Integration](https://cai.wd5.myworkdayjobs.com/computer_aid/job/india---bengaluru/devops-engineer_r9179)<br>**India** · listed in Bengaluru · 2+ years |  | Dec 23 |
@@ -104,29 +104,29 @@ Remote jobs open to people in India.
 | **Bullhorn** | [Database Adminis­trator III](https://bullhorn.wd1.myworkdayjobs.com/bullhorncareers/job/remote-apac---australia-nsw/database-administrator-iii_jr1539)<br>**Asia Pacific** · 3+ years |  | Dec 18 |
 | **Nixtla** | [Research Scientist, Decision Science and Supply Chain Optimization](https://apply.workable.com/j/FAA01C76C2)<br>**US, UK, India and 3 more** |  | Dec 18 |
 | **Teladoc Health** | [Staff Software Engineer, Security](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/ind---hyderabad---remote/staff-software-engineer--security_jr21476)<br>**India** · listed in Hyderabad · 7+ years |  | Dec 18 |
-| **Gold Standard** | [Digital Enterprise Architect](https://career.goldstandard.org/jobs/8910464-digital-enterprise-architect)<br>**India** · Temporary |  | Dec 18 |
-| **Kognitiv** | [Workday Support Specialist / Workday Functional Analyst (Tier 2 and Tier 3 work overlap)](https://kognitivinc.wd1.myworkdayjobs.com/kognitiv-careers/job/remote---india/where-operational-support-meets-systems-problem-solving---we-are-looking-for-a-functional-support-analyst-who-balances-core-transactional-support-with-the-technical-muscle-basic-configuration--defect-troubleshooting--and-data-staging-to-bridge-the-gap-between-tier-2-and-tier-3-operations_jr100715)<br>**India** |  | Dec 18 |
-| **Westernacher Consulting** | [Senior Backend Developer](https://job-boards.eu.greenhouse.io/westernacherconsulting/jobs/5083428101)<br>**India** · 5+ years |  | Dec 18 |
 | **Nixtla** | [Research Scientist, Tabular Foundation Models](https://apply.workable.com/j/5938485E38)<br>**US, UK, India and 3 more** |  | Dec 18 |
 | **Teladoc Health** | [Senior Product Security Engineer](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/ind---hyderabad---remote/senior-product-security-engineer_jr21344)<br>**India** · listed in Hyderabad · 5+ years |  | Dec 18 |
 | **Nixtla** | [Research Scientist, Time Series Foundation Models](https://apply.workable.com/j/D45D6C4006)<br>**US, UK, India and 3 more** |  | Dec 18 |
 | **Nixtla** | [Research Scientist, Real and Synthetic Data for Foundation Models](https://apply.workable.com/j/8C73B3CAAB)<br>**US, UK, India and 3 more** |  | Dec 18 |
-| **Westernacher Consulting** | [Cloud Operations Consultant](https://job-boards.eu.greenhouse.io/westernacherconsulting/jobs/5083451101)<br>**India** · 3+ years |  | Dec 18 |
+| **Gold Standard** | [Digital Enterprise Architect](https://career.goldstandard.org/jobs/8910464-digital-enterprise-architect)<br>**India** · Temporary |  | Dec 18 |
+| **Kognitiv** | [Workday Support Specialist / Workday Functional Analyst (Tier 2 and Tier 3 work overlap)](https://kognitivinc.wd1.myworkdayjobs.com/kognitiv-careers/job/remote---india/where-operational-support-meets-systems-problem-solving---we-are-looking-for-a-functional-support-analyst-who-balances-core-transactional-support-with-the-technical-muscle-basic-configuration--defect-troubleshooting--and-data-staging-to-bridge-the-gap-between-tier-2-and-tier-3-operations_jr100715)<br>**India** |  | Dec 18 |
+| **Westernacher Consulting** | [Senior Backend Developer](https://job-boards.eu.greenhouse.io/westernacherconsulting/jobs/5083428101)<br>**India** · 5+ years |  | Dec 18 |
 | **Motive** | [Security Engineer (Product Security)](https://boards.greenhouse.io/gomotive/jobs/8975955002)<br>**India** · 5+ years |  | Dec 17 |
 | **NeuraFlash, Part of Accenture** | [Salesforce Consultant, Revenue Cloud](https://boards.greenhouse.io/neuraflash/jobs/6298202004)<br>**India** · listed in Delhi · up to 25% travel · 4+ years |  | Dec 17 |
 | **Tether** | [AI Researcher (100% remote - Worldwide)](https://tether.recruitee.com/o/ai-researcher-worldwide)<br>**UK, India, Albania and 37 more** · 3+ years |  | Dec 17 |
 | **Empower Retirement** | [Engineer Software](https://empower.wd12.myworkdayjobs.com/empower/job/ka-bangalore/engineer-software_r0064129)<br>**India** · listed in Bengaluru · 3+ years |  | Dec 17 |
 | **Unison Group** | [Senior Java Backend Engineer](https://apply.workable.com/j/0D2CAA93FE)<br>**India** · 8+ years |  | Dec 17 |
 | **Beyondsoft** | [Full Stack Developer](https://jobs.ashbyhq.com/beyondsoft/55b9693b-ed04-409b-8267-e6f0c083ac2b)<br>**India** · 3+ years |  | Dec 17 |
+| **Westernacher Consulting** | [Cloud Operations Consultant](https://job-boards.eu.greenhouse.io/westernacherconsulting/jobs/5083451101)<br>**India** · 3+ years |  | Dec 18 |
 | **PROCEDURE TECHNOLOGIES PRIVATE LIMITED** | [Lead Python Engineer](https://procedure.keka.com/careers/jobdetails/174559)<br>**India** · 6+ years |  | Dec 17 |
 | **Deltek** | [Sr Data Strategist](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?jobid=623842&PageType=JobDetails&partnerid=25397&siteid=5259)<br>**India** |  | Dec 17 |
 | **CoinMar­ketCap** | [Smart Contracts & Backend Engineer - Atlas](https://jobs.lever.co/coinmarketcap/410c3285-0f31-4667-8544-932dd51ebc8b)<br>**Anywhere** · 3+ years |  | Dec 16 |
 | **Oportun** | [Sr Staff Machine Learning Scientist (R14404)](https://boards.greenhouse.io/oportun/jobs/4765135005)<br>**India** · 10+ years |  | Dec 16 |
 | **Accenture** | [AGBG Full Stack Engineer Specialist](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/bengaluru/agbg-full-stack-engineer-specialist_15015287)<br>**India** · listed in Bengaluru · 4+ years |  | Dec 16 |
-| **EY** | [Consultant - Tech Consulting - National - CNS - TC - SAP - Bangalore](https://career5.successfactors.eu/career?career_job_req_id=1757693&career_ns=job_listing&company=EYHRISPRD1&rcm_site_locale=en_US)<br>**India** · listed in Bengaluru · 6+ years |  | Dec 16 |
 | **Oportun** | [Sr. Machine Learning Scientist (R14407)](https://boards.greenhouse.io/oportun/jobs/4765133005)<br>**India** · 5+ years |  | Dec 16 |
 | **Accenture** | [AGBG Full Stack Engineer Senior Analyst](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/bengaluru/agbg-full-stack-engineer-senior-analyst_15015638)<br>**India** · listed in Bengaluru · 2+ years |  | Dec 16 |
 | **Accenture** | [SAP Security,GRC Consultant,](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/bengaluru/sap-security-grc-consultant-_15019561)<br>**India** · listed in Bengaluru · 5+ years |  | Dec 16 |
+| **EY** | [Consultant - Tech Consulting - National - CNS - TC - SAP - Bangalore](https://career5.successfactors.eu/career?career_job_req_id=1757693&career_ns=job_listing&company=EYHRISPRD1&rcm_site_locale=en_US)<br>**India** · listed in Bengaluru · 6+ years |  | Dec 16 |
 | **ENCARDIO-RITE ELECTRONICS PRIVATE LIMITED** | [Full Stack Engineer](https://encardio.keka.com/careers/jobdetails/6103)<br>**India** · 3+ years |  | Dec 16 |
 | **Central Business Solutions, Inc** | [Senior Agentic AI Engineer-GR](https://cbsinfosys.catsone.com/careers/4147/jobs/16881930)<br>**India** · 6+ years |  | Dec 16 |
 | **Thermo Fisher Scientific** | [Sr Programmer Analyst](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/hyderabad-india/sr-programmer-analyst_r-01377923)<br>**India** · listed in Hyderabad · 4+ years |  | Dec 16 |
@@ -136,23 +136,23 @@ Remote jobs open to people in India.
 | **Portainer.io** | [Platform Engineer](https://apply.workable.com/j/645772F34C)<br>**India** · 3+ years |  | Dec 15 |
 | **PairSoft** | [Team Lead, Oracle EBS Financials](https://pairsoft.applytojob.com/apply/Q1Pi2UY9oK/Team-Lead-Oracle-EBS-Financials)<br>**India** · 15+ years |  | Dec 15 |
 | **VELOCIX LIMITED** | [QA Automation Engineer](https://luminegrp.wd3.myworkdayjobs.com/velocix/job/remote-chennai-india/qa-automation-engineer_jr108457)<br>**India** · listed in Chennai |  | Dec 15 |
+| **Adit** | [CloudOps Engineer - Remote](https://adit.keka.com/careers/jobdetails/150217)<br>**India** · 3+ years |  | Dec 15 |
 | **Topdeck Travel** | [Product Manager - Cycling & Adventure Travel (Grasshopper Adventures)](https://topdecktravel.applytojob.com/apply/r42z1DH16R/Product-Manager-Grasshopper-Adventures)<br>**Anywhere** · 3+ years · Temporary |  | Dec 15 |
 | **Infopro Learning** | [Workday Learning LMS Adminis­trator \| (Remote, India \| US Pacific Hours) \| Open to India-based candidates only](https://infoprolearning.recruitee.com/o/workday-learning-lms-administrator-remote-india-us-pacific-hours-open-to-india-based-candidates-only)<br>**India** · Temporary |  | Dec 15 |
 | **Teladoc Health** | [Staff, Full Stack Engineer](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/ind---hyderabad---remote/staff--full-stack-engineer_jr21396)<br>**India** · listed in Hyderabad · 12+ years |  | Dec 15 |
 | **Supabase** | [Product Lead - Analytics & OLAP](https://jobs.ashbyhq.com/supabase/0cb7cb9d-adf2-4820-975e-f4ddd2028b01)<br>**Anywhere** · 8+ years |  | Dec 15 |
 | **AlphaSense** | [Senior Software Engineer](https://boards.greenhouse.io/alphasenseindia/jobs/8984935002)<br>**India** · 4+ years |  | Dec 15 |
-| **Empower Retirement** | [Principal Engineer Software](https://empower.wd12.myworkdayjobs.com/empower/job/ka-bangalore/principal-engineer-software_r0064043)<br>**India** · listed in Bengaluru · 5+ years |  | Dec 15 |
-| **Sysdig** | [Senior Infrast­ructure Engineer](https://jobs.lever.co/sysdig/76a2d621-e8aa-443f-965d-aef6af4d48a5)<br>**Anywhere** · 5+ years |  | Dec 15 |
-| **Miratech** | [Full-Stack Engineer (React and Python)](https://jobs.smartrecruiters.com/Miratech1/744000167120189)<br>**India** · 6+ years |  | Dec 15 |
 | **Teladoc Health** | [Principal, Full Stack Engineer](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/ind---hyderabad---remote/principal--full-stack-engineer_jr21395)<br>**India** · listed in Hyderabad · 12+ years |  | Dec 15 |
+| **Empower Retirement** | [Principal Engineer Software](https://empower.wd12.myworkdayjobs.com/empower/job/ka-bangalore/principal-engineer-software_r0064043)<br>**India** · listed in Bengaluru · 5+ years |  | Dec 15 |
+| **Miratech** | [Full-Stack Engineer (React and Python)](https://jobs.smartrecruiters.com/Miratech1/744000167120189)<br>**India** · 6+ years |  | Dec 15 |
 | **Ensemble Health Partners** | [Lead Scientist, Artificial Intelligence Research](https://ensemblehp.wd5.myworkdayjobs.com/ensembleindia/job/remote---india/lead-scientist--artificial-intelligence-research_r049548)<br>**India** · 5+ years |  | Dec 15 |
-| **Empower Retirement** | [Senior Engineer Software](https://empower.wd12.myworkdayjobs.com/empower/job/ka-bangalore/senior-engineer-software_r0063944-1)<br>**India** · listed in Bengaluru · 4+ years |  | Dec 15 |
 | **Oportun** | [Staff Machine Learning Scientist (R14406)](https://boards.greenhouse.io/oportun/jobs/4764518005)<br>**India** · 8+ years |  | Dec 14 |
 | **Supabase** | [SecOps Engineer (New Zealand/​Australia/​Japan)](https://jobs.ashbyhq.com/supabase/92ed13d7-60f9-47e4-b952-bceae9f74230)<br>**Anywhere** |  | Dec 14 |
 | **Med-Metrix** | [Senior Software Engineer - Remote](https://jobs.dayforcehcm.com/en-US/medmetrix/CANDIDATEPORTAL/jobs/11927)<br>**India** · listed in Chennai · 5+ years |  | Dec 14 |
 | **Gainwell Technologies LLC** | [Dot Net Core Developer](https://career41.sapsf.com/career?career_job_req_id=40228&career_ns=job_listing&company=gainwellte&rcm_site_locale=en_US)<br>**India** · listed in Bengaluru · 5+ years |  | Dec 14 |
 | **Genpact** | [Sr. Analyst, BI, Reporting and Data Visuali­zation 4B](https://genpact.wd108.myworkdayjobs.com/external_careers/job/1401-g-india-floor-1-to-12-hafeezpet-phoenix-hyderabad/sr-analyst--bi--reporting-and-data-visualization-4b_jr10040590-1)<br>**India** · listed in Hyderabad |  | Dec 14 |
 | **Databricks** | [Sr Manager - FDE (Forward Deployed Engineering)](https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002)<br>**India** · 12+ years |  | Dec 14 |
+| **Empower Retirement** | [Senior Engineer Software](https://empower.wd12.myworkdayjobs.com/empower/job/ka-bangalore/senior-engineer-software_r0063944-1)<br>**India** · listed in Bengaluru · 4+ years |  | Dec 15 |
 | **Oportun** | [Sr. Machine Learning Scientist (R14403)](https://boards.greenhouse.io/oportun/jobs/4764516005)<br>**India** · 5+ years |  | Dec 14 |
 | **Outsourced Pro Global** | [Full-Stack AI Engineer (React + NestJS) - INDIA](https://outsourcedproglobal.applytojob.com/apply/U1JEft4i8b/FullStack-AI-Engineer-React-NestJS-INDIA)<br>**India** · 3+ years | ₹150K to ₹200K a month | Dec 13 |
 | **VELOCIX LIMITED** | [AI Research Specialist](https://luminegrp.wd3.myworkdayjobs.com/velocix/job/remote-chennai-india/ai-research-specialist_jr107194)<br>**India** · listed in Chennai · 8+ years |  | Dec 14 |
@@ -168,10 +168,10 @@ Remote jobs open to people in India.
 | **EULER** | [Data Analyst](https://euler.breezy.hr/p/f7135dcf55cf-data-analyst)<br>**Anywhere** · 5+ years |  | Dec 11 |
 | **Genesis** | [Middle/​Senior Product Analyst](https://gen-tech.breezy.hr/p/bfe72c078981-middle-senior-product-analyst)<br>**Anywhere** · 3+ years |  | Dec 11 |
 | **Synthlane Technologies Private Limited** | [Agentic AI Lead (Architect)](https://synthlane.zohorecruit.in/jobs/Careers/193311000001981033/Agentic-AI-Lead-Architect)<br>**EMEA or Asia Pacific** · Contract |  | Dec 11 |
-| **VELOCIX LIMITED** | [Software Developers/​Testers](https://luminegrp.wd3.myworkdayjobs.com/velocix/job/remote-chennai-india/software-developers-testers_jr107828-1)<br>**India** · listed in Chennai · 7+ years |  | Dec 11 |
 | **Miratech** | [Middleware Engineer (NICE CXone)](https://jobs.smartrecruiters.com/Miratech1/744000166720880)<br>**India** · 5+ years |  | Dec 11 |
 | **EVS** | [AI Solutions Engineer](https://evs.wd108.myworkdayjobs.com/evsengineeringcareers/job/india-remote/ai-solutions-engineer_jr1285)<br>**India** · 2+ years |  | Dec 11 |
 | **Porch Group** | [Senior Jira Admin](https://porch.wd1.myworkdayjobs.com/careers/job/in-remote/senior-jira-admin_jr101844)<br>**India** · 7+ years | ₹1,688K to ₹2,363K | Dec 10 |
+| **VELOCIX LIMITED** | [Software Developers/​Testers](https://luminegrp.wd3.myworkdayjobs.com/velocix/job/remote-chennai-india/software-developers-testers_jr107828-1)<br>**India** · listed in Chennai · 7+ years |  | Dec 11 |
 | **Revvity** | [Senior VMware System Engineer](https://revvity.wd103.myworkdayjobs.com/external/job/india---remote/senior-vmware-system-engineer_jr-046033)<br>**India** |  | Dec 11 |
 | **Elsa** | [AI Security Engineering Lead](https://elsa.teamtailor.com/jobs/8870305-ai-security-engineering-lead)<br>**US, India, Vietnam and 5 more** · 8+ years |  | Dec 11 |
 | **NewRocket** | [ServiceNow Solution Architect - Agentic AI](https://www.newrocket.com/careers/job?gh_jid=6288959004&gh_jid=6288959004)<br>**India** · 8+ years |  | Dec 11 |
@@ -199,10 +199,10 @@ Remote jobs open to people in India.
 | **Peratera** | [PHP Developer](https://peratera.jobs.personio.de/job/2928395)<br>**Anywhere** · 5+ years |  | Dec 9 |
 | **COGNNA** | [Senior Product Manager, Cyberse­curity - Remote](https://apply.workable.com/j/92977ED67B)<br>**India, Romania, Egypt and 3 more** · 5+ years |  | Dec 9 |
 | **Rackspace Technology** | [Network Engineer II - IN (IND - 3rd Shift)](https://rackspace.wd1.myworkdayjobs.com/external/job/ind-work-from-home-remote/network-engineer-ii---in--ind---3rd-shift-_r-24270)<br>**India** · 5+ years |  | Dec 9 |
+| **Innovecture** | [Senior DevOps & Platform Engineer](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d06a0eda09016a129a6f9e014a&id=8a78839fa2397dff01a25edf0d1e3aa9)<br>**India** · listed in Pune |  | Dec 10 |
 | **JoVE** | [QA Automation Engineer](https://apply.workable.com/j/01389FF06A)<br>**India** · listed in Bengaluru · 3+ years |  | Dec 9 |
 | **Custome­rtimes** | [JR-235713 Node.js Developer Middle](https://www.careers-page.com/customertimes/job/3W794W78)<br>**India** · 3+ years |  | Dec 9 |
 | **Deltek** | [Dir, Cloud Ops](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?jobid=623743&PageType=JobDetails&partnerid=25397&siteid=5259)<br>**India** |  | Dec 9 |
-| **Innovecture** | [Senior DevOps & Platform Engineer](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d06a0eda09016a129a6f9e014a&id=8a78839fa2397dff01a25edf0d1e3aa9)<br>**India** · listed in Pune |  | Dec 10 |
 | **Computer Aid, Inc.** | [SAP Hybris QA](https://cai.wd5.myworkdayjobs.com/computer_aid/job/india---bengaluru/sap-hybris-qa_r9100)<br>**India** · listed in Bengaluru · 3+ years |  | Dec 9 |
 | **Cisive** | [Cyberse­curity Analyst](https://cisive.wd108.myworkdayjobs.com/cisive/job/india/cybersecurity-analyst_jr100466)<br>**India** · 3+ years |  | Dec 9 |
 | **Parexel** | [Senior Data Scientist](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/india-mumbai-remote/senior-data-scientist_r0000048382)<br>**India** · listed in Mumbai · 4+ years |  | Dec 9 |
@@ -215,13 +215,13 @@ Remote jobs open to people in India.
 | **Veralto** | [Senior Data Scientist](https://veralto.wd1.myworkdayjobs.com/veraltocorporatejobs/job/ind---remote/senior-data-scientist_r10269712)<br>**India** · 8+ years |  | Dec 8 |
 | **Empower Retirement** | [Sr Engineer Software](https://empower.wd12.myworkdayjobs.com/empower/job/ka-bangalore/sr-engineer-software_r0062230)<br>**India** · listed in Bengaluru · 5+ years |  | Dec 8 |
 | **Rwazi, Inc.** | [Forward Deployed Engineer](https://jobs.ashbyhq.com/rwazi/222f784d-85a6-42ef-b3cc-da9d4b7ff991)<br>**Anywhere** · 3+ years |  | Dec 8 |
-| **The TJX Companies** | [Senior Engineer - Integration](https://wd1.myworkdaysite.com/recruiting/tjx/tjx_external/job/hyderabad-ts-500081/senior-engineer---integration_req154769)<br>**India** · listed in Hyderabad · 5+ years |  | Dec 8 |
 | **Marrina Decisions** | [REMOTE (INDIA): Frontend Engineer - SaaS Maintenance](https://marrinadecisions.bamboohr.com/careers/776)<br>**India** · 2+ years |  | Dec 8 |
 | **Veralto** | [Senior Machine Learning Engineer](https://veralto.wd1.myworkdayjobs.com/veraltocorporatejobs/job/ind---remote/senior-machine-learning-engineer_r10269713)<br>**India** · 8+ years |  | Dec 8 |
 | **Marrina Decisions** | [REMOTE (INDIA): AI Engineer- SaaS Platform](https://marrinadecisions.bamboohr.com/careers/775)<br>**India** · 3+ years |  | Dec 8 |
 | **Veralto** | [Principal Data Scientist](https://veralto.wd1.myworkdayjobs.com/veraltocorporatejobs/job/ind---remote/principal-data-scientist_r10269709)<br>**India** · 10+ years |  | Dec 8 |
 | **Marrina Decisions** | [REMOTE (INDIA): Backend Engineer- SaaS platform](https://marrinadecisions.bamboohr.com/careers/760)<br>**India** · 3+ years |  | Dec 8 |
 | **Veralto** | [Principal Machine Learning Engineer](https://veralto.wd1.myworkdayjobs.com/veraltocorporatejobs/job/ind---remote/principal-machine-learning-engineer_r10269711)<br>**India** · 10+ years |  | Dec 8 |
+| **The TJX Companies** | [Senior Engineer - Integration](https://wd1.myworkdaysite.com/recruiting/tjx/tjx_external/job/hyderabad-ts-500081/senior-engineer---integration_req154769)<br>**India** · listed in Hyderabad · 5+ years |  | Dec 8 |
 | **Ensono** | [Senior MicroFocus Enterprise Server Adminstrator](https://ensono.com/company/careers/jobs-board?gh_jid=4760800005)<br>**India** · 8+ years |  | Dec 8 |
 | **PeopleGrove** | [QA Lead, AI and Automation](https://jobs.lever.co/peoplegrove/341975d6-0eef-441a-986b-776bc61bca2f)<br>**India** · 5+ years |  | Dec 8 |
 | **TD SYNNEX** | [System Engineer](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/remote-india/system-engineer_r58159)<br>**India** · 3+ years |  | Dec 8 |
@@ -248,9 +248,6 @@ Remote jobs open to people in India.
 | **Deltek** | [Cloud SRE](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?jobid=623287&PageType=JobDetails&partnerid=25397&siteid=5259)<br>**India** |  | Dec 4 |
 | **syntax** | [SAP Datasphere Consultant](https://career4.successfactors.com/career?career_job_req_id=13595&career_ns=job_listing&company=C0002633795P&rcm_site_locale=en_US)<br>**India** · listed in Hyderabad · 5+ years |  | Dec 4 |
 | **Teladoc Health** | [Senior OIC Engineer/​APEX](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/ind---hyderabad---remote/senior-oic-engineer-apex_jr21369)<br>**India** · listed in Hyderabad · 10+ years |  | Dec 4 |
-| **Teladoc Health** | [Senior Manager, Software Engineering - Oracle Financials](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/ind---hyderabad---remote/senior-manager--software-engineering---oracle-financials_jr21363-1)<br>**India** · listed in Hyderabad · 15+ years |  | Dec 4 |
-| **Teladoc Health** | [Junior EPM Engineer](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/ind---hyderabad---remote/junior-epm-engineer_jr21362)<br>**India** · listed in Hyderabad · 2+ years |  | Dec 4 |
-| **Teladoc Health** | [Senior Oracle Fusion Supply Chain Engineer](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/ind---hyderabad---remote/senior-oracle-fusion-supply-chain-engineer_jr21367)<br>**India** · listed in Hyderabad · 8+ years |  | Dec 4 |
 | **AlphaSense** | [Staff Technical Program Manager](https://boards.greenhouse.io/alphasense/jobs/8972001002)<br>**India** · 10+ years |  | Dec 4 |
 | **The Missing Link** | [ConnectWise Reporting & Automation Engineer - 6 month contract - immediate start](https://apply.workable.com/j/97389F03F4)<br>**India** · listed in Pune · 3+ years · Temporary |  | Dec 4 |
 | **Canibuild** | [AI-Native Product Engineer (Remote)](https://apply.workable.com/j/9C55E9E85F)<br>**India** |  | Dec 3 |
@@ -261,9 +258,12 @@ Remote jobs open to people in India.
 | **Computer Aid, Inc.** | [Machine Learning Engineer](https://cai.wd5.myworkdayjobs.com/computer_aid/job/india---bengaluru/machine-learning-engineer_r9071)<br>**India** · listed in Bengaluru · 5+ years |  | Dec 3 |
 | **Termgrid** | [Product Designer - Remote](https://jobs.lever.co/termgrid/9ebc9b6d-d0c2-4821-ae7d-aa34e55831ad)<br>**India** · 2+ years |  | Dec 3 |
 | **CloudRaft** | [Cloud Native Database Engineer](https://jobs.gem.com/cloudraft/am9icG9zdDqoc9k_A9PaO4QqSgXqMscl)<br>**India** · 3+ years |  | Dec 3 |
+| **Teladoc Health** | [Senior Manager, Software Engineering - Oracle Financials](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/ind---hyderabad---remote/senior-manager--software-engineering---oracle-financials_jr21363-1)<br>**India** · listed in Hyderabad · 15+ years |  | Dec 4 |
 | **PCB Apps** | [DBAs with Oracle & SQL](https://jobs.pentafourgroup.com/jobs/Careers/333216000011150109/DBAs-with-Oracle-SQL)<br>**India** · 5+ years |  | Dec 3 |
 | **Resilinc** | [Senior Software Engineer EW](https://boards.greenhouse.io/resilinc/jobs/4518124009)<br>**India** · listed in Pune · 4+ years |  | Dec 3 |
+| **Teladoc Health** | [Junior EPM Engineer](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/ind---hyderabad---remote/junior-epm-engineer_jr21362)<br>**India** · listed in Hyderabad · 2+ years |  | Dec 4 |
 | **Resilinc** | [Senior Software Engineer](https://boards.greenhouse.io/resilinc/jobs/4516566009)<br>**India** · 5+ years |  | Dec 3 |
+| **Teladoc Health** | [Senior Oracle Fusion Supply Chain Engineer](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/ind---hyderabad---remote/senior-oracle-fusion-supply-chain-engineer_jr21367)<br>**India** · listed in Hyderabad · 8+ years |  | Dec 4 |
 | **Resilinc** | [Senior Data Engineer](https://boards.greenhouse.io/resilinc/jobs/4524872009)<br>**India** · 5+ years |  | Dec 3 |
 | **Wipro Limited** | [ADMINIS­TRATOR L3(CONTRACT)](https://career55.sapsf.eu/career?career_job_req_id=222317&career_ns=job_listing&company=wiprolimitP2&rcm_site_locale=en_US)<br>**India** · listed in Hyderabad · 3+ years · Contract | ₹120K a month | Dec 2 |
 | **Zapier** | [Sr. Backend Engineer](https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8)<br>**India** | ₹6,410K to ₹9,615K | Dec 2 |
@@ -274,7 +274,6 @@ Remote jobs open to people in India.
 | **Supabase** | [Engineering Manager - Data API](https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc)<br>**Anywhere** · 5+ years |  | Dec 2 |
 | **ePlus** | [Agentic AI Developer, Req #1512](https://boards.greenhouse.io/eplusinc/jobs/4527803009)<br>**India** · 4+ years |  | Dec 2 |
 | **HighLevel** | [Sr. GTM Insights Analyst](https://jobs.lever.co/gohighlevel/fa30a2e2-5813-4295-b3a7-450b6c852ec5)<br>**India** · 5+ years |  | Dec 2 |
-| **Lingaro** | [SAP BW Developer/​Architect](https://jobs.lever.co/lingarogroup/ac1399d0-b960-471b-bec4-e7d6fcafb790)<br>**India** · 10+ years |  | Dec 2 |
 | **NewRocket** | [AI/ML Architect](https://www.newrocket.com/careers/job?gh_jid=6279312004&gh_jid=6279312004)<br>**India** · 7+ years |  | Dec 3 |
 | **Supabase** | [Engineering Manager - Warehouse](https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba)<br>**Anywhere** · 5+ years |  | Dec 2 |
 | **HSP Group** | [Sales Operations Specialist](https://boards.greenhouse.io/hspgroup/jobs/5522172008)<br>**India** · 2+ years |  | Dec 31 |
@@ -329,9 +328,9 @@ Remote jobs open to people in India.
 | **Solenis** | [Customs Optimization Analyst - Import](https://solenis.wd1.myworkdayjobs.com/solenis/job/india-remote/customs-optimization-analyst---import_r0032296)<br>**India** · 3+ years |  | Dec 28 |
 | **Zillow Group** | [Production Support Coordinator](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/bengaluru/production-support-coordinator_p752369-1)<br>**India** · listed in Bengaluru · 3+ years |  | Dec 28 |
 | **NTT Ltd** | [Senior Manager, GTM Practice Solutions](https://nttlimited.wd3.myworkdayjobs.com/ntt_careers/job/hyderabad/senior-manager--gtm-practice-solutions_r-153898)<br>**India** · listed in hyderabad |  | Dec 28 |
-| **SKELAR** | [SMM Growh Manager](https://jobs.ashbyhq.com/skelar/c4baa708-eb37-41e4-9b40-529a82afd9be)<br>**Anywhere** |  | Dec 28 |
 | **Teladoc Health** | [Senior Manager, Agentforce](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/ind---any-location-remote/senior-manager--agentforce_jr21456)<br>**India** · 8+ years |  | Dec 28 |
 | **Solenis** | [Customs Optimization Analysts - Import](https://solenis.wd1.myworkdayjobs.com/solenis/job/india-remote/customs-optimization-analysts---import_r0032297)<br>**India** · 3+ years |  | Dec 28 |
+| **SKELAR** | [SMM Growh Manager](https://jobs.ashbyhq.com/skelar/c4baa708-eb37-41e4-9b40-529a82afd9be)<br>**Anywhere** |  | Dec 28 |
 | **BrowserStack** | [Account Manager - Strategic Sales](https://browserstack.wd3.myworkdayjobs.com/external/job/india-remote/account-manager---strategic-sales_jr103871)<br>**India** · 4+ years |  | Dec 28 |
 | **Wipro Limited** | [PROJECT LEAD L1](https://career55.sapsf.eu/career?career_job_req_id=230269&career_ns=job_listing&company=wiprolimitP2&rcm_site_locale=en_US)<br>**India** · 5+ years |  | Dec 27 |
 | **vidIQ** | [Performance Marketer, ChatGPT Ads](https://careers.vidiq.com/o/performance-marketer-chatgpt-ads)<br>**US, India, Portugal and 1 more** · 2+ years | $36K to $80K | Dec 26 |
@@ -350,8 +349,8 @@ Remote jobs open to people in India.
 | **Astreya** | [Desk Side Services Engineer](https://astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities/job/remote-india/desk-side-services-engineer_r0019117)<br>**India** · 1+ years |  | Dec 24 |
 | **Boosta** | [User Acquisition Team Lead (Google Ads) \| Traffic7](https://job-boards.eu.greenhouse.io/boosta/jobs/5084858101)<br>**Anywhere** · 3+ years |  | Dec 24 |
 | **Zenara Health** | [Practice Manager \| Intuitive Psychiatry](https://apply.workable.com/j/A114CC87F1)<br>**India** |  | Dec 24 |
-| **SKELAR** | [Review Specialist](https://jobs.ashbyhq.com/skelar/6f8f92e7-275d-4ddd-9db5-09f932ecdd13)<br>**Anywhere** · 1+ years |  | Dec 24 |
 | **Dreamtime** | [Junior Customer Support](https://dreamtime.keka.com/careers/jobdetails/12961)<br>**India** · listed in Hyderabad · 2+ years | ₹240K to ₹300K | Dec 23 |
+| **SKELAR** | [Review Specialist](https://jobs.ashbyhq.com/skelar/6f8f92e7-275d-4ddd-9db5-09f932ecdd13)<br>**Anywhere** · 1+ years |  | Dec 24 |
 | **Information Services Group** | [Senior consultant / Consulting Manager](https://jobs.jobvite.com/isg-one/job/oKbgBfww)<br>**India** · listed in Bengaluru · 10+ years |  | Dec 24 |
 | **Qualtrics** | [Enterprise Account Executive](https://www.qualtrics.com/careers/us/en/job/8510521?gh_jid=8510521)<br>**India** · 15+ years |  | Dec 24 |
 | **BrowserStack** | [Account Manager - Commercial Sales](https://browserstack.wd3.myworkdayjobs.com/external/job/india-remote/account-manager---commercial-sales_jr103865)<br>**India** · 3+ years |  | Dec 24 |
@@ -389,15 +388,14 @@ Remote jobs open to people in India.
 | **Cynet** | [Incentive Compensation Analyst (Remote, India / Philippines)](https://www.comeet.com/jobs/cynet/33.00D/incentive-compensation-analyst-remote-india--philippines/42.776)<br>**India or Philippines** |  | Dec 22 |
 | **Vulcury** | [Manufac­turing Partnerships Associate](https://vulcury.zohorecruit.com/jobs/Careers/654182000010724018/Manufacturing-Partnerships-Associate)<br>**India** · 1+ years |  | Dec 22 |
 | **BCD Travel** | [CSS TSSM Travel Technology Manager](https://career2.successfactors.eu/career?career_job_req_id=11036&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**India or Costa Rica** |  | Dec 22 |
-| **Toddle** | [Associate Director, School Success](https://toddle.keka.com/careers/jobdetails/101488)<br>**US or India** |  | Dec 22 |
-| **Quantum Machines** | [Product Solutions Physicist - Technical Marketing](https://www.comeet.com/jobs/quantummachines/D6.000/product-solutions-physicist---technical-marketing/9D.67F-4E.505)<br>**Asia Pacific** · 3+ years |  | Dec 22 |
 | **Wikimedia Foundation** | [Committee Support Specialist, Affiliations Committee (Contract)](https://boards.greenhouse.io/wikimedia/jobs/8501766)<br>**US, Canada, UK and 17 more** · 2+ years · Contract | $34 to $52 an hour | Dec 22 |
 | **Definitive Healthcare, US** | [Account Executive, Agency Partnerships](https://boards.greenhouse.io/definitivehc/jobs/6303855004)<br>**India** · 6+ years | $137K to $206K | Dec 22 |
 | **CrowdStrike** | [Services Sales Manager - Incident Response Triage (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/india---remote/services-sales-manager---incident-response-triage--remote-_r31525-1)<br>**India** · 5+ years |  | Dec 23 |
 | **Kuoni Tumlare** | [Business Development Manager - Gujarat (Remote)](https://careers.kuonitumlare.com/o/business-development-manager-gujarat-remote)<br>**India** · 5+ years |  | Dec 23 |
 | **Generation** | [Global C&I Lead, Affiliate Support (Full-Time / Remote)](https://generation.bamboohr.com/careers/193)<br>**India** · listed in Delhi · 5+ years |  | Dec 22 |
 | **Duratuf Products** | [Outbound Lead Development Represe­ntative (LDR) - National](https://duratufproducts.zohorecruit.com/jobs/Careers/453393000016066004/Outbound-Lead-Development-Representative-LDR-National)<br>**India** · 2+ years | ₹300K to ₹600K | Dec 21 |
-| **Fouress Synergy** | [Business Coordinator - New Business & Product Development (Far East & CIS)](https://fouresssynergy.zohorecruit.com/jobs/Careers/802712000004116515/Business-Coordinator-New-Business-Product-Development-Far-East-CIS)<br>**India** · 1+ years | ₹30K to ₹35K a month | Dec 21 |
+| **Toddle** | [Associate Director, School Success](https://toddle.keka.com/careers/jobdetails/101488)<br>**US or India** |  | Dec 22 |
+| **Quantum Machines** | [Product Solutions Physicist - Technical Marketing](https://www.comeet.com/jobs/quantummachines/D6.000/product-solutions-physicist---technical-marketing/9D.67F-4E.505)<br>**Asia Pacific** · 3+ years |  | Dec 22 |
 | **NTT Ltd** | [Head of Offshore Presales, Cloud & Security](https://nttlimited.wd3.myworkdayjobs.com/ntt_careers/job/hyderabad/head-of-offshore-presales--cloud---security_r-153678-1)<br>**India** · listed in hyderabad |  | Dec 22 |
 | **Teikametrics** | [Account Manager](https://boards.greenhouse.io/teikametrics/jobs/4561580009)<br>**India** · listed in Bangalore · 5+ years |  | Dec 22 |
 | **Gartner** | [Principal Analyst (AI Silicon Capacity, Market Sizing, Forecasting, Market share analysis](https://gartner.wd5.myworkdayjobs.com/ext/job/remote---india/principal-analyst--ai-silicon-capacity--market-sizing--forecasting--market-share-analysis_115998)<br>**India** · 5+ years |  | Dec 21 |
@@ -412,6 +410,7 @@ Remote jobs open to people in India.
 | **Sprinto** | [Enterprise Account Manager - North America](https://jobs.lever.co/Sprinto/df239794-f52f-4aa3-beec-b02a35002f0b)<br>**India** · 4+ years |  | Dec 21 |
 | **360Dialog** | [Senior Account Executive \| Remote](https://apply.workable.com/j/92F8B781A5)<br>**Anywhere** · Contract | €9,996 to €16K a month | Dec 21 |
 | **360Dialog** | [Senior Community Marketing Manager (with Tech Background) \| Remote](https://apply.workable.com/j/D98D99E9DF)<br>**Anywhere** · Contract | €5,000 to €7,500 a month | Dec 21 |
+| **Fouress Synergy** | [Business Coordinator - New Business & Product Development (Far East & CIS)](https://fouresssynergy.zohorecruit.com/jobs/Careers/802712000004116515/Business-Coordinator-New-Business-Product-Development-Far-East-CIS)<br>**India** · 1+ years | ₹30K to ₹35K a month | Dec 21 |
 | **Allianz** | [Sr. Manager - Quality Assurance and Complaints Mgt.](https://career5.successfactors.eu/career?career_job_req_id=111525&career_ns=job_listing&company=AZGROUPPROD&rcm_site_locale=en_US)<br>**India** · 7+ years |  | Dec 21 |
 | **Avantor** | [Senior Internal Auditor](https://vwr.wd1.myworkdayjobs.com/avantorjobs/job/remote---india/senior-internal-auditor_r-174383-1)<br>**India** · 5+ years |  | Dec 21 |
 | **Cisco** | [Tactical Operations Coordinator](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/bangalore-india/tactical-operations-coordinator_2032742-1)<br>**India, Malaysia or Portugal** · listed in Bengaluru and 2 more |  | Dec 21 |
@@ -440,11 +439,10 @@ Remote jobs open to people in India.
 | **Teach For All** | [Director, Development & Events](https://teachforall.org/jobs?gh_jid=8238492003)<br>**India, Bangladesh, Australia and 7 more** · 7+ years |  | Dec 18 |
 | **Lingaro** | [Business Analyst](https://jobs.lever.co/lingarogroup/31d3f363-5e6a-4dd7-baf5-f4ff10043a18)<br>**India** |  | Dec 18 |
 | **Anuvu** | [Metadata Coordinator](https://anuvuops.rec.pro.ukg.net/ANU1500AOLC/JobBoard/2b927c57-047a-489a-8890-53c54ec0b3c8/OpportunityDetail?opportunityId=61bd3c84-b59a-45a6-b69f-a91fcc5f87a0)<br>**India** · 3+ years |  | Dec 18 |
+| **Thermo Fisher Scientific** | [Central Review Manager](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/bangalore-india/central-review-manager_r-01377551)<br>**India** · listed in Bengaluru · 2+ years |  | Dec 18 |
+| **Overqua­lified Housewives** | [Community Manager](https://overqualifiedhousewives.zohorecruit.in/jobs/Careers/92876000008082001/Community-Manager)<br>**India** · 1+ years | ₹15K a month | Dec 17 |
 | **iSpeedToLead** | [Customer Success Manager - Agent Partners](https://jobs.ashbyhq.com/iSpeedToLead/662cdd19-68b1-49c5-b2de-f769f88dc292)<br>**US, Canada, India and 11 more** · 3+ years |  | Dec 18 |
 | **Gold Standard** | [IT Operations Manager](https://career.goldstandard.org/jobs/8910579-it-operations-manager)<br>**India** · 5+ years · Temporary |  | Dec 18 |
-| **Thermo Fisher Scientific** | [Central Review Manager](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/bangalore-india/central-review-manager_r-01377551)<br>**India** · listed in Bengaluru · 2+ years |  | Dec 18 |
-| **iSpeedToLead** | [Sales Development Represe­ntative (SDR) - Agent Network (Outbound)](https://jobs.ashbyhq.com/iSpeedToLead/3891891a-0154-4cbe-b278-de6fc0035216)<br>**US, Canada, India and 9 more** · 2+ years |  | Dec 18 |
-| **Overqua­lified Housewives** | [Community Manager](https://overqualifiedhousewives.zohorecruit.in/jobs/Careers/92876000008082001/Community-Manager)<br>**India** · 1+ years | ₹15K a month | Dec 17 |
 | **BCD Travel** | [IND\_​75802732\_​Human Resources](https://career2.successfactors.eu/career?career_job_req_id=11103&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**India** · Internship |  | Dec 18 |
 | **Genpact** | [Delivery Excellence Director 3](https://genpact.wd108.myworkdayjobs.com/external_careers/job/1401-g-india-7th-fl-raiaskaran-tech-park-sakinaka-mumbai/delivery-excellence-director-3_jr10041804)<br>**India** · listed in Mumbai · 3+ years |  | Dec 18 |
 | **Branch** | [Sr Accountant](https://ats.rippling.com/branch/jobs/b4b9e89f-7949-451d-aad1-2feae632dd47)<br>**India** · listed in Bengaluru |  | Dec 18 |
@@ -454,11 +452,12 @@ Remote jobs open to people in India.
 | **ArchLynk** | [Presentation & Video Designer, B2B Marketing (Remote, India)](https://archlynk.com/careers?gh_jid=5506515008)<br>**India (some time zones)** · 5+ years |  | Dec 17 |
 | **Harris Computer** | [Associate Corporate Counsel](https://harriscomputer.wd3.myworkdayjobs.com/1/job/remote-pune-baroda-india/associate-corporate-counsel_r0475389)<br>**India** · listed in Pune · 5+ years |  | Dec 17 |
 | **Amazon** | [GSS - Tech Sourcing Recruiter, WWAS TA C Sourcing](https://www.amazon.jobs/en/jobs/10630609)<br>**India** · 4+ years |  | Dec 17 |
-| **Mitel Networks Corporation** | [Credit Control Clerk with German](https://mitel.wd3.myworkdayjobs.com/mitelcareers/job/caldicot-remote/credit-control-clerk-with-german_r013262)<br>**UK or India** · listed in Caldicot and 3 more |  | Dec 17 |
+| **iSpeedToLead** | [Sales Development Represe­ntative (SDR) - Agent Network (Outbound)](https://jobs.ashbyhq.com/iSpeedToLead/3891891a-0154-4cbe-b278-de6fc0035216)<br>**US, Canada, India and 9 more** · 2+ years |  | Dec 18 |
 | **Genpact** | [Sr. Manager - Brand 4D](https://genpact.wd108.myworkdayjobs.com/external_careers/job/1401-g-india-14-45-uppal-stpi-hyderabad/sr-manager---brand-4d_jr10041698)<br>**India** · listed in Hyderabad |  | Dec 17 |
 | **Amazon** | [GSS- Tech Sourcing Recruiter, WWAS TA C Sourcing](https://www.amazon.jobs/en/jobs/10630613)<br>**India** · 4+ years |  | Dec 17 |
 | **Garage Door Marketing Lab** | [Paid Ads Expert (CRO Specialist, Google Search PPC)](https://www.careers-page.com/garage-door-marketing-lab/job/5WR833X3)<br>**India or Philippines** · 3+ years | $11 to $17 an hour | Dec 17 |
 | **Sofueled** | [Business Development Executive - IT Sales](https://careerspage.io/sofueled/business-development-executive-it-sales-sf134)<br>**India** · listed in Panaji · 2+ years | ₹600K to ₹800K | Dec 16 |
+| **Mitel Networks Corporation** | [Credit Control Clerk with German](https://mitel.wd3.myworkdayjobs.com/mitelcareers/job/caldicot-remote/credit-control-clerk-with-german_r013262)<br>**UK or India** · listed in Caldicot and 3 more |  | Dec 17 |
 | **Bybit** | [VIP Relationship Manager - Korean Speaking](https://job-boards.eu.greenhouse.io/bybit/jobs/5057152101)<br>**Asia Pacific** |  | Dec 17 |
 | **Binance** | [PMO - Regional KOL (APAC Remote)](https://job-boards.eu.greenhouse.io/binance/jobs/5079285101)<br>**Asia Pacific** |  | Dec 17 |
 | **insights­oftware** | [Sales Operations Manager (Deal Desk)](https://magnitudesoftware.wd1.myworkdayjobs.com/external/job/india---bangalore---remote/sales-operations-manager--deal-desk-_req001466)<br>**India** · listed in Bengaluru · 12+ years |  | Dec 16 |
@@ -475,11 +474,11 @@ Remote jobs open to people in India.
 | **PriceLabs** | [Senior Finance Specialist (Remote)](https://apply.workable.com/j/7B753EEFC3)<br>**India** · 3+ years |  | Dec 16 |
 | **iion** | [Brand and Multimedia Designer](https://iion.keka.com/careers/jobdetails/100633)<br>**India or Portugal** · 5+ years |  | Dec 16 |
 | **Careerflow** | [Trainer - Digital Imaging Specialist - Multimo­dality](https://app.dover.com/apply/c9a9b77b-6a08-408d-a99a-251c1444c1b0/c311b4ec-149c-470f-93d0-ed1ab3fa3e7b)<br>**India, Argentina, Mexico and 10 more** · 1+ years · Temporary |  | Dec 16 |
-| **KAIZEN Asset Management Services** | [Internal Process Auditor - Remote](https://apply.workable.com/j/7DAC69C99B)<br>**India, Philippines, Malaysia and 1 more** · 3+ years |  | Dec 16 |
-| **Sleek** | [Senior Australian Accounting Manager - Business Services & Tax (Remote)](https://apply.workable.com/j/C3CB33A99B)<br>**India or Philippines** · listed in Manila · 5+ years |  | Dec 16 |
 | **Accenture** | [: Lead Qualifi­cation Senior Analyst (Sales Development Represe­ntative)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/gurugram/xmlname---lead-qualification-senior-analyst--sales-development-representative-_15025358)<br>**India** · listed in Gurugram · 3+ years |  | Dec 16 |
 | **Accenture** | [Lead Qualifi­cation Analyst (Sales Development Represe­ntative)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/gurugram/lead-qualification-analyst--sales-development-representative-_15025374-1)<br>**India** · listed in Gurugram · 1+ years |  | Dec 16 |
 | **Gusti Leder GmbH** | [Accounts Executive \| Remote](https://gustileder.recruitee.com/o/accounts-executive-mfd-remote)<br>**India** · Temporary | ₹228 to ₹285 an hour | Dec 15 |
+| **KAIZEN Asset Management Services** | [Internal Process Auditor - Remote](https://apply.workable.com/j/7DAC69C99B)<br>**India, Philippines, Malaysia and 1 more** · 3+ years |  | Dec 16 |
+| **Sleek** | [Senior Australian Accounting Manager - Business Services & Tax (Remote)](https://apply.workable.com/j/C3CB33A99B)<br>**India or Philippines** · listed in Manila · 5+ years |  | Dec 16 |
 | **Bitrise** | [Growth Marketing Manager, Platform (Developer Tools)](https://bitrise.bamboohr.com/careers/179)<br>**Anywhere** · 5+ years |  | Dec 16 |
 | **Thermo Fisher Scientific** | [CDM programmer II ( SAS )](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/bangalore-india/cdm-programmer-ii---sas--_r-01379364)<br>**India** · listed in Bengaluru · 4+ years |  | Dec 16 |
 | **Paytm** | [Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent)](https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02)<br>**India** · listed in Bengaluru · Internship |  | Dec 16 |
@@ -501,6 +500,8 @@ Remote jobs open to people in India.
 | **Globibo** | [Project Manager - Localization & Translation (India)](https://www.careers-page.com/globibo/job/L7XWR685)<br>**India** · 5+ years |  | Dec 14 |
 | **Mondelez Interna­tional** | [Regional MSC Handheld Computing Lead AMEA](https://mdlz.wd3.myworkdayjobs.com/external/job/india-remote/regional-msc-handheld-computing-lead-amea_r-183111)<br>**India** |  | Dec 14 |
 | **AJ Media** | [Senior Meta Media Buyer - DTC](https://apply.workable.com/j/E662B04BA5)<br>**Anywhere** · 3+ years · Contract |  | Dec 14 |
+| **Elizabeth Glaser Pediatric AIDS Foundation** | [Copywriter Consultant (multiple)](https://jobs.smartrecruiters.com/HealthXPartners/3743990017434206)<br>**Anywhere** · Temporary |  | Dec 14 |
+| **Texas Sports Academy** | [AI-Forward Video Editor](https://apply.workable.com/j/7DD0B65088)<br>**Anywhere** |  | Dec 14 |
 | **Paralucent** | [Quality Analyst (PL9118)](https://careers.paralucent.com/o/quality-analyst-pl9118)<br>**India, Philippines or Bangladesh** · 5+ years · Contract |  | Dec 14 |
 | **Worley** | [Field Engineer - Electrical O&M - Prudhoe Bay, AK](https://jobs.worley.com/careers/job/1133917447355)<br>**US, India, Indonesia and 2 more** · 10+ years |  | Dec 14 |
 | **SA Technologies** | [OLM02 - Sr Dev-Ops - Critical Position](https://satincorp.zohorecruit.in/jobs/Careers/40097001849400174/OLM02-Sr-Dev-Ops-Critical-Position)<br>**India** |  | Dec 14 |
@@ -516,6 +517,7 @@ Remote jobs open to people in India.
 | **Business Financial Group** | [Lead Instructor - U.S. Enrolled Agent (EA) Exam Preparation](https://businessfinancialgroup.zohorecruit.com/jobs/Careers/44488000015668020/Lead-Instructor-US-Enrolled-Agent-EA-Exam-Preparation)<br>**India** · 3+ years |  | Dec 11 |
 | **Eleven Labs** | [APAC Performance Marketer](https://jobs.ashbyhq.com/ElevenLabs/1758cdcf-d7d4-4cfe-83d0-a4cc7b31490e)<br>**Asia Pacific** |  | Dec 11 |
 | **Jeeves** | [Contract Recruiter, Engineering (3-6 month engagement · Immediate start)](https://jobs.lever.co/tryjeeves/439189a5-2fa4-4dcf-9416-bf3ed5d68d6f)<br>**India** · 5+ years · Temporary |  | Dec 11 |
+| **Syscort Technologies** | [Consultant - Finance AI, Automation & Analytics](https://ats.rippling.com/syscort/jobs/067bbd3e-518a-4649-a02c-2ef68e26ba65)<br>**India, Bahrain or UAE** · 4+ years |  | Dec 11 |
 | **Accenture** | [Associate Manager- Career Services](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/bengaluru/associate-manager--career-services_15015053)<br>**India** · listed in Bengaluru · 12+ years |  | Dec 11 |
 | **Dynata** | [Senior Lead, Research](https://dynata.wd108.myworkdayjobs.com/careers/job/india-gurgaon/senior-lead--research_req13915)<br>**India** · listed in Gurgaon · 7+ years |  | Dec 11 |
 | **Milestone Technologies, Inc.** | [Travel & Expense Operations Coordinator](https://phf.tbe.taleo.net/phf01/ats/careers/requisition.jsp?cws=37&org=COVESTIC2&rid=14721)<br>**India** · 4+ years |  | Dec 11 |
@@ -547,13 +549,12 @@ Remote jobs open to people in India.
 | **RemoFirst** | [Lifecycle Management Specialist - APAC](https://apply.workable.com/j/2317097DD6)<br>**India, Kazakhstan, Pakistan and 3 more** |  | Dec 10 |
 | **Telnyx** | [Product Support Engineer: APAC (Remote)](https://boards.greenhouse.io/telnyx54/jobs/8229493003)<br>**Asia Pacific** |  | Dec 10 |
 | **JoVE** | [Lead Content Producer - Business Skills](https://apply.workable.com/j/1CB9B6C282)<br>**India** · 10+ years |  | Dec 10 |
-| **Pratham Interna­tional** | [Manager, Legal Team](https://boards.greenhouse.io/prathaminternational/jobs/4473728009)<br>**India** · 5+ years |  | Dec 10 |
-| **3M Company** | [Segment Sales Manager](https://3m.wd1.myworkdayjobs.com/search/job/in-delhi-new-delhi/segment-sales-manager_r01174116)<br>**India** · listed in Delhi |  | Dec 10 |
 | **Ovation Law Firm** | [Senior Conversion Rate Optimization Specialist](https://ovationlawfirm.bamboohr.com/careers/168)<br>**India** · listed in Bengaluru · 4+ years |  | Dec 10 |
 | **Grand Circle Corporation** | [Inbound Call Center Agent](https://recruiting.ultipro.com/gra1008gcirc/JobBoard/7f0198d2-b59a-4441-9f15-79ce5a4de55b/OpportunityDetail?opportunityId=2842f4ce-19b5-4e2c-a71c-ce5a940f1835)<br>**India** · 2+ years | $18 an hour | Dec 9 |
 | **Wikimedia Foundation** | [Lead HR Business Partner (Contract)](https://boards.greenhouse.io/wikimedia/jobs/8465178)<br>**US, Canada, UK and 17 more** · 8+ years · Contract | $116K to $175K | Dec 9 |
 | **KittySpout** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1)<br>**India, Philippines, Pakistan and 3 more** · listed in Manila | $1,500 to $3,000 a month | Dec 9 |
-| **Cochrane** | [Community and Methods Co-ordinator](https://jobs.deel.com/Cochrane/job-details/ed29815b-cafb-458f-b6eb-0fb8eb118c21/overview)<br>**Anywhere** · Temporary | £40K | Dec 9 |
+| **Pratham Interna­tional** | [Manager, Legal Team](https://boards.greenhouse.io/prathaminternational/jobs/4473728009)<br>**India** · 5+ years |  | Dec 10 |
+| **3M Company** | [Segment Sales Manager](https://3m.wd1.myworkdayjobs.com/search/job/in-delhi-new-delhi/segment-sales-manager_r01174116)<br>**India** · listed in Delhi |  | Dec 10 |
 | **Lingaro** | [Senior Change Manager](https://jobs.lever.co/lingarogroup/b15f1a92-3a2c-4ccd-9c70-44640a9b78d6)<br>**India** · 3+ years |  | Dec 10 |
 | **PAREXEL** | [Regulatory Affair Associate, Biologics- Annual Reports/ Renewals](https://wd1.myworkdaysite.com/recruiting/parexel/parexel_external_careers/job/india-bengaluru-remote/regulatory-affair-associate--biologics--annual-reports--renewals_r0000048205)<br>**India** · 3+ years |  | Dec 10 |
 | **Accenture** | [Transition Lead](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/hyderabad/transition-lead_15000970)<br>**India** · listed in Hyderabad · 4+ years |  | Dec 10 |
@@ -567,17 +568,18 @@ Remote jobs open to people in India.
 | **Genpact** | [Director - SCM 3](https://genpact.wd108.myworkdayjobs.com/external_careers/job/1401-gipl-efzwing-4-kharadi-knowledge-park-pune/director---scm-3_jr10039771)<br>**India** · listed in Pune |  | Dec 9 |
 | **Teach For All** | [Director, Projects & Programmes - Technology & Innovation](https://teachforall.org/jobs?gh_jid=8229512003)<br>**Canada, India, Bangladesh and 23 more** · 6+ years |  | Dec 9 |
 | **Novus Interna­tional** | [Senior Sales Specialist, Poultry - Tamil Nadu, South India](https://recruiting.ultipro.com/cel1005niicl/JobBoard/e504b239-6fdb-4f4a-bd51-ba28bb5d0c94/OpportunityDetail?opportunityId=697315b4-4c4b-44cb-87e9-3e9025a3a8bc)<br>**India** · 10+ years |  | Dec 9 |
-| **insights­oftware** | [Quote Desk Analyst](https://magnitudesoftware.wd1.myworkdayjobs.com/external/job/india---bangalore/quote-desk-analyst_req001438)<br>**India** · listed in Bengaluru · 3+ years |  | Dec 9 |
-| **Harris Computer** | [Medical Biller/​Senior Medical Biller](https://harriscomputer.wd3.myworkdayjobs.com/1/job/remote---india/medical-biller-senior-medical-biller_r0475331-3)<br>**India** · 2+ years |  | Dec 9 |
 | **KittySpout** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9)<br>**India, Philippines, Pakistan and 3 more** · listed in Manila | $1,500 to $3,000 a month | Dec 9 |
 | **Glassworks London** | [SOCIAL CONTENT & COMMUNITY MANAGER](https://apply.clearcompany.com/glassworkslondon?jobId=5600ad8b-1fb2-00ca-84fa-942b39b446e7)<br>**India** |  | Dec 9 |
 | **KittySpout** | [AI Video Editor (Claude Code / Generative AI)](https://apply.workable.com/j/DF88B26103)<br>**India, Philippines, Pakistan and 3 more** · listed in Manila | $1,500 to $3,000 a month | Dec 9 |
 | **KittySpout** | [AI-First Direct Response Video Editor](https://apply.workable.com/j/9123117A8C)<br>**India, Philippines, Pakistan and 3 more** · listed in Manila | $1,500 to $3,000 a month | Dec 9 |
 | **KittySpout** | [AI Video Editor](https://apply.workable.com/j/358B65A483)<br>**India, Philippines, Pakistan and 3 more** · listed in Manila | $1,500 to $3,000 a month | Dec 9 |
+| **Cochrane** | [Community and Methods Co-ordinator](https://jobs.deel.com/Cochrane/job-details/ed29815b-cafb-458f-b6eb-0fb8eb118c21/overview)<br>**Anywhere** · Temporary | £40K | Dec 9 |
 | **Mediboost** | [Senior SEO Specialist](https://mediboost.breezy.hr/p/122c076ef443-senior-seo-specialist)<br>**India** · 4+ years | ₹270K a month | Dec 9 |
 | **N Human Resources & Management Systems** | [Supply Chain Functional Consultant \| 8+ Yrs \| PAN India \| Immediate Joiners Only](https://nhrms.zohorecruit.in/jobs/Careers/145058000014007466/Supply-Chain-Functional-Consultant-8-Yrs-PAN-India-Immediate-Joiners-Only)<br>**India** · 8+ years | ₹3,500K to ₹4,000K | Dec 9 |
 | **SweetSpot Heating and Cooling** | [Senior Direct Response Video Editor](https://jobs.ashbyhq.com/sweetspot/f4fe97dd-72c1-45d7-921f-3572e6aa26fe)<br>**Anywhere** | $3,000 to $5,000 a month | Dec 8 |
 | **Mapon** | [Head of Sales Development & New Markets \| remote (EU)](https://mapon.breezy.hr/p/54826e17daea-head-of-sales-development-new-markets-remote-eu)<br>**Anywhere** · 2+ years | €4,500 a month | Dec 8 |
+| **insights­oftware** | [Quote Desk Analyst](https://magnitudesoftware.wd1.myworkdayjobs.com/external/job/india---bangalore/quote-desk-analyst_req001438)<br>**India** · listed in Bengaluru · 3+ years |  | Dec 9 |
+| **Harris Computer** | [Medical Biller/​Senior Medical Biller](https://harriscomputer.wd3.myworkdayjobs.com/1/job/remote---india/medical-biller-senior-medical-biller_r0475331-3)<br>**India** · 2+ years |  | Dec 9 |
 | **Snapscale** | [Brand Developer Specialist](https://www.comeet.com/jobs/snapscale/C9.006/brand-developer-specialist/A4.675)<br>**India** · 3+ years |  | Dec 9 |
 | **Meraki Labs** | [Performance Marketing Manager](https://jobs.ashbyhq.com/Meraki-Labs/c334481f-2e7f-45e6-90c8-0bb74cc33b00)<br>**India** · listed in Bengaluru · 4+ years |  | Dec 9 |
 | **Revvity** | [Global Buyer Planner - Night Shift](https://revvity.wd103.myworkdayjobs.com/external/job/india---remote/global-buyer-planner---night-shift_jr-046210)<br>**India** · 5+ years |  | Dec 9 |
@@ -590,12 +592,11 @@ Remote jobs open to people in India.
 | **Marrina Decisions** | [REMOTE (INDIA): Project Coordinator](https://marrinadecisions.bamboohr.com/careers/772)<br>**India** · 6+ years |  | Dec 8 |
 | **Genpact** | [Specialist - F&A - FP&A 4B](https://genpact.wd108.myworkdayjobs.com/external_careers/job/1401-gipl-the-square-4th-floor-andheri-east-mumbai/specialist---f-a---fp-a-4b_jr10039933)<br>**India** · listed in Mumbai |  | Dec 8 |
 | **SpeedCast** | [Project Adminis­trator](https://speedcast.wd1.myworkdayjobs.com/speedcastcareers/job/india/project-administrator_jr11181)<br>**India** · 2+ years |  | Dec 8 |
-| **Boosta** | [Middle Creative Marketing Manager \| Brainer](https://job-boards.eu.greenhouse.io/boosta/jobs/5072195101)<br>**Anywhere** · 1+ years |  | Dec 8 |
 | **SweetSpot Heating and Cooling** | [Direct Response Video Editor](https://jobs.ashbyhq.com/sweetspot/513604b6-e4ee-4993-a687-15c70f5a6537)<br>**Anywhere** | $2,000 a month | Dec 8 |
 | **Marrina Decisions** | [REMOTE (INDIA): Project Manager/​Business Operations Manager](https://marrinadecisions.bamboohr.com/careers/773)<br>**India** · 7+ years |  | Dec 8 |
-| **Boosta** | [Senior Creative Marketing Manager \| Brainer](https://job-boards.eu.greenhouse.io/boosta/jobs/5072167101)<br>**Anywhere** · 3+ years |  | Dec 8 |
 | **Marrina Decisions** | [REMOTE (INDIA)- Marketing Ops Manager](https://marrinadecisions.bamboohr.com/careers/758)<br>**India** · 6+ years |  | Dec 8 |
 | **Trivium Group** | [Head of Client Operations](https://apply.workable.com/j/FD751C39EF)<br>**Anywhere** · 4+ years · Contract | $4,000 to $5,000 a month | Dec 7 |
+| **Boosta** | [Middle Creative Marketing Manager \| Brainer](https://job-boards.eu.greenhouse.io/boosta/jobs/5072195101)<br>**Anywhere** · 1+ years |  | Dec 8 |
 | **General Mills** | [Sr. D&T Analyst - Marketing Technology, Measurement](https://genmills.wd1.myworkdayjobs.com/gmi_external_careers/job/powai-mumbai-mh/sr-d-t-analyst---marketing-technology--measurement_10131987)<br>**India** · listed in Powai · 6+ years |  | Dec 8 |
 | **NextGen Healthcare** | [Program Manager, Client Services](https://nextgen.wd5.myworkdayjobs.com/nextgen_careers/job/work-from-anywhere-india/program-manager--client-services_r-101856)<br>**India** · 10+ years |  | Dec 8 |
 | **Thermo Fisher Scientific** | [CDA II](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/bangalore-india/cda-ii_r-01378051)<br>**India** · listed in Bengaluru · 6+ years |  | Dec 8 |
@@ -604,7 +605,7 @@ Remote jobs open to people in India.
 | **Ookla** | [Partner Account Manager](https://jobs.jobvite.com/ookla/job/oIFbBfwT)<br>**India** · up to 30% travel · 5+ years |  | Dec 7 |
 | **OKX** | [VIP Relationship Manager, Northeast Asia](https://boards.greenhouse.io/okx/jobs/8226440003)<br>**Asia** · 4+ years |  | Dec 7 |
 | **XTIUM** | [Sales Support Specialist](https://atsg.wd108.myworkdayjobs.com/xtiumcareers/job/india---remote/sales-support-specialist_jr100306)<br>**India** · 5+ years |  | Dec 7 |
-| **Attentive.ai** | [Electrical Estimation Manager](https://attentiveos.keka.com/careers/jobdetails/173078)<br>**India** · 2+ years |  | Dec 7 |
+| **Boosta** | [Senior Creative Marketing Manager \| Brainer](https://job-boards.eu.greenhouse.io/boosta/jobs/5072167101)<br>**Anywhere** · 3+ years |  | Dec 8 |
 | **Study.com** | [Healthcare Informatics - College Lesson Editor (Contract)](https://boards.greenhouse.io/studycontractors/jobs/5504479008)<br>**India** · 3+ years · Contract |  | Dec 7 |
 | **Rwazi, Inc.** | [Project Manager (AI Datasets)](https://jobs.ashbyhq.com/rwazi/d944ea07-8523-4091-bbe5-fae75cfc0d1d)<br>**Anywhere** · 3+ years |  | Dec 7 |
 | **Rwazi, Inc.** | [Supply and Acquisition Lead](https://jobs.ashbyhq.com/rwazi/80746e2e-8e5c-4c43-aa5c-cca211c169c5)<br>**Anywhere** · 5+ years |  | Dec 7 |
@@ -613,8 +614,8 @@ Remote jobs open to people in India.
 | **Rwazi, Inc.** | [Sales Director](https://jobs.ashbyhq.com/rwazi/0af98d2a-c467-4637-a4fd-150b9203714e)<br>**Anywhere** · 8+ years |  | Dec 7 |
 | **Rwazi, Inc.** | [GTM Engineering Lead](https://jobs.ashbyhq.com/rwazi/4538a33f-563f-4ca2-bed2-f20d86942fee)<br>**Anywhere** · 3+ years |  | Dec 7 |
 | **Rwazi, Inc.** | [Director of Marketing](https://jobs.ashbyhq.com/rwazi/3bd5e239-6646-4120-81ad-dd8fc58a0a6d)<br>**Anywhere** · 8+ years |  | Dec 7 |
-| **Rwazi, Inc.** | [Director of Business Development, Government Programs](https://jobs.ashbyhq.com/rwazi/a06c9ba0-8f79-4f25-98ac-a9eb6b690232)<br>**Anywhere** · 8+ years |  | Dec 7 |
 | **Rwazi, Inc.** | [Customer Success Manager](https://jobs.ashbyhq.com/rwazi/bd68f005-9e48-4243-9dc3-b5d2aff5dcee)<br>**Anywhere** · 3+ years |  | Dec 7 |
+| **Attentive.ai** | [Electrical Estimation Manager](https://attentiveos.keka.com/careers/jobdetails/173078)<br>**India** · 2+ years |  | Dec 7 |
 | **The Hershey Company** | [General Manager Automation & AI](https://careers.thehersheycompany.com/job/Mumbai-General-Manager-Automation-&-AI-Remo/1456287500)<br>**India** · listed in Mumbai · 5+ years |  | Dec 7 |
 | **Thermo Fisher Scientific** | [Sr Database Designer](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/bangalore-india/sr-database-designer_r-01377616)<br>**India** · listed in Bengaluru · 5+ years |  | Dec 7 |
 | **Forbes Advisor** | [Social Media Executive](https://ats.rippling.com/forbes-advisor/jobs/5b2d3791-f204-45ec-81aa-ff223de0d2d9)<br>**India** · listed in Mumbai and 1 more · 2+ years |  | Dec 7 |
@@ -631,11 +632,11 @@ Remote jobs open to people in India.
 | **Snapscale** | [Senior Accountant ( Construction ) Remote (IN)](https://www.comeet.com/jobs/snapscale/C9.006/senior-accountant--construction--remote-in/72.67A)<br>**India** · 3+ years |  | Dec 4 |
 | **Contour Education** | [Customer Success Manager](https://contoureducation.zohorecruit.in/jobs/Careers/181336000036835393/Customer-Success-Manager)<br>**India** |  | Dec 4 |
 | **Teladoc Health** | [Team Lead, Engineering Technical Support](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/ind---any-location-remote/team-lead--engineering-technical-support_jr21341)<br>**India** · 8+ years |  | Dec 4 |
-| **SKELAR** | [Product Marketing Manager](https://jobs.ashbyhq.com/SKELAR/b8e75a85-e1f1-4ad3-beec-76a847ef01cf)<br>**Anywhere** |  | Dec 4 |
 | **Ruby Labs** | [Creative Producer](https://jobs.ashbyhq.com/ruby-labs/cca54173-7886-4324-bc30-1ef836525a92)<br>**Anywhere (some time zones)** · 2+ years |  | Dec 4 |
 | **Careerflow.​ai** | [Medicine Practitioner - USA](https://app.dover.com/apply/careerflow/7c23b272-d548-48d7-94da-1c368b04b43b)<br>**US or India** · 5+ years · Temporary |  | Dec 4 |
 | **Glassworks London** | [TALENT ACQUISITION & AI RECRUITMENT LEAD](https://apply.clearcompany.com/glassworkslondon?jobId=ca09f770-f52e-c66e-dfe7-b1f5f0465f30)<br>**India** |  | Dec 4 |
 | **The Nature Conservancy** | [Senior Technical Policy Associate](https://nature.wd108.myworkdayjobs.com/externalcareers/job/remote-united-kingdom/senior-technical-policy-associate_jr104478-1)<br>**Anywhere** · 4+ years | $78K to $103K | Dec 3 |
+| **SKELAR** | [Product Marketing Manager](https://jobs.ashbyhq.com/SKELAR/b8e75a85-e1f1-4ad3-beec-76a847ef01cf)<br>**Anywhere** |  | Dec 4 |
 | **OpenObserve** | [Partners and Alliances Manager](https://jobs.ashbyhq.com/openobserve-careers/739c82a8-7a19-444d-b142-d06df82ecea1)<br>**US or India** · 4+ years |  | Dec 4 |
 | **EUPD Research** | [Renewable Energy Market Research Analyst (he/​she/​they)](https://hrcg.zohorecruit.eu/jobs/Careers/34743000004625006/Renewable-Energy-Market-Research-Analyst-heshethey)<br>**India** · 2+ years |  | Dec 3 |
 | **Nao Medical** | [Credent­ialing Manager](https://secure7.saashr.com/ta/6214087.careers?ShowJob=654811077)<br>**India** · 3+ years |  | Dec 3 |
@@ -674,21 +675,19 @@ Remote jobs open to people in India.
 | **Binance** | [Senior Operations Manager, Equities - APAC Remote](https://job-boards.eu.greenhouse.io/binance/jobs/5056744101)<br>**Asia Pacific** · 5+ years |  | Dec 2 |
 | **Alpaca** | [Project Manager](https://boards.greenhouse.io/alpaca/jobs/6277380004)<br>**Asia Pacific** · 2+ years |  | Dec 2 |
 | **InfoPro Learning** | [Contract Technical Writer (SOPs and Process Documen­tation) \| Remote - India \| Open to India-based...](https://infoprolearning.recruitee.com/o/contract-technical-writer-sops-and-process-documentation-remote-india-open-to-india-based-candidates-only)<br>**India** · listed in Ghaziabad · Contract |  | Dec 2 |
+| **UMAEZ - Universidad Multicu­ltural Agroeco­lógica Emiliano...** | [Creative Strategist - US Market (Health & Wellness DTC)](https://apply.workable.com/umaez-llc/j/A8F8BB4D31)<br>**Europe, Latin America, Asia Pacific and 1 more** |  | Dec 2 |
 | **Genpact** | [Front Line Manager - HRO - Employee Lifecycle Management 4A](https://genpact.wd108.myworkdayjobs.com/external_careers/job/1401-g-india-infospace-it-park-tower--4-jharsa-gurgaon/front-line-manager---hro---employee-lifecycle-management-4a_jr10039160-1)<br>**India** · listed in Gurgaon |  | Dec 2 |
 | **HighLevel** | [GTM Strategy & Insights Manager](https://jobs.lever.co/gohighlevel/7c852b33-6790-42c1-8d39-b1a99fd5ad5f)<br>**India** · 8+ years |  | Dec 2 |
 | **PeopleCert** | [Business Development Manager- APAC PRINCE2 (Remote)](https://apply.workable.com/j/F48F9EEEF7)<br>**India, Vietnam, Malaysia and 2 more** · 5+ years |  | Dec 2 |
 | **Arete** | [Regional Sales Manager III](https://areteir.wd1.myworkdayjobs.com/arete-careers/job/mumbai---remote/regional-sales-manager-iii_req-2026-1378)<br>**India** · listed in Mumbai · 10+ years |  | Dec 2 |
 | **Support­YourApp** | [(Native Mandarin & fluent English) KYC Specialist (Crypto, Remote)](https://apply.workable.com/j/81AD3A0A4E)<br>**Canada, India, South Korea and 3 more** · listed in Delhi · 2+ years |  | Dec 2 |
-| **ChainGPT** | [Marketing Lead HeyBrain - Asia](https://apply.workable.com/chaingpt/j/C7DD19A6C9)<br>**India** |  | Dec 2 |
+| **ChainGPT** | [Head of Sales HeyBrain - Asia](https://apply.workable.com/chaingpt/j/1FC962F9F9)<br>**India** |  | Dec 2 |
 | **Contour Education** | [Senior Video Editor (3-Month Contract)](https://contoureducation.zohorecruit.in/jobs/Careers/181336000036771693/Senior-Video-Editor-3-Month-Contract)<br>**India** · Contract |  | Dec 2 |
 | **JLL** | [Smart Building Impleme­ntation Specialist](https://jll.wd1.myworkdayjobs.com/jllcareers/job/hyderabad-ts/smart-building-implementation-specialist_req551197-1)<br>**India** · listed in Hyderabad · 6+ years |  | Dec 2 |
 | **Umdasch** | [Shell Plan Modeller](https://jobs.smartrecruiters.com/UmdaschGroup/744000164779129)<br>**India** · listed in Hyderabad · 2+ years |  | Dec 2 |
-| **UMAEZ - Universidad Multicu­ltural Agroeco­lógica Emiliano...** | [Creative Strategist - US Market (Health & Wellness DTC)](https://apply.workable.com/j/A8F8BB4D31)<br>**Anywhere** |  | Dec 2 |
-| **Mondelez Interna­tional** | [BISO](https://mdlz.wd3.myworkdayjobs.com/external/job/india-remote/biso_r-182638)<br>**India** · 5+ years |  | Dec 2 |
-| **PAREXEL** | [Senior Precision Medicine Associate](https://wd1.myworkdaysite.com/recruiting/parexel/parexel_external_careers/job/india-hyderabad-remote/senior-precision-medicine-associate_r0000048155)<br>**India** · listed in Hyderabad · 6+ years |  | Dec 2 |
 | **Percona** | [Product Marketing Manager, MySQL (Remote)](https://jobs.ashbyhq.com/percona/bd4ba8c4-0c13-4ac3-86c6-c4b502bf0a79)<br>**Anywhere** |  | Dec 3 |
 | **Thermo Fisher Scientific** | [Sr Site Payments Associate - FSP](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-india/sr-site-payments-associate---fsp_r-01378169)<br>**India** · 4+ years |  | Dec 3 |
+| **ChainGPT** | [Marketing Lead HeyBrain - Asia](https://apply.workable.com/chaingpt/j/C7DD19A6C9)<br>**India** |  | Dec 2 |
 | **Contour Education** | [Video Editor (3-Month Contract)](https://contoureducation.zohorecruit.in/jobs/Careers/181336000036771647/Video-Editor-3-Month-Contract)<br>**India** · Contract |  | Dec 2 |
-| **ChainGPT** | [Head of Sales HeyBrain - Asia](https://apply.workable.com/j/1FC962F9F9)<br>**India, Vietnam, Philippines and 3 more** |  | Dec 2 |
 
 [Back to all remote jobs](../README.md)

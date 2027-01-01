@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the US. Some take only certain states.
 
-**16,013 jobs** from the last 30 days, the 3,461 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 8 of 10.
+**15,986 jobs** from the last 30 days, the 3,456 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 8 of 10.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,13 +12,6 @@ Remote jobs open to people in the US. Some take only certain states.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Nightingale College** | [Associate I, Bursar](https://www.paycomonline.net/v4/ats/web.php/portal/E8D32AF370B99AA890599821B54D4298/jobs/259433)<br>**US** · 1+ years |  | Dec 18 |
-| **A Igreja de Jesus Cristo dos Santos dos Últimos Dias** | [Development Counselor 2 - Work From Home/Remote](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/379752)<br>**US** · listed in Chicago, IL · 4+ years |  | Dec 18 |
-| **Informativ, LLC** | [Business Development Manager](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0879c591b0187be1bb36e0dcf&id=8a78859fa2397f4601a28b4b63c63ff5)<br>**US** · listed in Frisco, TX · 3+ years |  | Dec 18 |
-| **Fullmind** | [Virtual Italian Language Educator (Cert Required)](https://apply.workable.com/j/90B0F754D7)<br>**US** · listed in Buffalo, NY · 3+ years · Contract |  | Dec 18 |
-| **Loss Prevention Services** | [Customer Service Represen­tatives - Remote](https://lossprevention.bamboohr.com/careers/74)<br>**US** · listed in Plano, TX |  | Dec 18 |
-| **Uplinq** | [Tax Manager](https://ats.rippling.com/uplinq/jobs/db6eb8c1-ee84-4936-8abd-3c959dc0b554)<br>**US (some states)** |  | Dec 18 |
-| **Columbus Global** | [Evolve Integration Consultant](https://columbusglobal.clearcompany.com/careers/jobs/b4597db5-dc97-8783-b14e-e1af6287c337?source=CJB-0)<br>**US** · 3+ years |  | Dec 18 |
 | **BluSky Restoration Contractors** | [Senior Marketing Automation Specialist](https://myjobs.adp.com/bluskycareers/cx/job-details?reqId=5001244311606)<br>**US** · 5+ years |  | Dec 18 |
 | **Solo.io, Inc.** | [FP&A Manager](https://boards.greenhouse.io/soloioinc/jobs/4766042005)<br>**US** · 3+ years |  | Dec 18 |
 | **RxVantage** | [Associate Marketing Manager, Events](https://jobs.ashbyhq.com/rxvantage/c4f436f6-e52a-4b90-9bb8-6cefb89d4180)<br>**US** · 1+ years |  | Dec 18 |
@@ -185,8 +178,6 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Plumerai** | [Account Executive - US - Remote](https://jobs.ashbyhq.com/plumerai/6ffec3dc-2631-4988-9497-5ee92a1131da)<br>**US** · 5+ years |  | Dec 18 |
 | **Grafana Labs** | [Deal Manager, Commercia­lization & Pricing \| United States \| Remote](https://boards.greenhouse.io/grafanalabs/jobs/6298184004)<br>**US** · 5+ years |  | Dec 18 |
 | **Opal** | [PR Manager (US Remote, Contractor)](https://jobs.ashbyhq.com/Opal-OS/1294182a-ccad-4f5d-97b6-94979c007faf)<br>**US** · 5+ years · Temporary |  | Dec 18 |
-| **iSpeedToLead** | [Customer Success Manager - Agent Partners](https://jobs.ashbyhq.com/iSpeedToLead/662cdd19-68b1-49c5-b2de-f769f88dc292)<br>**US, Canada, India and 11 more** · 3+ years |  | Dec 18 |
-| **Chapter Two Four Seven Infotech Pvt Ltd** | [Global Business Development Manager (US-Based)](https://chapter247.keka.com/careers/jobdetails/149622)<br>**US** · 10+ years |  | Dec 18 |
 | **Gartner** | [Onboarding Specialist (Portuguese and English Speaker) Remote](https://gartner.wd5.myworkdayjobs.com/ext/job/remote---arkansas/onboarding-specialist--portuguese-and-english-speaker--remote_116818)<br>**US (Arkansas)** · listed in Fort Myers, FL | $53K to $77K | Dec 19 |
 | **Optum** | [Oncology Dietitian - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2400480&lang=en)<br>**US** · 3+ years | $24 to $43 an hour | Dec 19 |
 | **Meridianlink** | [Senior Integration Support Engineering Specialist - Tazworks](https://jobs.ashbyhq.com/meridianlink/be443aee-91f8-4f7f-af8d-975e15f4b319)<br>**US** | $52K to $69K | Dec 18 |
@@ -289,7 +280,6 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Availity** | [Clinical Termino­logist](https://availity.wd1.myworkdayjobs.com/availity_careers_us/job/remote---united-states/clinical-terminologist_r0008709)<br>**US** · 4+ years |  | Dec 18 |
 | **Military Family Advisory Network** | [Chief Impact Officer](https://mfan.bamboohr.com/careers/35)<br>**US** · 15+ years |  | Dec 18 |
 | **PAREXEL** | [Senior Regulatory Affairs Associate - CMC (Post Approval)](https://wd1.myworkdaysite.com/recruiting/parexel/parexel_external_careers/job/united-states---remote/senior-regulatory-affairs-associate---cmc--post-approval-_r0000048881)<br>**US or Canada** · listed in Quebec, CA · 4+ years |  | Dec 18 |
-| **iSpeedToLead** | [Sales Development Represe­ntative (SDR) - Agent Network (Outbound)](https://jobs.ashbyhq.com/iSpeedToLead/3891891a-0154-4cbe-b278-de6fc0035216)<br>**US, Canada, India and 9 more** · 2+ years |  | Dec 18 |
 | **Optum** | [Senior Financial Consultant - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403268&lang=en)<br>**US** · 5+ years | $92K to $164K | Dec 19 |
 | **Fullmind** | [Virtual Japanese Language Educator (Certifi­cation Required)](https://apply.workable.com/j/A7CBC5D3AF)<br>**US** · listed in Duluth, GA · 3+ years · Contract | $60 to $63 an hour | Dec 18 |
 | **Turnitin** | [Director, Product Adoption Programs (USA Remote)](https://jobs.smartrecruiters.com/TurnitinLLC/744000167967206)<br>**US** · 8+ years | $135K to $225K | Dec 18 |
@@ -337,6 +327,7 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Optum** | [Telephonic Care Navigator](https://uhg.taleo.net/careersection/10070/jobdetail.ftl?job=1064257&lang=en)<br>**US (Arkansas)** · listed in Little Rock, AR · also [US (Washington, Oregon and 1 more)](https://uhg.taleo.net/careersection/10070/jobdetail.ftl?job=1064255&lang=en), [US (Alabama)](https://uhg.taleo.net/careersection/10070/jobdetail.ftl?job=1064256&lang=en), [US (New York)](https://uhg.taleo.net/careersection/10070/jobdetail.ftl?job=1064251&lang=en) and 3 more · 1+ years | $20 to $36 an hour | Dec 18 |
 | **DEPT** | [Associate Director, Art Direction - US Remote](https://boards.greenhouse.io/dept/jobs/8500986)<br>**US** · 5+ years |  | Dec 18 |
 | **Optum** | [Telephonic Nurse Practitioner - CT License Required](https://uhg.taleo.net/careersection/10030/jobdetail.ftl?job=2405653&lang=en)<br>**US** · 3+ years | $110K to $164K | Dec 18 |
+| **Chainalysis** | [GTM Engineer, Revenue Intelligence](https://jobs.ashbyhq.com/chainalysis-careers/36e4f8a4-6c7f-4e8d-94cf-0d390343ad86)<br>**US** · 5+ years | $108K to $180K | Dec 18 |
 | **Corsair** | [Esports Partnerships Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9072)<br>**US** · Internship | $25 an hour | Dec 18 |
 | **Connexus Resource Group** | [Customer Service Represe­ntative - Bilingual (Spanish)](https://www.paycomonline.net/v4/ats/web.php/portal/E37EE3F0F112924D4D75654E4E0E3F47/jobs/360933)<br>**US** | $14 to $17 an hour | Dec 18 |
 | **Meta Care** | [Registered Dietician/​Nutrition & GLP-1 Programs - Tampa](https://metacareinc.applytojob.com/apply/nYYHpomr7y/Director-Of-Nutrition)<br>**US** · 5+ years | $65K to $75K | Dec 18 |
@@ -484,7 +475,6 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Johns Hopkins University** | [Admissions Reader (Carey Business School-Admissions)](https://hiring.jhu.edu/careers/job/1133917449672)<br>**US** · listed in Baltimore, MD · 1+ years · Contract | $20 to $36 an hour | Dec 17 |
 | **Onebrief** | [Partnerships Manager, Go-To-Market](https://jobs.ashbyhq.com/onebrief/2b925025-2341-486d-8068-fdafef2c1ba4)<br>**US** · up to 30% travel · 5+ years | $165K to $175K | Dec 17 |
 | **Helium 10** | [Senior Content Strategist](https://boards.greenhouse.io/helium10/jobs/6299194004)<br>**US** · 5+ years | $90K to $105K | Dec 17 |
-| **Optum** | [Inpatient Claim Content Strategy Director - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2397513&lang=en)<br>**US** · 5+ years | $135K to $231K | Dec 17 |
 | **Sizemore** | [Business Development Represe­ntative (BDR) - Remote (Eastern or Central Time)](https://sizemoreco.wd5.myworkdayjobs.com/sizemorecareers/job/tampa-fl/business-development-representative--bdr----remote--eastern-or-central-time-_req004925)<br>**US (some time zones)** · listed in Tampa, FL and 2 more · 2+ years | $60K to $65K | Dec 17 |
 | **Humana** | [Group Sales Represe­ntative - Boston](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/remote-massachusetts/group-sales-representative---boston_r-440291)<br>**US (Massach­usetts or Maine)** · 3+ years | $102K to $284K | Dec 17 |
 | **Alkami Technology** | [Director, Demand Generation](https://alkami.wd12.myworkdayjobs.com/alkami/job/us-remote/director--demand-generation_jr-000979)<br>**US (some states)** · 7+ years | $180K to $200K | Dec 17 |
@@ -717,7 +707,8 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Lemonade** | [National Partner Manager](https://jobs.ashbyhq.com/Lemonade/a69c7951-634f-4626-b3ef-a0840675ad89)<br>**US (some states)** · 7+ years | $110K to $135K | Dec 17 |
 | **Los Angeles County Office of Education** | [Program Coordinator, Foster Youth Technical Assistance Program](https://www.governmentjobs.com/careers/lacoe/jobs/5581817)<br>**US** · listed in Downey, CA · 5+ years | $11,329 to $14,036 a month | Dec 17 |
 | **Hiver** | [Senior Customer Success Manager (US)](https://hiverhq.pinpointhq.com/en/postings/f3c7aed4-1b05-419a-92eb-847be5a69095)<br>**US** · 5+ years | $135K to $155K | Dec 17 |
-| **Esko** | [Customer Success Manager, Mid-Market - West USA](https://veralto.wd1.myworkdayjobs.com/eskojobs/job/remote-united-states-of-america/customer-success-manager--mid-market_r10270018)<br>**US** · 3+ years | $67K to $75K | Dec 17 |
+| **iSpeedToLead** | [Customer Success Manager - Agent Partners](https://jobs.ashbyhq.com/iSpeedToLead/662cdd19-68b1-49c5-b2de-f769f88dc292)<br>**US, Canada, India and 11 more** · 3+ years |  | Dec 18 |
+| **Chapter Two Four Seven Infotech Pvt Ltd** | [Global Business Development Manager (US-Based)](https://chapter247.keka.com/careers/jobdetails/149622)<br>**US** · 10+ years |  | Dec 18 |
 | **Adit** | [Creative Director - Brand & Demand Generation](https://adit.keka.com/careers/jobdetails/150467)<br>**US** · 8+ years |  | Dec 18 |
 | **Reacher** | [B2B Affiliate Marketing Manager](https://jobs.ashbyhq.com/reacher/79bfdc17-85d7-499c-840c-3dafd9cd9ef2)<br>**US** |  | Dec 18 |
 | **Med-Metrix** | [Physician Advisor - Remote](https://jobs.dayforcehcm.com/en-US/medmetrix/CANDIDATEPORTAL/jobs/11967)<br>**US** · listed in Chicago, IL · 1+ years |  | Dec 18 |
@@ -909,7 +900,6 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Amplitude** | [Strategic Account Executive](https://jobs.ashbyhq.com/amplitude/56f56f46-28bf-4215-af14-1273842122df)<br>**US (California)** |  | Dec 17 |
 | **ChargeAfter** | [Enterprise Sales Director, Furniture & Jewelry](https://www.comeet.com/jobs/chargeafter/C5.004/enterprise-sales-director-furniture--jewelry/9D.672)<br>**US** · 6+ years |  | Dec 17 |
 | **Village Capital** | [Contractor - Investment Analyst](https://vilcap.bamboohr.com/careers/249)<br>**US (District of Columbia)** · Temporary |  | Dec 17 |
-| **Tobasham LLC** | [Remote B2B Sales Represe­ntative - AI & Digital Solutions](https://careerspage.io/tobasham-llc/remote-b2b-sales-representative-ai-digital-solutions-to101)<br>**US** · listed in Phoenix, AZ |  | Dec 17 |
 | **Revolution Medicines** | [Associate Director, External Medical Education](https://www.revmed.com/careers-list?gh_jid=8237295003)<br>**US** · 7+ years | $177K to $221K | Dec 17 |
 | **Corsair** | [Elgato Operations Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9036)<br>**US (California)** · Internship | $25 an hour | Dec 17 |
 | **Kooth** | [Director, Public and Partner Marketing](https://apply.workable.com/j/A6297B3C65)<br>**US** · 7+ years | $150K | Dec 17 |
@@ -926,7 +916,7 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Oscar** | [Associate, Insurance Product Strategy & Innovation](https://oscarhealth.com/careers/jobs?gh_jid=8484148)<br>**US** · up to 25% travel · 3+ years | $89K to $163K | Dec 17 |
 | **Turnitin** | [Account Manager - Secondary Ed. East Coast (USA Remote)](https://jobs.smartrecruiters.com/TurnitinLLC/744000167761147)<br>**US (some states)** · 5+ years | $70K to $117K | Dec 17 |
 | **Monks** | [Associate Director, SEM (Remote)](https://www.monks.com/careers/6296625004/job?gh_jid=6296625004)<br>**US** · 5+ years | $105K to $125K | Dec 17 |
-| **Optum** | [Director, Proposal Solutions & Strategy - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2400308&lang=en)<br>**US** · 5+ years | $113K to $193K | Dec 17 |
+| **Optum** | [Inpatient Claim Content Strategy Director - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2397513&lang=en)<br>**US** · 5+ years | $135K to $231K | Dec 17 |
 | **Armstrong World Industries** | [3D Visuali­zation & Spatial Designer](https://career4.successfactors.com/career?career_job_req_id=45915&career_ns=job_listing&company=Armstrong&rcm_site_locale=en_US)<br>**US** · 3+ years | $65K to $80K | Dec 17 |
 | **Headway** | [Customer Care System](https://jobs.ashbyhq.com/headway/39709441-cf76-4c98-b43b-7249b29abf09)<br>**US** | $115K to $179K | Dec 17 |
 | **Chameleon Integrated Services** | [Military Planning Expert - Protection](https://chameleonintegratedservices.applytojob.com/apply/y3wY9cZT4i/Military-Planning-Expert-Protection)<br>**US** · 10+ years · Temporary | $10,000 a month | Dec 17 |
@@ -985,6 +975,7 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Sumitomo Pharma America, Inc.** | [Senior Medical Director, Clinical Research](https://sumitomopharma.wd5.myworkdayjobs.com/smpa/job/us-remote/senior-medical-director--clinical-research_r01660)<br>**US** · 5+ years | $301K to $376K | Dec 17 |
 | **Dropbox** | [Chief of Staff to CTO](https://jobs.dropbox.com/listing/8465427?gh_jid=8465427)<br>**US (some states)** · 10+ years | $154K to $235K | Dec 17 |
 | **DoorDash** | [Senior Associate, GTM Growth - Strategy and Operations](https://boards.greenhouse.io/doordashusa/jobs/8497577)<br>**US** | $87K to $128K | Dec 17 |
+| **iSpeedToLead** | [Sales Development Represe­ntative (SDR) - Agent Network (Outbound)](https://jobs.ashbyhq.com/iSpeedToLead/3891891a-0154-4cbe-b278-de6fc0035216)<br>**US, Canada, India and 9 more** · 2+ years |  | Dec 18 |
 | **Med-Metrix** | [Patient Account Rep (Physician Billing) - Remote](https://jobs.dayforcehcm.com/en-US/medmetrix/CANDIDATEPORTAL/jobs/11966)<br>**US** · listed in Red Bank, NJ · 2+ years |  | Dec 18 |
 | **Glean** | [Manager, AI Outcomes Leads (Retail & CPG)](https://boards.greenhouse.io/gleanwork/jobs/4765704005)<br>**US** · 8+ years |  | Dec 17 |
 | **Fullmind** | [Virtual Math Educator (Certifi­cation Required)](https://apply.workable.com/j/D4331D07D6)<br>**US** · listed in Charlotte, NC · 3+ years · Contract |  | Dec 17 |
@@ -1021,7 +1012,7 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Kooth** | [Vice President of Growth](https://apply.workable.com/j/8CA922B04A)<br>**US** | $200K | Dec 17 |
 | **Liftoff Campaigns** | [Advertising Manager](https://ats.rippling.com/liftoff-campaigns-llc/jobs/2ac0bdee-4986-4a20-ac5e-41c05da01c92)<br>**US** · 5+ years | $90K to $100K | Dec 17 |
 | **CVS Health** | [Insurance AR Resolution Senior Coordinator, Revenue Cycle (Remote)](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/ct---work-from-home/insurance-ar-resolution-senior-coordinator--revenue-cycle--remote-_r1128373)<br>**US** · listed in Atlanta, GA · 3+ years | $19 to $42 an hour | Dec 17 |
-| **Optum** | [Chief Medical Officer, Risk Business - Home & Community Care Solutions - Optum - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2401774&lang=en)<br>**US** · up to 25% travel · 5+ years | $386K to $580K | Dec 17 |
+| **Optum** | [Director, Proposal Solutions & Strategy - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2400308&lang=en)<br>**US** · 5+ years | $113K to $193K | Dec 17 |
 | **Monks** | [Senior Account Manager, SEM (Remote)](https://www.monks.com/careers/6296318004/job?gh_jid=6296318004)<br>**US** · 2+ years | $70K to $88K | Dec 17 |
 | **Charter College** | [Clinical Partnership Coordinator - Radiology](https://chartercollege.betterteam.com/clinical-partnership-coordinator-radiology)<br>**US** · 2+ years | $85K to $95K | Dec 17 |
 | **8090** | [Senior Member of GTM Staff, Sales Engineering Lead](https://jobs.ashbyhq.com/8090%20Solutions%20Inc/830645aa-984e-4be1-bdf3-0bc7389569f2)<br>**US** · 10+ years | $250K to $300K | Dec 17 |
@@ -1048,7 +1039,6 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Houghton Mifflin Harcourt (HMH)** | [NWEA Renewals Specialist](https://career4.successfactors.com/career?career_job_req_id=20991&career_ns=job_listing&company=houghtonmiP&rcm_site_locale=en_US)<br>**US** · 2+ years | $45K to $50K | Dec 17 |
 | **Allstate** | [Florida Attorney-Represented Bodily Injury Adjuster](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/usa---fl-remote/florida-attorney-represented-bodily-injury-adjuster_r38152)<br>**US (Florida)** · 3+ years | $56K to $92K | Dec 17 |
 | **CACI** | [Service Operations Manager](https://caci.eightfold.ai/careers/job/1443155191086)<br>**US** · 12+ years | $74K to $155K | Dec 17 |
-| **CrowdStrike** | [Regional Sales Director, New Accounts (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote-ga/regional-sales-director--new-accounts--remote-_r31365)<br>**US, near Raleigh-Durham or other areas** · also [US, near NYC or other areas](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote-ny/regional-sales-director--new-accounts--remote-_r31364), [US](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---sunnyvale-ca/regional-sales-director--new-accounts--remote-_r31362), [US (some states)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote-il/regional-sales-director--new-accounts--remote-_r31363) | $160K to $215K | Dec 17 |
 | **Glean** | [Manager, AI Outcomes Leads (Healthcare & Life Sciences)](https://boards.greenhouse.io/gleanwork/jobs/4765703005)<br>**US** · 8+ years |  | Dec 17 |
 | **Berkadia** | [Senior Financial Analyst](https://berkadia.wd1.myworkdayjobs.com/berkadia/job/ambler-pa/senior-financial-analyst_r-00443)<br>**US** · listed in Ambler, PA |  | Dec 17 |
 | **VEGA** | [Regional Sales Manager (Illinois)](https://www.comeet.com/jobs/vega/C9.009/regional-sales-manager-illinois/71.772)<br>**US (Illinois)** · 7+ years |  | Dec 17 |
@@ -1062,7 +1052,7 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Neovance** | [Senior Project Manager, Process Optimization](https://neovance.rec.pro.ukg.net/END1501EDBL/JobBoard/da8670b9-9a55-418b-a572-6644687cc480/OpportunityDetail?opportunityId=1fea2fa2-f4ed-4801-b95f-8c36e50f1bcd)<br>**US** · up to 25% travel · 7+ years |  | Dec 17 |
 | **Kooth** | [Marketing Operations Manager, Web & MarTech](https://apply.workable.com/j/A5A034D991)<br>**US** · 5+ years | $110K to $125K | Dec 17 |
 | **CVS Health** | [Senior Coordinator, Complaint and Appeals - CTM (Remote)](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/work-at-home-georgia/senior-coordinator--complaint-and-appeals---ctm--remote-_r1107800)<br>**US (Georgia)** · listed in Atlanta, GA · 2+ years | $19 to $32 an hour | Dec 17 |
-| **Optum** | [Sr. Strategic Account Executive - Commercial & State - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2402287&lang=en)<br>**US** · up to 25% travel · 7+ years | $113K to $193K | Dec 17 |
+| **Optum** | [Chief Medical Officer, Risk Business - Home & Community Care Solutions - Optum - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2401774&lang=en)<br>**US** · up to 25% travel · 5+ years | $386K to $580K | Dec 17 |
 | **8090** | [Senior Member of GTM Staff](https://jobs.ashbyhq.com/8090%20Solutions%20Inc/4d8c57a6-0939-4030-988a-5ccb36914ffe)<br>**US** · 10+ years | $225K to $325K | Dec 17 |
 | **Johns Hopkins University** | [IRB Analyst II for Priority Review (SOM-Office of Human Subjects Research)](https://hiring.jhu.edu/careers/job/1133917387286)<br>**US** · listed in Baltimore, MD | $64K to $113K | Dec 17 |
 | **Thomson Reuters** | [Audit & Accounting Specialist Editor-US](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/united-states-of-america-eagan-minnesota/audit---accounting-specialist-editor-us_jreq206576)<br>**US** · listed in Eagan, MN · 7+ years | $100K to $186K | Dec 17 |
@@ -1082,7 +1072,7 @@ Remote jobs open to people in the US. Some take only certain states.
 | **PlanSource** | [Consumer Health Accounts Manager](https://boards.greenhouse.io/plansource/jobs/4535928009)<br>**US** · 3+ years |  | Dec 17 |
 | **CVS Health** | [AVP, Medicare Strategic Programs](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/hartford-farmington-ave-rogers/avp--medicare-strategic-programs_r1132657)<br>**US** · listed in Hartford, CT and 2 more · 15+ years | $158K to $364K | Dec 17 |
 | **Kooth** | [VP, Public and Partner Marketing](https://apply.workable.com/j/C9E3CD84D6)<br>**US** · 10+ years | $200K | Dec 17 |
-| **Optum** | [Chief Medical Officer, Non-Risk Business & Chief Medical Informatics Officer - Home & Community Care...](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2401775&lang=en)<br>**US** · up to 25% travel · 10+ years | $387K to $580K | Dec 17 |
+| **Optum** | [Sr. Strategic Account Executive - Commercial & State - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2402287&lang=en)<br>**US** · up to 25% travel · 7+ years | $113K to $193K | Dec 17 |
 | **Johns Hopkins University** | [Sr. Consent Form Specialist for Priority Review (SOM-Office of Human Subjects Research)](https://hiring.jhu.edu/careers/job/1133917387278)<br>**US** · listed in Baltimore, MD · 5+ years | $64K to $113K | Dec 17 |
 | **Crux** | [Senior Principal, Industry Coverage & Advisory (Utilities/​Transmission/​Nuclear)](https://jobs.ashbyhq.com/cruxclimate/372fa071-5a6c-44c0-889d-188ab6e622c6)<br>**US or Canada** · up to 25% travel · 10+ years | $300K to $500K | Dec 17 |
 | **Gainwell Technologies LLC** | [Case Management](https://career41.sapsf.com/career?career_job_req_id=40210&career_ns=job_listing&company=gainwellte&rcm_site_locale=en_US)<br>**US (Texas)** · 2+ years | $44K to $63K | Dec 17 |
@@ -1091,22 +1081,25 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Berkadia** | [Financial Analyst](https://berkadia.wd1.myworkdayjobs.com/berkadia/job/ambler-pa/financial-analyst_r-00442)<br>**US** · listed in Ambler, PA |  | Dec 17 |
 | **Topsarge Business Solutions** | [Workforce Readiness & Discovery Lead](https://topsarge.applicantpro.com/jobs/4310645)<br>**US** |  | Dec 17 |
 | **Fresenius Medical Care** | [Content Governance & Taxonomy Lead](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/waltham-ma-usa/content-governance---taxonomy-lead_r0281478-1)<br>**US** · listed in Waltham, MA · 5+ years |  | Dec 17 |
-| **Optum** | [Advisory Services Consultant - Digital Product Analyst - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403697&lang=en)<br>**US** · up to 25% travel · 2+ years | $73K to $130K | Dec 17 |
+| **Optum** | [Chief Medical Officer, Non-Risk Business & Chief Medical Informatics Officer - Home & Community Care...](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2401775&lang=en)<br>**US** · up to 25% travel · 10+ years | $387K to $580K | Dec 17 |
 | **Johns Hopkins University** | [Regulatory Specialist II (School of Medicine - Office of Clinical Trials)](https://hiring.jhu.edu/careers/job/1133917365734)<br>**US** · listed in Baltimore, MD · 2+ years | $42K to $74K | Dec 17 |
 | **Crux** | [Senior Principal, Industry Coverage & Advisory (Clean Fuels)](https://jobs.ashbyhq.com/cruxclimate/c4ca2392-2128-4b55-878f-0614f75534ec)<br>**US or Canada** · up to 25% travel · 10+ years | $300K to $500K | Dec 17 |
 | **Amgen** | [Undergrad Intern - Office of the Chief Medical Office (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/careers/job/united-states---remote/undergrad-intern---office-of-the-chief-medical-office--summer-2027-_r-265061)<br>**US** · Internship | $29 an hour | Dec 17 |
 | **CVS Health** | [Client Operations Owner](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/tx---work-from-home/client-operations-owner_r1132611)<br>**US (Texas)** · 4+ years | $60K to $133K | Dec 17 |
 | **Glean** | [Regional Vice President, TOLA](https://boards.greenhouse.io/gleanwork/jobs/4762637005)<br>**US (Texas, Oklahoma and 2 more)** · 5+ years |  | Dec 17 |
 | **Fresenius Medical Care** | [Scientific Director- Home Therapies](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/waltham-ma-usa/scientific-director--home-therapies_r0281464)<br>**US** · listed in Waltham, MA · up to 30% travel · 7+ years |  | Dec 17 |
-| **Optum** | [Nutritionist - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403810&lang=en)<br>**US** · listed in Braintree, MA and 1 more · 3+ years | $79K to $120K | Dec 17 |
+| **Optum** | [Advisory Services Consultant - Digital Product Analyst - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403697&lang=en)<br>**US** · up to 25% travel · 2+ years | $73K to $130K | Dec 17 |
 | **Crux** | [Senior Principal, Debt Capital Markets](https://jobs.ashbyhq.com/cruxclimate/3957d163-a2d4-45f0-9fcd-1ff25068e252)<br>**US or Canada** · 10+ years | $300K to $500K | Dec 17 |
 | **Johns Hopkins University** | [Sr. Research Project Coordinator (School of Nursing-Research Adminis­tration)](https://hiring.jhu.edu/careers/job/1133917387273)<br>**US** · listed in Baltimore, MD · 3+ years | $42K to $74K | Dec 17 |
 | **Amgen** | [Undergrad Intern - Regulatory Science Automation Associate (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/careers/job/united-states---remote/undergrad-intern---regulatory-science-automation-associate--summer-2027-_r-263617)<br>**US** · Internship | $29 an hour | Dec 17 |
 | **Fresenius Medical Care** | [Scientific Director - Critical Care](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/waltham-ma-usa/scientific-director---critical-care_r0281471)<br>**US** · listed in Waltham, MA · up to 30% travel · 7+ years |  | Dec 17 |
+| **Optum** | [Nutritionist - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403810&lang=en)<br>**US** · listed in Braintree, MA and 1 more · 3+ years | $79K to $120K | Dec 17 |
 | **Crux** | [Principal, Tax Investor Coverage](https://jobs.ashbyhq.com/cruxclimate/fc5ffefb-f176-4362-b7ce-375f33c7bde8)<br>**US or Canada** · up to 25% travel · 8+ years | $300K to $500K | Dec 17 |
 | **Crux** | [Principal, Debt Capital Markets](https://jobs.ashbyhq.com/cruxclimate/ed382279-746e-410c-8829-b69d72c1be8d)<br>**US or Canada** · 8+ years | $300K to $500K | Dec 17 |
 | **Crux** | [Managing Director, Tax Investor Coverage](https://jobs.ashbyhq.com/cruxclimate/7c960279-639b-4306-8c46-4407a5523bff)<br>**US or Canada** · up to 25% travel · 14+ years | $500K to $700K | Dec 17 |
 | **Crux** | [Build Your Role](https://jobs.ashbyhq.com/cruxclimate/6e44da40-16c5-4f62-9ae3-1e7e81a96141)<br>**US or Canada** |  | Dec 17 |
+| **Esko** | [Customer Success Manager, Mid-Market - West USA](https://veralto.wd1.myworkdayjobs.com/eskojobs/job/remote-united-states-of-america/customer-success-manager--mid-market_r10270018)<br>**US** · 3+ years | $67K to $75K | Dec 17 |
+| **CrowdStrike** | [Regional Sales Director, New Accounts (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote-ga/regional-sales-director--new-accounts--remote-_r31365)<br>**US, near Raleigh-Durham or other areas** · also [US, near NYC or other areas](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote-ny/regional-sales-director--new-accounts--remote-_r31364), [US](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---sunnyvale-ca/regional-sales-director--new-accounts--remote-_r31362), [US (some states)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote-il/regional-sales-director--new-accounts--remote-_r31363) | $160K to $215K | Dec 17 |
 | **mci group** | [Director, Client Partnership and Performance](https://career2.successfactors.eu/career?career_job_req_id=2550&career_ns=job_listing&company=mcisuisses&rcm_site_locale=en_US)<br>**US** · 7+ years | $110K to $120K | Dec 17 |
 | **Optum** | [Outpatient Network Contractor - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2399968&lang=en)<br>**US** · 1+ years | $60K to $107K | Dec 17 |
 | **Twenty20 Systems** | [Enterprise Account Executive](https://twenty20sys.zohorecruit.com/jobs/Careers/588275000014405082/Enterprise-Account-Executive)<br>**US** · 7+ years | $100K to $125K | Dec 17 |
@@ -1212,5 +1205,12 @@ Remote jobs open to people in the US. Some take only certain states.
 | **University of Rochester** | [Sr Revenue Cycle Analyst - Pharmacy Finance](https://rochester.wd5.myworkdayjobs.com/ur_staff/job/remote-work---new-york/sr-revenue-cycle-analyst---pharmacy-finance_r277110)<br>**US (New York)** · 5+ years | $60K to $81K | Dec 16 |
 | **T2 Group** | [Epic Patient Scheduler](https://ats.rippling.com/t2-flex-force/jobs/bc20c52b-a488-49e7-a560-bdc0a2b37040)<br>**US (Pennsylvania)** · 1+ years · Temporary | $18 an hour | Dec 16 |
 | **Alliance Health** | [Practice Transfo­rmation Specialist (Full-time Remote, North Carolina Based)](https://recruiting.ultipro.com/ALL1034ABHC/JobBoard/ad28382f-2fcd-4cbb-bb18-24dd71b05bce/OpportunityDetail?opportunityId=3c7914f7-3430-4568-9772-91f71c077873)<br>**US (North Carolina)** · listed in Morrisville, NC · 5+ years | $70K to $89K | Dec 16 |
+| **Air Liquide** | [Project Engineering Manager](https://airliquidehr.wd3.myworkdayjobs.com/airgasexternalcareer/job/radnor-pa-airgas-ho---management---cgo/project-engineering-manager_r10107000)<br>**US** · listed in Radnor, PA · 10+ years | $120K to $160K | Dec 16 |
+| **JD Power** | [Corporate Controller](https://jdpa.wd501.myworkdayjobs.com/jdpower/job/remote-usa/corporate-controller_r-100628)<br>**US or Canada** · 10+ years | $190K to $230K | Dec 16 |
+| **RTX** | [Senior Manager, Change Management Program Engagement Lead](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/us-ct-remote/senior-manager--change-management-program-engagement-lead_01895081)<br>**US (Connecticut)** · up to 25% travel · 8+ years | $132K to $252K | Dec 16 |
+| **Bennie** | [Benefits Consultant - West Region](https://boards.greenhouse.io/bennie/jobs/4765240005)<br>**US** · 3+ years | $90K to $125K | Dec 16 |
+| **Allara** | [Remote Clinical Onboarding & Training Lead, Registered Dietitian \| FT W2](https://jobs.ashbyhq.com/allarahealth/2d2004a6-01db-467d-b6b0-d7965a15c8d0)<br>**US** · 2+ years | $83K | Dec 16 |
+| **Dataiku** | [Sales Engineer - West](https://boards.greenhouse.io/dataiku/jobs/6293377004)<br>**US** | $141K to $176K | Dec 16 |
+| **iSpot.tv** | [Brand Partnerships Manager](https://boards.greenhouse.io/ispottv/jobs/4764310005)<br>**US** · 5+ years | $91K to $111K | Dec 16 |
 
 [Newer jobs](united-states-7.md) · [Older jobs](united-states-9.md)

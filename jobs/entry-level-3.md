@@ -4,7 +4,7 @@
 
 New grad roles, internships, and jobs that ask for a year of experience or less. Tech jobs come first.
 
-**2,429 jobs** from the last 30 days, the 168 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
+**2,422 jobs** from the last 30 days, the 167 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,10 +12,6 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Uniti Group Inc.** | [Inside Acct Exec-Bus-Inbound](https://jobs.dayforcehcm.com/en-US/uniti/CANDIDATEPORTAL/jobs/35859)<br>**US (North Carolina)** · 1+ years |  | Dec 2 |
-| **Modernizing Medicine** | [Associate Account Executive](https://modmed.wd501.myworkdayjobs.com/modmed12/job/remote---usa/job-posting-title-associate-account-executive_r5420)<br>**US** · 1+ years |  | Dec 2 |
-| **Fresenius Medical Care** | [PAR Verific­ations](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/chandler-az-usa/par-verifications_r0277949)<br>**US** · listed in Chandler, AZ · 1+ years |  | Dec 2 |
-| **3E** | [Associate Consultant - Regulatory Intelligence](https://jobs.ashbyhq.com/3E/8702cb3e-563f-411c-b32b-fb6009077bc4)<br>**UK** |  | Dec 2 |
 | **Geordie AI** | [Business Developement Represe­nitive - East](https://jobs.ashbyhq.com/geordieai/51b06635-0c9a-4f86-b47c-9d8ee731ec78)<br>**US** · 1+ years |  | Dec 2 |
 | **VExpenses** | [Analista de Implantação - Onboarding de Clientes - Jr. (Remoto)](https://vexpenses.gupy.io/jobs/12973369)<br>**Brazil** |  | Dec 2 |
 | **Connexus Credit Union** | [Collections Associate](https://connexuscu.wd1.myworkdayjobs.com/connexuscareers/job/remote/collections-associate_jr1703)<br>**US** · 1+ years |  | Dec 2 |
@@ -25,8 +21,6 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **Zallpy Digital** | [Pessoa + Cargo + Stack + Senioridade](https://zallpy.inhire.app/vagas/8393a55c-eba3-4612-8331-bbd8f4bd68d4/pessoa-cargo-stack-senioridade)<br>**Brazil** · Internship |  | Dec 2 |
 | **TransPerfect** | [Player Support Agent (German)](https://transperfect4.recruitee.com/o/player-support-agent-german-2)<br>**Germany** |  | Dec 2 |
 | **Zeely** | [Video Editor](https://jobs.ashbyhq.com/zeely/cd4d5800-dd23-4d2b-aa08-5fe64bd9a08a)<br>**Country not stated** · 1+ years |  | Dec 2 |
-| **Peak Support LLC** | [Compensation and Benefits Specialist \| Philippines](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4703328)<br>**Philippines** · 1+ years |  | Dec 2 |
-| **Cyient DLM** | [VMC - Operator](https://cyientdlm.zohorecruit.com/jobs/Careers/710042000014399003/VMC-Operator)<br>**Country not stated** |  | Dec 2 |
 | **BCA Financial Services, Inc.** | [Remote Bilingual Collections Specialist](https://recruiting.paylocity.com/recruiting/jobs/Details/4698626/cc64f397-38a9-40db-8766-d64fc8f3d4ff)<br>**US (some states)** · listed in Orlando, FL and 1 more · 1+ years | $17 to $21 an hour | Dec 2 |
 | **Owner** | [App Onboarding Associate, Mexico](https://jobs.ashbyhq.com/owner/b858d083-e8ba-4ff2-9f87-c2f50158aceb)<br>**Mexico, Colombia or Costa Rica** | MXN 460K | Dec 2 |
 | **Johns Hopkins University** | [Research Assistant, Consults & Grants (SOM - Neurology)](https://career4.successfactors.com/career?career_job_req_id=123118&career_ns=job_listing&company=jhu&rcm_site_locale=en_US)<br>**Country not stated** · also [US](https://hiring.jhu.edu/careers/job/1133916968288) | $18 to $31 an hour | Dec 2 |
@@ -34,7 +28,6 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **Rocket Companies** | [Real Estate Associate Agent (1099) - Wisconsin](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/remote---wisconsin/real-estate-associate-agent--1099----wisconsin_r-085469)<br>**US (Wisconsin)** |  | Dec 2 |
 | **Modernizing Medicine** | [Customer Success Specialist](https://modmed.wd501.myworkdayjobs.com/modmed12/job/boca-raton-fl/customer-success-specialist_r5405)<br>**US** · listed in Boca Raton, FL · 1+ years |  | Dec 2 |
 | **Fresenius Medical Care** | [PAR Collections](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/waltham-ma-usa/par-collections_r0279297)<br>**US** · listed in Waltham, MA · 1+ years |  | Dec 2 |
-| **TransPerfect** | [Player Support Agent (German) - Remote](https://transperfect.recruitee.com/o/player-support-agent-german-remote-4)<br>**US, Egypt, Poland and 5 more** · Contract |  | Dec 2 |
 | **BCA Financial Services, Inc.** | [Remote Collections Specialist](https://recruiting.paylocity.com/recruiting/jobs/Details/4698642/cc64f397-38a9-40db-8766-d64fc8f3d4ff)<br>**US (some states)** · listed in Richmond, VA and 3 more · 1+ years | $17 to $21 an hour | Dec 2 |
 | **Sailor Health** | [Intake & Scheduling Coordinator - Healthcare](https://jobs.ashbyhq.com/sailorhealth/beeb4620-2764-4e4b-9431-87853d680882)<br>**Canada** | $40K to $50K | Dec 2 |
 | **Owner** | [App Onboarding Associate, Colombia](https://jobs.ashbyhq.com/owner/3c918d3d-6817-4331-970a-fb530e406420)<br>**Colombia, Costa Rica or Mexico** |  | Dec 2 |
