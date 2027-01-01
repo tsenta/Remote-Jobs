@@ -4,7 +4,7 @@
 
 Remote jobs open to people in Mexico, Central America or South America.
 
-**1,454 jobs** from the last 30 days, the 482 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
+**1,452 jobs** from the last 30 days, the 482 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,7 +12,6 @@ Remote jobs open to people in Mexico, Central America or South America.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Premier Research** | [Manager, Clinical Operations](https://premierresearch.wd12.myworkdayjobs.com/premierresearch/job/argentina/manager--clinical-operations_r7322)<br>**Argentina** · 7+ years |  | Dec 9 |
 | **Grupo RBS** | [Analista de Dados II](https://gruporbs.gupy.io/jobs/12979195)<br>**Brazil** |  | Dec 9 |
 | **Venon Solutions** | [#1038 - Business Development Manager](https://www.careers-page.com/venon-solutions/job/W39Y7769)<br>**Latin America** · 4+ years · Temporary |  | Dec 9 |
 | **Jeeves Inc.** | [Strategy & Operations Analyst](https://jobs.lever.co/tryjeeves/b14a40f5-abc3-41cf-8ed5-977dbbd07f1a)<br>**Argentina** |  | Dec 9 |
@@ -257,7 +256,6 @@ Remote jobs open to people in Mexico, Central America or South America.
 | **UMAEZ - Universidad Multicu­ltural Agroeco­lógica Emiliano...** | [Creative Strategist - US Market (Health & Wellness DTC)](https://apply.workable.com/j/A8F8BB4D31)<br>**Anywhere** |  | Dec 2 |
 | **Input Global** | [Social Media Manager & Executive Ghostwriter (Finance & Digital Assets)](https://inputglobal.bamboohr.com/careers/52)<br>**Latin America, US or Canada** · 2+ years · Contract |  | Dec 2 |
 | **ChainGPT** | [Head of Sales HeyBrain - Americas](https://apply.workable.com/j/60351E0955)<br>**Argentina, Brazil, Mexico and 3 more** |  | Dec 2 |
-| **Saphetor** | [Business Development Manager, Genomics \| Based in Mexico](https://saphetor.bamboohr.com/careers/127)<br>**Mexico** · 3+ years |  | Dec 2 |
 | **Owner** | [App Onboarding Associate, Mexico](https://jobs.ashbyhq.com/owner/b858d083-e8ba-4ff2-9f87-c2f50158aceb)<br>**Mexico, Colombia or Costa Rica** | MXN 460K | Dec 2 |
 | **Thermo Fisher Scientific** | [Clinical Trial coordinator II](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-argentina/clinical-trial-coordinator-ii_r-01375368)<br>**Argentina** · 2+ years |  | Dec 2 |
 | **Somos BHS** | [Analista de Infraes­trutura Pleno \| Cloud Azure (HomeOffice)](https://bhs.gupy.io/jobs/12970431)<br>**Brazil** |  | Dec 2 |

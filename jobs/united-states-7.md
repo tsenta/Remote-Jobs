@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the US. Some take only certain states.
 
-**16,041 jobs** from the last 30 days, the 3,462 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 7 of 10.
+**16,023 jobs** from the last 30 days, the 3,461 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 7 of 10.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,19 +12,6 @@ Remote jobs open to people in the US. Some take only certain states.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Accelerated Automation** | [B2B Sales Executive (Remote, Inbound Leads)](https://app.idealtraits.com/career/Accelerated-Automation/384940CPG)<br>**US** · listed in Middleton, ID | $52K to $150K | Dec 21 |
-| **TimelyCare** | [W2 - Full-Time Mental Health Provider (TalkNow) 40 hrs. Sunday-Wednesday, 11 a.m.-9 p.m.](https://apply.clearcompany.com/timelycare?jobId=4c7e87c5-8d72-1ee9-0331-5369c4534510)<br>**US** | $60K to $68K | Dec 21 |
-| **Fleet Data Centers** | [Manager, Maintenance & Service Delivery](https://boards.greenhouse.io/fleet/jobs/4552151009)<br>**US** · up to 25% travel · 7+ years | $160K to $175K | Dec 21 |
-| **CrowdStrike** | [Security Advisor II, Falcon Complete (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/security-advisor-ii--falcon-complete--remote-_r31352)<br>**US** · 3+ years | $100K to $155K | Dec 21 |
-| **Paradigm Health** | [Manager of Implemen­tations (People Manager)](https://jobs.ashbyhq.com/paradigm-health/d68863c3-b8c2-41dc-926f-31a1cffca58f)<br>**US** · 7+ years | $132K to $165K | Dec 21 |
-| **Fieldwire** | [Deployment Specialist](https://www.fieldwire.com/job/8993367002?gh_jid=8993367002)<br>**US** · 3+ years | $90K to $123K | Dec 21 |
-| **Stanford Medicine Partners** | [Patient Access Rep II (CA Residents ONLY)](https://stanfordmedicine.wd115.myworkdayjobs.com/uha_external_careers/job/7999-gateway-blvd---newark/patient-access-rep-ii_r2662993)<br>**US** · listed in NEWARK, NJ · 1+ years | $27 to $35 an hour | Dec 21 |
-| **Cloud Software Group** | [Principal Performance Marketing Manager](https://tibco.wd5.myworkdayjobs.com/cloud_software_group/job/ft-lauderdale-fl/principal-performance-marketing-manager_r105171-1)<br>**US** · 7+ years | $148K to $222K | Dec 21 |
-| **Western Resource Advocates** | [Lands and Rivers Director](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fcff33b7-0f48-4744-b27b-0a70af8b27f3&jobId=626988)<br>**US** · 8+ years | $139K to $163K | Dec 21 |
-| **Flourish Health** | [Associate Director of Patient Outreach](https://careers.flourish.health/jobs/763496-associate-director-of-patient-outreach)<br>**US** · listed in Ann Arbor, MI · 8+ years | $94K to $120K | Dec 21 |
-| **PlanetScale** | [Growth Marketer](https://boards.greenhouse.io/planetscale/jobs/4563115009)<br>**US** · 3+ years | $150K to $200K | Dec 21 |
-| **ARIVE** | [Customer Support Analyst](https://boards.greenhouse.io/arive/jobs/4006292008)<br>**US** · 2+ years | $50K to $65K | Dec 21 |
-| **TaxRise** | [Remote Tax Preparer Associate (Texas Residents Only)](https://boards.greenhouse.io/taxrise/jobs/4563113009)<br>**US (Texas)** · 1+ years | $20 to $24 an hour | Dec 21 |
 | **Twilio** | [Senior Strategic Account Executive](https://jobs.twilio.com/careers/job/1099557843783)<br>**US** · up to 30% travel · 10+ years | $157K to $231K | Dec 21 |
 | **Collage Group** | [Market Research Analyst, Custom Insights & Strategy](https://collagegroup.applytojob.com/apply/G1uocEYyyp/Research-Analyst-Custom-Insights-Strategy)<br>**US (some states)** · 2+ years | $60K | Dec 21 |
 | **OB Hospitalist Group** | [Market Intel & Campaign Specialist](https://recruiting.ultipro.com/obh1000obhg/JobBoard/434f99b5-885e-4000-86de-54a3292c6c1d/OpportunityDetail?opportunityId=c502e66b-de74-41d3-ab3a-670047e4873f)<br>**US** · 1+ years | $28 to $31 an hour | Dec 21 |
@@ -338,7 +325,7 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Tenna** | [Demand Generation Director](https://jobs.lever.co/tenna/b5aacee1-f78f-4616-8c77-6eee3679b452)<br>**US** · 10+ years |  | Dec 21 |
 | **Finalsite** | [Instruc­tional Designer](https://careers.jobscore.com/careers/finalsite/jobs/instructional-designer-bc_er3qc9maQ1AwQKzbjQ_)<br>**US** · 2+ years |  | Dec 21 |
 | **Cascadia Healthcare** | [Admissions & Marketing Resource](https://cascadiahc.wd503.myworkdayjobs.com/cascadiahc/job/oregon-pacific-time-remote/admissions---marketing-resource_jr100164)<br>**US (Oregon)** · 2+ years |  | Dec 21 |
-| **Prisma Health** | [Payment Variance Represe­ntative, FT, Days, - Remote](https://wd5.myworkdaysite.com/recruiting/prismahealth/prismahealthcorporate/job/greenville-sc/payment-variance-representative--ft--days----remote_r1149291)<br>**US** · listed in Greenville, SC · 5+ years |  | Dec 21 |
+| **Prisma Health** | [Patient Financial Services Follow Up Rep, FT, Days, - Remote](https://wd5.myworkdaysite.com/recruiting/prismahealth/prismahealthcorporate/job/greenville-sc/patient-financial-services-follow-up-rep--ft--days----remote_r1148942)<br>**US** · listed in Greenville, SC · 2+ years |  | Dec 21 |
 | **Wisdom** | [Head of Partnerships](https://jobs.ashbyhq.com/withwisdom/a78d9991-8fdc-4ea7-9bbf-e16e7445c1ea)<br>**US** · 5+ years |  | Dec 21 |
 | **DOT Compliance** | [Director, Channel Partnerships](https://www.comeet.com/jobs/dotcompliance/89.00D/director-channel-partnerships/C2.77C)<br>**North America** · 8+ years |  | Dec 21 |
 | **Fresenius Medical Care** | [Clinical Workflow Lead](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/waltham-ma/clinical-workflow-lead_r0281621)<br>**US** · listed in Waltham, MA · 6+ years |  | Dec 21 |
@@ -600,7 +587,6 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Praxis Precision Medicines, Inc.** | [Quality Operations Manager, CMC](https://boards.greenhouse.io/praxisprecisionmedicines/jobs/5497249008)<br>**US** · 6+ years | $120K to $140K | Dec 21 |
 | **DwyerOmega** | [Brand Marketing Intern](https://dwyeromega.wd503.myworkdayjobs.com/dwyeromega/job/remote---us/brand-marketing-intern_jr_1063)<br>**US** · Internship | $22 to $26 an hour | Dec 21 |
 | **Finalsite** | [Team Lead, Instruc­tional Design](https://careers.jobscore.com/careers/finalsite/jobs/team-lead-instructional-design-abDZHIuDvo4Bw3WiNT03HX)<br>**US** · 4+ years |  | Dec 21 |
-| **Prisma Health** | [Patient Financial Services Follow Up Rep, FT, Days, - Remote](https://wd5.myworkdaysite.com/recruiting/prismahealth/prismahealthcorporate/job/greenville-sc/patient-financial-services-follow-up-rep--ft--days----remote_r1148942)<br>**US** · listed in Greenville, SC · 2+ years |  | Dec 21 |
 | **TimelyCare** | [1099 - Licensed Clinical Therapist - AR](https://apply.clearcompany.com/timelycare?jobId=efa2bb48-2fc1-fe4a-8d06-db3451de58bc)<br>**US (Arkansas)** · Contract |  | Dec 21 |
 | **Recurrent Energy** | [Senior Accountant (6-Month Contract) U.S.](https://recurrentenergy.wd12.myworkdayjobs.com/recurrentenergy/job/us-austin/senior-accountant--6-month-contract--us_10000573)<br>**US** · listed in Austin · 3+ years · Temporary |  | Dec 21 |
 | **Triglid­etravel** | [Remote Travel Experience Curator](https://www.careers-page.com/triglidetravel/job/RY689W9R)<br>**US** · listed in Chicago, IL |  | Dec 21 |
@@ -614,6 +600,7 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Frontera Space** | [Moonlight Rocket Scientist](https://apply.workable.com/j/A1E63FE16E)<br>**US** · 5+ years · Temporary |  | Dec 21 |
 | **Vertech** | [Project Manager II, Energy](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675524475901552826e45f0102&id=8a78839fa2397dff01a266a5af511920)<br>**US** · 5+ years |  | Dec 21 |
 | **FloresHR** | [Regional Sales Executive- Texas](https://recruiting.paylocity.com/recruiting/jobs/Details/4748133/766c21d4-3903-45a8-be00-6645f88b9deb)<br>**US (Texas)** · up to 40% travel · 7+ years |  | Dec 21 |
+| **Prisma Health** | [Ambulatory Coder III Professional Billing, FT, Days, - Remote](https://prismahealth.wd5.myworkdayjobs.com/prismahealthcorporate/job/greenville-sc/ambulatory-coder-iii-professional-billing--ft--days----remote_r1151235)<br>**US** · listed in Greenville, SC · 5+ years |  | Dec 21 |
 | **Agile5 Technologies** | [Director of Business Development](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=18bcd225-9065-4e78-8585-763a250b6ab5&jobId=649107)<br>**US (District of Columbia, Maryland and 1 more)** · 7+ years |  | Dec 21 |
 | **LucyRx** | [Certified Prior Authori­zation Specialist](https://lucyrx.wd503.myworkdayjobs.com/lucyrx/job/remote-united-states/certified-prior-authorization-specialist_jr100350)<br>**US** · 2+ years |  | Dec 21 |
 | **AnewHealth** | [Call Center Pharmacy Technician (Tuesday to Saturday, 3:30PM - 12:00AM ET)](https://exactcare.wd1.myworkdayjobs.com/anewhealth_career_site/job/nj---remote/call-center-pharmacy-technician--tuesday-to-saturday--3-30pm---12-00am-et-_r-109276)<br>**US (New Jersey)** · 2+ years |  | Dec 21 |
@@ -657,8 +644,8 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Triglid­etravel** | [Remote Leisure Travel Consultant](https://www.careers-page.com/triglidetravel/job/939YW3WY)<br>**US** · listed in Los Angeles, CA |  | Dec 21 |
 | **Spieldenner Group** | [Remote Sales](https://spieldennerfinancialgroup.applytojob.com/apply/MuYzZFYl89/Remote-Sales)<br>**US** · listed in Matthews, NC · Contract |  | Dec 21 |
 | **GuidePoint Security** | [Wiz Business Development Manager](https://boards.greenhouse.io/guidepointsecurity/jobs/6301577004?gh_jid=6301577004)<br>**US** · up to 30% travel · 2+ years |  | Dec 21 |
-| **Prisma Health** | [Ambulatory Coder III Professional Billing, FT, Days, - Remote](https://prismahealth.wd5.myworkdayjobs.com/prismahealthcorporate/job/greenville-sc/ambulatory-coder-iii-professional-billing--ft--days----remote_r1151235)<br>**US** · listed in Greenville, SC · 5+ years |  | Dec 21 |
 | **Bellwether** | [Partner (with expertise in higher education and career-connected learning)](https://boards.greenhouse.io/bellwethereducationpartners/jobs/8238662003)<br>**US** · up to 30% travel |  | Dec 21 |
+| **Prisma Health** | [HR Consultant, Corporate, FT, Day](https://wd5.myworkdaysite.com/recruiting/prismahealth/prismahealthcorporate/job/greenville-sc/hr-consultant--corporate--ft--day_r1149353)<br>**US** · listed in Greenville, SC · 2+ years |  | Dec 21 |
 | **Vertech** | [Project Manager II](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675524475901552826e45f0102&id=8a78839fa2397dff01a27a10ec9a7bc5)<br>**US** · 5+ years |  | Dec 21 |
 | **AnewHealth** | [Pharmacy Support Specialist (Monday, Wednesday, Friday, + Weekends)](https://exactcare.wd1.myworkdayjobs.com/anewhealth_career_site/job/nj---remote/pharmacy-support-specialist--monday--wednesday--friday----weekends-_r-109261)<br>**US (New Jersey)** · 1+ years |  | Dec 21 |
 | **Thermo Fisher Scientific** | [Executive Director, Strategic Business Operations- US - North Carolina](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-north-carolina-usa/executive-director--strategic-business-operations--us---north-carolina_r-01378816)<br>**US (North Carolina)** · 15+ years |  | Dec 21 |
@@ -679,7 +666,6 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Lyra Health** | [Mental Health Therapist - Telehealth (Unrestricted LCSW, LMFT, LPC - Missouri)](https://jobs.lever.co/lyrahealth/3cca1d2f-9310-4318-b5d6-4ad2df246f86)<br>**US** | $70K | Dec 21 |
 | **Triglid­etravel** | [Remote Destination Planning Specialist](https://www.careers-page.com/triglidetravel/job/939Y6386)<br>**US** · listed in Phoenix, AZ and 1 more |  | Dec 21 |
 | **Spieldenner Group** | [Remote Sales \| No Experience Needed](https://spieldennerfinancialgroup.applytojob.com/apply/2mhGznV9d9/Remote-Sales-No-Experience-Needed)<br>**US** · listed in Milwaukee, WI · Contract |  | Dec 21 |
-| **Prisma Health** | [HR Consultant, Corporate, FT, Day](https://wd5.myworkdaysite.com/recruiting/prismahealth/prismahealthcorporate/job/greenville-sc/hr-consultant--corporate--ft--day_r1149353)<br>**US** · listed in Greenville, SC · 2+ years |  | Dec 21 |
 | **UBC** | [Director, Program Management - Patient Access HUB Services](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a158e395-baec-4e08-8f75-7d0702e34f73&jobId=593967)<br>**US** · up to 40% travel · 10+ years |  | Dec 21 |
 | **Optum** | [Vice President - Formulary Strategy and Medical Drug Mgmt. - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2404376&lang=en)<br>**US** · 10+ years | $159K to $273K | Dec 21 |
 | **Gainwell Technologies LLC** | [Principal Business Analyst - Claims Configu­ration QNXT](https://career41.sapsf.com/career?career_job_req_id=40404&career_ns=job_listing&company=gainwellte&rcm_site_locale=en_US)<br>**US (Montana)** · 12+ years | $101K to $145K | Dec 21 |
@@ -807,7 +793,6 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Pivot Works** | [Senior HR Manager](https://pivotworks.bamboohr.com/careers/27)<br>**US (some time zones)** · 6+ years |  | Dec 19 |
 | **NTT DATA Services** | [Senior Director of AI GTM for Healthcare Payers - Remote role in US](https://careers-inc.nttdata.com/job/Plano-Senior-Director-of-AI-GTM-for-Healthcare-Payers-Remote-role-in-US-TX/1442479900)<br>**US** · listed in Plano, TX · up to 25% travel · 8+ years |  | Dec 19 |
 | **Papa** | [Client Success Manager](https://papa.bamboohr.com/careers/32)<br>**US** · listed in MIAMI, FL · 3+ years |  | Dec 19 |
-| **HighLevel** | [People Operations Lead](https://jobs.lever.co/gohighlevel/c7d1d1d1-fe93-4c1e-bab4-9a0e9dabfd9a)<br>**US** · 7+ years |  | Dec 19 |
 | **Rush University Medical Center** | [Automation Business Process Analyst - AI](https://rush.wd501.myworkdayjobs.com/joinrush/job/chicago-triangle-office-building-tob/automation-business-process-analyst-ai_30403)<br>**US** · listed in Chicago · 7+ years | $87K to $146K | Dec 19 |
 | **DwyerOmega** | [Data Center Quality Leader](https://dwyeromega.wd503.myworkdayjobs.com/dwyeromega/job/remote---us/data-center-quality-leader_jr_1072)<br>**US** · up to 40% travel · 7+ years | $100K to $138K | Dec 19 |
 | **Circana** | [Senior Manager, Strategic Procurement](https://circana.eightfold.ai/careers/job/1133917416156)<br>**US** · 5+ years | $120K to $140K | Dec 19 |
@@ -1212,5 +1197,20 @@ Remote jobs open to people in the US. Some take only certain states.
 | **WesBanco** | [Loan Review Officer - Loan Review](https://wesbanco.wd504.myworkdayjobs.com/external/job/remote---bowie-md/loan-review-officer---loan-review_51-9985-1)<br>**US** · listed in Bowie · 3+ years | $72K to $76K | Dec 18 |
 | **Lemonade** | [Agency Partner Manager-Texas Region](https://jobs.ashbyhq.com/Lemonade/9f4dc00b-8148-4af3-b69c-31c3fc0bca48)<br>**US (Texas)** · 5+ years | $110K to $135K | Dec 18 |
 | **Connexus Resource Group** | [Customer Service Represe­ntative - Work From Home](https://www.paycomonline.net/v4/ats/web.php/portal/63E0831D18A487C550B6034F866C45DC/jobs/360929)<br>**US** | $12 to $14 an hour | Dec 18 |
+| **Cohesity** | [Senior Enterprise Account Executive](https://cohesity.wd5.myworkdayjobs.com/cohesity_careers/job/usa---tennessee---remote/senior-enterprise-account-executive_r05460)<br>**US (Tennessee)** · also [US](https://cohesity.wd5.myworkdayjobs.com/cohesity_careers/job/denver-metro-area---colorado---usa-remote/senior-enterprise-account-executive_r05259) · 8+ years | $287K to $359K | Dec 18 |
+| **Chainalysis** | [GTM Engineer, Revenue Intelligence](https://jobs.ashbyhq.com/chainalysis-careers/36e4f8a4-6c7f-4e8d-94cf-0d390343ad86)<br>**US** · 5+ years | $108K to $180K | Dec 18 |
+| **HighLevel** | [People Operations Lead](https://jobs.lever.co/gohighlevel/c7d1d1d1-fe93-4c1e-bab4-9a0e9dabfd9a)<br>**US** · 7+ years |  | Dec 19 |
+| **Maximustribe** | [Manager, Customer Support (Remote)](https://jobs.ashbyhq.com/maximustribe/ecca71e7-d9be-4de7-8fdb-ed3cef4e5d3b)<br>**US (New York)** · 8+ years |  | Dec 19 |
+| **Numente Health** | [Behavioral Health Care Manager (BHCM)](https://app.dover.com/apply/numentehealth/2e1965f8-7d25-4af5-90e7-033df9c865ba)<br>**US** · 2+ years · Contract |  | Dec 19 |
+| **Communities in Schools of Tennessee** | [Regional Program Director - East](https://portal.brightmove.com/jb.do?companyGK=56775&portalGK=48599&reqGK=27791253)<br>**US** · listed in Nashville, TN · 4+ years |  | Dec 19 |
+| **Advertise Purple** | [Content Partnership Intern](https://advertisepurple.bamboohr.com/careers/130)<br>**US** · listed in Santa Monica, CA · Internship |  | Dec 18 |
+| **AdvisaCare** | [Board Certified Behavior Analyst (BCBA) - Remote 10-99](https://apply.workable.com/advisacare-2/j/AD0FCC5B4A)<br>**US (some time zones)** · listed in Las Vegas, NV |  | Dec 18 |
+| **Study.com** | [Practice Test Content Editor, Education (Contract)](https://boards.greenhouse.io/studycontractors/jobs/4948266008)<br>**US** · 3+ years · Contract |  | Dec 18 |
+| **SS&C Technologies** | [Manager, Client Services](https://wd1.myworkdaysite.com/recruiting/ssctech/ssctechnologies/job/kansas-city-mo/manager--client-services_r48570)<br>**US** · listed in Kansas and 1 more · 5+ years |  | Dec 18 |
+| **ProScore Technologies, LLC** | [Customer Success Adminis­trator](https://jobs.gusto.com/postings/proscore-technologies-llc-customer-success-administrator-46a022a4-73e6-423b-b951-44b6499f8875)<br>**US** |  | Dec 18 |
+| **SPECTRA TECH INC** | [Electrical I&C Engineer (Remote)](https://phg.tbe.taleo.net/phg03/ats/careers/requisition.jsp?cws=37&org=G5F8UG&rid=4692)<br>**US** · listed in Los Alamos, NM |  | Dec 18 |
+| **Fortive** | [Senior Director, Information Technology](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/11611)<br>**US** · 10+ years |  | Dec 18 |
+| **All Care To You** | [Provider Dispute Resolution (PDR) Specialist](https://actyhr.bamboohr.com/careers/116)<br>**US** · listed in Orange, CA · 3+ years |  | Dec 18 |
+| **Momentus Technologies** | [Executive Assistant](https://recruiting.paylocity.com/recruiting/jobs/Details/4745341/85b61ddb-17f3-4ffa-937d-c3bbf3eed46a)<br>**US** · listed in Austin, TX · 2+ years |  | Dec 18 |
 
 [Newer jobs](united-states-6.md) · [Older jobs](united-states-8.md)

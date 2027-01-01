@@ -4,7 +4,7 @@
 
 The posting says people in any country can take the job. That is rare, so this page is short. Some still ask for hours close to a time zone.
 
-**78 jobs** from the last 30 days, the 21 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay.
+**79 jobs** from the last 30 days, the 21 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -44,6 +44,7 @@ The posting says people in any country can take the job. That is rare, so this p
 | **Boosta** | [User Acquisition Team Lead (Google Ads) \| Traffic7](https://job-boards.eu.greenhouse.io/boosta/jobs/5084858101)<br>**Anywhere** · 3+ years |  | Dec 24 |
 | **SKELAR** | [Review Specialist](https://jobs.ashbyhq.com/skelar/6f8f92e7-275d-4ddd-9db5-09f932ecdd13)<br>**Anywhere** · 1+ years |  | Dec 24 |
 | **Crystalia Glass LLC** | [HR Operations Specialist](https://apply.workable.com/j/6536B3AB1C)<br>**Anywhere** · 2+ years · Contract |  | Dec 23 |
+| **Yole Group** | [Senior Technology & Market Analyst - Semicon­ductor Materials](https://yole.zohorecruit.eu/jobs/Careers/37755000011395094/Senior-Technology-Market-Analyst-Semiconductor-Materials)<br>**Anywhere** |  | Dec 23 |
 | **TENTENS Tech** | [Review Specialist](https://jobs.ashbyhq.com/tentens-tech/96331fbc-4b42-4811-a6dc-651ca501aed8)<br>**Anywhere** · 1+ years |  | Dec 23 |
 | **Boosta** | [C&B Specialist \| Head Office](https://job-boards.eu.greenhouse.io/boosta/jobs/5084428101)<br>**Anywhere** · 3+ years |  | Dec 23 |
 | **360Dialog** | [Internal AI Automation Specialist (Claude) \| Remote](https://apply.workable.com/j/C5DA4DEB05)<br>**Anywhere** · Temporary |  | Dec 21 |

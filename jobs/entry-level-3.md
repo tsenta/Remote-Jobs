@@ -4,7 +4,7 @@
 
 New grad roles, internships, and jobs that ask for a year of experience or less. Tech jobs come first.
 
-**2,437 jobs** from the last 30 days, the 169 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
+**2,429 jobs** from the last 30 days, the 168 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,14 +12,6 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **The Brydon Group** | [Sales Development Represe­ntative - Brydon Confidential PortCo](https://apply.workable.com/j/AB27771AFF)<br>**US** |  | Dec 2 |
-| **Aerotech** | [Recruiting Assistant](https://aerotech.applytojob.com/apply/7zDGABFOCo/Recruiting-Assistant)<br>**US** |  | Dec 2 |
-| **Butler Snow LLP** | [Legal Conflicts Analyst](https://apply.clearcompany.com/butlersnowrecruiting?jobId=5c054b7a-5cc2-caf1-62fd-d1a3980f0b83)<br>**US** · listed in New York · 1+ years |  | Dec 2 |
-| **Marine Credit Union** | [Outbound Central Consumer Loan Officer](https://jobs.jobvite.com/marinecu/job/omGaBfwx)<br>**US (Wisconsin, Iowa and 2 more)** |  | Dec 2 |
-| **Rithum** | [Impleme­ntation Specialist](https://boards.greenhouse.io/rithumliboard/jobs/8438910)<br>**UK** · 1+ years |  | Dec 2 |
-| **U.S. Urology Partners** | [Medical Assistant - Remote](https://usuro.wd1.myworkdayjobs.com/nju_careers/job/us-nj-remote/medical-assistant---remote_r3523)<br>**US (New Jersey)** · 1+ years |  | Dec 2 |
-| **Project Expedition** | [Seasonal Front Line Client Experience Represe­ntative \| March 2027-September 2027](https://jobs.ashbyhq.com/project-expedition/a1bed582-4159-441b-bcf7-a5f978c56ab1)<br>**US (some states)** · listed in New York, NY · Contract |  | Dec 2 |
-| **CareHarmony** | [Medical Assistant - Remote - Day Shift](https://apply.workable.com/j/A2592690EB)<br>**US** · listed in Jackson, MS |  | Dec 2 |
 | **Uniti Group Inc.** | [Inside Acct Exec-Bus-Inbound](https://jobs.dayforcehcm.com/en-US/uniti/CANDIDATEPORTAL/jobs/35859)<br>**US (North Carolina)** · 1+ years |  | Dec 2 |
 | **Modernizing Medicine** | [Associate Account Executive](https://modmed.wd501.myworkdayjobs.com/modmed12/job/remote---usa/job-posting-title-associate-account-executive_r5420)<br>**US** · 1+ years |  | Dec 2 |
 | **Fresenius Medical Care** | [PAR Verific­ations](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/chandler-az-usa/par-verifications_r0277949)<br>**US** · listed in Chandler, AZ · 1+ years |  | Dec 2 |

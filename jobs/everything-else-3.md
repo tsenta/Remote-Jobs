@@ -4,7 +4,7 @@
 
 IT, consulting, engineering outside software, research, writing and more.
 
-**2,822 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
+**2,817 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,9 +12,6 @@ IT, consulting, engineering outside software, research, writing and more.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Greenpark** | [Graphic Designer (DE, EN)](https://greenparkcontent.bamboohr.com/careers/940)<br>**Czechia** · 3+ years · Temporary |  | Dec 7 |
-| **Canam Steel Corporation** | [Structural Drafter (Steel Joist and Deck) (East Region)](https://myjobs.adp.com/cscexternalcareersite/cx/job-details?reqId=5001241730306)<br>**US** · 2+ years |  | Dec 7 |
-| **OXG Glasfaser** | [Lead OSS Solution Design (m/w/d)](https://oxg.jobs.personio.de/job/2924163)<br>**Germany** · listed in Düsseldorf |  | Dec 7 |
 | **Axmed** | [Venture Builder](https://axmed.teamtailor.com/jobs/8850878-venture-builder)<br>**Kenya** |  | Dec 7 |
 | **Pearl** | [Security Operations & Compliance Specialist](https://jobs.ashbyhq.com/pearl/013dbef8-53b6-407f-a3f1-2f13f25b7203)<br>**US** · 3+ years |  | Dec 7 |
 | **Electrolux Professional Group** | [Connectivity Enablement Manager (m/f/d)](https://fa-ewoz-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/1653)<br>**Spain** · 5+ years |  | Dec 7 |
@@ -123,7 +120,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Samsara** | [Impleme­ntation Consultant](https://www.samsara.com/company/careers/roles/8435457?gh_jid=8435457)<br>**US** · 2+ years | $66K to $100K | Dec 4 |
 | **miavola** | [Head of Creative & Design (m/w/d)](https://miavola.jobs.personio.de/job/2880586)<br>**Germany** · listed in Berlin | €5,000 a month | Dec 4 |
 | **BCD Travel** | [Senior Travel Consultant Airbus Europe](https://career2.successfactors.eu/career?career_job_req_id=10651&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**UK, France, Germany and 2 more** | €25K to €52K | Dec 4 |
-| **Optum** | [Account Management Consultant, Client Services - Payment Network - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2397027&lang=en)<br>**US** | $113K to $193K | Dec 4 |
 | **Harrison.ai** | [Radiology Integration Specialist](https://jobs.ashbyhq.com/Harrison.ai/63801cf7-00cf-46fb-8e3f-0e56e169fade)<br>**US** · 4+ years |  | Dec 4 |
 | **Oxford Economics** | [Junior Analyst, LATAM Healthcare Strategic Insights](https://oxfordeconomics.pinpointhq.com/en/postings/af079626-7711-4f6e-869e-6d2aa98321fa)<br>**Colombia, Bolivia, Ecuador and 1 more** |  | Dec 4 |
 | **Cable ONE** | [Sr. Dir. Product Delivery & Service Delivery](https://cableone.wd1.myworkdayjobs.com/cable_one_external_careers/job/remote-usa/sr-dir-product-delivery---service-delivery_r-107774)<br>**US** · 12+ years |  | Dec 4 |
@@ -172,7 +168,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Nemetschek SE2** | [Partner Ecosystem Manager (w/m/d)](https://jobs.smartrecruiters.com/NemetschekSE2/744000165191509)<br>**Germany** · listed in Bremen |  | Dec 4 |
 | **Twoconnect** | [Research & Project Development Officer (Insurance) \| WFH, UK shift](https://apply.workable.com/j/D4A05D4785)<br>**Philippines** · 5+ years |  | Dec 4 |
 | **Thermo Fisher Scientific** | [Research Associate III](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-massachusetts-usa/research-associate-iii_r-01376222)<br>**US, Canada or UK** · listed in Waltham, MA · 1+ years |  | Dec 4 |
-| **Ambit Iberia** | [IT System Lead - Application Operations (100% Remote)](https://ambit.teamtailor.com/jobs/8840802-system-lead-global-em-et-al-100-remote-pharma)<br>**Portugal** · listed in Evora · 2+ years |  | Dec 4 |
 | **Health Advocate** | [Bosnian Interpreter](https://languageline.wd5.myworkdayjobs.com/lls_careers/job/us-remote/bosnian-interpreter_us-bosnian-evg)<br>**US** | $15 to $17 an hour | Dec 4 |
 | **Salas O'Brien** | [BIM, VDC Specialist for Data Centers](https://ehvert.betterteam.com/bim-vdc-specialist-for-data-centers)<br>**Ukraine** · listed in Kyiv · 3+ years · Contract | $1,300 to $2,600 a month | Dec 4 |
 | **Medline Industries** | [Principal Quality Engineer - Risk Management](https://medline.wd5.myworkdayjobs.com/medline/job/northfield-illinois/principal-quality-engineer---risk-management_r2623786)<br>**US** · listed in Northfield, IL · up to 30% travel · 7+ years | $116K to $174K | Dec 4 |
@@ -189,6 +184,7 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Salas O'Brien** | [ICT Designer (Revit) (Telecommu­nications, CCTV, Structured Cabling)](https://ehvert.betterteam.com/ict-designer-%28revit%29-%28telecommunications-cctv-structured-cabling%29)<br>**Ukraine** · listed in Kyiv · Contract | $1,300 to $2,200 a month | Dec 4 |
 | **Grafana Labs** | [People Technology Analyst \| United Kingdom \| Remote](https://boards.greenhouse.io/grafanalabs/jobs/6280752004)<br>**UK** · 1+ years | £58K to £70K | Dec 4 |
 | **Salas O'Brien** | [VDC Coordinator](https://ehvert.betterteam.com/vdc-coordinator)<br>**Ukraine** · listed in Kyiv · 3+ years · Contract | $3,500 to $4,800 a month | Dec 4 |
+| **Optum** | [Account Management Consultant, Client Services - Payment Network - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2397027&lang=en)<br>**US** | $113K to $193K | Dec 4 |
 | **Symbotic** | [BIM Coordinator](https://symbotic.wd504.myworkdayjobs.com/symbotic/job/usa-remote--travel/bim-coordinator_r8678)<br>**US** · 5+ years | $98K to $143K | Dec 4 |
 | **USA TODAY Co.** | [Sr. Director, AI Strategy and Growth](https://jobs.dayforcehcm.com/en-US/gannett/CANDIDATEPORTAL/jobs/92730)<br>**US** | $155K to $175K | Dec 3 |
 | **Northrop Grumman** | [Additive Technologies Principal Investigator Level 5](https://ngc.eightfold.ai/careers/job/1340075694419)<br>**US** · up to 25% travel · 8+ years | $152K to $228K | Dec 3 |
@@ -234,6 +230,7 @@ IT, consulting, engineering outside software, research, writing and more.
 | **SyntheticFi** | [Head of Strategic Initiatives](https://syntheticfi.pinpointhq.com/en/postings/31a6415d-53f2-415a-81ab-b8cb06fb3d0a)<br>**US** | $125K to $175K | Dec 3 |
 | **Focus Group** | [Out of Hours Shift Lead](https://focusgroup.pinpointhq.com/en/postings/207ad066-4c12-4fa0-bcb7-5d8b8bcf679d)<br>**UK** | £36K | Dec 3 |
 | **Huron Consulting Group** | [Global Security Manager](https://huron.wd1.myworkdayjobs.com/huroncareers/job/belfast---20-adelaide-street/global-security-manager_jr-0017383)<br>**UK** · listed in Belfast · 8+ years | £69K to £96K | Dec 3 |
+| **Ambit Iberia** | [IT System Lead - Application Operations (100% Remote)](https://ambit.teamtailor.com/jobs/8840802-system-lead-global-em-et-al-100-remote-pharma)<br>**Portugal** · listed in Evora · 2+ years |  | Dec 4 |
 | **MicroSo­urcing** | [Civil Site Design Engineer](https://www.careers-page.com/microsourcing-3/job/7X765V4X)<br>**Philippines** · 5+ years |  | Dec 4 |
 | **Forbes Travel Guide** | [Independent Contractor Evaluation Report Editor](https://ats.rippling.com/forbestravelguide/jobs/45dd228a-e4c5-4ce0-88ec-05884886aef3)<br>**US** · listed in Atlanta, GA · 3+ years · Contract |  | Dec 3 |
 | **EUPD Research** | [Renewable Energy Market Research Analyst (he/​she/​they)](https://hrcg.zohorecruit.eu/jobs/Careers/34743000004625006/Renewable-Energy-Market-Research-Analyst-heshethey)<br>**India** · 2+ years |  | Dec 3 |
@@ -358,7 +355,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Crawford & Company** | [Senior Casualty Adjuster](https://fa-esau-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5832)<br>**Canada** · listed in Ontario · 5+ years | C$80K to C$90K | Dec 2 |
 | **Agent** | [Senior Estimator - Mechanical & Plumbing](https://jobs.ashbyhq.com/Agent/da431b0d-f9d7-4209-a6e3-2d865aca3b3a)<br>**Latin America** · 10+ years | $2,500 to $3,000 a month | Dec 2 |
 | **Pacific Health Group** | [IT Manager](https://apply.workable.com/pacific-health-group/j/1AC0FAF6CF)<br>**US (California)** | $79K to $83K | Dec 2 |
-| **Welocalize, Inc.** | [Hydrus - Session Director - Dutch (Netherlands) - V2](https://jobs.lever.co/weloglobal/17f519b0-58ac-4573-b1eb-c989325ab8b2)<br>**Netherlands** | $70 an hour | Dec 2 |
 | **OKX** | [Social & Motion Brand Designer](https://boards.greenhouse.io/okx/jobs/8223101003)<br>**EMEA** · 5+ years |  | Dec 3 |
 | **Valdera** | [Senior Manager, Value Creation (Europe)](https://jobs.lever.co/valdera/b3a147e1-5e66-4b4e-9d9b-17d860fdf2c2)<br>**Europe** · 6+ years |  | Dec 3 |
 | **Shatterproof Inc.** | [IT Operations Manager](https://shatterproof.applytojob.com/apply/mB5dwd4ZYc/IT-Operations-Manager)<br>**US (District of Columbia)** · 3+ years |  | Dec 2 |
@@ -418,7 +414,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Cencora** | [Agency of Record (AoR) Market Access Manager](https://myhrabc.wd5.myworkdayjobs.com/global/job/remote-pennsylvania/agency-of-record--aor--market-access-manager-assistant-director_r2620318)<br>**US (Pennsylvania)** · 1+ years |  | Dec 2 |
 | **Cyient DLM** | [VMC - Operator](https://cyientdlm.zohorecruit.com/jobs/Careers/710042000014399003/VMC-Operator)<br>**Country not stated** |  | Dec 2 |
 | **Support­YourApp** | [(fluent French) Video Editor for Social Media Content (remote)](https://apply.workable.com/j/B577524124)<br>**Morocco, Tunisia or South Africa** · listed in Cape Town |  | Dec 2 |
-| **Alliant Insurance Services** | [Voluntary Benefits Consultant - Large Market](https://jobs.dayforcehcm.com/en-US/allianthcm/ALLIANT/jobs/45224)<br>**US** · 3+ years |  | Dec 2 |
 | **Nvidia** | [Director, NVIDIA LaunchPad](https://nvidia.eightfold.ai/careers/job/893399074287)<br>**US (Michigan)** · 15+ years | $270K to $494K | Dec 2 |
 | **American Institutes for Research** | [Institute Fellow - Medicaid Policy, Financing & Analytics](https://boards.greenhouse.io/americaninstitutesforresearch/jobs/5499736008)<br>**US** · 15+ years | $240K to $300K | Dec 2 |
 | **Johns Hopkins University** | [Research Assistant, Consults & Grants (SOM - Neurology)](https://career4.successfactors.com/career?career_job_req_id=123118&career_ns=job_listing&company=jhu&rcm_site_locale=en_US)<br>**Country not stated** · also [US](https://hiring.jhu.edu/careers/job/1133916968288) | $18 to $31 an hour | Dec 2 |

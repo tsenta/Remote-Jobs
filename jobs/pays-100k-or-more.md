@@ -4,7 +4,7 @@
 
 Even the low end of the pay in the posting is $100,000 a year or more. Other currencies are turned into dollars.
 
-**5,980 jobs** from the last 30 days, the 1,942 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 5.
+**5,974 jobs** from the last 30 days, the 1,940 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 5.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -227,7 +227,6 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Leidos** | [Enterprise Cloud Architect](https://leidos.wd5.myworkdayjobs.com/external/job/6314-remoteteleworker-us/enterprise-cloud-architect_r-00199935-1)<br>**US** | $135K to $244K | Dec 24 |
 | **CrowdStrike** | [Sr. Principal Engineer, Agentic AI Platform (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote-ny/sr-principal-engineer--agentic-ai-platform--remote-_r31448)<br>**US** · 15+ years | $235K to $355K | Dec 24 |
 | **Vertex** | [Principal Technical Program Manager (Compliance & Return)](https://vertexinc.wd1.myworkdayjobs.com/vertexinc/job/remote---can/principal-technical-program-manager--compliance---return-_jr103032-1)<br>**Canada** · 12+ years | C$139K to C$181K | Dec 24 |
-| **Cisco** | [Solutions Engineer, APO - Federal](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/herndon-virginia-us/solutions-engineer--apo---federal_2034702)<br>**US** · listed in Herndon, VA and 1 more · up to 25% travel · 5+ years | $202K to $258K | Dec 24 |
 | **GitLab** | [Solutions Architect (SMB)](https://boards.greenhouse.io/gitlab/jobs/8997945002)<br>**US** | $113K to $159K | Dec 24 |
 | **General Dynamics Information Technology** | [AWS/​Databricks Platform Engineer](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/aws-databricks-platform-engineer_rq234608)<br>**US** · 5+ years | $102K to $138K | Dec 24 |
 | **Arrow Electronics** | [Solutions Architect Manager](https://arrow.wd1.myworkdayjobs.com/ac/job/ca-bc-british-columbia-canada-remote-employees/solutions-architect-manager_r250592)<br>**Canada** · 2+ years | C$82 to C$100 an hour | Dec 24 |
@@ -243,6 +242,7 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **K2 Space Corporation** | [Senior RF/mmWave Post-Silicon Validation Engineer](https://boards.greenhouse.io/k2spacecorporation/jobs/5520183008)<br>**US** · 5+ years | $170K to $250K | Dec 24 |
 | **Aledade** | [Principal Technical Product Manager, Clinical Decision Support](https://jobs.lever.co/aledade/e26492c8-4c76-4be7-9345-767955c78ad4)<br>**US** · 10+ years | $195K to $240K | Dec 24 |
 | **Leidos** | [Cloud Database Specialist / Data Architect](https://leidos.wd5.myworkdayjobs.com/external/job/6314-remoteteleworker-us/cloud-database-specialist---data-architect_r-00199930)<br>**US** · 8+ years | $111K to $201K | Dec 24 |
+| **Cisco** | [Solutions Engineer, APO - Federal](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/herndon-virginia-us/solutions-engineer--apo---federal_2034702)<br>**US** · listed in Herndon, VA and 1 more · up to 25% travel · 5+ years | $202K to $258K | Dec 24 |
 | **GitLab** | [Senior Solutions Architect (West)](https://boards.greenhouse.io/gitlab/jobs/8997893002)<br>**US** | $137K to $192K | Dec 24 |
 | **CrowdStrike** | [Sr. Consultant, Identity, Threat Exposure Advisory (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/sr-consultant--identity--threat-exposure-advisory--remote-_r31505)<br>**US** · 5+ years | $115K to $165K | Dec 24 |
 | **General Dynamics Information Technology** | [Solutions Architect Sr Principal](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/solutions-architect-sr-principal_rq234541)<br>**US** · 10+ years | $152K to $201K | Dec 24 |
@@ -327,12 +327,11 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **C&W Consulting LLC** | [Senior Cloud Incident Response & Forensics Profess­ionals](https://c-w-consulting-llc.careerplug.com/jobs/3747469)<br>**US** · listed in McLean | $50 to $80 an hour | Dec 23 |
 | **TE Connectivity** | [INFORMATION SECURITY & COMPLIANCE LEAD](https://career8.successfactors.com/career?career_job_req_id=164177&career_ns=job_listing&company=TEConnect&rcm_site_locale=en_US)<br>**US** · 8+ years | $135K to $202K | Dec 23 |
 | **CareFirst** | [Software Engineering Manager (Remote)](https://carefirstcareers.ttcportals.com/jobs/18585261)<br>**US** · 5+ years | $142K to $263K | Dec 23 |
-| **MillTech** | [Senior Full Stack Engineer](https://milltech.bamboohr.com/careers/196)<br>**Country not stated** | £80K to £100K | Dec 23 |
+| **MillTech** | [Senior Full Stack Engineer](https://milltech.bamboohr.com/careers/196)<br>**UK, Hungary, Italy and 3 more** | £80K to £100K | Dec 23 |
 | **TriWest Healthcare Alliance** | [VP Enterprise Data and Quality](https://recruiter.triwest.com/psc/hrprdcg/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Action=U&FOCUS=Applicant&JobOpeningId=31864&Page=HRS_APP_JBPST_FL&PostingSeq=1&SiteId=1)<br>**US (some states)** · listed in Phoenix, AZ · 10+ years | $236K to $277K | Dec 23 |
 | **Sargent & Lundy** | [Lead Cyber Security Engineer 1 - Nuclear](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/lead-cyber-security-engineer-1---nuclear_jr-2026-29254)<br>**US** · 10+ years | $118K to $180K | Dec 23 |
 | **Oak Ridge National Laboratory** | [Senior Kubernetes Platforms System Engineer (Remote Eligible)](https://jobs.ornl.gov/job/Oak-Ridge-Senior-Kubernetes-Platforms-System-Engineer-%28Remote-Eligible%29-TN-37830/1431428800)<br>**US** · listed in Oak Ridge, TN · 8+ years | $160K to $175K | Dec 23 |
 | **Avalara** | [Senior UX Designer](https://avalara.wd1.myworkdayjobs.com/avalara_careers/job/remotesfbayareaca/senior-ux-designer_2026-17761)<br>**US** · 5+ years | $126K to $244K | Dec 23 |
-| **Makersite GmbH** | [Senior Product Engineer (m/f/x)](https://makersitegmbh.recruitee.com/o/senior-product-engineer-mfx)<br>**Germany** | €70 to €100 an hour | Dec 23 |
 | **Jazz Pharmace­uticals** | [Data Architect, Snowflake & Cloud Platforms](https://vhr-jazz.wd1.myworkdayjobs.com/jazzpharmaceuticals/job/us---home-based---ca/data-architect--snowflake---cloud-platforms_r040462)<br>**US (California)** · 7+ years | $144K to $216K | Dec 23 |
 | **SS&C Technologies** | [Product Owner, Pharmacy Post Claim Communi­cations](https://wd1.myworkdaysite.com/recruiting/ssctech/ssctechnologies/job/remote---florida-us/product-owner--pharmacy-post-claim-communications_r48682-1)<br>**US (Florida, California and 4 more)** · 3+ years | $135K to $145K | Dec 23 |
 | **Optum** | [Sr. Director, Product - Convers­ational AI Experiences - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2408761&lang=en)<br>**US** · 8+ years | $159K to $273K | Dec 23 |
@@ -428,12 +427,11 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Loop Returns** | [Senior Product Manager](https://jobs.lever.co/loopreturns/dbd88604-f115-4e36-9d98-01b6ba42ba38)<br>**US** | $150K to $200K | Dec 22 |
 | **Affiniti** | [Product Manager](https://jobs.ashbyhq.com/affiniti/ceab3e35-278d-4202-a518-8fcdbaf7cc99)<br>**US or Canada** | $180K to $200K | Dec 22 |
 | **Arcadia** | [Sr. Product Manager](https://ats.rippling.com/arcadiacareers/jobs/4efe0968-d9cc-468c-b16b-520dc69fb1a3)<br>**US** · 4+ years | $130K to $185K | Dec 22 |
-| **Valsoft Corporation** | [Head of Engineering](https://apply.workable.com/j/B1C9A96008)<br>**US (some states)** | $100K to $125K | Dec 22 |
+| **Valsoft Corporation** | [Head of Engineering](https://apply.workable.com/j/B1C9A96008)<br>**US or Canada (some states)** | $100K to $125K | Dec 22 |
 | **Strategic Education** | [Senior Engineer - SaaS Applications](https://strayer.wd1.myworkdayjobs.com/sei/job/remote/senior-engineer---saas-applications_r31786)<br>**US** · 5+ years | $107K to $160K | Dec 22 |
 | **CACI** | [Lead Tenable Engineer, Engineering Resolution](https://caci.eightfold.ai/careers/job/1443155329814)<br>**US** · 15+ years | $105K to $231K | Dec 22 |
 | **Snowflake** | [Senior Solution Engineer](https://jobs.ashbyhq.com/snowflake/a8d42eba-34cf-4188-a5fb-0d73ea1df2cf)<br>**US (Colorado)** · also [Canada](https://jobs.ashbyhq.com/snowflake/ee20dfe7-8ef1-4a5b-81fc-61c1d0cc8cce) · up to 30% travel · 6+ years | $165K to $217K | Dec 22 |
 | **NowSecure** | [Senior Agentic Security Automation Engineer](https://nowsecure.applytojob.com/apply/H3pmUHQIOM/Senior-Agentic-Security-Automation-Engineer)<br>**US** | $140K to $170K | Dec 22 |
-| **FINRA** | [Senior UX Designer](https://finra.wd1.myworkdayjobs.com/finra/job/los-angeles-ca-job-posting/senior-ux-designer_r-010523)<br>**US** · listed in Los Angeles, CA · 6+ years | $136K to $203K | Dec 22 |
 | **Tailscale** | [Software Engineer, Privileged Access Management and Proxies](https://boards.greenhouse.io/tailscale/jobs/4766344005)<br>**US** · also [Canada](https://boards.greenhouse.io/tailscale/jobs/4766339005) | $163K to $226K | Dec 22 |
 | **Climavision** | [Senior DevOps Engineer](https://climavision.breezy.hr/p/f69f38b5e671-senior-devops-engineer)<br>**Australia** | A$170K to A$210K | Dec 22 |
 | **Rush Street Interactive** | [Data Platform Enablement Lead](https://boards.greenhouse.io/rushstreetinteractive/jobs/6304346004)<br>**US** · 8+ years | $120K to $150K | Dec 22 |
@@ -826,7 +824,6 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Astreya** | [Solution Architect IV](https://astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities/job/remote-ne/solution-architect-iv_r0018917)<br>**US** · listed in Nebraska and 1 more · 5+ years | $114K to $180K | Dec 17 |
 | **Workstream** | [Senior Product Manager](https://workstreamis.bamboohr.com/careers/66)<br>**US** · 5+ years | $150K to $175K | Dec 17 |
 | **CrowdStrike** | [Principal Security Researcher, Agentic Red Teaming (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/principal-security-researcher--agentic-red-teaming--remote-_r31350)<br>**US** | $195K to $310K | Dec 17 |
-| **Blue River Technology** | [Sr Embedded Software Engineer, Robotics Architecture & Integration](https://www.bluerivertechnology.com/job?gh_jid=8497296)<br>**US** · 5+ years | $148K to $261K | Dec 17 |
 | **Pellera Technologies** | [Cyberse­curity - Solution Architect](https://jobs.dayforcehcm.com/en-US/converge/CANDIDATEPORTAL/jobs/3549)<br>**US (Connecticut)** · 5+ years | $175K to $195K | Dec 18 |
 | **Belden** | [SAP OTC Analyst - US Only Remote](https://careers.belden.com/job/Carmel-SAP-OTC-Analyst-US-Only-Remote-IN-46032/1459786300)<br>**US** · listed in Carmel, IN · 8+ years | $101K to $152K | Dec 17 |
 | **General Dynamics Information Technology** | [Oracle EBS Functional Analyst SME](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/oracle-ebs-functional-analyst-sme_rq232720-2)<br>**US** · 15+ years | $132K to $175K | Dec 17 |
@@ -849,7 +846,6 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **World Wide Technology Holding, LLC** | [Technical Solutions Architect III - Data Center Network Architect \[REMOTE\]](https://myjobs.adp.com/wwtexternalcareersite/cx/job-details?reqId=5001243733900)<br>**US** · up to 25% travel · 10+ years | $150K to $170K | Dec 17 |
 | **Aflac** | [AI Applied Engineer III (Agentic AI)](https://careers.aflac.com/job/AI-Applied-Engineer-III-%28Agentic-AI%29-GA-31999/1459366300)<br>**US (Oregon)** · 4+ years | $175K to $200K | Dec 17 |
 | **CrowdStrike** | [Threat Emulation & Exposure Management (TEEM) Technical Lead (Remote, CAN)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/canada---remote-on/threat-emulation---exposure-management--teem--technical-lead--remote--can-_r31355)<br>**Canada** · 10+ years | C$160K to C$240K | Dec 17 |
-| **Cisco** | [Software Engineering Technical Leader](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/san-francisco-california-us/software-engineering-technical-leader_2029636)<br>**US** · listed in San Francisco, CA · 8+ years | $187K to $268K | Dec 17 |
 | **Pellera Technologies** | [Cyberse­curity - Solution Architect - South Central Region](https://jobs.dayforcehcm.com/en-US/converge/CANDIDATEPORTAL/jobs/3553)<br>**US (Texas)** · 5+ years | $175K to $195K | Dec 18 |
 | **Optum** | [Principal Network Engineer - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2393611&lang=en)<br>**US** · 6+ years | $113K to $193K | Dec 17 |
 | **Lumin Digital** | [Security Software Engineer](https://jobs.ashbyhq.com/lumin-digital/47845da3-8251-47e4-84b4-c5aa2e711bf4)<br>**US** · 5+ years | $170K to $190K | Dec 17 |
@@ -857,6 +853,8 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **MKS2 Technologies** | [Graph Engineer (Remote)](https://www.mks2.com/job/6298212004?gh_jid=6298212004)<br>**Country not stated** · Temporary | $125K to $150K | Dec 17 |
 | **CDW** | [Senior Engineer - Managed Services - Mainframe z/OS ISV](https://cdw.wd5.myworkdayjobs.com/careers/job/remote--usa/senior-engineer---managed-services---mainframe-z-os-isv_r26_00003660-1)<br>**US** · 5+ years | $107K to $150K | Dec 17 |
 | **Pellera Technologies** | [Cyberse­curity - Solution Architect - Western Region](https://jobs.dayforcehcm.com/en-US/converge/CANDIDATEPORTAL/jobs/3557)<br>**US (California)** · 5+ years | $165K to $185K | Dec 18 |
+| **Cisco** | [Software Engineering Technical Leader](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/san-francisco-california-us/software-engineering-technical-leader_2029636)<br>**US** · listed in San Francisco, CA · 8+ years | $187K to $268K | Dec 17 |
+| **Blue River Technology** | [Sr Embedded Software Engineer, Robotics Architecture & Integration](https://www.bluerivertechnology.com/job?gh_jid=8497296)<br>**US** · 5+ years | $148K to $261K | Dec 17 |
 | **Optum** | [Director Strategic Product Lead - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2401920&lang=en)<br>**US** · 8+ years | $159K to $273K | Dec 17 |
 | **Headway** | [Staff Product Manager, Product-Led Growth](https://jobs.ashbyhq.com/headway/acf7b4b9-b820-4765-966a-9c7b065bf9f5)<br>**US** · 8+ years | $265K to $331K | Dec 16 |
 | **First Due** | [Senior Manager, Salesforce Adminis­tration](https://boards.greenhouse.io/localitymediallcdbafirstdue/jobs/4552742009)<br>**US** · 8+ years | $160K | Dec 16 |
@@ -1212,5 +1210,7 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Coinbase** | [Senior Technical Program Manager, Onboarding, Growth & Yield](https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646)<br>**US** · 5+ years | $149K to $175K | Dec 12 |
 | **Twilio** | [Software Engineer (L2)](https://jobs.twilio.com/careers/job/1099557675237)<br>**US** · 4+ years | $120K to $158K | Dec 12 |
 | **Vertafore** | [Director, Site Reliability Engineer](https://recruit.hirebridge.com/v3/application/AppLink.aspx?cid=7743&jid=613260)<br>**US** · 15+ years | $175K to $220K | Dec 12 |
+| **Coinbase** | [Senior Technical Program Manager, CDP & Coinbase for Agents](https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111)<br>**US** · 5+ years | $149K to $175K | Dec 12 |
+| **Twilio** | [Machine Learning Engineer L3](https://jobs.twilio.com/careers/job/1099557675238)<br>**US** · 5+ years | $159K to $211K | Dec 12 |
 
 [Older jobs](pays-100k-or-more-2.md)

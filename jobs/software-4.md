@@ -4,7 +4,7 @@
 
 Software engineers and developers of every kind, cloud, security, testing, architects and IT systems.
 
-**3,757 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 4 of 4.
+**3,751 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 4 of 4.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,9 +12,6 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Deckers Outdoor Corporation** | [Sr. Software Engineer - Retail Technology](https://deckers.wd5.myworkdayjobs.com/deckers/job/us---california-remote/sr-software-engineer---retail-technology_22166)<br>**US (some states)** · listed in Goleta, CA · 4+ years | $97K to $130K | Dec 2 |
-| **Allied Benefit Systems** | [Staff Forward Deployed Engineer](https://www.paycomonline.net/v4/ats/web.php/portal/518A90CE68B712867516B5A3986512DA/jobs/276699)<br>**US** · 7+ years | $150K to $190K | Dec 2 |
-| **SimSpace** | [Staff Site Reliability Engineer - Public Cloud](https://jobs.ashbyhq.com/simspace-corporation/89f41bd4-4fd6-4757-ace4-79b21e2d19dd)<br>**US** · 8+ years | $165K to $230K | Dec 2 |
 | **Zillow Group** | [Applications Analyst, Incentive Planning & Finance Operations](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/remote-usa/applications-analyst--incentive-planning---finance-operations_p751931-2)<br>**US** | $88K to $148K | Dec 2 |
 | **Cognizant** | [Workday Reporting Senior Principal Consultant](https://collaborative.wd1.myworkdayjobs.com/allopenings/job/usa---united-states---remote/workday-reporting-senior-principal-consultant_jr-17473-2)<br>**US** | $128K to $192K | Dec 2 |
 | **Temporal Technologies** | [Senior Platform Architect, US](https://jobs.ashbyhq.com/temporal/524e7348-28bd-424e-910e-fa6bd2e6d34c)<br>**US** · 6+ years | $126K to $165K | Dec 2 |
@@ -63,6 +60,7 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **LawnStarter** | [Senior Quality Engineer](https://apply.workable.com/j/FB65B0DA30)<br>**Mexico, Peru, Colombia and 1 more** · also [Brazil](https://apply.workable.com/j/C9CA43609B) | $60K to $80K | Dec 2 |
 | **UnityTec** | [Senior DevSecOps & Cloud Security Engineer](https://unitytec.catsone.com/careers/93288/jobs/16878208)<br>**Country not stated** · 5+ years · Contract | $150K to $170K | Dec 2 |
 | **tem** | [Technical Lead](https://jobs.ashbyhq.com/tem/dab2956e-3f1a-4d7c-9ac3-8953c07660ea)<br>**UK** | £208K | Dec 2 |
+| **Naviam** | [Backend Developer (Mid/Senior) - Poland Remote](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d07725ca87017726e12fb200ab&id=8a78839fa2397dff01a23b08449e055a)<br>**UK** |  | Dec 3 |
 | **Binance** | [Senior Security Architect - SPIFFE / SPIRE](https://job-boards.eu.greenhouse.io/binance/jobs/5049681101)<br>**Singapore** · 5+ years |  | Dec 3 |
 | **EZCorp** | [Workday Financial Integration Specialist](https://ezcorp.wd12.myworkdayjobs.com/ezcorp/job/corporate-remote-texas/workday-financial-integration-specialist_jr132115)<br>**US** · listed in Texas · 5+ years |  | Dec 3 |
 | **Empower Retirement** | [Senior Engineer Platform](https://empower.wd12.myworkdayjobs.com/empower/job/ka-bangalore/senior-engineer-platform_r0061645)<br>**India** · listed in Bengaluru · 4+ years |  | Dec 3 |
@@ -127,9 +125,6 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Alliant Insurance Services** | [Sr Security Engineer](https://jobs.dayforcehcm.com/en-US/allianthcm/ALLIANT/jobs/45230)<br>**US** |  | Dec 2 |
 | **Snowflake** | [Solution Engineering Manager (Acquisition)](https://jobs.ashbyhq.com/snowflake/6598343f-0096-4ea7-b635-5b06a1c3c37c)<br>**Germany** · 10+ years |  | Dec 2 |
 | **Sparteo** | [Senior Mobile SDK Engineer](https://sparteo.teamtailor.com/jobs/8824155-senior-mobile-sdk-engineer)<br>**France** · listed in Lille · 5+ years |  | Dec 2 |
-| **Embrace Software Inc.** | [Senior QA Automation Engineer](https://embracesoftwareinc.zohorecruit.com/jobs/careers/720166000054036018/Senior-QA-Automation-Engineer)<br>**Country not stated** · 5+ years |  | Dec 2 |
-| **Resilinc** | [Senior Site Reliability Engineer (Night Shift)](https://boards.greenhouse.io/resilinc/jobs/4516591009)<br>**India** · 6+ years |  | Dec 2 |
-| **TD Bank** | [Information Security Specialist - Penetration Testing](https://td.wd3.myworkdayjobs.com/td_bank_careers/job/singapore-singapore/information-security-specialist---penetration-testing_r_1523969)<br>**Singapore** · 10+ years |  | Dec 2 |
 | **Reddit** | [Full-Stack Software Engineer, Signals](https://boards.greenhouse.io/reddit/jobs/8415139)<br>**US** | $191K to $267K | Dec 2 |
 | **SimSpace** | [Senior Site Reliability Engineer - Public Cloud](https://jobs.ashbyhq.com/simspace-corporation/20af2627-bd11-4779-8862-06cd0a2fd2fd)<br>**US** · 5+ years | $145K to $195K | Dec 2 |
 | **CACI** | [Senior ServiceNow Developer](https://caci.eightfold.ai/careers/job/1443154887448)<br>**US** · 15+ years | $105K to $231K | Dec 2 |
@@ -162,7 +157,6 @@ Software engineers and developers of every kind, cloud, security, testing, archi
 | **Echelon Risk + Cyber** | [SIEM Engineer (CrowdStrike's Next - Gen SIEM platform experience) - Remote (Mexico)](https://echeloncyber.applicantpro.com/jobs/4294224)<br>**Mexico** · 4+ years |  | Dec 2 |
 | **Koniag Government Services** | [Software Developer (Remote)](https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/16841)<br>**US (Maryland)** |  | Dec 2 |
 | **DevSelect** | [Senior Software Engineer - Data/ETL](https://devselect.catsone.com/careers/25605/jobs/14168198)<br>**Country not stated** · 8+ years |  | Dec 2 |
-| **Nagarro SE** | [Staff Engineer, ServiceNow ATF](https://jobs.smartrecruiters.com/Nagarro1/744000164741179)<br>**India** · 5+ years |  | Dec 2 |
 | **Echelon Risk + Cyber** | [SIEM Engineer, Junior (CrowdStrike's Next-Gen SIEM platform) - Remote (Mexico) - Full Time](https://echeloncyber.applicantpro.com/jobs/4294214)<br>**Mexico** · 1+ years |  | Dec 2 |
 | **Koniag Government Services** | [IBM Maximo Subject Matter Expert](https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/16866)<br>**US** · listed in Chantilly, VA · 7+ years |  | Dec 2 |
 | **DevSelect** | [Senior Software Engineer​(Backend/​GoLang)](https://devselect.catsone.com/careers/25605/jobs/15682724)<br>**US** · 3+ years · Contract |  | Dec 2 |

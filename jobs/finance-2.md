@@ -4,7 +4,7 @@
 
 Accountants, analysts, payroll, tax and insurance.
 
-**1,626 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
+**1,624 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,8 +12,6 @@ Accountants, analysts, payroll, tax and insurance.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **ShipBob** | [Senior Enterprise Pricing Manager](https://boards.greenhouse.io/shipbobinc/jobs/4752682005)<br>**US (some states)** · 8+ years | $149K to $235K | Dec 9 |
-| **TechInsights** | [Senior Analyst, Semicon­ductor Manufac­turing Economics](https://techinsights.applytojob.com/apply/F00PZjETT9/Senior-Analyst-Semiconductor-Manufacturing-Economics)<br>**Country not stated** · 10+ years | $125K to $140K | Dec 9 |
 | **KeepingCount** | [Accounting Manager (Philippines)](https://jobs.gusto.com/postings/keepingcount-accounting-manager-philippines-1b500870-6fa9-4e0b-9fdc-a9f1acd1a3a6)<br>**US** | $20K to $40K | Dec 9 |
 | **PEPR** | [ALI - Director of Development (US or Canada)](https://peprglobal.zohorecruit.com/jobs/Careers/792591000001808001/ALI-Director-of-Development-US-or-Canada)<br>**US or Canada** · 10+ years | $85K to $105K | Dec 9 |
 | **CBRE Government & Defense Services** | [Pricing Analyst](https://recruiting2.ultipro.com/JJM1000JJINC/JobBoard/d46ee18a-11ac-4fe3-9c4d-0602e12f564f/OpportunityDetail?opportunityId=04b087c8-3686-40ba-84dd-4aace304fff1)<br>**US** · 2+ years | $80K to $95K | Dec 9 |
@@ -39,6 +37,7 @@ Accountants, analysts, payroll, tax and insurance.
 | **Search Atlas** | [Director of Finance - US](https://searchatlas.na.teamtailor.com/jobs/756388-director-of-finance-us)<br>**US** · 6+ years | $130K to $150K | Dec 9 |
 | **Cardiff** | [Sr. Underwriter](https://ats.rippling.com/cardiff/jobs/25b2e92e-9233-40f1-847c-ac656fabf5c8)<br>**US** · 3+ years | $90K | Dec 9 |
 | **SGS** | [Regional Business Controller](https://jobs.smartrecruiters.com/SGS/744000166233695)<br>**US** · 10+ years | $145K to $160K | Dec 9 |
+| **KodeKloud** | [Finance Executive](https://kodekloud.careers.hibob.com/jobs/c5fcbcac-b82d-4ceb-a8fd-46bb82266c69)<br>**Singapore** |  | Dec 10 |
 | **Firework** | [Billing & Collections Specialist](https://jobs.lever.co/fireworkhq/e3ad36ba-106b-4bc5-9a8a-b1018db29441)<br>**India** · 3+ years |  | Dec 10 |
 | **Findex** | [Senior Accountant](https://egvc.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5713)<br>**Australia** |  | Dec 9 |
 | **Twoconnect** | [Accounts Payable & Receivable Officer (Xero) - WFH/Dayshift](https://apply.workable.com/j/51F89CEDC2)<br>**Philippines** · listed in Pasig · 5+ years |  | Dec 9 |
@@ -216,25 +215,25 @@ Accountants, analysts, payroll, tax and insurance.
 | **Five Star Parks & Attractions** | [Payroll Adminis­trator](https://gusea1p01.rec.pro.ukg.net/tra1036trck/JobBoard/33465f89-0dd6-49b4-97dd-785be7de8396/OpportunityDetail?opportunityId=f20297e3-4e6f-4c70-b052-7e2fdbd10a69)<br>**US** · listed in Branson, MO · 2+ years |  | Dec 7 |
 | **Ascensus** | [Sr Retirement Service Consultant, Client Services - Retirement](https://ascensushr.wd1.myworkdayjobs.com/ascensuscareers/job/remote-pennsylvania/sr-retirement-service-consultant--client-services---retirement_r0022940)<br>**US (Pennsylvania)** · 5+ years |  | Dec 7 |
 | **Genpact** | [Sr. Specialist - F&A - R2R - External Reporting 4D](https://genpact.wd108.myworkdayjobs.com/external_careers/job/6102-g-romania--cluj-napoca-64-teodor-mihail-str/sr-specialist---f-a---r2r---external-reporting-4d_jr10035740-1)<br>**Romania** · listed in Cluj-Napoca |  | Dec 7 |
-| **Twoconnect** | [AU Financial Accountant \| Work from Home/​Dayshift](https://apply.workable.com/j/D72F28A710)<br>**Philippines** |  | Dec 7 |
 | **Sedgwick Claims Management Services** | [Claims Examiner - Workers Compensation \| Jurisdiction: Southeast States \| Licensing: Home State Required -...](https://sedgwick.wd1.myworkdayjobs.com/sedgwick/job/telecommuter-ga/claims-examiner---workers-compensation---jurisdiction--southeast-states---licensing--home-state-required---remote_r81348)<br>**US** · 5+ years | $70K to $80K | Dec 7 |
 | **Upstart** | [Senior Manager, Bank Accounting and Regulatory Reporting](https://careers.upstart.com/jobs?gh_jid=8460717)<br>**US or Canada** · 8+ years | $160K to $221K | Dec 7 |
 | **Lockheed Martin** | [Financial Management Sr Mgr - L6](https://lockheedmartin.eightfold.ai/careers/job/996478357340)<br>**US** · listed in Texas | $135K to $251K | Dec 7 |
 | **Cushman & Wakefield** | [Client Accountant](https://cw.wd1.myworkdayjobs.com/external/job/remote-cw-site---usa---flexible-united-states/client-accountant_r346301)<br>**US** | $54K to $63K | Dec 7 |
 | **Dragonfly Tech** | [Head of Finance](https://trydragonfly.zohorecruit.com/jobs/Careers/695896000006648021/Head-of-Finance)<br>**US** · 8+ years |  | Dec 7 |
-| **Genpact** | [Associate - F&A - R2R 5A](https://genpact.wd108.myworkdayjobs.com/external_careers/job/6102-g-romania-ubc-5-lazar-street-iasi-romania/associate---f-a---r2r-5a_jr10037863)<br>**Romania** |  | Dec 7 |
 | **Upstart** | [Senior Financial Analyst, FP&A](https://careers.upstart.com/jobs?gh_jid=8460572)<br>**US or Canada** · 5+ years | $106K to $146K | Dec 7 |
 | **Gartner** | [Executive Partner, CFO Practice, Commercial Sectors](https://gartner.wd5.myworkdayjobs.com/ext/job/remote---united-states/executive-partner--cfo-practice--commercial-sectors_116338)<br>**US** · up to 25% travel | $188K to $225K | Dec 7 |
 | **Cardinal Health** | [Advisor, Financial Planning and Analysis](https://cardinalhealth.wd1.myworkdayjobs.com/ext/job/us-nationwide-field/advisor--financial-planning-and-analysis_20191719)<br>**US** · 4+ years | $82K to $117K | Dec 6 |
 | **City of Hope** | [Senior Financial Analyst - Budgeting](https://aa067.taleo.net/careersection/ex/jobdetail.ftl?job=10036614&lang=en)<br>**US** · 5+ years | $93K to $145K | Dec 6 |
 | **Cerity Partners** | [Senior Tax Manager](https://ceritypartners.wd12.myworkdayjobs.com/ceritypartnerscareers/job/new-york----remote/senior-tax-manager_r1073)<br>**US** · 8+ years | $190K to $220K | Dec 6 |
+| **Genpact** | [Associate - F&A - R2R 5A](https://genpact.wd108.myworkdayjobs.com/external_careers/job/6102-g-romania-ubc-5-lazar-street-iasi-romania/associate---f-a---r2r-5a_jr10037863)<br>**Romania** |  | Dec 7 |
+| **Twoconnect** | [AU Financial Accountant \| Work from Home/​Dayshift](https://apply.workable.com/j/D72F28A710)<br>**Philippines** |  | Dec 7 |
 | **YA Group** | [Forensic Accountant, Manager/​Partner](https://jobs.dayforcehcm.com/en-US/yagroup/CANDIDATEPORTAL/jobs/1639)<br>**US** · 10+ years |  | Dec 7 |
 | **Eggs Unlimited** | [Accounting Associate - Philippines (Remote) \| US Hours](https://boards.greenhouse.io/eggsunlimited/jobs/4536839009)<br>**Philippines** · 3+ years |  | Dec 6 |
-| **Twoconnect** | [Commercial Financial Analyst - Work From Home \| Day Shift](https://apply.workable.com/j/D6DF9728DF)<br>**Philippines** · 3+ years |  | Dec 6 |
 | **Virtual Assist** | [Finance & Bookkeeping Lead](https://apply.workable.com/j/BE7B47A78D)<br>**Philippines** |  | Dec 6 |
 | **Fatorial Investi­mentos AAI** | [Especialista em Câmbio \| Remoto](https://fatorialinvestimentos.vagas.solides.com.br/vaga/963206)<br>**Brazil** · listed in Rio de Janeiro · Contract |  | Dec 6 |
 | **Taxwire** | [Compliance Manager, Indirect Tax](https://jobs.ashbyhq.com/taxwire/ec229427-af7e-4ea2-98a5-b0b8412cfde2)<br>**US** · 2+ years |  | Dec 6 |
 | **Loadsmart** | [Financial Operations: Invoicing Specialist I](https://jobs.lever.co/loadsmart/ba724cbb-4bfc-4675-9b23-f7b49619e148)<br>**Philippines** · 3+ years · Contract |  | Dec 6 |
+| **Twoconnect** | [Commercial Financial Analyst - Work From Home \| Day Shift](https://apply.workable.com/j/D6DF9728DF)<br>**Philippines** · 3+ years |  | Dec 6 |
 | **RGA (Reinsurance Group of America)** | [VP & Actuary, Asset Liability Management](https://rgare.wd1.myworkdayjobs.com/careers/job/united-states-chesterfield-mo-rga-hq/vp---actuary--asset-liability-management_j29791)<br>**US** · listed in Chesterfield, MO · 10+ years | $198K to $294K | Dec 5 |
 | **The TJX Companies** | [Product Development Financial Planning & Analysis Manager](https://wd1.myworkdaysite.com/recruiting/tjx/tjx_external/job/framingham-ma-01701/financial-p-a-manager_req170630-1)<br>**US** · listed in Framingham, MA · 7+ years | $96K to $122K | Dec 5 |
 | **Podium Systems Private Limited** | [payroll officer](https://careerspage.io/podium-systems-private-limited/payroll-officer-po102)<br>**US** · listed in Brandenburg, KY | $27 to $33 an hour | Dec 5 |
@@ -322,7 +321,6 @@ Accountants, analysts, payroll, tax and insurance.
 | **Rescale** | [Head of Pricing and Deal Desk](https://jobs.ashbyhq.com/rescale/112b9103-2715-4085-9f14-1ad85a862533)<br>**US** · 8+ years | $200K to $253K | Dec 3 |
 | **Dropbox** | [Finance Transfo­rmation Project Manager, Order to Cash](https://jobs.dropbox.com/listing/8386763?gh_jid=8386763)<br>**Canada** · also [US (some states)](https://jobs.dropbox.com/listing/8386762?gh_jid=8386762) · 5+ years | C$102K to C$138K | Dec 3 |
 | **eMoney Advisor** | [Senior Staff Accountant - Contract](https://boards.greenhouse.io/emoneyadvisor/jobs/4522172009)<br>**Country not stated** · 5+ years · Temporary | $38 to $50 an hour | Dec 3 |
-| **PetPlace** | [Billing Specialist I](https://independencepetgroup.wd12.myworkdayjobs.com/petplace/job/pennsylvania/billing-specialist-i_jr103190)<br>**US** · 3+ years | $20 to $24 an hour | Dec 3 |
 | **Travelodge Hotels Asia** | [Finance Executive](https://travelodgehotelsasia.applytojob.com/apply/e4kUSd4aUU/Finance-Executive)<br>**Country not stated** · 3+ years |  | Dec 3 |
 | **Filigran** | [Senior Financial Operations Analyst](https://jobs.ashbyhq.com/filigran/19709708-e99a-4787-aa52-7f5a0874875c)<br>**US** · 4+ years |  | Dec 3 |
 | **Headway** | [Accounting Manager](https://jobs.ashbyhq.com/headway/edff975c-9ede-4db6-afe6-5213aeafee8e)<br>**US** · 7+ years |  | Dec 3 |
@@ -352,11 +350,11 @@ Accountants, analysts, payroll, tax and insurance.
 | **The Cancer Support Community** | [Director of Development](https://cancersupportcommunity.bamboohr.com/careers/188)<br>**US** · listed in Washington, DC · 5+ years |  | Dec 3 |
 | **Brainstack** | [Finance Analyst](https://brainstack.recruitee.com/o/finance-analyst-1)<br>**Ukraine** · 5+ years |  | Dec 3 |
 | **Thermo Fisher Scientific** | [Principal Site Payments Associate - FSP](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-india/principal-site-payments-associate---fsp_r-01378171)<br>**India** · 6+ years |  | Dec 3 |
-| **360Volt GmbH** | [Bilanzbu­chhalter\*in (m/w/d)](https://360volt-gmbh.jobs.personio.de/job/2919290)<br>**Germany** · listed in Bochum |  | Dec 3 |
 | **Dropbox** | [Finance Transfo­rmation Project Manager, FP&A, Record to Report & Internal Audit](https://jobs.dropbox.com/listing/8381093?gh_jid=8381093)<br>**Canada** · also [US (some states)](https://jobs.dropbox.com/listing/8381092?gh_jid=8381092) · 8+ years | C$128K to C$174K | Dec 3 |
 | **Fortive** | [Financial Planning & Analyst](https://fortive.eightfold.ai/careers/job/893399073456)<br>**Colombia, Mexico or Brazil** · 3+ years |  | Dec 3 |
 | **MSI** | [Claims Examiner I - MSI](https://baldwin.wd1.myworkdayjobs.com/msi/job/remote-us/claims-examiner-i---msi_jr110548)<br>**US** · 2+ years |  | Dec 3 |
 | **Binance** | [Senior Internal Auditor - QA, Methodology and Reporting Lead](https://job-boards.eu.greenhouse.io/binance/jobs/5057004101)<br>**China, Malaysia or Singapore** · 5+ years |  | Dec 3 |
+| **PetPlace** | [Billing Specialist I](https://independencepetgroup.wd12.myworkdayjobs.com/petplace/job/pennsylvania/billing-specialist-i_jr103190)<br>**US** · 3+ years | $20 to $24 an hour | Dec 3 |
 | **Ignite Visibility** | [Senior Accountant](https://ignitevisibility.acquiretm.com/job_details_clean.aspx?ID=10273)<br>**US (some time zones)** · 4+ years | $80K to $95K | Dec 3 |
 | **SafeRide Health** | [Senior Accountant](https://saferidehealth.bamboohr.com/careers/326)<br>**US** · 5+ years | $109K to $119K | Dec 2 |
 | **Coinbase** | [Analyst II, Treasury Operations](https://www.coinbase.com/careers/positions/8360494?gh_jid=8360494)<br>**US or Ireland** · 1+ years | $39 to $46 an hour | Dec 2 |
@@ -394,6 +392,7 @@ Accountants, analysts, payroll, tax and insurance.
 | **Ledgebrook** | [Underwriting Support Analyst - Late Shift (US Market)](https://www.comeet.com/jobs/ledgebrook/D9.006/underwriting-support-analyst---late-shift-us-market/D0.676)<br>**Poland** · listed in Wrocław | PLN 12K to PLN 15K a month | Dec 2 |
 | **Baltic Assist** | [Finance Associate](https://baltic-assist.talentlyft.com/jobs/finance-associate-cmy2)<br>**Poland** | €1,200 to €1,900 a month | Dec 2 |
 | **Vector Outsourcing Solutions Phils. Inc.** | [Senior Accounting Specialist \| Work from Home](https://www.careers-page.com/vector-outsourcing-solutions-phils-inc/job/5W73W583)<br>**Philippines** · 4+ years · Temporary | ₱40K to ₱50K a month | Dec 2 |
+| **360Volt GmbH** | [Bilanzbu­chhalter\*in (m/w/d)](https://360volt-gmbh.jobs.personio.de/job/2919290)<br>**Germany** · listed in Bochum |  | Dec 3 |
 | **EZCorp** | [Analista de autos\_MEX](https://ezcorp.wd12.myworkdayjobs.com/ezcorp/job/corporate-remote-mexico/analista-de-autos-mex_jr131836)<br>**Mexico** |  | Dec 3 |
 | **MultiplyMii** | [M&A Senior Associate](https://jobs.ashbyhq.com/multiplymii/9b7443c9-3f62-46f7-a6db-45cb707d9cbb)<br>**Philippines** · 3+ years |  | Dec 3 |
 | **Agilent Technologies** | [Finance Reporting, Analytics & AI Lead](https://agilent.wd5.myworkdayjobs.com/agilent_careers/job/india-remote-location-manesar/finance-reporting--analytics---ai-lead_4041030)<br>**India** · up to 25% travel · 8+ years |  | Dec 3 |
@@ -433,7 +432,6 @@ Accountants, analysts, payroll, tax and insurance.
 | **Nitrobox GmbH** | [Finance Manager / Senior Controller (m/w/d)](https://nitrobox.factorialhr.de/job_posting/finance-manager-senior-controller-m-w-d-313735)<br>**Germany** |  | Dec 2 |
 | **Allstate** | [Bodily Injury Adjuster - Represented, Moderate - CST/MST/PST (Remote)](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/remote---remote/bodily-injury-adjuster---represented--moderate---mst-pst--remote-_r37561)<br>**US** | $54K to $85K | Dec 2 |
 | **Stanford Health Care** | [Manager - Finance Functional Systems (Payroll) (Remote)](https://stanfordmedicine.wd115.myworkdayjobs.com/shc_external_career_site/job/remote---usa/manager---finance-functional-systems--payroll---remote-_r2662335)<br>**US** · 6+ years | $77 to $102 an hour | Dec 2 |
-| **Genpact** | [Front Line Manager - F&A - AP 4A](https://genpact.wd108.myworkdayjobs.com/external_careers/job/6001-genpact-pl-sp-zooo3-business-park-krakow/front-line-manager---f-a---ap-4a_jr10038577)<br>**Poland** | PLN 10K a month | Dec 2 |
 | **HSP Group** | [Senior Staff Accountant](https://boards.greenhouse.io/hspgroup/jobs/5499276008)<br>**US** · 5+ years |  | Dec 2 |
 | **Memorial Healthcare System** | [Senior Reimbur­sement Analyst - FT - Days - MHS](https://memorialhealthcare.wd1.myworkdayjobs.com/mhs_careers/job/memorial-executive-office-building/senior-reimbursement-analyst---ft---days---mhs_jr-25589-1)<br>**US** · 5+ years |  | Dec 2 |
 | **Stanford Health Care** | [Manager - Finance Functional Systems (Finance/​Accounting) (Remote)](https://stanfordmedicine.wd115.myworkdayjobs.com/shc_external_career_site/job/remote---usa/manager---finance-functional-systems--finance-accounting---remote-_r2662316)<br>**US** · 6+ years | $77 to $102 an hour | Dec 2 |

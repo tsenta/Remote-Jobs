@@ -4,7 +4,7 @@
 
 Teachers, tutors, trainers, course designers and academic advisors.
 
-**342 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
+**341 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -47,7 +47,6 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **Study.com** | [Practice Test Content Editor, Math (Contract)](https://boards.greenhouse.io/studycontractors/jobs/5520226008)<br>**India** · also [Philippines](https://boards.greenhouse.io/studycontractors/jobs/5520225008) · 3+ years · Contract |  | Dec 25 |
 | **Tempus** | [New Hire Training Program Manager - Minimal Residual Disease (MRD)](https://tempus.wd5.myworkdayjobs.com/tempus_careers/job/remote---usa/new-hire-training-program-manager---minimal-residual-disease--mrd-_jr202601400)<br>**US** · 2+ years | $120K to $150K | Dec 24 |
 | **Reed.co.uk** | [L&D Executive](https://reed.wd3.myworkdayjobs.com/reed_in_partnership_careers/job/rinp-remote-working/l-d-executive_jr10007129-1)<br>**UK** | £34K to £36K | Dec 24 |
-| **Onlea Enterprises Inc.** | [Learning Designer](https://onlea.bamboohr.com/careers/75)<br>**Canada** · Contract |  | Dec 24 |
 | **State of Georgia** | [Prov Rel Educ & Outreach Cord](https://georgia.wd5.myworkdayjobs.com/tgc/job/atlanta/prov-rel-educ---outreach-cord_jr0000009659)<br>**US** · listed in Atlanta, GA · 5+ years | $51K to $66K | Dec 23 |
 | **Magellan Health Services** | [Federal Contracting Senior Training Program Specialist, PFC - Remote](https://magellanhealth.wd5.myworkdayjobs.com/magellan_health_careers/job/united-states/federal-contracting-senior-training-program-specialist--pfc---remote_r00000071831)<br>**US** · 5+ years | $64K to $103K | Dec 23 |
 | **Interna­tional Rescue Committee** | [Career Development Specialist, NVPPA](https://theirc.wd1.myworkdayjobs.com/external_careers/job/united-states-remote/career-development-specialist--nvppa_jr00006552)<br>**US** · 1+ years | $19 to $28 an hour | Dec 23 |
@@ -57,6 +56,7 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **Centerfield** | [Sales Enablement and Training Manager](https://jobs.ashbyhq.com/centerfield/acf7d2e1-f982-40e7-a54f-8dbcd6a31277)<br>**US (some states)** · 3+ years | $90K to $100K | Dec 23 |
 | **AccessLex Institute** | [Regional Director- Bar Review Remote](https://accesslex.clearcompany.com/careers/jobs/cff37e10-cfb5-74f7-a6bb-6a8d3281d928?source=CJB-0)<br>**US (Washington, Oregon and 4 more)** · 2+ years | $90K to $95K | Dec 23 |
 | **University at Albany** | [Assistant Provost for Online and Open Education - SUNY Online and Open Education](https://albany.interviewexchange.com/jobofferdetails.jsp?JOBID=207802)<br>**US** · listed in Albany, NY · 5+ years | $120K to $130K | Dec 23 |
+| **Onlea Enterprises Inc.** | [Learning Designer](https://onlea.bamboohr.com/careers/75)<br>**Canada** · Contract |  | Dec 24 |
 | **Really Great Reading** | [Professional Learning Specialist](https://boards.greenhouse.io/reallygreatreading/jobs/4567642009)<br>**US** · 5+ years |  | Dec 23 |
 | **Nelson** | [Freelancer, Content Producer - Elementary (1-6), French-Language Schools (ELF)](https://apply.workable.com/j/FC9761956C)<br>**Canada** · listed in Ontario · Contract |  | Dec 23 |
 | **Generation** | [Global Curriculum Designer (12-month Fixed-term/​Remote)](https://generation.bamboohr.com/careers/199)<br>**Ghana** · listed in Accra · 2+ years · Temporary |  | Dec 23 |
@@ -86,9 +86,7 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **Comhard Gesellschaft für Bildung und Personalen­twicklung mbH** | [Freiberu­flicher Trainer (m/w/d) für Grundlagen SAP Success­Factors - Personalw­irtschaft (online)](https://comhard.recruitee.com/o/freiberuflicher-trainer-mwd-fur-grundlagen-sap-successfactors-personalwirtschaft-online)<br>**Germany** · Contract |  | Dec 22 |
 | **Genesis Consulting** | [SAP Concur Training Developer](https://genesisconsulting.zohorecruit.com/jobs/Careers/259185000025603001/SAP-Concur-Training-Developer)<br>**Country not stated** · 3+ years |  | Dec 22 |
 | **Ironhack** | [Student Success Manager - B2G (Remoto, España)](https://ironhackers.teamtailor.com/jobs/8934864-student-success-manager-b2g-remoto-espana)<br>**Spain** · listed in Madrid |  | Dec 22 |
-| **Signode** | [Senior IT Training & Adoption Specialist (Microsoft Dynamics 365)](https://signode.recruitee.com/o/senior-it-training-adoption-specialist-microsoft-dynamics-365)<br>**Germany** · 7+ years |  | Dec 22 |
-| **GFN GmbH** | [Dozent/​Trainer (m/w/x) für Datenschutz (geförderter Bildungs­bereich)](https://join.com/companies/gfn/17061172-dozent-trainer-m-w-x-fuer-datenschutz-gefoerderter-bildungsbereich)<br>**Germany** · Contract |  | Dec 22 |
-| **Thermo Fisher Scientific** | [Sales Training Specialist II](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-italy/sales-training-specialist-ii_r-01376869)<br>**UK or Italy** · up to 40% travel · 2+ years |  | Dec 22 |
+| **Signode** | [Senior IT Training & Adoption Specialist (Microsoft Dynamics 365)](https://signode.recruitee.com/o/senior-it-training-adoption-specialist-microsoft-dynamics-365)<br>**Country not stated** · 7+ years |  | Dec 22 |
 | **Advocate Health** | [Clinical Informatics Trainer](https://aah.wd115.myworkdayjobs.com/external/job/remote/clinical-informatics-trainer_r293349)<br>**US** · 3+ years | $31 to $46 an hour | Dec 22 |
 | **AccessLex Institute** | [Regional Director- Bar Review (Remote)](https://accesslex.clearcompany.com/careers/jobs/0249bfa8-e923-ac69-0155-c417f42d7b5d?source=CJB-0)<br>**US (Pennsylvania, New York and 2 more)** · 2+ years | $90K to $95K | Dec 22 |
 | **First American** | [Sales Trainer](https://firstam.wd1.myworkdayjobs.com/firstamericancareers/job/usa-california-remote/sales-trainer_r059948)<br>**US (California)** · 2+ years | $64K to $86K | Dec 22 |
@@ -106,6 +104,8 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **The College Board** | [Director, AP Credit and Placement Outreach](https://collegeboard.wd1.myworkdayjobs.com/cbcareers/job/remote---usa/director--ap-credit-and-placement-outreach_req003099)<br>**US** · 7+ years | $80K to $135K | Dec 21 |
 | **Inspired Education** | [Curriculum Designer - French (A Level)](https://career2.successfactors.eu/career?career_job_req_id=10624&career_ns=job_listing&company=inspireded&rcm_site_locale=en_GB)<br>**UK** · listed in London · Contract | £34K to £39K | Dec 21 |
 | **TechSoup** | [Instruc­tional Design & Production Lead (Europe, USA, Africa)](https://techsoup.applytojob.com/apply/2QixrYT4Xk/Instructional-Design-Production-Lead-Europe-USA-Africa)<br>**US** · 3+ years | PLN 9,000 to PLN 12K a month | Dec 21 |
+| **GFN GmbH** | [Dozent/​Trainer (m/w/x) für Datenschutz (geförderter Bildungs­bereich)](https://join.com/companies/gfn/17061172-dozent-trainer-m-w-x-fuer-datenschutz-gefoerderter-bildungsbereich)<br>**Germany** · Contract |  | Dec 22 |
+| **Thermo Fisher Scientific** | [Sales Training Specialist II](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-italy/sales-training-specialist-ii_r-01376869)<br>**UK or Italy** · up to 40% travel · 2+ years |  | Dec 22 |
 | **Finalsite** | [Instruc­tional Designer](https://careers.jobscore.com/careers/finalsite/jobs/instructional-designer-bc_er3qc9maQ1AwQKzbjQ_)<br>**US** · 2+ years |  | Dec 21 |
 | **Bellwether** | [Partner (with expertise in higher education and career-connected learning)](https://boards.greenhouse.io/bellwethereducationpartners/jobs/8238662003)<br>**US** · up to 30% travel |  | Dec 21 |
 | **Finalsite** | [Team Lead, Instruc­tional Design](https://careers.jobscore.com/careers/finalsite/jobs/team-lead-instructional-design-abDZHIuDvo4Bw3WiNT03HX)<br>**US** · 4+ years |  | Dec 21 |
@@ -238,16 +238,15 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **BD** | [Associate Director, Global Sales Training Execution- Technical](https://bdx.wd1.myworkdayjobs.com/external_career_site_usa/job/usa-nj---franklin-lakes/associate-director--global-sales-training-execution--technical_r-562257-1)<br>**US** · listed in Franklin Lakes, NJ · 7+ years | $168K to $269K | Dec 11 |
 | **RegEd** | [Securities/​Insurance Associate Editor](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=aa92f3b5-e9c1-43a1-85bf-a6c418e4cce7&jobId=577507)<br>**US (some states)** | $50K to $100K | Dec 11 |
 | **Inspired Education** | [Curriculum Designer (Physics A Level)](https://career2.successfactors.eu/career?career_job_req_id=11903&career_ns=job_listing&company=inspireded&rcm_site_locale=en_GB)<br>**UK** · listed in London · Contract | £34K to £39K | Dec 11 |
-| **CrowdStrike** | [Certifi­cation Exam Developer (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/certification-exam-developer--remote-_r31225)<br>**US** · 3+ years | $86K to $140K | Dec 11 |
 | **The Home Depot** | [Sr. Manager, Learning Strategy - Selling Skills](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/pennant-park-atlanta---9141/sr-manager--learning-strategy---selling-skills_req200805)<br>**US** · listed in ATLANTA, GA · 2+ years |  | Dec 11 |
 | **Pitney Bowes** | [Learning & Development Instructor (Remote in US)](https://pitneybowes.wd1.myworkdayjobs.com/pbcareers/job/us-il-remote/learning---development-instructor--remote-in-us-_r22773)<br>**US** · 5+ years |  | Dec 11 |
 | **D2 Government Solutions** | [Lead Instruc­tional Systems Designer/​Curriculum Lead](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69a5b2f45019a73c22ee405ea&id=8a7887a1a2397e2501a26691df105677)<br>**Country not stated** · 7+ years |  | Dec 11 |
 | **Business Financial Group** | [Lead Instructor - U.S. Enrolled Agent (EA) Exam Preparation](https://businessfinancialgroup.zohorecruit.com/jobs/Careers/44488000015668020/Lead-Instructor-US-Enrolled-Agent-EA-Exam-Preparation)<br>**India** · 3+ years |  | Dec 11 |
 | **Accenture** | [Associate Manager- Career Services](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/bengaluru/associate-manager--career-services_15015053)<br>**India** · listed in Bengaluru · 12+ years |  | Dec 11 |
 | **Walls to Home Interiors** | [Training & Development Manager - Interior Design - Remote](https://wallstohomeinteriors.zohorecruit.com/jobs/Careers/807736000001923058/Training-Development-Manager-Interior-Design-Remote)<br>**Country not stated** · 3+ years |  | Dec 11 |
-| **CrowdStrike** | [Curriculum Developer (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/curriculum-developer--remote-_r31224)<br>**US** | $86K to $140K | Dec 11 |
 | **Stride** | [High School Academic Adminis­trator](https://strideinc.wd1.myworkdayjobs.com/sk/job/us---fl---remote/high-school-academic-administrator_jr117187)<br>**US (Florida)** · 5+ years |  | Dec 11 |
 | **D2 Government Solutions** | [Deputy Instruc­tional Systems Designer/​Course Production Lead](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69a5b2f45019a73c22ee405ea&id=8a78879ea2397f4701a26597043b0f54)<br>**Country not stated** · 5+ years |  | Dec 11 |
+| **CrowdStrike** | [Certifi­cation Exam Developer (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/certification-exam-developer--remote-_r31225)<br>**US** · 3+ years | $86K to $140K | Dec 11 |
 | **SOCi** | [Senior Customer Education Delivery Manager](https://boards.greenhouse.io/soci/jobs/6288721004)<br>**US or Canada** · 4+ years | $91K to $130K | Dec 10 |
 | **Johnson & Johnson** | [Sales Training Manager - Remote US](https://jj.wd5.myworkdayjobs.com/jj/job/irvine-california-united-states-of-america/sales-training-manager--product-education---remote-us_r-115148-1)<br>**US** · up to 25% travel · 6+ years | $105K to $182K | Dec 10 |
 | **Northrop Grumman** | [Principal / Sr Principal Technical Trainer (Instruc­tional Systems Designer)](https://ngc.eightfold.ai/careers/job/1340075684121)<br>**US** · up to 25% travel · 5+ years | $81K to $151K | Dec 10 |
@@ -262,6 +261,7 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **JoVE** | [Lead Content Producer - Business Skills](https://apply.workable.com/j/1CB9B6C282)<br>**India** · 10+ years |  | Dec 10 |
 | **Chaosology** | [Online IGCSE Economics Instructor (Grade 8)](https://chaosology.zohorecruit.com/jobs/Careers/569149000016375034/Online-IGCSE-Economics-Instructor-Grade-8)<br>**Country not stated** · 1+ years |  | Dec 10 |
 | **Uniathena** | [Learning Facilitator - Management Programs](https://uniathena.keka.com/careers/jobdetails/100012)<br>**Country not stated** |  | Dec 10 |
+| **CrowdStrike** | [Curriculum Developer (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/curriculum-developer--remote-_r31224)<br>**US** | $86K to $140K | Dec 11 |
 | **Correlation One** | [Lead Instructor: Foundational Digital Skills (Somali speaking)](https://boards.greenhouse.io/correlationone/jobs/6288355004)<br>**Country not stated** · 3+ years |  | Dec 10 |
 | **Grand Canyon Education** | [Field Clinical Counselor - ABSN - Grand Canyon University - Remote](https://gcu.wd1.myworkdayjobs.com/gce/job/phoenix-az/field-clinical-counselor---absn---grand-canyon-university---remote_r000070080-1)<br>**US, near Phoenix** | $43K | Dec 9 |
 | **Cornerstone OnDemand** | [Director, Customer Enablement](https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/11951?c=cornerstone)<br>**US** · 12+ years | $154K to $246K | Dec 9 |
@@ -338,7 +338,6 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **Lone Wolf Real Estate Technologies** | [Learning Content Developer](https://jobs.lever.co/lwolf/786bc3f7-9b63-42e4-a433-cdbb00176df9)<br>**US or Canada** · 2+ years | $60K to $68K | Dec 3 |
 | **Eastern Kentucky University** | [Director, WEKU News & Managing Editor](https://careers.pageuppeople.com/1094/cw/en-us/job/497900)<br>**Country not stated** · 3+ years |  | Dec 3 |
 | **Red Clay Consulting** | [Manager, Organiz­ational Readiness](https://redclayconsulting.applytojob.com/apply/aWASEEwYUn/Manager-Organizational-Readiness)<br>**Country not stated** · 10+ years |  | Dec 3 |
-| **Karriere Tutor GmbH** | [Freiber­ufliche Lehrkraft (m/w/d) für Vertretung im Professional Agile Leadership Kurs](https://karrieretutor-de.jobs.personio.de/job/2919293)<br>**Germany** |  | Dec 3 |
 | **Made for Math** | [PH Math Teacher/​Specialist (7th-8th Grade, Pre-Algebra)](https://madeformath.zohorecruit.com/jobs/Careers/754860000005801037/PH-Math-TeacherSpecialist-7th-8th-Grade-Pre-Algebra)<br>**Country not stated** · 3+ years | ₱48K a month | Dec 2 |
 | **Campus** | [Medical Billing and Coding Teaching Assistant](https://jobs.ashbyhq.com/campus/cdda9642-ba6d-43fc-9fe6-61a00c242223)<br>**US** | $1,185 to $2,000 a week | Dec 2 |
 | **Catalyst Education** | [Faculty Success Manager (FSM) - Catalyst Education](https://catalysteducation.applytojob.com/apply/VFujL860w7/Faculty-Success-Manager-FSM-Catalyst-Education)<br>**US** | $70K | Dec 2 |
@@ -347,12 +346,12 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **CentralReach** | [Content Developer](https://boards.greenhouse.io/centralreach/jobs/4529473009)<br>**US** · 5+ years | $95K to $110K | Dec 2 |
 | **Anne Arundel Community College** | [Director, Office of Sponsored Programs](https://careers.pageuppeople.com/1129/cw/en-us/job/493296)<br>**US (some states)** · listed in Arnold, MD · 2+ years | $91K to $113K | Dec 2 |
 | **Inspired Education** | [Curriculum Designer - Computer Science](https://career2.successfactors.eu/career?career_job_req_id=10661&career_ns=job_listing&company=inspireded&rcm_site_locale=en_GB)<br>**UK** · listed in London · Contract | £34K to £39K | Dec 2 |
+| **Karriere Tutor GmbH** | [Freiber­ufliche Lehrkraft (m/w/d) für Vertretung im Professional Agile Leadership Kurs](https://karrieretutor-de.jobs.personio.de/job/2919293)<br>**Germany** |  | Dec 3 |
 | **GXO Logistics** | [Director, Learning and Development](https://jobs.gxo.com/job/Remote-Director%2C-Learning-and-Development-NC-99999/1455373400)<br>**US (North Carolina)** · up to 30% travel · 7+ years |  | Dec 2 |
 | **University of Cincinnati Technology Accelerator for...** | [Assistant, Associate Professor - Educator; College of Allied Health Science, SLP Doctorate Program](https://career8.successfactors.com/career?career_job_req_id=104768&career_ns=job_listing&company=UCPROD&rcm_site_locale=en_US)<br>**US** · listed in Cincinnati, OH |  | Dec 2 |
 | **Embry-Riddle Aeronautical University** | [Tenure Track Assistant/​Associate Professor, Aviation Strategic Management, Worldwide Campus (Remote Role)](https://embryriddle.wd1.myworkdayjobs.com/external/job/remote---united-states/tenure-track-assistant-associate-professor--aviation-strategic-management--worldwide-campus--remote-role-_r312405)<br>**US** |  | Dec 2 |
 | **ACU Online** | [CGPS, Dean](https://acu.wd108.myworkdayjobs.com/acucareers/job/dallas-texas/cgps--dean_jr101408)<br>**US** · listed in Dallas, TX · 5+ years |  | Dec 2 |
 | **Danbury Public Schools** | [WERACE Physical Education Instructor (Remote)](https://www.applitrack.com/danbury/onlineapp/jobpostings/view.asp?AppliTrackJobId=7387)<br>**US** · Contract |  | Dec 2 |
 | **Kodland** | [Poland \| Trial Class Manager](https://kodland.recruitee.com/o/poland-trial-class-manager)<br>**Poland** · Contract |  | Dec 2 |
-| **Swimlane** | [Senior Technical Trainer](https://ats.rippling.com/swimlane/jobs/52f00be6-01d5-4963-b83d-48c88b949c5a)<br>**India** · 7+ years |  | Dec 2 |
 
 [Back to all remote jobs](../README.md)

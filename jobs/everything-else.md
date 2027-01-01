@@ -4,7 +4,7 @@
 
 IT, consulting, engineering outside software, research, writing and more.
 
-**2,822 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 3.
+**2,817 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 3.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -107,9 +107,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Licitar Digital** | [Desenvo­lvedor​(a) Pleno a Sênior](https://licitar-digital.factorialhr.com.br/job_posting/desenvolvedor-a-pleno-a-senior-336139)<br>**Country not stated** |  | Dec 30 |
 | **Information Design One AG** | [Produkt­manager (m/w/d) Aviation Reporting](https://id1.jobs.personio.de/job/2916547)<br>**Germany** · listed in Frankfurt · 4+ years |  | Dec 30 |
 | **Accenture** | [Bid Management Manager](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/hyderabad/bid-management-manager_14940305)<br>**India** · listed in Hyderabad · 12+ years |  | Dec 30 |
-| **Nature Heart NEM GmbH** | [Shopify Front- und Backend-Entwickler](https://nature-heart.factorialhr.de/job_posting/shopify-front-und-backend-entwickler-322121)<br>**Country not stated** |  | Dec 30 |
-| **Sun King** | [SDE3 - Quality (Enterprise Products)](https://sunking.pinpointhq.com/en/postings/bc25c6df-54f9-4120-9075-a7bc24d5a78e)<br>**India** · 6+ years |  | Dec 30 |
-| **TOPPAN Packaging** | [Artworker (Japanese Speaking)](https://toppan.wd108.myworkdayjobs.com/toppan-packaging/job/sgp---singapore-trident---k138/artworker--japanese-speaking-_jr-201207)<br>**Singapore** |  | Dec 30 |
 | **CSAA Insurance Group** | [Senior Manager, Commercial Product Development and Innovation - Remote](https://aaaie.wd1.myworkdayjobs.com/csaacareers/job/arizona---home-teleworkers/senior-manager--commercial-product-development-and-innovation---remote_r8173)<br>**US** · 10+ years | $160K to $214K | Dec 30 |
 | **UnitedHealth Group** | [Senior Healthcare Economics Consultant - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2404144&lang=en)<br>**US** · 3+ years | $92K to $164K | Dec 30 |
 | **DEPT** | [Associate Director, Art Direction (ABM) - US Remote](https://boards.greenhouse.io/dept/jobs/8522285)<br>**US** · 5+ years | $123K to $150K | Dec 30 |
@@ -118,7 +115,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Xcelerate Solutions** | [ITSM/​Operations Lead - Secret (Remote)](https://xceleratesolutions.ttcportals.com/jobs/18612041)<br>**US** · 2+ years |  | Dec 30 |
 | **Glassworks London** | [AI IMAGERY & PRODUCTION SYSTEMS LEAD](https://apply.clearcompany.com/glassworkslondon?jobId=2f2e07d4-c064-d102-a997-ec06786c4f9e)<br>**India** |  | Dec 30 |
 | **Information Design One AG** | [Produkt­manager Go-to-Market (m/w/d)](https://id1.jobs.personio.de/job/2916515)<br>**Germany** · listed in Frankfurt · 3+ years |  | Dec 30 |
-| **TOPPAN Packaging** | [Artworker](https://toppan.wd108.myworkdayjobs.com/toppan-packaging/job/sgp---singapore-trident---k138/artworker_jr-201208)<br>**Singapore** |  | Dec 30 |
 | **UnitedHealth Group** | [Sr. Telecommu­nications Analyst - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2408717&lang=en)<br>**US** · 6+ years | $73K to $130K | Dec 30 |
 | **DEPT** | [Principal, Visual Design (Enterprise B2B) - US Remote](https://boards.greenhouse.io/dept/jobs/8522282)<br>**US** · 5+ years | $96K to $130K | Dec 30 |
 | **Leidos** | [Mechanical Sr. Designer](https://leidos.wd5.myworkdayjobs.com/external/job/remote-us/mechanical-sr-designer_r-00200001)<br>**US** · 10+ years | $61K to $110K | Dec 30 |
@@ -160,7 +156,9 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Blue Cross** | [Prospect Research and Resource Officer](https://bluecross.pinpointhq.com/en/postings/0a4418eb-4ccf-43ea-8a34-336a7ca2db07)<br>**UK** | £30K to £33K | Dec 29 |
 | **Cloud Software Group** | [Principal Security Technology Strategist](https://tibco.wd5.myworkdayjobs.com/cloud_software_group/job/san-ramon-ca/principal-security-technology-strategist_r104764-1)<br>**US** · 5+ years | $208K to $312K | Dec 29 |
 | **GFT** | [Transmission Line Engineer](https://gftinc.wd5.myworkdayjobs.com/gft_careers/job/monroeville-pa/transmission-line-engineer_jr-292)<br>**US** · listed in Monroeville, PA and 5 more · 4+ years | $90K to $125K | Dec 29 |
-| **The Whiteam** | [Analista Programador/​a Senior - Remoto (España) - Sector Bancario](https://careers.twtspain.com/jobs/8950406-analista-programador-a-senior-remoto-espana-sector-bancario)<br>**Spain** · 5+ years | €28K to €30K | Dec 29 |
+| **Nature Heart NEM GmbH** | [Shopify Front- und Backend-Entwickler](https://nature-heart.factorialhr.de/job_posting/shopify-front-und-backend-entwickler-322121)<br>**Country not stated** |  | Dec 30 |
+| **Sun King** | [SDE3 - Quality (Enterprise Products)](https://sunking.pinpointhq.com/en/postings/bc25c6df-54f9-4120-9075-a7bc24d5a78e)<br>**India** · 6+ years |  | Dec 30 |
+| **TOPPAN Packaging** | [Artworker (Japanese Speaking)](https://toppan.wd108.myworkdayjobs.com/toppan-packaging/job/sgp---singapore-trident---k138/artworker--japanese-speaking-_jr-201207)<br>**Singapore** |  | Dec 30 |
 | **Sun Pharmac­eutical Industries Ltd** | [Data Coordinator](https://career44.sapsf.com/career?career_job_req_id=66357&career_ns=job_listing&company=sunpharma&rcm_site_locale=en_GB)<br>**India** · 5+ years |  | Dec 30 |
 | **RWS TrainAI** | [Generative Audio Evaluation - Hongkong Accent English](https://jobs.lever.co/rws/df288a0d-0b79-43b4-92b0-015bacffbf87)<br>**China or Hong Kong** · Contract |  | Dec 30 |
 | **Travel Incorporated** | [Travel Consultant - Senior](https://jobs.dayforcehcm.com/en-US/travelinc/CANDIDATEPORTAL/jobs/2511)<br>**US (some states)** · listed in Duluth, GA · 3+ years |  | Dec 30 |
@@ -208,6 +206,7 @@ IT, consulting, engineering outside software, research, writing and more.
 | **VIATechnik** | [Senior VDC Manager, M&P](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731408)<br>**US** | $118K to $139K | Dec 29 |
 | **NielsenIQ** | [Client Manager](https://jobs.smartrecruiters.com/NielsenIQ/744000169277204)<br>**US** · listed in Cincinnati, OH · 5+ years | $84K to $95K | Dec 29 |
 | **VivSoft Technologies** | [Configu­ration and Data Manager](https://vivsofttechnologiesfa.applytojob.com/apply/vuOkeVFbta/Configuration-And-Data-Manager)<br>**US** · 3+ years | $110K to $120K | Dec 29 |
+| **TOPPAN Packaging** | [Artworker](https://toppan.wd108.myworkdayjobs.com/toppan-packaging/job/sgp---singapore-trident---k138/artworker_jr-201208)<br>**Singapore** |  | Dec 30 |
 | **Cyberdata Technologies, Inc.** | [Color Team Reviewer](https://recruit.hirebridge.com/v3/application/AppLink.aspx?cid=7990&jid=740102)<br>**US** · 5+ years · Contract |  | Dec 29 |
 | **Improvado** | [Forward Deployed Marketing Engineer](https://improvado.applytojob.com/apply/EiL9Os8lxO/Forward-Deployed-Marketing-Engineer)<br>**Country not stated** · 4+ years |  | Dec 29 |
 | **WSP** | [Senior Transmission Line Engineer (South Central) - Remote](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/101932)<br>**US** · listed in Houston, TX · 10+ years |  | Dec 29 |
@@ -232,6 +231,7 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Accenture** | [Gerente e Consultor (a) - FSCM](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/pernambuco---recife/consultores-sap-co-fscm-tdf-trm-mastersaf-onesource-tax_r00335657)<br>**Brazil** · listed in Recife |  | Dec 29 |
 | **Accenture** | [Consultor(a) COUPA Funcional](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/pernambuco---recife/pessoas-consultoras-coupa_r00253071)<br>**Brazil** · listed in Recife |  | Dec 29 |
 | **Accenture** | [Consultor(a) SAP TM](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/pernambuco---recife/pessoa-consultora---sap-tm_r00253075)<br>**Brazil** · listed in Recife |  | Dec 29 |
+| **The Whiteam** | [Analista Programador/​a Senior - Remoto (España) - Sector Bancario](https://careers.twtspain.com/jobs/8950406-analista-programador-a-senior-remoto-espana-sector-bancario)<br>**Spain** · 5+ years | €28K to €30K | Dec 29 |
 | **Censeo Consulting Group** | [Contract Specialist - Federal Contracting](https://censeo.applytojob.com/apply/UehbKJYWeA/Contract-Specialist-Federal-Contracting)<br>**Country not stated** | $85K to $130K | Dec 29 |
 | **Powerpr­ozesse** | [🇩🇪 IT-Systemadmi­nistrator (m/w/d) - 100% Remote](https://powerprozesse.recruitee.com/o/it-systemadministrator-mwd-100-remote-2)<br>**Germany** | €4,000 a month | Dec 28 |
 | **nVent** | [Configu­ration HR Technology Sr. Analyst - Compensation & Benefits](https://nvent.wd5.myworkdayjobs.com/nvent/job/st-louis-park-mn-us/configuration-hr-technology-sr-analyst---compensation---benefits_r24973-1)<br>**US** · listed in St Louis Park, MN · 7+ years | $105K to $234K | Dec 28 |
@@ -308,7 +308,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Ciklum** | [Support Engineer](https://ialmme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5451)<br>**Ukraine** · 2+ years |  | Dec 28 |
 | **Ibertech** | [Arquitecto seguridad Workplace](https://ibertech.zohorecruit.eu/jobs/Careers/1000000012061037/Arquitecto-seguridad-Workplace)<br>**Spain** · 5+ years · Contract |  | Dec 28 |
 | **neo Kanzlei** | [Prozesssp­ezialist DATEV & Digitali­sierung (m/w/d)](https://neokanzlei.recruitee.com/o/prozessspezialist-datev-digitalisierung-mwd)<br>**Germany** |  | Dec 28 |
-| **TECDATA ENGINEERING** | [Especialista IAM / Autorización y Seguridad de Agentes de IA](https://job.tecdata.es/jobs/8947520-especialista-iam-autorizacion-y-seguridad-de-agentes-de-ia)<br>**Country not stated** |  | Dec 28 |
 | **Powerpr­ozesse** | [🇩🇪 Softwaree­ntwickler für Datenmi­gration und Kunden-Onboarding (100% Remote) - Deutsch fließend](https://powerprozesse.recruitee.com/o/softwareentwickler-fur-datenmigration-und-kunden-onboarding-100-remote-deutsch-flieend-2)<br>**Romania, Tunisia, Morocco and 15 more** | $1,500 to $3,000 a month | Dec 28 |
 | **nVent** | [Configu­ration HR Technology Sr Analyst - PATT](https://nvent.wd5.myworkdayjobs.com/nvent/job/st-louis-park-mn-us/configuration-hr-technology-sr-analyst---patt_r24974)<br>**US** · listed in St Louis Park, MN · 7+ years | $105K to $234K | Dec 28 |
 | **Sargent & Lundy** | [Senior Mechanical Designer 1 - Nuclear Power](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote-va/senior-mechanical-designer-1---nuclear-power_jr-2026-27477-1)<br>**US (Virginia)** · also [US](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/senior-mechanical-designer-1---nuclear-power_jr-2026-27477-1) · 10+ years | $78K to $119K | Dec 28 |
@@ -323,6 +322,7 @@ IT, consulting, engineering outside software, research, writing and more.
 | **TD Bank** | [Project Mgr II (US)](https://td.wd3.myworkdayjobs.com/td_bank_careers/job/greenville-north-carolina/project-mgr-ii--us-_r_1528539)<br>**US** · listed in Greenville, NC · 5+ years | $115K to $173K | Dec 28 |
 | **CVS Health** | [Senior Manager , Security Operations Center ( SOC )](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/work-at-home-massachusetts/senior-manager---security-operations-center---soc--_r1118315)<br>**US (Massach­usetts)** · listed in Atlanta, GA · 7+ years | $107K to $284K | Dec 27 |
 | **NN Group** | [Security Officer](https://nngroup.wd3.myworkdayjobs.com/wdexternal/job/the-hague/security-officer_req2709833)<br>**Netherlands** · listed in The Hague | €5,933 to €7,910 a month | Dec 27 |
+| **TECDATA ENGINEERING** | [Especialista IAM / Autorización y Seguridad de Agentes de IA](https://job.tecdata.es/jobs/8947520-especialista-iam-autorizacion-y-seguridad-de-agentes-de-ia)<br>**Country not stated** |  | Dec 28 |
 | **Right Hook Digital** | [Visual Designer (Paid Social Ads)](https://apply.workable.com/j/9F61CA158E)<br>**Philippines, Vietnam or Indonesia** · 1+ years |  | Dec 28 |
 | **Commvault** | [Impleme­ntation Specialist, Professional Services](https://boards.greenhouse.io/commvault/jobs/5517071008)<br>**Australia** · 5+ years |  | Dec 28 |
 | **Hays Electrical Services** | [Electrical Estimator - Industrial](https://hayselectricalservices.applytojob.com/apply/hbLYjhY0X7/Electrical-Estimator-Industrial)<br>**Country not stated** · 3+ years |  | Dec 27 |
@@ -414,9 +414,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Welocalize, Inc.** | [English to Traditional Chinese (Taiwan) UI & Marketing Linguist](https://jobs.lever.co/weloglobal/c9f57359-5cc5-4ebd-9ee9-a6749041a456)<br>**Taiwan** · 2+ years · Contract |  | Dec 24 |
 | **K&A Engineering Consulting** | [Saudi Arabia HVDC (Open Roster)](https://apply.clearcompany.com/kaengineering?jobId=7cfbb084-eb8b-f499-a118-030ebf8e7426)<br>**Saudi Arabia** · 8+ years |  | Dec 24 |
 | **TransPerfect** | [Japanese to Indonesian Gaming Translator](https://tgs.recruitee.com/o/japanese-to-indonesian-gaming-translator)<br>**Country not stated** · 2+ years |  | Dec 24 |
-| **Rounds** | [Product Engineer (Mobile)](https://www.comeet.com/jobs/rounds/59.005/product-engineer-mobile/27.778)<br>**Ukraine** · 5+ years |  | Dec 24 |
-| **Information Services Group** | [Senior consultant / Consulting Manager](https://jobs.jobvite.com/isg-one/job/oKbgBfww)<br>**India** · listed in Bengaluru · 10+ years |  | Dec 24 |
-| **Parexel** | [Feasibility Specialist (Korean Speaker) - FSP (Contractor)](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/australia-north-ryde-remote/feasibility-specialist--korean-speaker----fsp--contractor-_r0000049005-1)<br>**Australia** · listed in North Ryde |  | Dec 24 |
 | **Comfrt** | [Apparel Technical Designer - Denim](https://boards.greenhouse.io/comfrt/jobs/4568787009)<br>**US** · 8+ years | $90K to $130K | Dec 24 |
 | **Leidos** | [Operations Subject Matter Expert (Senior)](https://leidos.wd5.myworkdayjobs.com/external/job/6314-remoteteleworker-us/operations-subject-matter-expert--senior-_r-00199938)<br>**US** · 6+ years | $90K to $162K | Dec 24 |
 | **Sargent & Lundy** | [Senior Electrical Wiring Designer 1 - Nuclear Power](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/senior-electrical-wiring-designer-1---nuclear-power_jr-2026-28887)<br>**US** · 10+ years | $78K to $119K | Dec 24 |
@@ -529,9 +526,11 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Elevate Aircraft Seating** | [Stress Engineer III (Remote)](https://elevateseats.clearcompany.com/careers/jobs/99840bd0-2d3a-b971-9a06-50f6c724b280?source=CJB-0)<br>**US** | $100K to $130K | Dec 23 |
 | **Tomorrow Together Action** | [Senior Political Director or Chief Political Officer](https://jobs.gusto.com/postings/tomorrow-together-action-senior-political-director-or-chief-political-officer-db7ca932-e6df-4cc7-9966-98b036daf4ad)<br>**US** | $160K to $240K | Dec 23 |
 | **Baltic Assist** | [Civil/​Infrast­ructure Engineer (Various Seniorities)](https://baltic-assist.talentlyft.com/jobs/civilinfrastructure-engineer-various-seniorities-cmPG)<br>**Lithuania or Poland** · 1+ years | €2,100 a month | Dec 23 |
-| **BCD Travel** | [Senior Travel Consultant](https://career2.successfactors.eu/career?career_job_req_id=10652&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**UK, France, Germany and 2 more** · also [US](https://career2.successfactors.eu/career?career_job_req_id=11118&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US), [Canada](https://career2.successfactors.eu/career?career_job_req_id=10982&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US), [Spain, Belgium, France and 1 more](https://career2.successfactors.eu/career?career_job_req_id=10950&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US) | €25K to €52K | Dec 23 |
 | **Filigran** | [Senior Creative Manager - US](https://jobs.ashbyhq.com/filigran/858ca170-95f1-4dea-89ce-33c1f56883ee)<br>**US** · 10+ years | $160K to $180K | Dec 23 |
 | **FYUL** | [Senior Digital Designer, FYUL Brand](https://careers.fyul.com/jobs/8939110-senior-digital-designer-fyul-brand)<br>**Europe** · 4+ years | €2,900 to €3,300 a month | Dec 23 |
+| **Rounds** | [Product Engineer (Mobile)](https://www.comeet.com/jobs/rounds/59.005/product-engineer-mobile/27.778)<br>**Europe** · 5+ years |  | Dec 24 |
+| **Information Services Group** | [Senior consultant / Consulting Manager](https://jobs.jobvite.com/isg-one/job/oKbgBfww)<br>**India** · listed in Bengaluru · 10+ years |  | Dec 24 |
+| **Parexel** | [Feasibility Specialist (Korean Speaker) - FSP (Contractor)](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/australia-north-ryde-remote/feasibility-specialist--korean-speaker----fsp--contractor-_r0000049005-1)<br>**Australia** · listed in North Ryde |  | Dec 24 |
 | **Ignition** | [Senior Manager, Global IT & Security](https://jobs.ashbyhq.com/ignition/6e71e173-39cf-43d8-b621-3f17d21c4a84)<br>**Philippines** · 8+ years |  | Dec 24 |
 | **Syneos Health** | [Sr Biostati­stician - Shanghai (Oncology)](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/chn-remote/sr-biostatistician---shanghai--oncology-_25116007)<br>**China** |  | Dec 23 |
 | **More Perfect Union** | [Business Reporter](https://ats.rippling.com/more-perfect-union-action/jobs/3015ed73-ed2c-49d4-ac99-f794bf81547b)<br>**US** |  | Dec 23 |
@@ -543,7 +542,7 @@ IT, consulting, engineering outside software, research, writing and more.
 | **NTT DATA** | [Desenvo­lvedor Camunda Sênior](https://www.geekhunter.com/pt/ntt-data/jobs/desenvolvedor-camunda-senior-2)<br>**Country not stated** · 5+ years |  | Dec 23 |
 | **Modernizing Medicine** | [Business Consultant](https://modmed.wd501.myworkdayjobs.com/modmed12/job/remote---usa/business-consultant_r5464)<br>**US** · 4+ years |  | Dec 23 |
 | **Dark Horse Consulting Group** | [Senior Consultant, Viral Vector CMC](https://apply.clearcompany.com/darkhorseconsultinggroup?jobId=7da63522-816d-32ad-102a-27622489bdde)<br>**US** · listed in Massach­usetts and 5 more · 8+ years |  | Dec 23 |
-| **Yole Group** | [Senior Technology & Market Analyst - Semicon­ductor Materials](https://yole.zohorecruit.eu/jobs/Careers/37755000011395094/Senior-Technology-Market-Analyst-Semiconductor-Materials)<br>**Country not stated** |  | Dec 23 |
+| **Yole Group** | [Senior Technology & Market Analyst - Semicon­ductor Materials](https://yole.zohorecruit.eu/jobs/Careers/37755000011395094/Senior-Technology-Market-Analyst-Semiconductor-Materials)<br>**Anywhere** |  | Dec 23 |
 | **Drug Hunter** | [Head of Scientific Data & Informatics](https://apply.workable.com/j/F170FD065A)<br>**US** · 12+ years |  | Dec 23 |
 | **GitLab** | [Manager, Support Engineering (EMEA)](https://boards.greenhouse.io/gitlab/jobs/8995871002)<br>**UK** |  | Dec 23 |
 | **AI/R** | [AI Agents AI Strategist \| Specialist (Remote)](https://aircompany.gupy.io/jobs/13074191)<br>**Brazil** |  | Dec 23 |
@@ -559,10 +558,10 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Ameritas** | [Associate Actuary - Experience Studies](https://myjobs.adp.com/ameritasexternal/cx/job-details?reqId=5001244871806)<br>**US** · 4+ years |  | Dec 23 |
 | **Vantage Point** | [Transmission Engineering Lead (PE) - Remote](https://vantage-point-solutions-inc.breezy.hr/p/44566469956e-transmission-engineering-lead-pe-remote)<br>**US** · 10+ years |  | Dec 23 |
 | **Darkroom** | [Lead Designer](https://jobs.ashbyhq.com/darkroom/bbe22b0f-3358-474f-befb-83b9645c5b99)<br>**Brazil, Argentina, Colombia and 2 more** · 3+ years |  | Dec 23 |
-| **Ekkiden** | [Customer MDM Expert (H/M/X)](https://ekkiden.recruitee.com/o/customer-mdm-expert-hmx)<br>**Spain** · Temporary |  | Dec 23 |
+| **Ekkiden** | [Customer MDM Expert (H/M/X)](https://ekkiden.recruitee.com/o/customer-mdm-expert-hmx)<br>**Europe** · Temporary |  | Dec 23 |
 | **Frontline Insurance** | [Catastrophe Property Claims Adjuster](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5b8f22a5-62c6-48a6-83a1-05524c5316bc&jobId=972898)<br>**US** · 3+ years |  | Dec 23 |
 | **Direct Travel** | [Security Operations Manager](https://myjobs.adp.com/directtravelcanada/cx/job-details?reqId=5001244683206)<br>**Canada** · 5+ years |  | Dec 23 |
-| **Generation** | [Global Curriculum Professions Researcher (12-month Fixed-term/​Remote)](https://generation.bamboohr.com/careers/200)<br>**Colombia** · 2+ years · Temporary |  | Dec 23 |
+| **Generation** | [Global Curriculum Professions Researcher (12-month Fixed-term/​Remote)](https://generation.bamboohr.com/careers/200)<br>**Colombia** · listed in Bogota · 2+ years · Temporary |  | Dec 23 |
 | **ClimateMind** | [Praktikum: Applied Psychology, Research & Consulting (m/w/d)](https://join.com/companies/climatemind/17066870-sinnstiftendes-praktikum-im-bereich-klimapsychologie)<br>**Germany** · Contract |  | Dec 23 |
 | **Raymond James Financial** | [Practice Management Consultant](https://raymondjames.wd1.myworkdayjobs.com/raymondjamescareers/job/remote-texas---united-states/practice-management-consultant_r-0014373-1)<br>**US (Texas)** · 5+ years |  | Dec 23 |
 | **Cuattro Live & Digital** | [Diretor(a) de Arte Pleno \| Off-line e On-line \| HP \| Home Office](https://cuattro.gupy.io/jobs/13055720)<br>**Brazil** · Contract |  | Dec 23 |
@@ -575,7 +574,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **UNESCO** | [Consultoría senior para la revisión y análisis del currículum escolar de Haití](https://career2.successfactors.eu/career?career_job_req_id=24619&career_ns=job_listing&company=unesco&rcm_site_locale=en_GB)<br>**Chile** · listed in Santiago · Contract |  | Dec 23 |
 | **Serco** | [Advanced Electronic Warfare SME - Nevada Remote](https://careers.serco-na.com/us/en/job/SUPSUAUS36733EXTERNALENUS)<br>**US (Nevada)** · up to 25% travel · 15+ years |  | Dec 23 |
 | **homewise GmbH** | [VibeCoder (m/w/d) zur redakti­onellen Bearbeitung Februar 2027](https://homewise.zohorecruit.com/jobs/Careers/781174000006819912/VibeCoder-mwd-zur-redaktionellen-Bearbeitung-Februar-2027)<br>**Country not stated** |  | Dec 23 |
-| **PAREXEL** | [Regulatory Affairs Consultant, Biologics- CMC Post Approval Variations](https://wd1.myworkdaysite.com/recruiting/parexel/parexel_external_careers/job/india-bengaluru-remote/regulatory-affairs-consultant--biologics--cmc-post-approval-variations_r0000048572)<br>**India** · 8+ years |  | Dec 23 |
 | **HOFFMANN-LEICHTER Ingenieurg­esellschaf­t mbH** | [Projekti­ngenieur Straßen­entwurf (w/m/d) \| Remote](https://treysta.softgarden.io/job/66110223/Projektingenieur-Stra%C3%9Fenentwurf-w-m-d-Remote?l=de)<br>**Germany** · 3+ years |  | Dec 23 |
 | **ROE Dental Laboratory** | [CAD Denture Designer (Remote)](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66c5073a7016c8bf8cc522963&id=8a78859ea2397f1201a2a33e9ca31c89)<br>**US** · listed in Independence, OH · 1+ years |  | Dec 23 |
 | **Trafilea** | [Shopify Expert](https://trafilea.recruitee.com/o/shopify-expert)<br>**Argentina, Brazil or Chile** |  | Dec 23 |
@@ -590,7 +588,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Booksy** | [Pricing & Monetisation Strategy Manager (m/f/d)](https://apply.workable.com/j/273A8AE47D)<br>**UK or Poland** · 5+ years |  | Dec 23 |
 | **ControlPlane** | [Principal Consultant - Supply Chain Security](https://job-boards.eu.greenhouse.io/controlplane/jobs/5087839101)<br>**EU** |  | Dec 23 |
 | **Fiserv** | [Technical Consultant](https://fiserv.wd5.myworkdayjobs.com/ext/job/remote-taiwan/technical-consultant_r-10363287)<br>**Taiwan** · 10+ years |  | Dec 23 |
-| **Digital­agentur 1** | [DATEV-Berater / DATEV-Support (m/w/d) - 100 % Homeoffice, deutschl­andweit in Vollzeit](https://karriere.digitalagentur1.de/o/datev-berater-datev-support-mwd-100-homeoffice-deutschlandweit-in-vollzeit-6)<br>**Europe** |  | Dec 23 |
 | **CauseMic** | [Salesforce Practice Lead](https://jobs.gusto.com/postings/causemic-llc-salesforce-practice-lead-c3ca2b1a-373e-46fd-b61b-25e5ca20c099)<br>**US** · 5+ years | $118K to $130K | Dec 23 |
 | **Knobelsdorff (KE)** | [Lead SCADA Engineer- Ignition / Data Centers](https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/6523D734AA0B6FF624DF2EA2D34E9FCA/jobs/18676)<br>**US** · 7+ years | $151K to $164K | Dec 23 |
 | **Rocky Mountain Institute** | [Senior Associate, Embodied Carbon - Buildings Program](https://rockymountain.wd1.myworkdayjobs.com/rmi/job/remote---us/senior-associate--embodied-carbon---buildings-program_r-101679-1)<br>**US** · 4+ years | $84K to $97K | Dec 23 |
@@ -607,6 +604,7 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Lyncas** | [Engenheiro​(a) de Qualidade Sr \| IA + Python](https://lyncas.inhire.app/vagas/00d6a8d7-d0d6-4528-a0d5-c187d61ff7b8/engenheiroa-de-qualidade-sr-ia-python)<br>**Brazil** · Contract |  | Dec 23 |
 | **Vantage Point** | [Substation Engineering Lead (PE) - Remote](https://vantage-point-solutions-inc.breezy.hr/p/05baf175c7fd-substation-engineering-lead-pe-remote)<br>**US** · listed in Birmingham, AL · 10+ years |  | Dec 23 |
 | **Drips.com** | [Senior Support Specialist](https://drips.breezy.hr/p/1ba64b96b015-senior-support-specialist)<br>**US** · listed in Cleveland, OH · 4+ years |  | Dec 23 |
+| **PAREXEL** | [Regulatory Affairs Consultant, Biologics- CMC Post Approval Variations](https://wd1.myworkdaysite.com/recruiting/parexel/parexel_external_careers/job/india-bengaluru-remote/regulatory-affairs-consultant--biologics--cmc-post-approval-variations_r0000048572)<br>**India** · 8+ years |  | Dec 23 |
 | **Avalara** | [Senior Solution Consultant - Tax Technology (m/w/d)](https://avalara.wd1.myworkdayjobs.com/avalara_careers/job/remotedeu/senior-solution-consultant---tax-technology--fluent-german-_2026-16762)<br>**Germany** · 5+ years |  | Dec 23 |
 | **ConMendo** | [Engagement Manager HR -Transfo­rmation (w/m/d)](https://conmendo.zohorecruit.eu/jobs/Careers/94339000000514080/Engagement-Manager-HR-Transformation-w-m-d)<br>**Germany** · listed in Frankfurt am Main · 4+ years |  | Dec 23 |
 | **VIATechnik** | [VDC Team Lead, Electrical](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751727)<br>**US** | $110K to $130K | Dec 23 |
@@ -630,7 +628,7 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Sargent & Lundy** | [Senior Environ­mental Qualifi­cation Engineer 1 - Nuclear](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/senior-environmental-qualification-engineer-1---nuclear_jr-2026-26959)<br>**US** · 5+ years | $85K to $129K | Dec 23 |
 | **Sargent & Lundy** | [Energy & Utility Consulting Manager -- Renewables](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/energy---utility-consulting-manager----renewables_jr-2026-26846)<br>**US** · 15+ years | $145K to $222K | Dec 23 |
 | **Sargent & Lundy** | [Senior Component Qualifi­cation Engineer 1 - Nuclear](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/senior-component-qualification-engineer-1---nuclear_jr-2026-26958)<br>**US** · 5+ years | $85K to $129K | Dec 23 |
-| **Careerflow** | [Text Situated Alignment Specialist (LATAM, Southeastern Europe, Asia, Africa)](https://app.dover.com/apply/c9a9b77b-6a08-408d-a99a-251c1444c1b0/97cefa19-25d7-4665-bfec-93d05960bcbc)<br>**Country not stated** · 3+ years · Temporary | $81 an hour | Dec 23 |
+| **BCD Travel** | [Senior Travel Consultant](https://career2.successfactors.eu/career?career_job_req_id=11118&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**US** · also [Canada](https://career2.successfactors.eu/career?career_job_req_id=10982&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US), [Spain, Belgium, France and 1 more](https://career2.successfactors.eu/career?career_job_req_id=10950&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US) | $55K to $65K | Dec 23 |
 | **MultiplyMii** | [Packaging Graphic Designer](https://jobs.ashbyhq.com/multiplymii/c34e6398-8e60-4677-9fdb-b47c8f670d82)<br>**Philippines** · Temporary | ₱50K to ₱75K a month | Dec 22 |
 | **BDR Solutions LLC** | [Data Center Engineer](https://www.comeet.com/jobs/bdrsolutionsllc/79.00B/data-center-engineer/66.779)<br>**US** · up to 25% travel · 5+ years | $60K to $67K | Dec 22 |
 | **State of Oregon** | [Desktop Support Technician (Information Systems Specialist 4)](https://oregon.wd5.myworkdayjobs.com/sor_external_career_site/job/salem--oha--fairview-industrial-drive-3990/desktop-support-technician--information-systems-specialist-4-_req-211420)<br>**US** · listed in Salem, OR · 3+ years | $4,865 to $7,117 a month | Dec 22 |
@@ -666,7 +664,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **FlavorCloud** | [Product Growth Lead - Technical](https://recruiting.paylocity.com/recruiting/jobs/Details/4751018/7a68cc97-c4c3-49ad-9b36-b48cf102066e)<br>**US or Canada** · 5+ years | $160K to $175K | Dec 22 |
 | **Beacon Biosignals** | [Biosignal Engineer](https://boards.greenhouse.io/beaconbiosignals/jobs/4560336009)<br>**US** · 3+ years | $145K to $165K | Dec 22 |
 | **Bloom** | [Creative Director \| Poppy & Peonies](https://jobs.lever.co/bloom/04f9bb14-5b91-4128-b800-92d17e623768)<br>**US or Canada** · 10+ years | $175K to $200K | Dec 22 |
-| **BCD Travel** | [Travel Consultant II](https://career2.successfactors.eu/career?career_job_req_id=11161&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**US** | $47K to $55K | Dec 22 |
 | **L3Harris Technologies** | [Principal, SAP Plant Maintenance/​Production Planning](https://career-hcm20.ns2cloud.com/career?career_job_req_id=49475&career_ns=job_listing&company=L3HHCM20&rcm_site_locale=en_US)<br>**US** · listed in Tallahassee, FL · 12+ years | $122K to $260K | Dec 22 |
 | **OM Group** | [Technical Writer and Proposal Coordinator](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d077dab2610177dfa90c97077e&id=8a78859fa2397f4601a29e6ce44759d1)<br>**US** · listed in Reston, VA · 3+ years | $80K to $95K | Dec 22 |
 | **Ripple Effect Strategies** | [Data Associate](https://rippleeffectstrategies.applytojob.com/apply/AAySsG1YnI/Data-Associate)<br>**Country not stated** | $80K | Dec 22 |
@@ -695,8 +692,10 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Sargent & Lundy** | [Lead Transmission Line Engineer 1 - Grid](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/lead-transmission-line-engineer-1---grid_jr-2026-28194)<br>**US** · 10+ years | $118K to $180K | Dec 22 |
 | **Arkipel** | [Platform Lead at Arkipel](https://relive.recruitee.com/o/platform-lead-at-arkipel)<br>**Netherlands** | €85K to €110K | Dec 22 |
 | **Logicalis Spain** | [Adminis­trador/​a de Sistemas Linux/Unix Senior](https://careers.es.logicalis.com/jobs/8933237-administrador-a-de-sistemas-linux-unix-senior)<br>**Spain** · listed in Madrid · 3+ years | €50K | Dec 22 |
+| **Digital­agentur 1** | [DATEV-Berater / DATEV-Support (m/w/d) - 100 % Homeoffice, deutschl­andweit in Vollzeit](https://karriere.digitalagentur1.de/o/datev-berater-datev-support-mwd-100-homeoffice-deutschlandweit-in-vollzeit-6)<br>**Europe** |  | Dec 23 |
 | **Maker Lab** | [Designer](https://apply.workable.com/j/9D1E231BC4)<br>**Indonesia** · listed in Jakarta · 3+ years |  | Dec 23 |
 | **Computer Aid, Inc.** | [AI Platform Quality & Support Analyst](https://cai.wd5.myworkdayjobs.com/computer_aid/job/india---bengaluru/ai-platform-quality---support-analyst_r9180)<br>**India** · listed in Bengaluru · 2+ years |  | Dec 23 |
+| **Careerflow** | [Text Situated Alignment Specialist (LATAM, Southeastern Europe, Asia, Africa)](https://app.dover.com/apply/c9a9b77b-6a08-408d-a99a-251c1444c1b0/97cefa19-25d7-4665-bfec-93d05960bcbc)<br>**Albania, Algeria, Argentina and 32 more** · 3+ years · Temporary |  | Dec 23 |
 | **TransPerfect** | [Remote Chinese to English Game Localization Specialist](https://transperfect4.recruitee.com/o/remote-chinese-to-english-game-localization-specialist)<br>**Country not stated** · also [China](https://transperfect.recruitee.com/o/remote-chinese-to-english-game-localization-specialist) · Temporary |  | Dec 22 |
 | **Kitsch** | [Product Developer, Skincare](https://kitsch.applytojob.com/apply/8juRXDj4zy/Product-Developer-Skincare)<br>**Country not stated** · also [US](https://kitsch.applytojob.com/apply/8juRXDj4zy/Product-Developer-Skincare-Remote) · 3+ years |  | Dec 22 |
 | **Cisco** | [Security Technical Account Manager - Splunk](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/paris-france/security-technical-account-manager---splunk_2031341)<br>**France** · listed in Paris and 12 more · 5+ years |  | Dec 22 |
@@ -730,7 +729,7 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Oportun** | [AI Conversation Specialist (R14410)](https://boards.greenhouse.io/oportun/jobs/4766359005)<br>**Mexico** |  | Dec 22 |
 | **Lenovo** | [Business Transfo­rmation Consultant (BTC) (m/f/d)](https://jobs.lenovo.com/en_US/careers/JobDetail/85019)<br>**Germany** · listed in Stuttgart · up to 40% travel · 8+ years |  | Dec 22 |
 | **Vacation** | [Director, Product Development & Innovation](https://boards.greenhouse.io/vacationinc/jobs/5334560007)<br>**US** · 10+ years |  | Dec 22 |
-| **Panda Technology** | [Service Desk Technician (Entry-Level, Remote)](https://pandatechnology.bamboohr.com/careers/35)<br>**Bulgaria** |  | Dec 22 |
+| **Panda Technology** | [Service Desk Technician (Entry-Level, Remote)](https://pandatechnology.bamboohr.com/careers/35)<br>**Bulgaria, Montenegro or Ukraine** |  | Dec 22 |
 | **AbsenceSoft** | [Business Analyst II](https://ats.rippling.com/absencesoft/jobs/0d867fe0-28b8-4007-9bba-970b3d2c950e)<br>**US** · 2+ years |  | Dec 22 |
 | **Petauri Health** | [Medical Writer](https://secure6.saashr.com/ta/6200315.careers?ShowJob=772197120)<br>**UK** · 1+ years |  | Dec 22 |
 | **Hempel** | [Senior Lead PFP Estimation Specialist](https://hempel.wd3.myworkdayjobs.com/hempelcareers/job/cwmbran-united-kingdom/senior-lead-pfp-estimation-specialist_jr9917)<br>**UK** · listed in Cwmbran and 5 more |  | Dec 22 |
@@ -757,10 +756,9 @@ IT, consulting, engineering outside software, research, writing and more.
 | **INCO GROUP** | [LMS Technical Maintenance & Development Specialist / Partner](https://incoorg.recruitee.com/o/lms-technical-maintenance-development-specialist-partner)<br>**Germany** |  | Dec 22 |
 | **Interna­tional Potato Center** | [National Consultancy for the Design and Initial Impleme­ntation of PMEL Systems C-26-30](https://cgiar.zohorecruit.com/jobs/CIP-Jobs/268451000033670001/National-Consultancy-for-the-Design-and-Initial-Implementation-of-PMEL-Systems-C-26-30)<br>**Country not stated** · 7+ years · Temporary |  | Dec 22 |
 | **VONQ Group** | [Partnership Impleme­ntation Manager (HAPI)](https://jobs.smartrecruiters.com/VONQ/744000168530169)<br>**Netherlands** · listed in Rotterdam · 4+ years |  | Dec 22 |
-| **Altair Semicon­ductor** | [Technical Solutions Engineer - Remote](https://www.comeet.com/jobs/altair_semiconductor/88.003/technical-solutions-engineer---remote/06.770)<br>**Canada** · listed in Toronto · 8+ years |  | Dec 22 |
+| **Altair Semicon­ductor** | [Technical Solutions Engineer - Remote](https://www.comeet.com/jobs/altair_semiconductor/88.003/technical-solutions-engineer---remote/06.770)<br>**US** · 8+ years |  | Dec 22 |
 | **Carter Lumber** | [Wall Panel Designer](https://clumber.applytojob.com/apply/t9XXshxKVL/Wall-Panel-Designer)<br>**US** |  | Dec 22 |
 | **Future Cleantech Architects** | [Technical Aviation Lead (m\|f\|d)](https://future-cleantech-architects-ggmbh.jobs.personio.de/job/2947579)<br>**UK** · listed in Cambridge · 6+ years · Temporary |  | Dec 22 |
-| **Vodafone** | [Vodafon­eThree - Service Desk Advisor](https://jobs.vodafone.com/careers/job/563018698582790)<br>**UK** |  | Dec 22 |
 | **M-KOPA** | [Commercial Analyst - Unit Economics & Pricing](https://jobs.ashbyhq.com/M-KOPA/7b2a18be-9e04-45e1-a2ec-e3082d6f9f1c)<br>**UK, Spain, Netherlands and 2 more (some time zones)** · listed in London · 5+ years |  | Dec 22 |
 | **Admind** | [3D Motion Team Lead (Interim)](https://admind1.recruitee.com/o/3d-motion-team-lead-interim)<br>**Poland** · Temporary |  | Dec 22 |
 | **The Davey Tree Expert Company** | [Remote Utility Inspector](https://jobs.davey.com/job/Remote-Utility-Inspector/232192-en_US)<br>**US** · listed in Richfield, OH · 4+ years |  | Dec 22 |
@@ -779,19 +777,18 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Gainwell Technologies LLC** | [Senior Business Analyst - WFA & Drug Rebate](https://career41.sapsf.com/career?career_job_req_id=39892&career_ns=job_listing&company=gainwellte&rcm_site_locale=en_US)<br>**US (Maine or Texas)** · 6+ years | $69K to $99K | Dec 22 |
 | **Cloud Software Group** | [Principal Solutions Specialist](https://tibco.wd5.myworkdayjobs.com/cloud_software_group/job/ft-lauderdale-fl/principal-solutions-specialist_r105354-1)<br>**US** · 5+ years | $151K to $259K | Dec 22 |
 | **Vinci** | [Principal Thermal Solutions Engineer - Taiwan](https://jobs.ashbyhq.com/vinci/638b2105-1928-4f97-bd76-f13bddf78c72)<br>**Taiwan** · 15+ years | $110K to $140K | Dec 22 |
+| **BCD Travel** | [Travel Consultant II](https://career2.successfactors.eu/career?career_job_req_id=11161&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**US** | $47K to $55K | Dec 22 |
 | **CSAA Insurance Group** | [Commercial Casualty Litigation Adjuster - Remote](https://aaaie.wd1.myworkdayjobs.com/csaacareers/job/colorado---home-teleworkers/commercial-casualty-litigation-adjuster---remote_r8172)<br>**US** · 6+ years | $81K to $108K | Dec 22 |
 | **Cardinal Health** | [Scientist III, Medical Writing (Urology)](https://cardinalhealth.wd1.myworkdayjobs.com/ext/job/us-nationwide-field/scientist-iii--medical-writing--urology-_20192922-1)<br>**US** · 3+ years | $96K to $124K | Dec 22 |
 | **Sargent & Lundy** | [Lead EHV Transmission Line Engineer 2 - Grid](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/lead-ehv-transmission-line-engineer-2---grid_jr-2026-28183)<br>**US** · 12+ years | $135K to $206K | Dec 22 |
-| **Careerflow** | [Text Situated Alignment Specialist (US, Canada, Western Europe, Saudi Arabia, ANZ)](https://app.dover.com/apply/c9a9b77b-6a08-408d-a99a-251c1444c1b0/05cef657-ca8b-4716-836b-c05606b83082)<br>**US, Canada, UK and 15 more** · 3+ years · Temporary |  | Dec 23 |
-| **Kitsch** | [Senior Director, Product Development - Treatments & Color](https://kitsch.applytojob.com/apply/yzgnfU5r7p/Senior-Director-Product-Development-Treatments-Color)<br>**US** |  | Dec 22 |
+| **Careerflow** | [Text Situated Alignment Specialist (US, Canada, Western Europe, Saudi Arabia, ANZ)](https://app.dover.com/apply/c9a9b77b-6a08-408d-a99a-251c1444c1b0/05cef657-ca8b-4716-836b-c05606b83082)<br>**US, Canada, UK and 17 more** · 3+ years · Temporary |  | Dec 23 |
+| **Kitsch** | [Product Developer, Supplements](https://kitsch.applytojob.com/apply/2MDaoYpyex/Product-Developer-Supplements)<br>**Country not stated** · also [US](https://kitsch.applytojob.com/apply/2MDaoYpyex/Product-Developer-Supplements-Remote) · 3+ years |  | Dec 22 |
 | **GFT Technologies SE** | [Desarro­llador Frontend Pleno Flutter & Vue.js - 138002 INT](https://career5.successfactors.eu/career?career_job_req_id=138002&career_ns=job_listing&company=gfttechnol&rcm_site_locale=pt_BR)<br>**Brazil** · listed in Barueri |  | Dec 22 |
-| **Starian** | [Pessoa Analista de Suporte de Infraes­trutura de TI - Suporte N1 (Remoto) - Afirmativa para PcD - 8668](https://starian.gupy.io/jobs/13068668)<br>**Brazil** |  | Dec 22 |
 | **AECOM** | [High Voltage Transmission Electrical Engineer - Remote (U.S.)](https://jobs.smartrecruiters.com/AECOM2/744000168593170)<br>**US** · listed in Franklin, TN · 4+ years |  | Dec 22 |
 | **IREN** | [CMDB Analyst](https://iren.careers.hibob.com/jobs/56979425-7bd3-471e-ae47-697a2fbf2de9)<br>**US (Texas)** · 3+ years |  | Dec 22 |
 | **Ehvert** | [Controls Designer (Revit, Electrical)](https://ehvert.betterteam.com/controls-designer-%28revit-electrical%29)<br>**Poland** · 2+ years |  | Dec 22 |
 | **Carter Lumber** | [Truss Designer](https://clumber.applytojob.com/apply/eGxffyMtzv/Truss-Designer)<br>**US** |  | Dec 22 |
 | **CrowdStrike** | [CrowdStrike Platform Associate Resident Consultant (Remote, GBR)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/united-kingdom---remote/crowdstrike-platform-associate-resident-consultant--remote--gbr-_r30212)<br>**UK** · 2+ years |  | Dec 22 |
-| **BCD Travel** | [CSS TSSM Travel Technology Manager](https://career2.successfactors.eu/career?career_job_req_id=11036&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**India or Costa Rica** |  | Dec 22 |
 | **Capgemini** | [Stress Engineer DTA - Remote](https://careers.capgemini.com/job/Aguascalientes-Stress-Engineer-DTA-Remote/1441589833)<br>**Mexico** · listed in Aguasca­lientes · 5+ years |  | Dec 22 |
 | **Generation** | [Due Diligence Senior Associate (18-months Fixed-Term / Remote)](https://generation.bamboohr.com/careers/191)<br>**UK** · listed in London · 4+ years · Temporary |  | Dec 22 |
 | **Careerflow** | [Engineering Expert - PhD (Electrical or Mechanical)](https://app.dover.com/apply/c9a9b77b-6a08-408d-a99a-251c1444c1b0/bcc53c65-4c5c-4c17-956c-b82950d32d60)<br>**India, Bangladesh, Brazil and 6 more** · 3+ years · Contract | $23 an hour | Dec 23 |
@@ -800,8 +797,8 @@ IT, consulting, engineering outside software, research, writing and more.
 | **CSAA Insurance Group** | [Sr. Claims Specialist, Commercial Casualty - Remote](https://aaaie.wd1.myworkdayjobs.com/csaacareers/job/colorado---home-teleworkers/sr-claims-specialist--commercial-casualty---remote_r8168)<br>**US** · 4+ years | $74K to $99K | Dec 22 |
 | **Sargent & Lundy** | [Mid-Level Mechanical Engineering Consultant](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/mid-level-mechanical-engineering-consultant_jr-2026-26612)<br>**US** · 5+ years | $85K to $129K | Dec 22 |
 | **CrowdStrike** | [Vice President, AI Safety](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/vp--ai-safety_r31497)<br>**US** · 12+ years | $350K to $375K | Dec 22 |
-| **Kitsch** | [Product Developer, Supplements](https://kitsch.applytojob.com/apply/2MDaoYpyex/Product-Developer-Supplements)<br>**Country not stated** · also [US](https://kitsch.applytojob.com/apply/2MDaoYpyex/Product-Developer-Supplements-Remote) · 3+ years |  | Dec 22 |
 | **AECOM** | [Senior Mechanical Engineer, Data Centers - Remote (U.S.)](https://jobs.smartrecruiters.com/AECOM2/744000168570800)<br>**US** · listed in Los Angeles, CA and 3 more · 8+ years |  | Dec 22 |
+| **BCD Travel** | [CSS TSSM Travel Technology Manager](https://career2.successfactors.eu/career?career_job_req_id=11036&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**India or Costa Rica** |  | Dec 22 |
 | **Generation** | [Labour Market Analyst (18-months Fixed-Term / Remote)](https://generation.bamboohr.com/careers/192)<br>**UK** · listed in London · 2+ years · Temporary |  | Dec 22 |
 | **VIATechnik** | [Senior VDC Engineer, Electrical](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752051)<br>**US** · listed in Chicago, IL | $90K to $110K | Dec 22 |
 | **Vinci** | [Principal Thermal Solutions Engineer - Paris/​Grenoble](https://jobs.ashbyhq.com/vinci/e484d29c-9213-4909-bf20-3e3a85da09be)<br>**France** · listed in Paris · 15+ years | $120K to $130K | Dec 22 |
@@ -878,7 +875,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Blue Cross Blue Shield of Michigan** | [Senior Business Analyst](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5/job/15324)<br>**US** · 5+ years | $64K to $147K | Dec 21 |
 | **Teva Pharmace­uticals** | [Director, Clinical Scientist](https://career2.successfactors.eu/career?career_job_req_id=72141&career_ns=job_listing&company=1080030P&rcm_site_locale=en_US)<br>**US** · 5+ years | $240K to $275K | Dec 21 |
 | **DYOPATH** | [Service Desk Level 1 Analyst](https://boards.greenhouse.io/dyopath/jobs/4737408006)<br>**Mexico, near Monterrey** · 1+ years | MXN 17K a month | Dec 21 |
-| **uMotif** | [Scientific Advisor / Senior Scientific Advisor (remote-based)](https://umotif.jobs.personio.de/job/2944962)<br>**UK or Ireland** · listed in Wales | £70K to £100K | Dec 21 |
 | **Coinscope** | [Smart Contract Auditor / Blockchain Developer (Remote)](https://jobs.smartrecruiters.com/Coinscope/743999961866934-smart-contract-auditor-blockchain-developer-remote-)<br>**Greece** · listed in Rhodes · 3+ years |  | Dec 22 |
 | **Data Edge** | [Principal Quality Engineer](https://www.careers-page.com/data-edge/job/Y6366565)<br>**EU** · Contract |  | Dec 22 |
 | **GoML** | [Presales Solutions Architect](https://neuralgo.keka.com/careers/jobdetails/150816)<br>**Country not stated** · 3+ years |  | Dec 22 |
@@ -942,9 +938,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **gesund.de** | [Senior Manager Platform & Operations (m/w/d) - München oder Mobile Office](https://gesundde.jobs.personio.de/job/2945008)<br>**Germany** |  | Dec 21 |
 | **Trimble** | [Software-Systemb­erater für unsere Software GEOgraf (m/w/d)](https://olivia.paradox.ai/co/Trimble1/Job?job_id=R53420_1)<br>**Germany** |  | Dec 21 |
 | **1Komma5°** | [Teamlead Technische Planung PV (m/w/d) - 1KOMMA5° Handwerk - Berlin / Hamburg / Remote](https://1komma5grad.jobs.personio.de/job/2945073)<br>**Germany** · listed in Hamburg |  | Dec 21 |
-| **Micron** | [ID1 RAM Remote Applications Manager](https://micron.wd1.myworkdayjobs.com/external/job/taichung---fab-16-taiwan/id1-ram-remote-applications-manager_jr119805)<br>**Taiwan** · listed in Taichung and 1 more |  | Dec 21 |
-| **Codekeeper BV** | [Software Verification Specialist](https://codekeeper.applytojob.com/apply/hzhiZKOmNV/Software-Verification-Specialist)<br>**Country not stated** · 2+ years |  | Dec 21 |
-| **Parexel** | [Clinical Research Associate II](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/malaysia-remote/clinical-research-associate-ii_r0000048576-1)<br>**Malaysia** · 2+ years |  | Dec 21 |
 | **Georgetown University Medical Center** | [Bioinfo­rmatics Analyst](https://georgetown.wd1.myworkdayjobs.com/georgetown_admin_careers/job/washington-dc/bioinformatics-analyst_jr28545)<br>**US (District of Columbia)** | $20 to $31 an hour | Dec 21 |
 | **Leidos** | [Substation Structural Designer](https://leidos.wd5.myworkdayjobs.com/external/job/6314-remoteteleworker-us/substation-structural-designer_r-00199655)<br>**US** · 1+ years | $42K to $75K | Dec 21 |
 | **CrowdStrike** | [Platform Professional Services Senior Consultant - Identity Protection, German Speaking (Remote, Germany,...](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/united-kingdom---remote/platform-professional-services-senior-consultant---identity-protection--german-speaking--remote--germany--spain-or-uk-_r31382)<br>**UK, Spain or Germany** · 8+ years | €55K to €85K | Dec 21 |
@@ -962,11 +955,15 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Aurecon** | [Consultant, Digital Modelling](https://aurecongroup.wd3.myworkdayjobs.com/aurecon/job/ho-chi-minh-city/consultant--digital-modelling_r34174-1)<br>**Vietnam** · listed in Ho Chi Minh City · 4+ years |  | Dec 21 |
 | **Aurecon** | [MEP Technical Director, Vietnam GDC](https://aurecongroup.wd3.myworkdayjobs.com/aurecon/job/ho-chi-minh-city/mep-technical-director--vietnam-gdc_r34180)<br>**Vietnam** · listed in Ho Chi Minh City |  | Dec 21 |
 | **Aurecon** | [Engineer, Process System](https://aurecongroup.wd3.myworkdayjobs.com/aurecon/job/ho-chi-minh-city/engineer--process-system_r34178-1)<br>**Vietnam** · listed in Ho Chi Minh City · 3+ years |  | Dec 21 |
+| **uMotif** | [Scientific Advisor / Senior Scientific Advisor (remote-based)](https://umotif.jobs.personio.de/job/2944962)<br>**UK or Ireland** · listed in Wales | £70K to £100K | Dec 21 |
 | **Welocalize, Inc.** | [MSR Project - Japanese Quality Control](https://jobs.lever.co/weloglobal/199ec606-8c26-471c-9f3e-8957e0511829)<br>**Japan** · Contract | $58 to $66 an hour | Dec 21 |
 | **NPR** | [Editor I, NPR One](https://boards.greenhouse.io/nationalpublicradioinc/jobs/4755920005)<br>**US** · 3+ years | $103K to $110K | Dec 21 |
 | **Johns Hopkins University** | [Sr. Grants & Contracts Manager (SOM-Department of Medicine, General Admin Chairman's Office)](https://hiring.jhu.edu/careers/job/1133917414698)<br>**US** · listed in Baltimore, MD · 2+ years | $88K to $154K | Dec 20 |
 | **SCH SERVICES INC** | [Solution Director](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7ad3398c-57a1-4ace-b31b-dd2ee184d67e&jobId=581832)<br>**US (Ohio)** · 10+ years | $153K to $255K | Dec 20 |
 | **KH IT Services LLC** | [Service Desk Technician](https://jobs.gusto.com/postings/kh-it-services-llc-service-desk-technician-13a8d9cd-1cbb-453c-871b-00bee835d69c)<br>**Country not stated** · Contract | $20 to $26 an hour | Dec 20 |
+| **Micron** | [ID1 RAM Remote Applications Manager](https://micron.wd1.myworkdayjobs.com/external/job/taichung---fab-16-taiwan/id1-ram-remote-applications-manager_jr119805)<br>**Taiwan** · listed in Taichung and 1 more |  | Dec 21 |
+| **Codekeeper BV** | [Software Verification Specialist](https://codekeeper.applytojob.com/apply/hzhiZKOmNV/Software-Verification-Specialist)<br>**Country not stated** · 2+ years |  | Dec 21 |
+| **Parexel** | [Clinical Research Associate II](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/malaysia-remote/clinical-research-associate-ii_r0000048576-1)<br>**Malaysia** · 2+ years |  | Dec 21 |
 | **HighLevel** | [Sr. Product Strategy & Growth Manager (Expansion)](https://jobs.lever.co/gohighlevel/96f8e219-1583-401d-825c-4acd6445b297)<br>**India** · 9+ years |  | Dec 21 |
 | **Epiq** | [Associate Review Manager](https://epiqsystems.wd503.myworkdayjobs.com/epiq_careers/job/ind-hyderabad-sohini-tech-park-3rd-floor-financial-district/associate-review-manager_r0035421)<br>**India** · listed in Hyderabad · 5+ years |  | Dec 21 |
 | **JLL** | [Senior Analyst, Procurement](https://jll.wd1.myworkdayjobs.com/jllcareers/job/dehradun-ut/senior-analyst--procurement_req553710)<br>**India** · listed in Dehradun |  | Dec 21 |
@@ -1143,8 +1140,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Gold Standard** | [IT Operations Manager](https://career.goldstandard.org/jobs/8910579-it-operations-manager)<br>**India** · 5+ years · Temporary |  | Dec 18 |
 | **Akkodis** | [Ingeniero/a de Automoción en Prácticas M/F](https://akka-cand.talent-soft.com/job/job-ingeniero-a-de-automocion-en-practicas-m-f_35855.aspx)<br>**Spain** · Contract |  | Dec 18 |
 | **Voluntas** | [Gender-Based Violence and Conflict-Related Sexual Violence (GBV/CRSV) Evaluation Specialist](https://voluntas.keka.com/careers/jobdetails/101048)<br>**Country not stated** · 10+ years · Temporary |  | Dec 18 |
-| **360Learning** | [Support Agent (DACH)](https://jobs.lever.co/360learning/5c7a51d0-4935-4d18-9d4a-ecb456fc9a14)<br>**Spain** · listed in Barcelona · 2+ years |  | Dec 18 |
-| **Kinly** | [Service Request and IT Asset Manager](https://kinly.recruitee.com/o/service-request-and-it-asset-manager-1)<br>**UK** |  | Dec 18 |
 | **Optum** | [Senior Campaign Analyst - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2409148&lang=en)<br>**US** · 2+ years | $73K to $130K | Dec 19 |
 | **Muon Space** | [Mission Architect - Commercial](https://boards.greenhouse.io/muonspace/jobs/5331409007)<br>**US** · up to 35% travel · 8+ years | $144K to $200K | Dec 18 |
 | **Westinghouse Electric Company, LLC** | [Senior Design Engineer](https://career4.successfactors.com/career?career_job_req_id=36571&career_ns=job_listing&company=WestinghouseP&rcm_site_locale=en_US)<br>**US** · 5+ years | $85K to $107K | Dec 18 |
@@ -1165,7 +1160,6 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Fortive** | [Impleme­ntation Consultant](https://fortive.eightfold.ai/careers/job/893399412182)<br>**Brazil** · 5+ years |  | Dec 18 |
 | **Schellman** | [Senior Technical Strategist, Federal](https://schellman.wd504.myworkdayjobs.com/careers/job/remote---nationwide/senior-technical-strategist--federal_r-1164)<br>**US** · 10+ years |  | Dec 18 |
 | **Lingaro** | [Business Analyst](https://jobs.lever.co/lingarogroup/31d3f363-5e6a-4dd7-baf5-f4ff10043a18)<br>**India** |  | Dec 18 |
-| **Voluntas** | [Team Leader - Independent Evaluation and Learning of GBV and CRSV Programming in Sudan](https://voluntas.keka.com/careers/jobdetails/101046)<br>**Country not stated** · 12+ years · Temporary |  | Dec 18 |
 | **DEPT** | [Director, Creative - US Remote](https://boards.greenhouse.io/dept/jobs/8501477)<br>**US** · 8+ years | $75K to $115K | Dec 18 |
 | **Netflix** | [Senior Game Designer, Internal Development](https://netflix.eightfold.ai/careers/job/790320197220)<br>**US** · 7+ years | $210K to $300K | Dec 18 |
 | **SPECTRA TECH INC** | [Structural Designer (Remote)](https://phg.tbe.taleo.net/phg03/ats/careers/requisition.jsp?cws=37&org=G5F8UG&rid=4689)<br>**US** · listed in Los Alamos, NM |  | Dec 18 |
@@ -1212,5 +1206,11 @@ IT, consulting, engineering outside software, research, writing and more.
 | **Netflix** | [Lead Game Designer - ISX](https://netflix.eightfold.ai/careers/job/790320171050)<br>**US** · 7+ years | $210K to $300K | Dec 17 |
 | **Houghton Mifflin Harcourt (HMH)** | [Digital Content Accessi­bility Mgr](https://career4.successfactors.com/career?career_job_req_id=20994&career_ns=job_listing&company=houghtonmiP&rcm_site_locale=en_US)<br>**US** · 5+ years | $89K to $93K | Dec 17 |
 | **Autodesk** | [Disting­uished Product Operations Manager - Canada remote](https://autodesk.eightfold.ai/careers/job/1443155063752)<br>**Canada** · listed in Toronto · 10+ years | C$170K to C$250K | Dec 17 |
+| **SEH** | [Senior Water Resources Planner](https://sehinc.wd12.myworkdayjobs.com/seh/job/remote-minnesota/senior-water-resources-planner_jr100842-1)<br>**US (Minnesota)** · 10+ years | $150K to $180K | Dec 17 |
+| **Lumen Technologies** | [SR NETWORK IMPLEME­NTATION PROG MANAGER](https://careers.lumen.com/careers/job/1133916364008)<br>**US (Florida)** · 4+ years | $85K to $113K | Dec 17 |
+| **CDC Foundation** | [Research Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e3932d5d-76d7-4cf9-8aa5-0c23d5c4dbac&jobId=600666)<br>**US** · 3+ years · Temporary | $75K to $85K | Dec 17 |
+| **TrueNAS** | [Tier 2 Support Engineer (SoCal)](https://ixsystems.bamboohr.com/careers/184)<br>**US** · listed in Los Angeles, CA · 7+ years | $73K to $103K | Dec 17 |
+| **Mercy Ships** | [Senior Director Global Constituent Technology](https://jobs.dayforcehcm.com/en-US/mercyships/CANDIDATEPORTAL/jobs/952)<br>**US** | $120K to $130K | Dec 17 |
+| **Prime Therapeutics** | [Pricing Analyst - MAC - Remote](https://primetherapeutics.wd1.myworkdayjobs.com/primetherapeuticscareers/job/home/pricing-analyst---mac---remote_r-17225)<br>**US** · 2+ years | $66K to $106K | Dec 17 |
 
 [Older jobs](everything-else-2.md)
