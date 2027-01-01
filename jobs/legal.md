@@ -4,7 +4,7 @@
 
 Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a state or country.
 
-**843 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
+**842 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -19,7 +19,6 @@ Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a 
 | **Klinedinst PC** | [Financial Services & Commercial Litigation Attorney (26-015)](https://klinedinstpc.applytojob.com/apply/Xt1TNtw0Sn/Financial-Services-Commercial-Litigation-Attorney-26015)<br>**US (California)** · 3+ years | $145K to $170K | Dec 31 |
 | **Cigna** | [Legal Compliance Senior Analyst - Express Scripts - Remote](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/united-states-work-at-home/legal-compliance-senior-analyst---express-scripts---remote_26015323-1)<br>**US** | $64K to $107K | Dec 31 |
 | **Jerry.ai** | [Legal Operations Associate, Compliance & Automation (Remote)](https://jobs.ashbyhq.com/Jerry.ai/3e1d1ca7-9a74-4dde-bbe5-bb301bde186b)<br>**US or Canada (some states)** · listed in Toronto | $65K to $90K | Dec 31 |
-| **Dana-Farber Cancer Institute** | [Program Manager, Research Compliance](https://danafarber.wd5.myworkdayjobs.com/dana-farber/job/brookline-job-posting-location/program-manager--research-compliance_jr-9914-1)<br>**US** · listed in Brookline, MA · 7+ years | $108K to $119K | Dec 31 |
 | **Red Carrot** | [Contracts Specialist](https://redcarrot.applytojob.com/apply/FhKxgAXBuU/Contracts-Specialist)<br>**US** · 3+ years |  | Dec 31 |
 | **Cambridge Investment Research** | [Supervision Principal - Trade Review](https://cir.wd108.myworkdayjobs.com/cir_external_career_site/job/remote/supervision-principal---trade-review_r-2025-299)<br>**US** · 2+ years |  | Dec 31 |
 | **InnovaCare Health** | [Compliance Coordinator](https://ich.wd1.myworkdayjobs.com/ics_admin_pros/job/remote/compliance-coordinator_r06986)<br>**US** · 2+ years |  | Dec 31 |
@@ -149,7 +148,6 @@ Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a 
 | **Cohen Cunningham** | [Records Retrieval Specialist](https://theapplicantmanager.com/jobs?pos=cv119)<br>**US** | $26 to $31 an hour | Dec 23 |
 | **Price Benowitz** | [Criminal Defense Consulting Attorney](https://pricebenowitz.applytojob.com/apply/UX4XLnqPWc/Criminal-Defense-Consulting-Attorney)<br>**US** | $85K | Dec 23 |
 | **Rochester Regional Health** | [Manager, Governance, Risk & Compliance](https://rrhs.wd5.myworkdayjobs.com/rrh/job/acm---remote/manager--governance--risk---compliance_req_239524-1)<br>**US** · 5+ years | $115K to $140K | Dec 23 |
-| **Legal Aid Alberta** | [LAA-26-78- JP Bail Lawyer- Alberta](https://jobs.dayforcehcm.com/en-US/legalaidalberta/CANDIDATEPORTAL/jobs/2334)<br>**Canada** · listed in Alberta · 2+ years | C$93K to C$150K | Dec 23 |
 | **Ampa Health** | [Regulatory Affairs Specialist](https://ats.rippling.com/ampa/jobs/382ed8f0-ca30-415e-a9ba-1101caa1abb5)<br>**US** · 1+ years |  | Dec 24 |
 | **Anywhere Real Estate** | [5138 Title Officer (Independence Title - Texas-based Remote)](https://ibmqjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/6142)<br>**US (Texas)** · 10+ years |  | Dec 23 |
 | **Tsc** | [Vice President, Contracts and Subcontracts](https://tsc.wd12.myworkdayjobs.com/tsc-careers/job/va-remote/vice-president--contracts-and-subcontracts_jr3040)<br>**US (Virginia)** · up to 30% travel · 15+ years |  | Dec 23 |
@@ -167,9 +165,9 @@ Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a 
 | **First American** | [Underwriting Counsel (New Jersey Remote)](https://firstam.wd1.myworkdayjobs.com/firstamericancareers/job/new-jersey-home---g4/underwriting-counsel--new-jersey-remote-_r059997-1)<br>**US (New Jersey)** · 5+ years | $98K to $143K | Dec 23 |
 | **Centene** | [Director, Compliance](https://centene.wd5.myworkdayjobs.com/centene_external/job/remote-ca/director--compliance_1679778)<br>**US (California)** · 5+ years | $108K to $199K | Dec 23 |
 | **Safran** | [Insurance & Records and Archives Management (R.A.M.) Manager \*Remote\*](https://safran.profils.org/offre-de-emploi/emploi-insurance-records-and-archives-management-r-a-m-manager-remote-_188903.aspx)<br>**US** · listed in Costa Mesa · 5+ years | $78K to $122K | Dec 23 |
-| **Legal Aid Alberta** | [LAA-26-79- JP Bail Lawyer- Alberta-12 Month Temp](https://jobs.dayforcehcm.com/en-US/legalaidalberta/CANDIDATEPORTAL/jobs/2338)<br>**Canada** · listed in Alberta · 2+ years · Contract | C$93K to C$150K | Dec 23 |
 | **Hugging Face** | [Trust & Safety Legal Operations Specialist - US Remote](https://apply.workable.com/j/B702FCB6B1)<br>**US** |  | Dec 23 |
 | **Safran** | [Sr. Export-Import Compliance Specialist (Remote)](https://safran.profils.org/offre-de-emploi/emploi-sr-export-import-compliance-specialist-remote-_192281.aspx)<br>**US** · 8+ years |  | Dec 23 |
+| **Legal Aid Alberta** | [LAA-26-78- JP Bail Lawyer- Alberta](https://jobs.dayforcehcm.com/en-US/legalaidalberta/CANDIDATEPORTAL/jobs/2334)<br>**Canada** · listed in Alberta · 2+ years | C$93K to C$150K | Dec 23 |
 | **Planet Depos** | [Legal Transcriber/​Editor](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752987)<br>**US** · 3+ years | $50K | Dec 22 |
 | **Crisis Connections** | [Credent­ialing & Compliance Specialist](https://recruiting.paylocity.com/recruiting/jobs/Details/4752702/e9e045d0-3fc0-4508-9355-f6d12192a2f1)<br>**US (Washington, Arizona and 2 more)** · 2+ years | $63K to $80K | Dec 22 |
 | **Protos Security** | [Manager of Credent­ialing and Compliance](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c18b01e8-a3be-4a7e-bf6b-bde0d8f14a42&jobId=598828)<br>**US** · 5+ years | $85K to $90K | Dec 22 |
@@ -185,7 +183,6 @@ Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a 
 | **Humana** | [Senior Compliance Professional](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/remote-nationwide/senior-compliance-professional_r-440986)<br>**US** · 5+ years | $86K to $119K | Dec 22 |
 | **Devoted Health** | [Assistant General Counsel for Contracting](https://devoted.wd1.myworkdayjobs.com/devoted/job/remote-usa/assistant-general-counsel-for-contracting_r4075)<br>**US** · 7+ years | $175K to $220K | Dec 22 |
 | **Certerra** | [Contract Manager-Remote position](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=68671d2f-0e18-4907-ba05-6cfd596ea74a&jobId=959208)<br>**US** · listed in Dallas, TX · 8+ years | $100K to $125K | Dec 22 |
-| **Independence Pet Group** | [Product Filing Analyst](https://independencepetgroup.wd12.myworkdayjobs.com/careers/job/ohio/product-filing-analyst_jr103286)<br>**US** · 3+ years | $74K to $93K | Dec 22 |
 | **Mullen Coughlin** | [Incident Response Regulatory Paralegal](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d072e8b0dc017358fde6ed36fe&id=8a7887a1a2397e2501a2a05e980d4a6e)<br>**US** · listed in Sacramento, CA · 3+ years |  | Dec 22 |
 | **Paramount Field Services** | [Title Landman - Oil & Gas \| Remote](https://careers.hireology.com/paramountfieldservicesllc/2963959/description)<br>**Country not stated** · 5+ years · Contract |  | Dec 22 |
 | **Parexel** | [Site Contracts Lead](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/argentina-remote/site-contracts-lead_r0000045056)<br>**Argentina** · 3+ years |  | Dec 22 |
@@ -195,6 +192,8 @@ Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a 
 | **Binance** | [Monitor Liaison Office - Project Coordinator](https://job-boards.eu.greenhouse.io/binance/jobs/5078031101)<br>**UK, Singapore or UAE** · 2+ years |  | Dec 22 |
 | **Sony Electronics** | [Legal Counsel (12 Month FTC)](https://sonyglobal.wd1.myworkdayjobs.com/sonyglobalcareers/job/remote---germany/legal-counsel_jr-120040-1)<br>**Germany** |  | Dec 22 |
 | **Thermo Fisher Scientific** | [Ctry Approval Spec](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/shanghai-china/ctry-approval-spec_r-01378005)<br>**China** · listed in Shanghai · 2+ years |  | Dec 22 |
+| **Legal Aid Alberta** | [LAA-26-79- JP Bail Lawyer- Alberta-12 Month Temp](https://jobs.dayforcehcm.com/en-US/legalaidalberta/CANDIDATEPORTAL/jobs/2338)<br>**Canada** · listed in Alberta · 2+ years · Contract | C$93K to C$150K | Dec 23 |
+| **Independence Pet Group** | [Product Filing Analyst](https://independencepetgroup.wd12.myworkdayjobs.com/careers/job/ohio/product-filing-analyst_jr103286)<br>**US** · 3+ years | $74K to $93K | Dec 22 |
 | **Vantage Data Centers** | [Senior Corporate Counsel, Leasing, NA](https://vantagedc.wd1.myworkdayjobs.com/vantage/job/remote---ca/senior-corporate-counsel--leasing--na_r25886)<br>**US** · 7+ years | $220K to $230K | Dec 21 |
 | **No Limit Legal, P.A.** | [Bilingual Criminal Defense Legal Specialist](https://jobs.wizehire.com/job/bilingual-criminal-defense-legal-specialist-in-remote-40687da81aef0ef7)<br>**Latin America** · 2+ years | $1,600 a month | Dec 21 |
 | **Allstate** | [Senior Trial Attorney (Columbus or Cincinnati, Ohio - Remote)](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/usa---oh-remote/senior-trial-attorney--columbus-or-cincinnati--ohio---remote-_r38075-1)<br>**US (Ohio)** · 3+ years | $120K to $151K | Dec 21 |
@@ -295,8 +294,6 @@ Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a 
 | **Cashlink Technologies GmbH** | [Senior Compliance Manager (m/w/d) - Fokus MaRisk, Kryptoverw­ahrgeschäf­t & Kryptoregi­sterführun­g](https://cashlink.jobs.personio.de/job/2942594)<br>**Germany** · listed in Frankfurt am Main · 4+ years |  | Dec 18 |
 | **FinAgra** | [Sr. Legal Counsel (Commercial Counsel)](https://jobs.ashbyhq.com/finagra/d640f843-ee19-4bcf-81f0-71bd13b47791)<br>**Spain** · 5+ years |  | Dec 18 |
 | **Ampa** | [Costs Consultant](https://ampagroup.pinpointhq.com/en/postings/826c88a1-89e6-4dde-9cb4-fbdd717eee1b)<br>**UK** · listed in Birmingham · 2+ years |  | Dec 18 |
-| **Twoconnect** | [Legal Adminis­trative Assistant \| WFH/Dayshift](https://apply.workable.com/j/03EDDF4944)<br>**Philippines** · listed in Pasig · 2+ years |  | Dec 18 |
-| **OCBC** | [Client Due Diligence Specialist/​Manager - Onboarding for Greater China (Manager/​AVP)](https://ocbc.wd102.myworkdayjobs.com/external/job/bos-singapore/client-due-diligence-specialist-manager---onboarding-for-greater-china--manager-avp-_jr00013368)<br>**Singapore** · 3+ years |  | Dec 18 |
 | **RGA (Reinsurance Group of America)** | [Managing Counsel, Regulatory & Transac­tional](https://rgare.wd1.myworkdayjobs.com/careers/job/managing-counsel--regulatory---transactional_j29955)<br>**US** · 10+ years | $180K to $268K | Dec 18 |
 | **Parexel** | [Senior Regulatory Affairs Associate/​Consultant - Canadian Regulatory Strategy](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/canada-ontario-remote/senior-regulatory-affairs-associate-consultant---canadian-regulatory-strategy_r0000043953-1)<br>**Canada** · 5+ years |  | Dec 18 |
 | **Sprintlaw** | [Commercial Lawyer - Arizona](https://ats.rippling.com/sprintlaw-uk-careers/jobs/775c595d-a36c-423c-86b4-1bea5c3fbdb9)<br>**US (Arizona)** · 2+ years | $90K to $110K | Dec 17 |
@@ -330,6 +327,8 @@ Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a 
 | **Sodexo** | [Senior Counsel](https://sodexo.paradox.ai/co/Sodexo1/Job?job_id=P27-3650132-1&posting_type=1)<br>**US** · listed in Maryland · 7+ years | $135K to $209K | Dec 17 |
 | **Cint** | [Legal Counsel - US](https://jobs.ashbyhq.com/Cint/89c027a9-f349-42de-8c0f-19dccc661c42)<br>**US** · 4+ years | $135K to $165K | Dec 17 |
 | **Coefficient Giving** | [Counsel/​Senior Counsel](https://jobs.ashbyhq.com/coefficientgiving/7753ccf3-7db6-4f82-8c62-98455265a3fa)<br>**US** · listed in San Francisco, CA · 5+ years | $185K | Dec 17 |
+| **Twoconnect** | [Legal Adminis­trative Assistant \| WFH/Dayshift](https://apply.workable.com/j/03EDDF4944)<br>**Philippines** · listed in Pasig · 2+ years |  | Dec 18 |
+| **OCBC** | [Client Due Diligence Specialist/​Manager - Onboarding for Greater China (Manager/​AVP)](https://ocbc.wd102.myworkdayjobs.com/external/job/bos-singapore/client-due-diligence-specialist-manager---onboarding-for-greater-china--manager-avp-_jr00013368)<br>**Singapore** · 3+ years |  | Dec 18 |
 | **LOGS Legal Group** | [Title Examiner/​Abstractor](https://recruiting2.ultipro.com/log1004logs/JobBoard/c905e19a-a594-489f-a81b-60c63bf63919/OpportunityDetail?opportunityId=c8ca7d69-8e12-4c48-b194-6446cab8112b)<br>**US** · 5+ years |  | Dec 17 |
 | **Osano** | [Head of Legal and Privacy (Corporate Counsel)](https://boards.greenhouse.io/osano/jobs/5514276008)<br>**US** · 7+ years |  | Dec 17 |
 | **SPi Investi­gations** | [In-House Background & Social Media Cyber Investigator - Entry Level](https://spiinvestigations.applytojob.com/apply/sFRBBG59S9/InHouse-Background-Social-Media-Cyber-Investigator-Entry-Level)<br>**US (Florida)** |  | Dec 17 |
@@ -379,7 +378,6 @@ Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a 
 | **Unqork** | [Security Risk and Compliance Analyst](https://www.unqork.com/career-details?gh_jid=8986763002)<br>**US** · 3+ years | $70K to $100K | Dec 16 |
 | **Mike Agruss Law** | [Personal Injury Preliti­gation Paralegal](https://jobs.wizehire.com/job/personal-injury-prelitigation-paralegal-in-remote-bf47a3a782f1ee30)<br>**US** · 2+ years | $65K | Dec 16 |
 | **Cornerstone OnDemand** | [Senior Privacy Presales Specialist](https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/11981?c=cornerstone)<br>**Poland** · 5+ years | PLN 177K to PLN 283K | Dec 16 |
-| **Esquire Deposition Solutions** | [Scopist, Certified Reporter](https://www.paycomonline.net/v4/ats/web.php/portal/00EDC2AF29F9454FCE59941F7048F73D/jobs/520881)<br>**US** | $30 to $35 an hour | Dec 16 |
 | **Binance** | [Litigation Counsel](https://job-boards.eu.greenhouse.io/binance/jobs/5078856101)<br>**UAE** |  | Dec 16 |
 | **Paul, Weiss, Rifkind, Wharton & Garrison LLP** | [Document Services Operator](https://paulweiss.taleo.net/careersection/exec/jobdetail.ftl?job=26000340&lang=en)<br>**US (New York)** · 3+ years |  | Dec 16 |
 | **Step Up For Students** | [Analyst, Government Services (Remote in Florida)](https://jobs.dayforcehcm.com/en-US/sufs/CANDIDATEPORTAL/jobs/4036)<br>**US (Florida)** |  | Dec 16 |
@@ -396,6 +394,7 @@ Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a 
 | **Tether Operations Limited** | [Senior Compliance Specialist (Regulatory Compliance)](https://tether.recruitee.com/o/senior-compliance-specialist-regulatory-compliance-9)<br>**Country not stated** · also [Mexico](https://tether.recruitee.com/o/senior-compliance-specialist-regulatory-compliance-6), [Germany](https://tether.recruitee.com/o/senior-compliance-specialist-regulatory-compliance-5), [UK](https://tether.recruitee.com/o/senior-compliance-specialist-regulatory-compliance) |  | Dec 16 |
 | **Quantum-Systems** | [Global Situation Monitoring & Travel Security Manger (m/f/d)](https://quantumsystemsgmbh.recruitee.com/o/global-situation-monitoring-travel-security-manger-mfd)<br>**Germany** |  | Dec 16 |
 | **Farmers Insurance** | [Insurance Defense Trial Attorney - Texas](https://career2.successfactors.eu/career?career_job_req_id=37528&career_ns=job_listing&company=Farmers&rcm_site_locale=en_US)<br>**US (Texas)** · 3+ years |  | Dec 16 |
+| **Esquire Deposition Solutions** | [Scopist, Certified Reporter](https://www.paycomonline.net/v4/ats/web.php/portal/00EDC2AF29F9454FCE59941F7048F73D/jobs/520881)<br>**US** | $30 to $35 an hour | Dec 16 |
 | **General Legal** | [Counsel, Capital Markets](https://boards.greenhouse.io/generallegalllp/jobs/4555629009)<br>**US** · 4+ years | $160K to $240K | Dec 15 |
 | **SOLV Energy** | [Director of Contracting (Remote)](https://solvenergy.wd1.myworkdayjobs.com/solv_external_career/job/remote---ca/director-of-contracting--remote-_j14499)<br>**US** · listed in New Castle and 1 more · 7+ years | $158K to $209K | Dec 15 |
 | **Singleton Schreiber** | [Litigation Attorney](https://www.paycomonline.net/v4/ats/web.php/portal/A00CB630B3C7E5E4D8A8DB32AF03A306/jobs/103395)<br>**US (California)** · 5+ years | $150K to $200K | Dec 15 |
@@ -613,7 +612,6 @@ Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a 
 | **Getinge** | [Patent Attorney - Remote location in Europe](https://careers.getinge.com/job/Solna-Patent-Attorney/1465022233)<br>**France, Germany, Netherlands and 1 more** · listed in Solna · 8+ years |  | Dec 10 |
 | **Pratham Interna­tional** | [Manager, Legal Team](https://boards.greenhouse.io/prathaminternational/jobs/4473728009)<br>**India** · 5+ years |  | Dec 10 |
 | **Vector Outsourcing Solutions Phils. Inc.** | [Compliance Analyst \| Healthcare \| Work from Home](https://www.careers-page.com/vector-outsourcing-solutions-phils-inc/job/V679W546)<br>**Philippines** |  | Dec 10 |
-| **WEPAYMENTS** | [Analista Jurídico Sênior](https://wepayments.vagas.solides.com.br/vaga/965064)<br>**Brazil** · listed in Curitiba · Contract |  | Dec 10 |
 | **THE EMPLOYEE CONNECT** | [Bankruptcy Attorney](https://www.careers-page.com/the-employee-connect-2/job/93V8R4R6)<br>**US (some states)** · 2+ years | $95K to $150K | Dec 10 |
 | **Fox Point Recruitment LLC** | [Associate Attorney-Remote](https://www.careers-page.com/fox-point-recruitment-llc/job/93V83XW6)<br>**US, near Brentwood** · 3+ years | $90K to $150K | Dec 10 |
 | **Chowdhury Divorce Law Group** | [Family Law Paralegal](https://jobs.wizehire.com/job/family-law-paralegal-in-fairfax-va-us-40a3dcb7633c4057)<br>**US** · listed in Fairfax, VA · 3+ years | $55K to $65K | Dec 10 |
@@ -629,9 +627,9 @@ Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a 
 | **Lumelight** | [Manager, State Licensing](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f7ccd1f8-e46d-477b-ae96-fcd2277aaa22&jobId=597445)<br>**US** · listed in Pikesville, MD · 5+ years | $75K to $85K | Dec 9 |
 | **Redox** | [Networks and Compliance Advisor](https://jobs.lever.co/redoxengine/6f1a57c7-4e79-457f-8b66-c89dda68f0e8)<br>**US** · Contract | $100 to $120 an hour | Dec 9 |
 | **Independence Pet Group** | [Assistant General Counsel](https://independencepetgroup.wd12.myworkdayjobs.com/careers/job/illinois/assistant-general-counsel_jr103220)<br>**US** · 7+ years | $171K to $235K | Dec 9 |
+| **WEPAYMENTS** | [Analista Jurídico Sênior](https://wepayments.vagas.solides.com.br/vaga/965064)<br>**Brazil** · listed in Curitiba · Contract |  | Dec 10 |
 | **Adagene** | [Head of Global Regulatory Affairs (U.S. Remote)](https://app.trinethire.com/companies/33812/jobs/127279)<br>**US** · up to 25% travel · 10+ years |  | Dec 10 |
 | **Halo Land Management** | [Title Agent](https://portal.brightmove.com/jb.do?companyGK=55674&portalGK=47135&reqGK=27790403)<br>**US (Michigan)** · listed in Canton, OH · also [US (Ohio)](https://portal.brightmove.com/jb.do?companyGK=55674&portalGK=47135&reqGK=27790396), [US (West Virginia)](https://portal.brightmove.com/jb.do?companyGK=55674&portalGK=47135&reqGK=27790399), [US (Pennsylvania)](https://portal.brightmove.com/jb.do?companyGK=55674&portalGK=47135&reqGK=27790400) · 5+ years |  | Dec 10 |
-| **WEPAYMENTS** | [Analista de PLD e Compliance Sênior](https://wepayments.vagas.solides.com.br/vaga/965018)<br>**Brazil** · listed in Curitiba · Contract |  | Dec 9 |
 | **Career TEAM** | [Paralegal (Remote)](https://boards.greenhouse.io/cteph/jobs/4762306005)<br>**Philippines** · 3+ years |  | Dec 9 |
 | **Crystalia Glass LLC** | [Senior Legal Ops Specialist (English and Russian speaking)](https://apply.workable.com/j/BCAF9D69DB)<br>**Italy, Turkey, Portugal and 2 more** · also [Serbia, Spain, Cyprus and 2 more](https://apply.workable.com/j/8FA53A9E36) · 5+ years · Contract |  | Dec 9 |
 | **CareQuest Institute for Oral Health** | [Senior Manager, Advocacy and Coalition Engagement](https://apply.clearcompany.com/carequest?jobId=c376ebd6-28e7-8331-f34d-67f899fadb5e)<br>**US** · 4+ years |  | Dec 9 |
@@ -645,6 +643,7 @@ Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a 
 | **Atticus** | [Sr. Counsel](https://jobs.ashbyhq.com/atticus/884c7899-3286-4f37-8365-3faf431fe994)<br>**US** · 5+ years | $170K to $225K | Dec 9 |
 | **Milliman** | [Senior Healthcare Policy Associate, Remote (Medicaid Managed Care) - Indianapolis Health](https://recruiting2.ultipro.com/mil1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=c53e7af2-a6df-4f89-9d83-6aa0c3c42c5a)<br>**US** · listed in Indianapolis, IN · 3+ years | $96K to $181K | Dec 9 |
 | **Coinbase** | [Manager, Global Screening Strategy & Optimization](https://www.coinbase.com/careers/positions/8460723?gh_jid=8460723)<br>**US** · 7+ years | $117K to $138K | Dec 9 |
+| **WEPAYMENTS** | [Analista de PLD e Compliance Sênior](https://wepayments.vagas.solides.com.br/vaga/965018)<br>**Brazil** · listed in Curitiba · Contract |  | Dec 9 |
 | **SkyePoint Decisions** | [Audit Readiness Support SME](https://boards.greenhouse.io/skyepointdecisionsinc/jobs/4544312009)<br>**US** · 8+ years |  | Dec 9 |
 | **Instacart** | [Corporate Legal Manager](https://instacart.careers/job?gh_jid=8465330)<br>**US** · 3+ years | $143K to $182K | Dec 8 |
 | **rePurpose Global** | [Compliance & Sustain­ability Intelligence Manager](https://jobs.lever.co/repurposeglobal/731bea43-1e5b-41b5-91c7-64c64b9e6830)<br>**US** | $75K to $115K | Dec 8 |
@@ -706,7 +705,6 @@ Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a 
 | **Human Rights First** | [Litigation Fellow](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a8725d0489b99840148aeb794273e80&id=8a78839fa2397dff01a250fb6ba84296)<br>**US** · listed in New York · Temporary | $70K to $72K | Dec 7 |
 | **Law Offices of Robert S. Gitmeid & Assoc. PLLC** | [Associate Attorney, Oklahoma](https://safeguardlaw.pinpointhq.com/en/postings/ad33b187-fd06-4a99-a324-e93c774f94d5)<br>**US (Oklahoma), near Oklahoma** · 1+ years | $90K | Dec 7 |
 | **JLL** | [Contract Governance Manager](https://jll.wd1.myworkdayjobs.com/jllcareers/job/apex-nc/contract-governance-manager_req553309)<br>**US** · listed in Apex, NC · 5+ years | $90K to $110K | Dec 7 |
-| **CrowdStrike** | [Assistant General Counsel, Strategic Transfo­rmation & AI - Commercial (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/assistant-general-counsel---strategic-transformation---ai---commercial--remote-_r31089)<br>**US** · 10+ years | $240K to $310K | Dec 7 |
 | **Moore & Van Allen PLLC** | [CONFLICTS COUNSEL](https://moorevanallen.clearcompany.com/careers/jobs/cd1ef59a-d9f2-7931-9685-dfc0bcaa25ac?source=CJB-0)<br>**US (some states)** · listed in North Carolina and 10 more |  | Dec 7 |
 | **Pronto Housing** | [Senior Affordable Housing Compliance Auditor](https://jobs.gusto.com/postings/pronto-housing-senior-affordable-housing-compliance-auditor-181e4bf8-972a-4381-a956-867ce71c8215)<br>**Country not stated** · 5+ years |  | Dec 7 |
 | **ATALNT** | [Trademark & Copyright Partner ($500K+ Portable Book, Remote)](https://atalnt.zohorecruit.com/jobs/Careers/823982000005068228/Trademark-Copyright-Partner-500K-Portable-Book-Remote)<br>**US** · 7+ years |  | Dec 7 |
@@ -731,6 +729,7 @@ Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a 
 | **Thermo Fisher Scientific** | [Global Regulatory Affairs Lead](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-philippines/global-regulatory-affairs-lead_r-01378536)<br>**Philippines** · also [Bulgaria](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/sofia-bulgaria/global-regulatory-affairs-lead_r-01376285) · 5+ years |  | Dec 7 |
 | **Column** | [Corresp­ondent Banking Compliance (Russian-speaking)](https://jobs.ashbyhq.com/column/a2caf1d1-ce64-4152-97c2-53e25a865537)<br>**US** · 6+ years |  | Dec 7 |
 | **Thermo Fisher Scientific** | [Contracts Specialist](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/paisley-united-kingdom/contracts-specialist_r-01377286)<br>**UK** · listed in Paisley · 3+ years |  | Dec 7 |
+| **CrowdStrike** | [Assistant General Counsel, Strategic Transfo­rmation & AI - Commercial (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/assistant-general-counsel---strategic-transformation---ai---commercial--remote-_r31089)<br>**US** · 10+ years | $240K to $310K | Dec 7 |
 | **Syneos Health** | [Site Contracts Specialist I/ II - Sponsor dedicated](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/aus-remote/site-contracts-specialist-i--ii---sponsor-dedicated_25115271)<br>**Australia** |  | Dec 7 |
 | **MCMAHON LYNCH LAW FIRM INC** | [Litigation Paralegal - California Certifi­cation Required](https://mcmahon-lynch-law-firm-inc.careerplug.com/jobs/3473327)<br>**US** | $70K to $85K | Dec 5 |
 | **Esquiretek Inc** | [Paralegal - Personal Injury / Mass Tort Discovery](https://esquiretek-inc.careerplug.com/jobs/3692461)<br>**US** · listed in San Diego, TX · 1+ years | $60K to $70K | Dec 5 |
@@ -749,7 +748,6 @@ Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a 
 | **Mozilla** | [AI Policy Manager](https://boards.greenhouse.io/mozilla/jobs/8356685)<br>**Country not stated** · 5+ years | $116K to $183K | Dec 4 |
 | **Fortrea** | [Site Budget and Contract Specialist - FSP Model Italy](https://fortrea.wd1.myworkdayjobs.com/fortrea/job/milan/site-budget-and-contract-specialist---fsp-model-italy_267210)<br>**Italy** · listed in Milan · 2+ years | €32K to €51K | Dec 4 |
 | **Manifest Law** | [Business Immigration Associate - Enterprise Accounts](https://jobs.ashbyhq.com/manifest-law/3339525d-152e-4e7d-9b97-9489073b9286)<br>**US** · 4+ years | $150K to $195K | Dec 4 |
-| **MailerLite** | [Legal Counsel](https://mailerlite1.recruitee.com/o/legal-counsel-5)<br>**Country not stated** | €43K to €53K | Dec 4 |
 | **Valeris** | [Contracts and Program Compliance Specialist](https://valeris.wd108.myworkdayjobs.com/valeris/job/morrisville-nc/contracts-and-program-compliance-specialist_jr1190)<br>**US** · listed in Morrisville, NC · 5+ years |  | Dec 4 |
 | **Curri** | [Paralegal, Corporate & Compliance](https://jobs.ashbyhq.com/curri/825f8f6b-3e28-4f36-94bb-0ae97db55741)<br>**US** · 4+ years |  | Dec 4 |
 | **Thatch** | [State Government Affairs Lead](https://thatch.com/jobs/5501618008?gh_jid=5501618008)<br>**US** · 7+ years |  | Dec 4 |
@@ -765,6 +763,7 @@ Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a 
 | **MOHELA** | [Senior Legal Counsel, Compliance](https://myjobs.adp.com/mohelacareers/cx/job-details?reqId=5001241674500)<br>**Country not stated** · 7+ years |  | Dec 4 |
 | **Thermo Fisher Scientific** | [FSP\_Country Approval Specialist (CAS-EC) (Sponsor: Roche)](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-korea-republic-of/fsp-country-approval-specialist--cas-ec---sponsor--roche-_r-01377917)<br>**South Korea** · 5+ years |  | Dec 4 |
 | **Thermo Fisher Scientific** | [FSP\_Country Approval Specialist (CAS-RA/EC) (Sponsor: Roche)](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-korea-republic-of/fsp-country-approval-specialist--cas-ra-ec---sponsor--roche-_r-01377916-1)<br>**South Korea** · 3+ years |  | Dec 4 |
+| **MailerLite** | [Legal Counsel](https://mailerlite1.recruitee.com/o/legal-counsel-5)<br>**Country not stated** | €43K to €53K | Dec 4 |
 | **Wex** | [Government & Regulatory Affairs Manager](https://wexinc.wd5.myworkdayjobs.com/wexinc/job/us---remote/government---regulatory-affairs-manager_r23465)<br>**US** · 5+ years | $134K to $153K | Dec 4 |
 | **L3Harris Technologies** | [Principal, Counsel](https://career-hcm20.ns2cloud.com/career?career_job_req_id=48567&career_ns=job_listing&company=L3HHCM20&rcm_site_locale=en_US)<br>**US** · listed in Melbourne, FL and 1 more · 12+ years | $153K to $284K | Dec 3 |
 | **ZincFive** | [Contracts Manager](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5ca7713-e342-4b90-89f2-0d351ff60dbb&jobId=599121)<br>**US** · 10+ years | $150K to $205K | Dec 3 |

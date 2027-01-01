@@ -4,7 +4,7 @@
 
 Account executives, sales development and partnerships. No jobs that pay only a commission, as far as we can see.
 
-**4,056 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 4 of 4.
+**4,054 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 4 of 4.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,14 +12,11 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Aptem** | [Business Development Manager (Further Education)](https://aptem.pinpointhq.com/en/postings/36c64e22-4d33-4820-ba4c-72b6405275be)<br>**UK** | £40K to £45K | Dec 4 |
-| **Universidade Comercial** | [Closer B2B \| American Steak Brasil](https://universidadecomercial.vagas.solides.com.br/vaga/962571)<br>**Brazil** · listed in Barueri · Contract | R$4,000 a month | Dec 4 |
-| **Cornerstone OnDemand** | [Regional Sales Manager](https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/11891?c=cornerstone)<br>**Germany** | €61K to €97K | Dec 4 |
 | **Cosuno** | [SDR Team Lead - General Contractors (f/m/d)](https://jobs.ashbyhq.com/cosuno/5095e02c-1a02-4d22-a810-6ea1d2e1c229)<br>**Germany** · listed in Berlin | €100K to €120K | Dec 4 |
 | **Under Armour** | [Sales Represe­ntative, Wholesale - Gran Canaria (Remote)](https://career8.successfactors.com/career?career_job_req_id=168409&career_ns=job_listing&company=ua&rcm_site_locale=en_US)<br>**Spain** · 2+ years | €35K to €40K | Dec 4 |
 | **Legends EOR** | [Business Development Represe­ntative (BDR)](https://recruiterflow.com/thelegendsagency/jobs/2408)<br>**South Africa** | ZAR 25K to ZAR 30K a month | Dec 4 |
 | **Optum** | [Vice President, Solutions Sales Executive-Payer Market-Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2402258&lang=en)<br>**US** · up to 25% travel · 7+ years | $75K to $160K | Dec 4 |
-| **Appetiser** | [Business Development Manager](https://appetiser.recruitee.com/o/business-development-manager-1)<br>**Country not stated** | A$70 to A$90 an hour | Dec 4 |
+| **JUARA IT SOLUTIONS** | [Inside Sales Executive - IT Services](https://www.careers-page.com/juara-it-solutions/job/5W73YV95)<br>**US (California)** · 5+ years |  | Dec 5 |
 | **BCD Travel** | [Global Account Manager II](https://career2.successfactors.eu/career?career_job_req_id=10992&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**UK** · listed in London |  | Dec 4 |
 | **GaggleAMP** | [B2B Mid-Market Account Executive..](https://apply.workable.com/j/D754AFA9BE)<br>**US** |  | Dec 4 |
 | **RTX** | [Sales Manager (Individual Contributor) (Remote)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/br-brazil-remote/sales-manager--individual-contributor----remote-_01893341)<br>**Brazil** · 5+ years |  | Dec 4 |
@@ -96,7 +93,6 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **STADA Arzneimittel AG** | [National Account Manager - Health & Beauty (Boots)](https://career5.successfactors.eu/career?career_job_req_id=17217&career_ns=job_listing&company=STADAAG&rcm_site_locale=en_US)<br>**UK** |  | Dec 4 |
 | **OpenObserve** | [Partners and Alliances Manager](https://jobs.ashbyhq.com/openobserve-careers/739c82a8-7a19-444d-b142-d06df82ecea1)<br>**US or India** · 4+ years |  | Dec 4 |
 | **CRIF** | [Sales Manager (m/w/d) - 100% remote](https://careers.crif.com/job/M%C3%BCnchen-Sales-Manager-%28mwd%29-100-remote/1463272333)<br>**Germany** |  | Dec 4 |
-| **RegASK** | [Account Executive (EU)](https://regask.applytojob.com/apply/tlZ09D3rYA/Account-Executive-EU)<br>**Country not stated** · 3+ years |  | Dec 4 |
 | **Puma Biotech­nology Inc** | [Sr. Oncology Sales Specialist - Syracuse, NY](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711945)<br>**US (New York)** · listed in Syracuse, NY · up to 40% travel · 6+ years | $180K to $210K | Dec 4 |
 | **U.S. Bancorp** | [Producing Mortgage Sales Supervisor](https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/remote-ut/producing--mortgage-sales-supervisor_2026-0037697)<br>**US (Utah)** · 2+ years | $20 an hour | Dec 4 |
 | **Super Dispatch** | [Sales Development Represe­ntative](https://superdispatch.breezy.hr/p/3723eeafbe18-sales-development-representative)<br>**US** · 1+ years | $40K | Dec 4 |
@@ -121,6 +117,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Carazo Enterprise SL** | [English (Native) Sales Account Manager - Premium E-commerce-Remote](https://apply.workable.com/j/B50B0687DB)<br>**South Africa, Bulgaria, Romania and 3 more** · 2+ years |  | Dec 4 |
 | **Carazo Enterprise SL** | [Spanish (Native) Sales Account Manager - Premium E-commerce-Remote](https://apply.workable.com/j/02C2E96FEC)<br>**Spain, Portugal or Bulgaria** · 2+ years |  | Dec 4 |
 | **Carazo Enterprise SL** | [French (Native) Sales Account Manager - Premium E-commerce-Remote](https://apply.workable.com/j/F3B603846A)<br>**Portugal, Bulgaria, Morocco and 1 more** · 2+ years |  | Dec 4 |
+| **Appetiser** | [Business Development Manager](https://appetiser.recruitee.com/o/business-development-manager-1)<br>**Country not stated** | A$70 to A$90 an hour | Dec 4 |
 | **Visual Comfort & Co.** | [Business Development Specialist](https://jobs.dayforcehcm.com/en-US/circa/CANDIDATEPORTAL/jobs/12004)<br>**UK** · listed in London · 2+ years | £55K to £60K | Dec 4 |
 | **Lupus Foundation of America** | [Development Director, California](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9a6ad9c9-0cbc-415b-93fd-d7211d0c1dfe&jobId=599700)<br>**US (California)** · 7+ years | $100K | Dec 3 |
 | **The Men's Cave** | [Remote Sales and Projects Executive](https://themenscave.bamboohr.com/careers/30)<br>**Philippines** · 1+ years | ₱25K a month | Dec 3 |
@@ -191,6 +188,7 @@ Account executives, sales development and partnerships. No jobs that pay only a 
 | **Rapid Data GmbH** | [Account Executive (m/wd)](https://rapid-data.jobs.personio.de/job/2919379)<br>**Germany** · listed in Hamburg · 2+ years | €65K to €75K | Dec 3 |
 | **Legends EOR** | [Sales Development Represe­ntative (SDR)](https://recruiterflow.com/thelegendsagency/jobs/2506)<br>**South Africa** | ZAR 22K to ZAR 28K a month | Dec 3 |
 | **Genpact** | [Specialist - Sales Support 4B](https://genpact.wd108.myworkdayjobs.com/external_careers/job/3409-g-llc-new-jersey-virtual/specialist---sales-support-4b_jr10039305)<br>**US** · listed in New Jersey | $55K to $69K | Dec 3 |
+| **RegASK** | [Account Executive (EU)](https://regask.applytojob.com/apply/tlZ09D3rYA/Account-Executive-EU)<br>**Country not stated** · 3+ years |  | Dec 4 |
 | **CrowdStrike** | [Regional Sales Manager, Digital Native (Remote, NZD)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/new-zealand---remote-auk/regional-sales-manager--digital-native_r31144)<br>**New Zealand** |  | Dec 4 |
 | **Fieldbee** | [Business Development Manager, UK (AgTech & Precision Farming)](https://fieldbee.bamboohr.com/careers/107)<br>**UK** |  | Dec 3 |
 | **Dynascale Technologies** | [Growth Sales Advisor \[Remote\]](https://dynascale.applytojob.com/apply/v2ZK2Rt8Ju/Growth-Sales-Advisor)<br>**New Caledonia** |  | Dec 3 |

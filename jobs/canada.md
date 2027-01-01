@@ -4,7 +4,7 @@
 
 Remote jobs open to people in Canada.
 
-**1,436 jobs** from the last 30 days, the 402 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 2.
+**1,435 jobs** from the last 30 days, the 402 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -287,13 +287,13 @@ Remote jobs open to people in Canada.
 | **Gauntlet** | [Quant Developer (Early Career)](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344)<br>**US or Canada** | $120K to $150K | Dec 10 |
 | **National Police Federation** | [Analytics Developer (8-Month Term)](https://npffpn.bamboohr.com/careers/125)<br>**Canada** · 3+ years · Temporary | C$89K to C$103K | Dec 10 |
 | **MASV** | [Test Automation Engineer](https://masv.bamboohr.com/careers/93)<br>**Canada** · 2+ years | C$70K to C$95K | Dec 10 |
-| **Apartment List** | [Senior Software Engineer II, Lister](https://jobs.gem.com/apartment-list/am9icG9zdDrzPp87024SSmCX1TpOCGhT)<br>**Canada** · 5+ years | C$136K to C$179K | Dec 10 |
 | **TripSpark Technologies** | [Quality Assurance Analyst, TripSpark](https://modaxo.wd3.myworkdayjobs.com/tripspark/job/remote-canada-alberta/quality-assurance-analyst--tripspark_r60745)<br>**Canada** · listed in Alberta · 3+ years |  | Dec 10 |
 | **Homera Health** | [Product Manager](https://jobs.ashbyhq.com/homera-health/879ff41d-6812-4efe-8fe3-a955768b9df7)<br>**US or Canada** · 4+ years |  | Dec 10 |
 | **The Voleon Group** | [Software Engineer, FinOps Automation Engineering](https://jobs.ashbyhq.com/voleon/b1fbc357-5aa5-4e82-a967-1c1ed778ba58)<br>**Canada** · 2+ years |  | Dec 10 |
 | **Provenir** | [Principal Product Designer](https://jobs.ashbyhq.com/ProvenirInc/c943bfab-a9b9-478f-9c42-792514baf227)<br>**North America** |  | Dec 10 |
 | **Pythian** | [Oracle Database Consultant](https://ats.rippling.com/pythian/jobs/46f09a4b-268d-46f6-80d2-5e75ba228b5f)<br>**Canada** · 10+ years |  | Dec 10 |
 | **Dropbox** | [Principal Product Manager, Dropbox Agent Cloud](https://jobs.dropbox.com/listing/8469734?gh_jid=8469734)<br>**Canada** · 10+ years | C$196K to C$266K | Dec 10 |
+| **Apartment List** | [Senior Software Engineer II, Lister](https://jobs.gem.com/apartment-list/am9icG9zdDrzPp87024SSmCX1TpOCGhT)<br>**Canada** · 5+ years | C$136K to C$179K | Dec 10 |
 | **Mozilla** | [Senior Machine Learning Engineer](https://boards.greenhouse.io/mozilla/jobs/8471779)<br>**Canada** · 4+ years | C$115K to C$170K | Dec 9 |
 | **Outside Interactive** | [Senior Product Manager, Outside Experience Platform (OXP)](https://www.outsideinc.com/openings?gh_jid=5500373008)<br>**US or Canada** · 5+ years | $130K to $180K | Dec 9 |
 | **Dropbox** | [Staff Backend Product Software Engineer, Tigris Agent Cloud](https://jobs.dropbox.com/listing/8443111?gh_jid=8443111)<br>**Canada** · 12+ years | C$205K to C$277K | Dec 9 |
@@ -417,7 +417,6 @@ Remote jobs open to people in Canada.
 | **TD Bank** | [Director, Canadian Commercial Banking - TD Equipment Finance](https://td.wd3.myworkdayjobs.com/td_bank_careers/job/burlington-ontario/director--canadian-commercial-banking---td-equipment-finance_r_1529485)<br>**Canada** · listed in Burlington and 1 more | C$121K to C$171K | Dec 31 |
 | **TechInsights** | [Compliance Specialist (US Export Controls and Sanctions Compliance) - Remote Canada](https://techinsights.applytojob.com/apply/uKiCap4Orf/Compliance-Specialist-US-Export-Controls-And-Sanctions-Compliance-Remote-Canada)<br>**Canada** · 3+ years | C$105K to C$115K | Dec 31 |
 | **Jerry.ai** | [People Operations Generalist](https://jobs.ashbyhq.com/Jerry.ai/db92f025-b707-42ce-bbe3-9884bf49521f)<br>**US or Canada (some states)** · listed in Palo Alto, CA · 2+ years | $80K to $100K | Dec 31 |
-| **Genpact** | [Associate Director - Enterprise Risk Advisory 3](https://genpact.wd108.myworkdayjobs.com/external_careers/job/3201-hs-canada-130-king-street-west-ontario-canada/associate-director---enterprise-risk-advisory-3_jr10043395)<br>**Canada** · listed in Ontario | C$85K to C$145K | Dec 31 |
 | **Western Financial Group** | [Account Executive - Life and Living Benefits (Remote)](https://career4.successfactors.com/career?career_job_req_id=83505&career_ns=job_listing&company=wfg&rcm_site_locale=en_US)<br>**Canada** |  | Dec 31 |
 | **Alpaca** | [Account Executive - US](https://boards.greenhouse.io/alpaca/jobs/6294566004)<br>**Americas** · 5+ years |  | Dec 31 |
 | **The Flex** | [Digital Marketing Manager](https://jobs.ashbyhq.com/The-Flex/46f083fb-2e53-4c1b-bfbc-13be11ca031d)<br>**US, Canada, UK and 115 more** · listed in London |  | Dec 31 |
@@ -444,7 +443,6 @@ Remote jobs open to people in Canada.
 | **Sentrex Health Solutions** | [Bilingual Case Manager (Remote)](https://recruiting.ultipro.ca/sen5000senx/JobBoard/6fb48162-c3e8-4579-93b7-29ce79199149/OpportunityDetail?opportunityId=1e621c1c-745d-425b-8299-87c97d1cf487)<br>**Canada** · 2+ years |  | Dec 30 |
 | **Nest Veterinary** | [Account Manager](https://jobs.ashbyhq.com/nestveterinary/210a9a64-9b14-4064-b5de-31f8cd534492)<br>**US or Canada** · 2+ years |  | Dec 30 |
 | **Mimica** | [Employee Relations & HR Compliance Partner](https://jobs.ashbyhq.com/mimica/3e57e936-3f56-4fbf-bc55-4712f96eab94)<br>**US, Canada, Costa Rica and 2 more (some time zones)** |  | Dec 30 |
-| **Amynta Group** | [F&I Specialist](https://amynta.wd5.myworkdayjobs.com/global/job/on---remote/f-i-specialist_2612-0681)<br>**Canada** · listed in Ontario · 3+ years |  | Dec 30 |
 | **Postmedia Network Inc.** | [Associate Account Executive](https://jobs.dayforcehcm.com/en-CA/postmedia/CANDIDATEPORTAL/jobs/10910)<br>**Canada** · listed in Ottawa and 2 more · 1+ years | C$45K to C$55K | Dec 30 |
 | **Best Buy Canada** | [AI Product Content Localization Specialist](https://bestbuycanada.wd3.myworkdayjobs.com/bestbuyca_career/job/00000-canadian-headquarters/ai-product-content-localization-specialist_r-54992)<br>**Canada** · Temporary | C$47K to C$53K | Dec 30 |
 | **TD Bank** | [Contact Center Rep III, Loss Prevention - Twilight position Only](https://td.wd3.myworkdayjobs.com/td_bank_careers/job/markham-ontario/contact-center-rep-iii--loss-prevention---twilight-position-only_r_1529821)<br>**Canada** · listed in Markham | C$49K to C$70K | Dec 30 |
@@ -462,7 +460,7 @@ Remote jobs open to people in Canada.
 | **Riipen** | [Director, Academic Marketing - US Remote](https://riipen.pinpointhq.com/en/postings/098b639d-4349-431a-a469-c5a23ad08d7b)<br>**US or Canada** · 8+ years | $135K to $165K | Dec 29 |
 | **WCG Interna­tional Consultants** | [Social Media Specialist](https://jobs.smartrecruiters.com/WCGInternationalConsultantsLtd/3743990017647316)<br>**Canada** · listed in Toronto · 3+ years | C$70K | Dec 29 |
 | **Dropbox** | [Program Manager, GTM Enablement Onboarding & Content](https://jobs.dropbox.com/listing/8494957?gh_jid=8494957)<br>**Canada** · 8+ years | C$139K to C$189K | Dec 29 |
-| **Customer.io** | [Senior Demand Generation Manager, Post Sales - Q42026 - 730](https://boards.greenhouse.io/customerio/jobs/8518376)<br>**Americas** | $140K to $165K | Dec 29 |
+| **Amynta Group** | [F&I Specialist](https://amynta.wd5.myworkdayjobs.com/global/job/on---remote/f-i-specialist_2612-0681)<br>**Canada** · listed in Ontario · 3+ years |  | Dec 30 |
 | **Veolia** | [Sr. Process Engineering Technical Leader - MicroE](https://jobs.smartrecruiters.com/Veolia/744000169292829)<br>**North America** · 10+ years |  | Dec 29 |
 | **WEKA** | [Senior Analyst Relations Manager](https://www.weka.io/company/careers?gh_jid=5338557007)<br>**North America** · up to 25% travel · 5+ years |  | Dec 29 |
 | **AI Acquisition** | [Telesales Specialist (Inbound & Outbound)](https://apply.workable.com/ai-acquisition/j/2E2DD69BED)<br>**US, Canada, UK and 2 more** |  | Dec 29 |
@@ -475,7 +473,7 @@ Remote jobs open to people in Canada.
 | **Stealth HealthTech Startup** | [Strategy & Operations Lead, Customer Success](https://jobs.ashbyhq.com/stealth-healthtech-startup/3b300df3-b3db-493b-b310-5ec8616d8fb8)<br>**US or Canada** |  | Dec 29 |
 | **ARRISE** | [Streamer Relationship Manager](https://jobs.jobvite.com/pragmaticplay/job/oSwgBfwZ)<br>**Canada** |  | Dec 29 |
 | **Marfeel** | [Customer Success Manager](https://recruiterflow.com/marfeel/jobs/257)<br>**US or Canada** · 5+ years |  | Dec 29 |
-| **Boosta** | [Senior Security Specialist \| Head Office](https://job-boards.eu.greenhouse.io/boosta/jobs/5088565101)<br>**Anywhere** · 3+ years |  | Dec 29 |
+| **Customer.io** | [Senior Demand Generation Manager, Post Sales - Q42026 - 730](https://boards.greenhouse.io/customerio/jobs/8518376)<br>**Americas** | $140K to $165K | Dec 29 |
 | **Aligned Labs** | [Senior Program Manager, Strategic Projects](https://apply.workable.com/j/5C617E35FF)<br>**Canada** · 5+ years | C$150K | Dec 28 |
 | **Turtles** | [Live Show Producer (Remote - Canada)](https://turtles.bamboohr.com/careers/34)<br>**Canada** · listed in Calgary | C$6,250 a month | Dec 28 |
 | **VeriFast** | [Marketing Manager](https://apply.workable.com/j/2360A11A77)<br>**US or Canada** · 3+ years | C$95K to C$125K | Dec 28 |
@@ -485,7 +483,6 @@ Remote jobs open to people in Canada.
 | **Wall Street Quants** | [Organic Content & Growth Lead - WallStre­etQuants](https://apply.workable.com/wallstreetquants/j/3E83BC442D)<br>**Americas** | $36K to $45K | Dec 28 |
 | **Ashby** | [Sales Strategy & Operations Analyst](https://jobs.ashbyhq.com/Ashby/5fa5ac40-ae29-4a5c-9a61-cc702fe4295d)<br>**US, Canada, UK and 1 more** · 4+ years | $120K to $166K | Dec 28 |
 | **Compound Content Studio** | [Account Manager](https://jobs.ashbyhq.com/compoundcontentstudio/d5ce7da0-be8a-404f-be02-1c5e05e29b7e)<br>**US or Canada** · 3+ years | $80K to $100K | Dec 28 |
-| **Customer.io** | [Contract Accounting Manager](https://boards.greenhouse.io/customerio/jobs/8517826)<br>**Americas** · 5+ years · Temporary | $75 to $90 an hour | Dec 28 |
 | **Veolia** | [Lead Process Engineer - Demin & Advanced RO](https://jobs.smartrecruiters.com/Veolia/744000169159152)<br>**North America** · 7+ years | $105K to $116K | Dec 28 |
 | **BD** | [Bilingual Collections Specialist](https://bdx.wd1.myworkdayjobs.com/external_career_site_canada/job/can-mississauga---derry-road-west/bilingual-collections-specialist_r-560708)<br>**Canada** · listed in Mississauga · 2+ years | C$28 to C$54 an hour | Dec 28 |
 | **Farber Debt Solutions** | [Team Lead, Debt Solutions Manager (Remote)](https://afarber.catsone.com/careers/33050/jobs/16815585)<br>**Canada** · 2+ years | C$65K to C$75K | Dec 28 |
@@ -493,6 +490,7 @@ Remote jobs open to people in Canada.
 | **Tremendous** | [Sales Development Represe­ntative - Inbound](https://jobs.ashbyhq.com/Tremendous/828bf028-ce79-4818-8bb6-565b090e2b1c)<br>**Americas** | $60K | Dec 28 |
 | **EverCommerce** | [EverPro - Senior Growth Marketing Manager - Fieldpoint Marketing Leader (ABM)(Remote, Canada)](https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/remote-canada/everpro---senior-growth-marketing-manager---fieldpoint-marketing-leader--abm--remote--canada-_r-106837)<br>**Canada** · 7+ years | C$150K to C$190K | Dec 28 |
 | **Brafton** | [Remote Content Marketing Strategist (Canada)](https://jobs.lever.co/brafton/a647d475-6641-42f7-af79-60bf386b050f)<br>**Canada** · listed in Toronto · 3+ years | C$80K to C$95K | Dec 28 |
+| **Boosta** | [Senior Security Specialist \| Head Office](https://job-boards.eu.greenhouse.io/boosta/jobs/5088565101)<br>**Anywhere** · 3+ years |  | Dec 29 |
 | **Chess.com** | [Principal People Business Partner](https://ats.rippling.com/chess/jobs/4bc4ff25-faa4-49bd-aff0-9d40674fc985)<br>**US or Canada** · 10+ years |  | Dec 28 |
 | **FundThrough** | [Marketing Director (Remote US)](https://fundthrough.bamboohr.com/careers/32)<br>**US or Canada** · 8+ years |  | Dec 28 |
 | **Owner** | [Manager, Tier 2 Support Operations](https://jobs.ashbyhq.com/owner/5d74b307-35d1-4ea2-8338-ad5a4619d3ec)<br>**US or Canada** · 5+ years |  | Dec 28 |
@@ -507,6 +505,7 @@ Remote jobs open to people in Canada.
 | **Aligned Labs** | [Head of Talent Acquisition](https://apply.workable.com/j/33AC602461)<br>**Canada** · 5+ years | C$170K | Dec 28 |
 | **Sinch** | [Channel Partner Manager III - Southeast Region](https://sinchgroup.teamtailor.com/jobs/8949576-channel-partner-manager-iii-southeast-region)<br>**Americas** · 3+ years | $92K to $115K | Dec 28 |
 | **FundThrough** | [Marketing Director (Remote Canada)](https://fundthrough.bamboohr.com/careers/31)<br>**Canada** · listed in Toronto · 8+ years | C$140K to C$180K | Dec 28 |
+| **Customer.io** | [Contract Accounting Manager](https://boards.greenhouse.io/customerio/jobs/8517826)<br>**Americas** · 5+ years · Temporary | $75 to $90 an hour | Dec 28 |
 | **Farber Debt Solutions** | [Debt Solutions Adminis­trator (Remote)](https://afarber.catsone.com/careers/33050/jobs/16855106)<br>**Canada** · 3+ years | C$42K to C$47K | Dec 28 |
 | **Slide** | [Sales Engineer](https://jobs.ashbyhq.com/Slide/9d28bad5-f1fc-4c8a-a15e-cc3c13db9487)<br>**Canada** · up to 30% travel · 2+ years | C$115K to C$145K | Dec 28 |
 | **Supalifeco** | [Nursing Supervisor - Remote](https://supalifeco.jobsoid.com/j/138874/nursing-supervisor-remote)<br>**Canada** · 5+ years · Contract |  | Dec 28 |
@@ -559,8 +558,6 @@ Remote jobs open to people in Canada.
 | **UJET** | [Value Engineer - UK](https://boards.greenhouse.io/ujet/jobs/4761325005)<br>**Canada** · 5+ years | £80K to £120K | Dec 23 |
 | **PLATO** | [Product Analyst](https://careers.platotech.com/jobs/8940696-product-analyst)<br>**Canada** · Contract | C$65 to C$75 an hour | Dec 23 |
 | **Circana** | [Director, Client Sales & Insights - Home Durables](https://circana.eightfold.ai/careers/job/1133917644845)<br>**Canada** · 5+ years | C$96K to C$124K | Dec 23 |
-| **Optiv** | [Proposal Manager - Clearance Required \| Remote, Canada](https://optiv.wd5.myworkdayjobs.com/optiv_careers/job/ottawa-ontario/proposal-manager---clearance-required---remote--canada_2026-14193)<br>**Canada** · listed in Toronto and 4 more · 7+ years | C$79K to C$105K | Dec 23 |
-| **Legal Aid Alberta** | [LAA-26-78- JP Bail Lawyer- Alberta](https://jobs.dayforcehcm.com/en-US/legalaidalberta/CANDIDATEPORTAL/jobs/2334)<br>**Canada** · listed in Alberta · 2+ years | C$93K to C$150K | Dec 23 |
 | **DOT Compliance** | [Global Senior Manager, Sales Development](https://www.comeet.com/jobs/dotcompliance/89.00D/global-senior-manager-business-development/17.77C-AB.502)<br>**Canada** · also [North America](https://www.comeet.com/jobs/dotcompliance/89.00D/global-senior-manager-business-development/17.77C) · 7+ years |  | Dec 23 |
 | **Globalli** | [Channel Sales Manager](https://boards.greenhouse.io/globalli/jobs/5336421007)<br>**US, Canada or UK** · 5+ years |  | Dec 23 |
 | **Absorb Software** | [Recruitment Operations & Systems Specialist](https://jobs.ashbyhq.com/absorblms/642dbdc8-77e3-4853-9908-7ff11661f6f7)<br>**Canada** · 2+ years |  | Dec 23 |
@@ -578,12 +575,12 @@ Remote jobs open to people in Canada.
 | **Chess.com** | [Senior Manager, Trust & Safety Engineering](https://ats.rippling.com/chess/jobs/3a82e960-42aa-44dc-9f26-88ebb3bd72b2)<br>**North America** |  | Dec 23 |
 | **TENTENS Tech** | [Review Specialist](https://jobs.ashbyhq.com/tentens-tech/96331fbc-4b42-4811-a6dc-651ca501aed8)<br>**Anywhere** · 1+ years |  | Dec 23 |
 | **Boosta** | [C&B Specialist \| Head Office](https://job-boards.eu.greenhouse.io/boosta/jobs/5084428101)<br>**Anywhere** · 3+ years |  | Dec 23 |
-| **M&S Consulting** | [Oracle Cloud Financials Functional Lead](https://mandsc.applytojob.com/apply/TJULyNYYSu/Oracle-Cloud-Financials-Functional-Lead)<br>**Canada** · Temporary |  | Dec 23 |
 | **The Descartes** | [Marketing Manager](https://career17.sapsf.com/career?career_job_req_id=6497&career_ns=job_listing&company=thedescart&rcm_site_locale=en_US)<br>**US or Canada** · up to 25% travel | C$85K to C$95K | Dec 23 |
 | **Nestlé** | [Retail Sales Manager (Calgary, Alberta)](https://career2.successfactors.eu/career?career_job_req_id=431988&career_ns=job_listing&company=nestleHRprdBX&rcm_site_locale=en_US)<br>**Canada** · 5+ years | C$92K to C$113K | Dec 23 |
-| **Legal Aid Alberta** | [LAA-26-79- JP Bail Lawyer- Alberta-12 Month Temp](https://jobs.dayforcehcm.com/en-US/legalaidalberta/CANDIDATEPORTAL/jobs/2338)<br>**Canada** · listed in Alberta · 2+ years · Contract | C$93K to C$150K | Dec 23 |
 | **DOT Compliance** | [Customer Success Manager](https://www.comeet.com/jobs/dotcompliance/89.00D/customer-success-manager/17.774)<br>**North America (some time zones)** · also [Canada (some time zones)](https://www.comeet.com/jobs/dotcompliance/89.00D/customer-success-manager/17.774-AB.502) · 5+ years |  | Dec 23 |
 | **The Descartes** | [Account Executive](https://career17.sapsf.com/career?career_job_req_id=6478&career_ns=job_listing&company=thedescart&rcm_site_locale=en_US)<br>**US or Canada** · 3+ years | $80K to $85K | Dec 23 |
+| **Optiv** | [Proposal Manager - Clearance Required \| Remote, Canada](https://optiv.wd5.myworkdayjobs.com/optiv_careers/job/ottawa-ontario/proposal-manager---clearance-required---remote--canada_2026-14193)<br>**Canada** · listed in Toronto and 4 more · 7+ years | C$79K to C$105K | Dec 23 |
+| **Legal Aid Alberta** | [LAA-26-78- JP Bail Lawyer- Alberta](https://jobs.dayforcehcm.com/en-US/legalaidalberta/CANDIDATEPORTAL/jobs/2334)<br>**Canada** · listed in Alberta · 2+ years | C$93K to C$150K | Dec 23 |
 | **Nova Scotia Health and IWK Health** | [Youth & Caregiver Engagement Coordinator, IYS](https://career17.sapsf.com/career?career_job_req_id=231349&career_ns=job_listing&company=NSHAP&rcm_site_locale=en_US)<br>**Canada** · listed in Halifax · Contract | C$39 to C$48 an hour | Dec 22 |
 | **FlavorCloud** | [Customer Success Manager, Growth](https://recruiting.paylocity.com/recruiting/jobs/Details/4752942/7a68cc97-c4c3-49ad-9b36-b48cf102066e)<br>**US or Canada** · 4+ years | $100K to $135K | Dec 22 |
 | **Aleph** | [Business Recruiter](https://jobs.ashbyhq.com/aleph/454e111f-f58f-4b2b-a134-001c19e86ddc)<br>**Americas** · 5+ years | $130K to $170K | Dec 22 |
@@ -608,6 +605,7 @@ Remote jobs open to people in Canada.
 | **Finni Health** | [FP&A Manager, Clinic Finance & Business Partner](https://jobs.ashbyhq.com/finni-health/2acab444-c1fe-470f-b249-839602ea998d)<br>**Canada** · 4+ years | C$120K to C$140K | Dec 22 |
 | **Sailor Health** | [Provider Support Coordinator](https://jobs.ashbyhq.com/sailorhealth/3ed7a99a-1b3d-49fa-a160-eff6e7353881)<br>**Canada** | $45K | Dec 22 |
 | **Genpact** | [Director - Supply Chain - Procurement Advisory 3](https://genpact.wd108.myworkdayjobs.com/external_careers/job/3201-hs-canada-british-columbia-wfh---virtual-ca/director---supply-chain---procurement-advisory-3_jr10042297)<br>**Canada** · listed in British Columbia and 1 more | C$85K to C$145K | Dec 22 |
+| **M&S Consulting** | [Oracle Cloud Financials Functional Lead](https://mandsc.applytojob.com/apply/TJULyNYYSu/Oracle-Cloud-Financials-Functional-Lead)<br>**Canada** · Temporary |  | Dec 23 |
 | **Careerflow** | [Text Situated Alignment Specialist (US, Canada, Western Europe, Saudi Arabia, ANZ)](https://app.dover.com/apply/c9a9b77b-6a08-408d-a99a-251c1444c1b0/05cef657-ca8b-4716-836b-c05606b83082)<br>**US, Canada, UK and 15 more** · 3+ years · Temporary |  | Dec 23 |
 | **Launch Potato** | [Content Syndication Specialist](https://boards.greenhouse.io/launch2/jobs/6304978004)<br>**Canada or Australia** · 3+ years |  | Dec 22 |
 | **UNESCO** | [Interna­tional Senior Consultant - Education Policy, Data and Strategic Engagement](https://career2.successfactors.eu/career?career_job_req_id=24620&career_ns=job_listing&company=unesco&rcm_site_locale=en_GB)<br>**Canada** · listed in Montreal · 10+ years · Contract |  | Dec 22 |
@@ -633,6 +631,7 @@ Remote jobs open to people in Canada.
 | **Symcor Inc.** | [Remote Data Entry Management Processing Associate](https://jobs.dayforcehcm.com/en-US/symcor/candidateportal/jobs/5642)<br>**Canada** · listed in Halifax · 1+ years · Temporary |  | Dec 22 |
 | **Backlight** | [Support Specialist](https://careers.backlight.co/jobs/763821-support-specialist)<br>**US or Canada** · 1+ years |  | Dec 22 |
 | **Syneos Health** | [Early Phase External Site Feasibility Lead](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/can-remote/early-phase-external-site-feasibility-lead_25115773)<br>**US or Canada** · listed in Morrisville, NC and 1 more · up to 25% travel · 10+ years |  | Dec 22 |
+| **Legal Aid Alberta** | [LAA-26-79- JP Bail Lawyer- Alberta-12 Month Temp](https://jobs.dayforcehcm.com/en-US/legalaidalberta/CANDIDATEPORTAL/jobs/2338)<br>**Canada** · listed in Alberta · 2+ years · Contract | C$93K to C$150K | Dec 23 |
 | **Ocean Wise** | [Program Adminis­trator](https://recruiting.ultipro.ca/oce5100ocea/JobBoard/1d6422a5-785d-437d-894c-8d6bf40fe3a6/OpportunityDetail?opportunityId=391a288a-627d-41d4-a150-614fc3278e7c)<br>**Canada** · listed in Vancouver · Temporary | C$49K to C$54K | Dec 22 |
 | **Aleph** | [People & Talent Operations Manager](https://jobs.ashbyhq.com/aleph/4384b254-2224-4093-849f-80903e3bb6b7)<br>**Americas** · 6+ years | $130K to $160K | Dec 22 |
 | **Upstaff** | [Senior Hospital Materials Management & ERP Transfo­rmation Lead](https://upstaff.zohorecruit.ca/jobs/Careers/1615000005576649/Senior-Hospital-Materials-Management-ERP-Transformation-Lead)<br>**Canada** · listed in Fredericton · 10+ years | C$100 to C$110 an hour | Dec 22 |
@@ -865,8 +864,6 @@ Remote jobs open to people in Canada.
 | **Deloitte Canada** | [Manager, Mobile Device Management, Deloitte Global Technology](https://career8.successfactors.com/career?career_job_req_id=135444&career_ns=job_listing&company=CADeloitte&rcm_site_locale=en_US)<br>**Canada** · listed in Toronto · 5+ years | C$85K to C$156K | Dec 16 |
 | **Veolia** | [Senior Bid Manager - Ultrapure Water & Microele­ctronics](https://jobs.smartrecruiters.com/Veolia/744000167444470-senior-bid-manager-ultrapure-water-microelectronics)<br>**North America** | $100K to $139K | Dec 16 |
 | **Wood** | [Indirect Tax Manager](https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/34332)<br>**Canada** · listed in Calgary · 5+ years | C$130K to C$150K | Dec 16 |
-| **7-Eleven** | [Senior HR Leader](https://my7elevenhr.wd12.myworkdayjobs.com/careers/job/remote-ab/senior-hr-leader_r26_6925)<br>**Canada** · listed in Alberta · 10+ years | C$150K to C$170K | Dec 16 |
-| **CrowdStrike** | [Corporate Account Manager (Remote, CAN)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/canada---remote-on/corporate-account-manager--remote--can-_r31373)<br>**Canada** · listed in Ontario and 6 more · 2+ years | C$57K to C$93K | Dec 16 |
 | **Tilt (formerly Empower)** | [Recruiter, Americas](https://jobs.ashbyhq.com/tilthq/19a7abc8-58cf-4867-85de-e7119d4a0d72)<br>**Americas** |  | Dec 16 |
 | **BeyondTrust** | [Enterprise Customer Success Manager](https://boards.greenhouse.io/beyondtrust/jobs/8477192)<br>**Canada** · 2+ years |  | Dec 16 |
 | **Connexa Group** | [Geospatial Technician](https://connexa.bamboohr.com/careers/210)<br>**Canada** · listed in Alberta · 2+ years |  | Dec 16 |
@@ -890,12 +887,13 @@ Remote jobs open to people in Canada.
 | **PurposeMed** | [Senior Accountant](https://www.purposemed.com/careers/open?gh_jid=4765155005)<br>**Canada** · 5+ years | C$87K to C$102K | Dec 16 |
 | **Sophos** | [Product Marketing Manager, Security Operations](https://jobs.ashbyhq.com/sophos/f0772929-e5de-4998-933c-e47311d3481a)<br>**Canada** · 3+ years | C$118K to C$196K | Dec 16 |
 | **Valsoft Corporation** | [Service Operations Lead](https://apply.workable.com/j/7F9D04C0E8)<br>**Canada** · 5+ years | C$90K to C$100K | Dec 16 |
-| **CrowdStrike** | [Manager, Customer Sales (Remote, CAN)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/canada---remote-on/manager--customer-sales--remote--can-_r31372)<br>**Canada** · listed in Ontario and 6 more · 2+ years | C$90K to C$155K | Dec 16 |
 | **Atlas** | [Support Lead](https://jobs.ashbyhq.com/atlasfin/f219460f-6fca-4540-9415-b77991ad9593)<br>**US or Canada** · 3+ years |  | Dec 16 |
 | **Directive** | [Programmatic Specialist (Remote Canada)](https://jobs.ashbyhq.com/directive/80a54908-79f1-4185-b703-1b4bef98b514)<br>**Canada** · 3+ years |  | Dec 16 |
 | **PurposeMed** | [Accountant](https://www.purposemed.com/careers/open?gh_jid=4765154005)<br>**Canada** · 2+ years | C$73K to C$84K | Dec 16 |
 | **Directive** | [Programmatic Trader (Remote Canada)](https://jobs.ashbyhq.com/directive/dd311df2-2b93-42c9-92d0-501775d5e497)<br>**Canada** · 3+ years |  | Dec 16 |
 | **Directive** | [Programmatic Strategist (Remote Canada)](https://jobs.ashbyhq.com/directive/c8ad346d-0c75-4741-9905-69d351f1ba54)<br>**Canada** · 3+ years |  | Dec 16 |
+| **7-Eleven** | [Senior HR Leader](https://my7elevenhr.wd12.myworkdayjobs.com/careers/job/remote-ab/senior-hr-leader_r26_6925)<br>**Canada** · listed in Alberta · 10+ years | C$150K to C$170K | Dec 16 |
+| **CrowdStrike** | [Corporate Account Manager (Remote, CAN)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/canada---remote-on/corporate-account-manager--remote--can-_r31373)<br>**Canada** · listed in Ontario and 6 more · 2+ years | C$57K to C$93K | Dec 16 |
 | **Bank of Montreal** | [Business Development Manager, Advanced Markets (Calgary)](https://bmo.wd3.myworkdayjobs.com/external/job/remoteteletravail-ab-can/business-development-manager--advanced-markets--calgary-_r260033893)<br>**Canada** · listed in Alberta · 4+ years | C$45K to C$95K | Dec 15 |
 | **Hercules** | [Performance Ad Designer, Paid Social](https://jobs.ashbyhq.com/hercules/2c37d950-a273-4d4e-a837-f0dd7aee1d32)<br>**North America** | $80K to $150K | Dec 15 |
 | **SprintRay Inc.** | [Account Specialist - Midwest Plains (Chicago)](https://sprintray-demo.na.teamtailor.com/jobs/760408-account-specialist-midwest-plains-chicago)<br>**Americas** · 3+ years | $60K to $70K | Dec 15 |
@@ -956,6 +954,7 @@ Remote jobs open to people in Canada.
 | **Unicorne** | [Business Development Executive - AWS Cloud (Canada) / Directeur·trice, dévelop­pement des affaires -...](https://unicorne.bamboohr.com/careers/37)<br>**Canada** · 5+ years |  | Dec 15 |
 | **Mira Care** | [Finance Controller](https://miracare.na.teamtailor.com/jobs/759770-finance-controller)<br>**Canada** · listed in Toronto · 6+ years |  | Dec 15 |
 | **Boosta** | [Middle Project Manager \| Traffic7](https://job-boards.eu.greenhouse.io/boosta/jobs/5072925101)<br>**Anywhere** |  | Dec 15 |
+| **CrowdStrike** | [Manager, Customer Sales (Remote, CAN)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/canada---remote-on/manager--customer-sales--remote--can-_r31372)<br>**Canada** · listed in Ontario and 6 more · 2+ years | C$90K to C$155K | Dec 16 |
 | **SprintRay Inc.** | [Account Specialist - South Central (Dallas)](https://sprintray-demo.na.teamtailor.com/jobs/760406-account-specialist-south-central-dallas)<br>**Americas** · 3+ years | $60K to $70K | Dec 15 |
 | **TigerTel** | [Overnight Remote Bilingual French Call Centre Represe­ntative - New Brunswick](https://tigertel.applicantpro.com/jobs/4307926)<br>**Canada** · listed in Moncton · 1+ years | C$22 an hour | Dec 15 |
 | **Revaly** | [Account Executive](https://revaly.bamboohr.com/careers/119)<br>**Canada** · listed in Toronto · 5+ years | C$90K to C$110K | Dec 15 |
@@ -998,7 +997,6 @@ Remote jobs open to people in Canada.
 | **Axion** | [AI Solutions Director - Canada](https://jobs.ashbyhq.com/axion/84b0f708-e0b1-4535-a34e-5baa5e14efb2)<br>**US or Canada** · 4+ years | $85K to $145K | Dec 14 |
 | **Cora Group** | [M&A Associate](https://talentmanagementsolution.wd3.myworkdayjobs.com/cora_group/job/remote---canada/m-a-associate_r55739)<br>**US or Canada** · 2+ years | C$70K to C$90K | Dec 14 |
 | **ZIRO** | [Senior Managed Services Engineer](https://boards.greenhouse.io/ziro/jobs/4548815009)<br>**Canada** · listed in Toronto · 3+ years | C$60K to C$90K | Dec 14 |
-| **Genpact** | [Specialist - S&M - Customer Success 4A](https://genpact.wd108.myworkdayjobs.com/external_careers/job/3201-hs-canada-ontario-wfh---virtual-ca/specialist---s-m---customer-success-4a_jr10040615)<br>**Canada** · listed in Ontario | C$33K to C$55K | Dec 14 |
 | **Scotiabank** | [Global Wealth Management - Linguistic Services Internship/​Co-op - Summer 2027 - Québec Region](https://career17.sapsf.com/career?career_job_req_id=282255&career_ns=job_listing&company=scotiabank&rcm_site_locale=en_US)<br>**Canada** · listed in Saint-Paul-d'Abbotsford · Internship |  | Dec 15 |
 | **TripSpark Technologies** | [Content & Events Marketing Specialist, TripSpark](https://wd3.myworkdaysite.com/recruiting/modaxo/tripspark/job/canada---ontario/content---events-marketing-specialist--tripspark_r61012)<br>**Canada** · listed in Ontario and 1 more |  | Dec 14 |
 | **AJ Media** | [Senior Meta Media Buyer - DTC](https://apply.workable.com/j/E662B04BA5)<br>**Anywhere** · 3+ years · Contract |  | Dec 14 |
@@ -1035,6 +1033,7 @@ Remote jobs open to people in Canada.
 | **Alpaca** | [Trade Surveillance Analyst II](https://boards.greenhouse.io/alpaca/jobs/6292147004)<br>**North America** · 2+ years |  | Dec 14 |
 | **TripSpark Technologies** | [Product Marketing Specialist, TripSpark](https://wd3.myworkdaysite.com/recruiting/modaxo/tripspark/job/canada---ontario/product-marketing-specialist--tripspark_r61014)<br>**Canada** · listed in Ontario and 1 more |  | Dec 14 |
 | **BioScript Solutions** | [Bilingual Reimbur­sement Specialist / Spécialiste bilingue des rembour­sements](https://recruiting.ultipro.ca/bio5000bios/JobBoard/84b6fcd6-8994-4eef-b83b-3debe9cdc52b/OpportunityDetail?opportunityId=3ac5d292-31a9-479d-8265-c3e7dfdd2a74)<br>**Canada** · 2+ years |  | Dec 14 |
+| **Genpact** | [Specialist - S&M - Customer Success 4A](https://genpact.wd108.myworkdayjobs.com/external_careers/job/3201-hs-canada-ontario-wfh---virtual-ca/specialist---s-m---customer-success-4a_jr10040615)<br>**Canada** · listed in Ontario | C$33K to C$55K | Dec 14 |
 | **Cohere** | [Senior Account Executive - Public Sector (Higher Education)](https://jobs.ashbyhq.com/cohere/34b9814a-4f06-4d30-91de-c16f8b8a01f7)<br>**Canada** · 5+ years | C$350K to C$400K | Dec 13 |
 | **Sentrex Health Solutions** | [Program Coordinator (West Coast) - Remote](https://recruiting.ultipro.ca/sen5000senx/JobBoard/6fb48162-c3e8-4579-93b7-29ce79199149/OpportunityDetail?opportunityId=ff3a7e0e-12cc-41b5-a903-113726f9f1ac)<br>**Canada** · listed in Markham · 2+ years |  | Dec 13 |
 | **Mira Care** | [Revenue Operations Lead](https://miracare.na.teamtailor.com/jobs/758803-revenue-operations-lead)<br>**Canada** · listed in Toronto · 5+ years |  | Dec 13 |
@@ -1079,7 +1078,6 @@ Remote jobs open to people in Canada.
 | **Portless** | [Strategic Finance Associate](https://apply.workable.com/j/D88BCB893E)<br>**US or Canada** · 2+ years |  | Dec 11 |
 | **Chapters** | [Opportunity for Curious Students](https://jobs.ashbyhq.com/Chapters/aeb37bd9-f785-435e-b050-4335fee6a22a)<br>**Anywhere** |  | Dec 11 |
 | **SGS** | [Strategic Business Development Executive NAM - SGS FoodNexus](https://jobs.smartrecruiters.com/SGS/744000166632960)<br>**Canada** · listed in Mississauga · 3+ years |  | Dec 11 |
-| **TYLin** | [Project Accountant](https://gi.wd1.myworkdayjobs.com/global_infrastructure/job/pa--ciudad-de-panam---punta-pacifica-torre-de-las-americas/project-accountant_6860)<br>**Americas** · 3+ years |  | Dec 11 |
 | **RGA (Reinsurance Group of America)** | [Senior Underwriter](https://rgare.wd1.myworkdayjobs.com/careers/job/remote-ontario-canada/senior-underwriter_j29806)<br>**Canada** · listed in Ontario · 6+ years | C$88K to C$109K | Dec 11 |
 | **Vision Group Canada** | [Bilingual Customer Service Represe­ntative - Remote](https://jobs.jobvite.com/visiongroup/job/oqodBfwm)<br>**Canada** | C$20 an hour | Dec 11 |
 | **Hercules** | [Performance Creative Designer, Paid Social](https://jobs.ashbyhq.com/hercules/6d8b1ca2-3bec-44c1-9c0f-72c2f29094b6)<br>**North America** · 2+ years | $80K to $150K | Dec 11 |
@@ -1120,7 +1118,7 @@ Remote jobs open to people in Canada.
 | **Harris Computer** | [Interna­tional Business Development Associate (remote)](https://harriscomputer.wd3.myworkdayjobs.com/1/job/texas-united-states/business-development-associate--remote-_r0475451-2)<br>**North America** · 3+ years | $70K to $90K | Dec 10 |
 | **Guru Studio** | [Animatic Editor: 2D Comedy](https://gurustudio.bamboohr.com/careers/219)<br>**Canada** · listed in Toronto · Temporary | C$1,600 to C$1,800 a week | Dec 10 |
 | **National Police Federation** | [Labour Relations Officer](https://npffpn.bamboohr.com/careers/124)<br>**Canada** | C$115K | Dec 10 |
-| **Postmedia Network Inc.** | [Summer Internship Journalist](https://jobs.dayforcehcm.com/en-CA/postmedia/PostmediaCareers/jobs/10739)<br>**Canada** · Internship | C$18 to C$35 an hour | Dec 10 |
+| **TYLin** | [Project Accountant](https://gi.wd1.myworkdayjobs.com/global_infrastructure/job/pa--ciudad-de-panam---punta-pacifica-torre-de-las-americas/project-accountant_6860)<br>**Americas** · 3+ years |  | Dec 11 |
 | **IPG** | [Gestionnaire des comptes fournisseurs - Accounts Payable Manager - Remote](https://jobs.dayforcehcm.com/en-US/ipg/IPG/jobs/7691)<br>**Canada** · listed in Montreal · 5+ years |  | Dec 11 |
 | **TransTrack Solutions** | [Senior Manager, Professional Services - TransTrack](https://wd3.myworkdaysite.com/recruiting/modaxo/transtrack/job/remote-united-states/senior-manager--professional-services---transtrack_r60758)<br>**US or Canada** · up to 25% travel · 3+ years |  | Dec 10 |
 | **Podean** | [Marketplace Media Director](https://boards.greenhouse.io/podean/jobs/4547792009)<br>**US or Canada** · 8+ years |  | Dec 10 |
@@ -1140,6 +1138,7 @@ Remote jobs open to people in Canada.
 | **Sentrex Health Solutions** | [Senior Care Navigator - Atlantic Canada (Remote)](https://recruiting.ultipro.ca/sen5000senx/JobBoard/6fb48162-c3e8-4579-93b7-29ce79199149/OpportunityDetail?opportunityId=26b89de7-bcab-4bf2-87d1-7eaee23fb146)<br>**Canada** · listed in Markham · 3+ years |  | Dec 10 |
 | **Sentrex Health Solutions** | [Senior Care Navigator - Ontario (Remote)](https://recruiting.ultipro.ca/sen5000senx/JobBoard/6fb48162-c3e8-4579-93b7-29ce79199149/OpportunityDetail?opportunityId=abb377a0-30fb-4694-95aa-1efd53308881)<br>**Canada** · listed in Markham · 3+ years | C$64K to C$76K | Dec 10 |
 | **Sentrex Health Solutions** | [Bilingual Care Navigator (Remote)](https://recruiting.ultipro.ca/sen5000senx/JobBoard/6fb48162-c3e8-4579-93b7-29ce79199149/OpportunityDetail?opportunityId=aa42b44d-a299-495d-8db3-f2bbf42f2f48)<br>**Canada** |  | Dec 10 |
+| **Postmedia Network Inc.** | [Summer Internship Journalist](https://jobs.dayforcehcm.com/en-CA/postmedia/PostmediaCareers/jobs/10739)<br>**Canada** · Internship | C$18 to C$35 an hour | Dec 10 |
 | **Calix** | [Marketing Operations Team Lead](https://calix.wd1.myworkdayjobs.com/external/job/remote---canada/marketing-operations-team-lead_r-12036)<br>**Canada** · 8+ years | C$103K to C$155K | Dec 9 |
 | **Cushman & Wakefield** | [Senior Recruiter](https://cw.wd1.myworkdayjobs.com/external/job/remote-cw-site---can---virtual-quebec/senior-recruiter_r345894)<br>**Canada** · listed in Toronto · 7+ years | C$96K to C$113K | Dec 9 |
 | **Owner** | [People Operations & Development Lead](https://jobs.ashbyhq.com/owner/d629b715-a491-48a4-93f6-56ac64db13c3)<br>**US or Canada** · 4+ years | $100K to $110K | Dec 9 |
@@ -1212,5 +1211,6 @@ Remote jobs open to people in Canada.
 | **Policyme** | [Home & Auto Insurance Advisor](https://jobs.lever.co/policyme/c402c252-93a1-4105-b970-f7f403740641)<br>**Canada** · 3+ years |  | Dec 8 |
 | **Covet** | [Enterprise Account Manager](https://ats.rippling.com/covetcareers/jobs/baf9975a-29b3-4ea0-9e53-dc00b4a5d8ec)<br>**Canada** |  | Dec 8 |
 | **Sonatype** | [Payroll Manager - United States and Canada](https://jobs.lever.co/sonatype/85d22c8d-0a22-43f5-8106-c14d1adef10b)<br>**Canada** · 5+ years |  | Dec 8 |
+| **Dynatrace** | [Public Sector Account Executive (Remote - Toronto, Ontario)](https://apply.careers.dynatrace.com/job/Toronto-Public-Sector-Account-Executive-%28Remote-Toronto%2C-Ontario%29-Onta/1456874600)<br>**Canada** · listed in Toronto · 5+ years |  | Dec 8 |
 
 [Older jobs](canada-2.md)

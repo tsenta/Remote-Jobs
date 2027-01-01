@@ -4,7 +4,7 @@
 
 Remote jobs open to people in Canada.
 
-**1,436 jobs** from the last 30 days, the 402 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
+**1,435 jobs** from the last 30 days, the 402 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,7 +12,6 @@ Remote jobs open to people in Canada.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Dynatrace** | [Public Sector Account Executive (Remote - Toronto, Ontario)](https://apply.careers.dynatrace.com/job/Toronto-Public-Sector-Account-Executive-%28Remote-Toronto%2C-Ontario%29-Onta/1456874600)<br>**Canada** · listed in Toronto · 5+ years |  | Dec 8 |
 | **Info-Tech Research Group** | [Marketing Operations Manager (MarTech)](https://recruiting.ultipro.ca/inf5000iftc/JobBoard/2526a5be-e33e-4de9-90ae-3b23d42b9441/OpportunityDetail?opportunityId=83b79573-2de9-436a-a0db-b45dad804f98)<br>**Canada** · 3+ years |  | Dec 8 |
 | **Advarra** | [Coordinator I, Client Experience](https://recruiting.ultipro.com/adv1023avr/JobBoard/6051d363-03fe-4650-945e-f836306a8388/OpportunityDetail?opportunityId=17bdbf0c-39d4-4389-8f4f-f83c1603327a)<br>**US or Canada** · 2+ years |  | Dec 8 |
 | **Neo4j** | [Sr. Pre-Sales Engineer](https://boards.greenhouse.io/neo4j/jobs/4734782006?gh_jid=4734782006)<br>**Canada** · 5+ years |  | Dec 8 |

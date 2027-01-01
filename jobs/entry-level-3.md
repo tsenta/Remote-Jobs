@@ -4,7 +4,7 @@
 
 New grad roles, internships, and jobs that ask for a year of experience or less. Tech jobs come first.
 
-**2,442 jobs** from the last 30 days, the 170 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
+**2,437 jobs** from the last 30 days, the 169 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,11 +12,6 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **AnewHealth** | [Retention Specialist](https://exactcare.wd1.myworkdayjobs.com/anewhealth_career_site/job/oh---remote/retention-specialist_r-109215)<br>**US (Ohio)** · 1+ years |  | Dec 2 |
-| **Owner** | [App Onboarding Associate, Costa Rica](https://jobs.ashbyhq.com/owner/5302a69d-a764-4f99-b2b5-7037f866f63f)<br>**Costa Rica, Colombia or Mexico** |  | Dec 2 |
-| **TripleTen** | [Asesor/a Junior de Ventas Educativas \| Inicia tu carrera en TripleTen](https://www.comeet.com/jobs/tripleten/98.008/asesora-junior-de-ventas-educativas--inicia-tu-carrera-en-tripleten/41.678)<br>**Colombia** · listed in Bogota · also [Mexico](https://www.comeet.com/jobs/tripleten/98.008/asesora-junior-de-ventas-educativas--inicia-tu-carrera-en-tripleten/41.678-69.40C) |  | Dec 2 |
-| **Saint Francis Healthcare** | [Medical Billing Specialist](https://sfmc.wd1.myworkdayjobs.com/sfhs/job/usa-remote/medical-billing-specialist_2026-110573)<br>**US** · 1+ years |  | Dec 2 |
-| **ICON plc** | [Study Start Up Associate I](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/argentina-buenos-aires/study-start-up-associate-i_jr165653)<br>**Argentina** · listed in Buenos Aires |  | Dec 2 |
 | **The Brydon Group** | [Sales Development Represe­ntative - Brydon Confidential PortCo](https://apply.workable.com/j/AB27771AFF)<br>**US** |  | Dec 2 |
 | **Aerotech** | [Recruiting Assistant](https://aerotech.applytojob.com/apply/7zDGABFOCo/Recruiting-Assistant)<br>**US** |  | Dec 2 |
 | **Butler Snow LLP** | [Legal Conflicts Analyst](https://apply.clearcompany.com/butlersnowrecruiting?jobId=5c054b7a-5cc2-caf1-62fd-d1a3980f0b83)<br>**US** · listed in New York · 1+ years |  | Dec 2 |

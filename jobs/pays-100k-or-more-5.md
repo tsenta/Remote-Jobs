@@ -4,7 +4,7 @@
 
 Even the low end of the pay in the posting is $100,000 a year or more. Other currencies are turned into dollars.
 
-**5,986 jobs** from the last 30 days, the 1,942 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 5 of 5.
+**5,980 jobs** from the last 30 days, the 1,942 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 5 of 5.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,11 +12,6 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Health Care Service Corporation** | [Director of Stop Loss Operations - LH](https://hcsc.wd1.myworkdayjobs.com/hcsc_external/job/il---rosemont/director-of-stop-loss-operations---lh_r0056579)<br>**US (some states)** · 10+ years | $103K to $193K | Dec 10 |
-| **Instinct Science** | [Account Executive](https://instinctscience.applytojob.com/apply/dssr4V80cy/Account-Executive)<br>**US** · 2+ years | $100K | Dec 10 |
-| **Telecare** | [Accounting Manager- remote, must be in PST or MT](https://recruiting2.ultipro.com/tel1006/JobBoard/2fcbb6f4-e717-17cb-9327-3dd87a55b08d/OpportunityDetail?opportunityId=b9ffa3ea-0231-40b2-b31d-c9b36e546c21)<br>**US** · listed in Alameda, CA · 6+ years | $125K to $155K | Dec 10 |
-| **May Mobility** | [Lead, Safety Assurance](https://boards.greenhouse.io/maymobility/jobs/8981607002)<br>**US** · 7+ years | $140K to $200K | Dec 10 |
-| **TRISTAR** | [Executive Vice President of Contracts](https://recruiting.paylocity.com/recruiting/jobs/Details/4726046/c7b796a0-bba3-42d9-8f03-b76352ddb15b)<br>**Country not stated** · 15+ years | $175K to $250K | Dec 10 |
 | **GE Vernova** | [Area Lead](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/remote/area-lead_r5061094-1)<br>**US** · 10+ years | $132K to $220K | Dec 10 |
 | **Future** | [Growth Creative & Creator Lead](https://boards.greenhouse.io/future/jobs/4761131005)<br>**US** | $130K to $180K | Dec 10 |
 | **Mass General Brigham** | [Executive Director, Employee Services](https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/somerville-ma/executive-director--employee-services_rq4089220)<br>**US** · listed in Somerville · 8+ years | $162K to $235K | Dec 10 |
@@ -288,7 +283,6 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Everpure** | [Account Executive, Federal (HHS)](https://boards.greenhouse.io/purestorage/jobs/8446765)<br>**US (Maryland, Virginia and 1 more)** · 5+ years | $152K to $186K | Dec 9 |
 | **Upsender** | [Denver Remote Sales Consultant - Customer Solutions](https://upsender.applicantpro.com/jobs/4300734)<br>**US** · listed in Denver, CO | $2,137 to $3,637 a week | Dec 9 |
 | **Velir** | [Director, SEO & Behavioral Analytics](https://boards.greenhouse.io/velir/jobs/5503883008)<br>**Country not stated** · 10+ years | $150K to $165K | Dec 9 |
-| **WaitWhat** | [Head of Marketing and Audience Growth](https://jobs.lever.co/waitwhat/36a68235-968d-4edd-8eb7-af3db4c5b905)<br>**US** · 12+ years | $165K to $195K | Dec 9 |
 | **Springboard Collabo­rative** | [Director of Philanthropy (North)](https://ats.rippling.com/springboard-collaborative/jobs/ffc90754-4d0a-4f81-b180-d28c0affc3f8)<br>**US** · 5+ years | $130K | Dec 9 |
 | **Optum** | [Optum InterQual Medical Director Consultant - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2395522&lang=en)<br>**US** · 5+ years | $200K to $350K | Dec 9 |
 | **Protect Democracy** | [Deputy Director, Communi­cations](https://protectdemocracy.recruitee.com/o/deputy-director-communications)<br>**US** · 12+ years | $141K to $166K | Dec 9 |
@@ -317,6 +311,7 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Engine** | [Director, Editorial](https://boards.greenhouse.io/engine/jobs/8226736003)<br>**Country not stated** · 10+ years | $225K to $265K | Dec 9 |
 | **Optum** | [Telephonic Nurse Practitioner - NJ License Required](https://uhg.taleo.net/careersection/10030/jobdetail.ftl?job=2406923&lang=en)<br>**US** · listed in Newark, NJ and 5 more · 3+ years | $125K to $175K | Dec 9 |
 | **Optum** | [Behavioral Medical Director - Psychiatrist - residence in Florida - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2400516&lang=en)<br>**US (Florida)** · 3+ years | $268K to $414K | Dec 9 |
+| **WaitWhat** | [Head of Marketing and Audience Growth](https://jobs.lever.co/waitwhat/36a68235-968d-4edd-8eb7-af3db4c5b905)<br>**US** · 12+ years | $165K to $195K | Dec 9 |
 | **GR0** | [Senior Client Strategist, Media Services](https://jobs.lever.co/gr0/d63cf46d-53e3-48c5-9f60-b2e8b27f466d)<br>**US (some states)** · 5+ years | $100K to $115K | Dec 9 |
 | **Optum** | [UM Medical Director Physician - DME - Remote in US](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2390576&lang=en)<br>**US (some time zones)** · 5+ years | $249K to $373K | Dec 9 |
 | **Avetta** | [Vice President Sales, North America](https://www.avetta.com/careers/job?gh_jid=8229164003)<br>**US** · 10+ years | $180K to $225K | Dec 9 |
@@ -623,8 +618,6 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Samsara** | [Partner Operations & Experience Lead - AI](https://www.samsara.com/company/careers/roles/8456509?gh_jid=8456509)<br>**US** · 8+ years | $116K to $195K | Dec 7 |
 | **F5** | [Partner Technical Advisor - (AHEAD)](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/field-il/partner-technical-advisor----ahead-_rp1039502)<br>**US (Illinois)** · 5+ years | $149K to $223K | Dec 7 |
 | **Iteris** | [Business Development Director \[REMOTE\]](https://jobs.dayforcehcm.com/en-US/iteris/CANDIDATEPORTAL/jobs/5244)<br>**US** · 2+ years | $200K to $260K | Dec 7 |
-| **Vertex** | [Enterprise Account Executive](https://vertexinc.wd1.myworkdayjobs.com/vertexinc/job/remote---pa/account-executive-principal_jr102863-1)<br>**US (Pennsylvania)** · 12+ years | $119K to $155K | Dec 7 |
-| **CrowdStrike** | [Assistant General Counsel, Strategic Transfo­rmation & AI - Commercial (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/assistant-general-counsel---strategic-transformation---ai---commercial--remote-_r31089)<br>**US** · 10+ years | $240K to $310K | Dec 7 |
 | **Gotham Enterprises** | [Licensed Specialist Clinical Social Worker (LSCSW)](https://apply.workable.com/j/AC6B64BBF8)<br>**US (Kansas)** · listed in Emporia, KS | $125K to $135K | Dec 7 |
 | **Avail Health** | [Psychiatric Mental Health Nurse Practitioner (PMHNP) - West Virginia](https://availhealth.applytojob.com/apply/oNJLFJT9QB/Psychiatric-Mental-Health-Nurse-Practitioner-PMHNP-West-Virginia)<br>**US (West Virginia)** · 5+ years | $125K to $150K | Dec 7 |
 | **Upstart** | [Senior Financial Analyst, FP&A](https://careers.upstart.com/jobs?gh_jid=8460572)<br>**US or Canada** · 5+ years | $106K to $146K | Dec 7 |
@@ -656,6 +649,8 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Gotham Enterprises** | [Remote Marriage and Family Therapist (LMFT)](https://apply.workable.com/j/7C40ADDC95)<br>**US (Louisiana)** · listed in Baton Rouge, LA | $125K to $135K | Dec 7 |
 | **AI Access Initiative (2AI)** | [Senior Manager, Growth](https://boards.greenhouse.io/aiaccessinitiative2ai/jobs/4536851009)<br>**North America** | $125K to $135K | Dec 7 |
 | **Gotham Enterprises** | [Licensed Clinical Marriage & Family Therapist (LCMFT)](https://apply.workable.com/j/B0F6A3594E)<br>**US (Maryland)** · listed in Greenbelt, MD | $125K to $135K | Dec 7 |
+| **Vertex** | [Enterprise Account Executive](https://vertexinc.wd1.myworkdayjobs.com/vertexinc/job/remote---pa/account-executive-principal_jr102863-1)<br>**US (Pennsylvania)** · 12+ years | $119K to $155K | Dec 7 |
+| **CrowdStrike** | [Assistant General Counsel, Strategic Transfo­rmation & AI - Commercial (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/assistant-general-counsel---strategic-transformation---ai---commercial--remote-_r31089)<br>**US** · 10+ years | $240K to $310K | Dec 7 |
 | **Gartner** | [Executive Partner, CFO Practice, Commercial Sectors](https://gartner.wd5.myworkdayjobs.com/ext/job/remote---united-states/executive-partner--cfo-practice--commercial-sectors_116338)<br>**US** · up to 25% travel | $188K to $225K | Dec 7 |
 | **Insight Enterprises** | [Change Management Consultant](https://jobsearch.insight.com/job/Remote-Change-Management-Consultant-85826/1456272400)<br>**US (Oregon)** · also [US](https://career4.successfactors.com/career?career_job_req_id=106985&career_ns=job_listing&company=insight&rcm_site_locale=en_US) · 3+ years | $100K to $120K | Dec 7 |
 | **Union for Reform Judaism** | [Director of Facilities](https://portal.brightmove.com/jb.do?companyGK=50681&portalGK=41136&reqGK=27790092)<br>**US** · listed in New York, NY · 8+ years | $120K to $135K | Dec 7 |
@@ -675,8 +670,8 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Whippy** | [Founding Operator / Chief of Staff](https://jobs.ashbyhq.com/whippy/47bbf9ec-2fdd-439b-b8de-743d603d9b4c)<br>**US** · 3+ years | $120K to $160K | Dec 5 |
 | **Jazz Pharmace­uticals** | [Senior Manager, Campaign Orchest­ration- Sleep Franchise](https://vhr-jazz.wd1.myworkdayjobs.com/jazzpharmaceuticals/job/us---home-based---pa/senior-manager--campaign-orchestration--sleep-franchise_r040408)<br>**US (Pennsylvania)** · up to 30% travel · 7+ years | $144K to $216K | Dec 5 |
 | **Sage Veterinary Imaging** | [Board-Certified Veterinary Radiologist \| Virtual Clinical Imaging Partner](https://jobs.gusto.com/postings/sage-veterinary-imaging-board-certified-veterinary-radiologist-virtual-clinical-imaging-partner-4edf6037-56dc-459a-81de-aac9adffd11d)<br>**US** | $100K to $350K | Dec 5 |
-| **Chainlink Labs** | [Account Executive, Banks & FIS (LATAM)](https://jobs.ashbyhq.com/chainlink-labs/16f84f8c-512f-4632-bc44-a9484fff7a33)<br>**Country not stated** · 5+ years | $125K to $273K | Dec 5 |
 | **Viderity** | [Director of Business Development, Defense](https://viderity.recruitee.com/o/director-of-business-development-defense)<br>**US, near Washington D.C.** | $140K to $190K | Dec 5 |
+| **Chainlink Labs** | [Account Executive, Banks & FIS (LATAM)](https://jobs.ashbyhq.com/chainlink-labs/16f84f8c-512f-4632-bc44-a9484fff7a33)<br>**Country not stated** · 5+ years | $125K to $273K | Dec 5 |
 | **Circle** | [Director, Web and Digital Experiences](https://circle.wd1.myworkdayjobs.com/circle/job/san-francisco---remote-first-in-us/director--web-and-digital-experiences_jr101236)<br>**US** · listed in California and 15 more · 15+ years | $198K to $244K | Dec 4 |
 | **Lincoln Financial** | [Lead Security Risk Assessment Analyst](https://career4.successfactors.com/career?career_job_req_id=76524&career_ns=job_listing&company=TalentPerfMgt&rcm_site_locale=en_US)<br>**US** · listed in Radnor Township, PA · 5+ years | $120K to $193K | Dec 4 |
 | **The HR SOURCE** | [HR Consultant - Government Contracting](https://thehrsource.zohorecruit.com/jobs/Careers/668582000029608250/HR-Consultant-Government-Contracting)<br>**Country not stated** · 7+ years · Contract | $55 an hour | Dec 4 |
@@ -1169,7 +1164,6 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Iteris** | [Sr. Business Development Manager - Transit \[REMOTE\]](https://jobs.dayforcehcm.com/en-US/iteris/CANDIDATEPORTAL/jobs/5237)<br>**US** · up to 30% travel · 5+ years | $155K to $180K | Dec 2 |
 | **Welocalize, Inc.** | [Hydrus - Session Director - Dutch (Netherlands) - V2](https://jobs.lever.co/weloglobal/17f519b0-58ac-4573-b1eb-c989325ab8b2)<br>**Netherlands** | $70 an hour | Dec 2 |
 | **www⁠.​polarise.​eu** | [Procurement Manager (m/w/d) IT Hardware](https://polarise.jobs.personio.de/job/2917108)<br>**Germany** · 6+ years | €100K to €120K | Dec 2 |
-| **Savant Wealth Management** | [Regional Director, Advisory](https://www.paycomonline.net/v4/ats/web.php/portal/DAEBEC2B89AE4006AB70EF20664AD913/jobs/516304)<br>**US** · 10+ years | $225K to $250K | Dec 2 |
 | **Optum** | [UM Medical Director - Medical Oncology Physician - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2399834&lang=en)<br>**US** · 5+ years | $249K to $373K | Dec 3 |
 | **Capital One** | [Manager, Business Development - Gift Card Partnerships - Capital One Ad Solutions (Remote)](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/richmond-va/manager--business-development---gift-card-partnerships---capital-one-ad-solutions--remote-_r1006827-1)<br>**US** · listed in Richmond · 6+ years | $138K to $158K | Dec 2 |
 | **Nvidia** | [Director, NVIDIA LaunchPad](https://nvidia.eightfold.ai/careers/job/893399074287)<br>**US (Michigan)** · 15+ years | $270K to $494K | Dec 2 |

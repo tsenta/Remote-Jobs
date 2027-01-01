@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the UK.
 
-**1,370 jobs** from the last 30 days, the 384 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
+**1,369 jobs** from the last 30 days, the 384 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,7 +12,6 @@ Remote jobs open to people in the UK.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Precision Medicine Group** | [Senior Site Contracts Manager - FSP](https://boards.greenhouse.io/precisionmedicinegroup/jobs/6280595004)<br>**UK** · 7+ years |  | Dec 7 |
 | **Effective People** | [Senior SAP SucessF­actors Project Manager (Europe, remote) 1 1](https://careers.effectivepeople.com/job/Poland-Senior-SAP-SucessFactors-Project-Manager-%28Europe%2C-remote%29-1-1/1463895733)<br>**Europe** · 8+ years |  | Dec 7 |
 | **Fiserv** | [Senior Partner Development Manager](https://fiserv.wd5.myworkdayjobs.com/ext/job/remote-uk/senior-partner-development-manager_r-10407991)<br>**UK** |  | Dec 7 |
 | **Yopeso Romania SRL** | [Sales Partner - UK](https://yopeso.recruitee.com/o/sales-partner-uk-1)<br>**UK** |  | Dec 7 |
@@ -128,7 +127,6 @@ Remote jobs open to people in the UK.
 | **Simmons & Simmons** | [Simmons Adaptive - Interim Corporate/​Commercial Lawyer](https://simmonssimmons.wd3.myworkdayjobs.com/simmonssimmonsexternal/job/uk-remote/simmons-adaptive---interim-corporate-commercial-lawyer_jr102430)<br>**UK** · Temporary |  | Dec 3 |
 | **ICON plc** | [CQM - Principal Manager](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/regional-great-britain-northern-ireland/cqm---principal-manager_jr165290)<br>**UK** · up to 25% travel |  | Dec 3 |
 | **Percona** | [Product Marketing Manager - MongoDB (Remote)](https://jobs.ashbyhq.com/percona/01fe8a03-ba07-4419-b8d5-42c3c74c0b4b)<br>**Anywhere** · 5+ years |  | Dec 3 |
-| **OKX** | [Social & Motion Brand Designer](https://boards.greenhouse.io/okx/jobs/8223101003)<br>**EMEA** · 5+ years |  | Dec 3 |
 | **Simmons & Simmons** | [Simmons Adaptive - Interim Products & Regulatory Lawyer](https://simmonssimmons.wd3.myworkdayjobs.com/simmonssimmonsexternal/job/uk-remote/simmons-adaptive---interim-products---regulatory-lawyer_jr102431)<br>**UK** · Temporary |  | Dec 3 |
 | **Percona** | [Product Marketing Manager, MySQL (Remote)](https://jobs.ashbyhq.com/percona/bd4ba8c4-0c13-4ac3-86c6-c4b502bf0a79)<br>**Anywhere** |  | Dec 3 |
 | **Interna­tional Funders for Indigenous Peoples** | [Development Manager](https://jobs.gusto.com/postings/international-funders-for-indigenous-peoples-development-manager-1dee3289-8479-47ab-8ce0-b8486c9fffa6)<br>**UK, near London** · 7+ years | £44K to £56K | Dec 2 |
@@ -144,6 +142,7 @@ Remote jobs open to people in the UK.
 | **EY** | [US Seasonal Tax - Global Compliance and Reporting Manager](https://career5.successfactors.eu/career?career_job_req_id=1765695&career_ns=job_listing&company=EYHRISPRD1&rcm_site_locale=en_US)<br>**US or UK** · listed in New York, NY and 78 more · 4+ years · Contract | $90 to $120 an hour | Dec 2 |
 | **Inspired Education** | [Curriculum Designer - Computer Science](https://career2.successfactors.eu/career?career_job_req_id=10661&career_ns=job_listing&company=inspireded&rcm_site_locale=en_GB)<br>**UK** · listed in London · Contract | £34K to £39K | Dec 2 |
 | **Room to Read** | [Global Offices Recruiter](https://osv-rtr.wd5.myworkdayjobs.com/roomtoread/job/global-office---remote---united-states/global-offices-recruiter_r-03503)<br>**US or UK (some states)** · 5+ years | $80K to $95K | Dec 2 |
+| **OKX** | [Social & Motion Brand Designer](https://boards.greenhouse.io/okx/jobs/8223101003)<br>**EMEA** · 5+ years |  | Dec 3 |
 | **Valdera** | [Senior Manager, Value Creation (Europe)](https://jobs.lever.co/valdera/b3a147e1-5e66-4b4e-9d9b-17d860fdf2c2)<br>**Europe** · 6+ years |  | Dec 3 |
 | **fme Life Sciences** | [Senior Sales Executive - Life Sciences - EU](https://apply.workable.com/j/C64DBC0560)<br>**Europe** · 10+ years |  | Dec 2 |
 | **Harbor** | [Intapp Project Manager](https://boards.greenhouse.io/harborglobal/jobs/5314421007)<br>**UK** · 3+ years |  | Dec 2 |

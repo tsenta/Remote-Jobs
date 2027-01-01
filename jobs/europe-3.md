@@ -4,7 +4,7 @@
 
 Remote jobs open to people in one or more European countries. Those only for the UK have their own page.
 
-**2,611 jobs** from the last 30 days, the 724 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
+**2,610 jobs** from the last 30 days, the 724 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -80,7 +80,6 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Sendcloud** | [Business Development Represe­ntative DACH - Remote from Germany](https://sendcloud.teamtailor.com/jobs/8837324-business-development-representative-dach-remote-from-germany)<br>**Germany** · listed in Munich | €38K to €51K | Dec 3 |
 | **The Nature Conservancy** | [Senior Technical Policy Associate](https://nature.wd108.myworkdayjobs.com/externalcareers/job/remote-united-kingdom/senior-technical-policy-associate_jr104478-1)<br>**Anywhere** · 4+ years | $78K to $103K | Dec 3 |
 | **Rapid Data GmbH** | [Account Executive (m/wd)](https://rapid-data.jobs.personio.de/job/2919379)<br>**Germany** · listed in Hamburg · 2+ years | €65K to €75K | Dec 3 |
-| **WorkMotion** | [HR Operations Specialist](https://apply.workable.com/j/AC895331E9)<br>**Portugal, Spain or Greece** · 2+ years | €30K | Dec 3 |
 | **AIRS Medical** | [Technical Customer Success Manager - Italy](https://apply.workable.com/airs-medical-inc/j/370FC2F724)<br>**Italy** · 1+ years |  | Dec 4 |
 | **Purazell** | [Produkten­twickler\*in für Tierges­undheit und Nahrungse­rgänzung (m/w/d) \| 30-35 Std./Wo \| 100 % Remote](https://purazell.recruitee.com/o/produktentwicklerin-fur-tiergesundheit-und-nahrungserganzung-mwd-30-35-stdwo-100-remote)<br>**Germany** |  | Dec 3 |
 | **Rewoso** | [Praktikum / Masterarbeit - Marketing & Launch Communi­cations im Digital Health (50-100%)](https://rewoso.jobs.personio.de/job/2921055)<br>**Switzerland** |  | Dec 3 |
@@ -142,12 +141,12 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Percona** | [Product Marketing Manager - MongoDB (Remote)](https://jobs.ashbyhq.com/percona/01fe8a03-ba07-4419-b8d5-42c3c74c0b4b)<br>**Anywhere** · 5+ years |  | Dec 3 |
 | **TENTENS Tech** | [Legal Counsel (Compliance)](https://jobs.ashbyhq.com/TENTENS-Tech/ff2bd946-80f7-458f-a21c-704895b40472)<br>**Ukraine, Spain or Poland** · 3+ years |  | Dec 3 |
 | **NATURTREU** | [Performance Marketing Manager (m/w/d) - Fokus Meta](https://naturtreu.jobs.personio.de/job/2919429)<br>**Germany** · 2+ years |  | Dec 3 |
-| **OKX** | [Social & Motion Brand Designer](https://boards.greenhouse.io/okx/jobs/8223101003)<br>**EMEA** · 5+ years |  | Dec 3 |
 | **InspHire** | [Operations & Finance Coordinator (Remote)](https://recruiterflow.com/insphire/jobs/1317)<br>**Moldova, Georgia, Serbia and 2 more** · listed in Bălți and 10 more |  | Dec 3 |
 | **Wire IT** | [Packet Core Technical Lead](https://www.careers-page.com/wire-it/job/7X76VXWX)<br>**Europe** · 3+ years |  | Dec 3 |
 | **ICON plc** | [Principal Medical Writer](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/france-paris/principal-medical-writer_jr165404)<br>**France, Spain, Denmark and 7 more** · listed in Paris and 7 more |  | Dec 3 |
 | **Percona** | [Product Marketing Manager, MySQL (Remote)](https://jobs.ashbyhq.com/percona/bd4ba8c4-0c13-4ac3-86c6-c4b502bf0a79)<br>**Anywhere** |  | Dec 3 |
 | **InspHire** | [Search Engine Optimization Manager (Remote)](https://recruiterflow.com/insphire/jobs/152)<br>**Serbia** · listed in Belgrade · 5+ years |  | Dec 3 |
+| **WorkMotion** | [HR Operations Specialist](https://apply.workable.com/j/AC895331E9)<br>**Portugal, Spain or Greece** · 2+ years | €30K | Dec 3 |
 | **Coinbase** | [Analyst II, Treasury Operations](https://www.coinbase.com/careers/positions/8360494?gh_jid=8360494)<br>**US or Ireland** · 1+ years | $39 to $46 an hour | Dec 2 |
 | **Justworks** | [HR Operations Manager & Austria Trade Law Represe­ntative](https://boards.greenhouse.io/justworks/jobs/8417208?gh_jid=8417208)<br>**Austria** | €70K to €90K | Dec 2 |
 | **Standard Template Labs** | [Enterprise Account Executive](https://jobs.ashbyhq.com/st-labs/13f9bcd2-fdaa-4512-90b0-76ed3bd88d00)<br>**UK or Germany** · 6+ years | $160K | Dec 2 |
@@ -166,7 +165,7 @@ Remote jobs open to people in one or more European countries. Those only for the
 | **Welocalize, Inc.** | [Hydrus - Session Director - Dutch (Netherlands) - V2](https://jobs.lever.co/weloglobal/17f519b0-58ac-4573-b1eb-c989325ab8b2)<br>**Netherlands** | $70 an hour | Dec 2 |
 | **Genpact** | [Front Line Manager - F&A - AP 4A](https://genpact.wd108.myworkdayjobs.com/external_careers/job/6001-genpact-pl-sp-zooo3-business-park-krakow/front-line-manager---f-a---ap-4a_jr10038577)<br>**Poland** | PLN 10K a month | Dec 2 |
 | **www⁠.​polarise.​eu** | [Procurement Manager (m/w/d) IT Hardware](https://polarise.jobs.personio.de/job/2917108)<br>**Germany** · 6+ years | €100K to €120K | Dec 2 |
-| **Interna­tional Centre for Missing and Exploited Children** | [Finance and Adminis­tration Manager - Romania (Contract Position)](https://icmec.breezy.hr/p/d73d08691972-finance-and-administration-manager-romania-contract-position)<br>**Romania** · 5+ years · Temporary | €2,550 a month | Dec 2 |
+| **OKX** | [Social & Motion Brand Designer](https://boards.greenhouse.io/okx/jobs/8223101003)<br>**EMEA** · 5+ years |  | Dec 3 |
 | **Valdera** | [Senior Manager, Value Creation (Europe)](https://jobs.lever.co/valdera/b3a147e1-5e66-4b4e-9d9b-17d860fdf2c2)<br>**Europe** · 6+ years |  | Dec 3 |
 | **eBay** | [eBay Live Onboarding & Activation](https://ebay.wd5.myworkdayjobs.com/apply/job/remote-germany/ebay-live-onboarding---activation_r0077664)<br>**Germany** |  | Dec 2 |
 | **fme Life Sciences** | [Senior Sales Executive - Life Sciences - EU](https://apply.workable.com/j/C64DBC0560)<br>**Europe** · 10+ years |  | Dec 2 |

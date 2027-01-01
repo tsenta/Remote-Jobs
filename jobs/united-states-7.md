@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the US. Some take only certain states.
 
-**16,056 jobs** from the last 30 days, the 3,463 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 7 of 10.
+**16,041 jobs** from the last 30 days, the 3,462 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 7 of 10.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,18 +12,6 @@ Remote jobs open to people in the US. Some take only certain states.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **People Inc.** | [Lifestyle Writer, Better Homes & Gardens](https://jobs.jobvite.com/dotdash/job/ohCfBfwt)<br>**US** · 2+ years · Contract | $25 an hour | Dec 21 |
-| **AllWork Inc.** | [Senior Specialist, Social Media & Content](https://allwork.hiringthing.com/job/1085296/senior-specialist-social-media-content)<br>**US** · listed in Woodbridge Township, NJ | $70K to $80K | Dec 21 |
-| **Gotham Enterprises** | [Licensed Independent Clinical Social Worker (LICSW)](https://apply.workable.com/j/397F02902B)<br>**US (West Virginia)** · listed in Charleston, WV and 1 more · also [US (Rhode Island)](https://apply.workable.com/j/8603DE2A4A), [US](https://apply.workable.com/j/4F9344C8BF), [US (Minnesota)](https://apply.workable.com/j/46CB43D782) | $115K to $120K | Dec 21 |
-| **T-Mobile** | [Account Executive, Business Team Sales - Norfolk/​Hampton Roads, VA](https://tmobile.wd1.myworkdayjobs.com/external/job/remote-virginia/account-executive--business-team-sales---norfolk-hampton-roads--va_req386917-1)<br>**US (Virginia)** · 1+ years | $43K to $78K | Dec 21 |
-| **TNG Consulting** | [Consultant, Civil Rights](https://recruiting.paylocity.com/recruiting/jobs/Details/4749850/802ea3ee-1da7-4c8d-8f6a-09a96fc78a94)<br>**US** · up to 30% travel · 3+ years | $105K to $115K | Dec 21 |
-| **Shaper** | [VIM: Clinical Care Coordinator (RN)](https://jobs.ashbyhq.com/shaper/f03fa739-be8b-4c62-9055-125533df5023)<br>**US** | $120K to $140K | Dec 21 |
-| **Humana** | [Consultative Pharmacy Technician](https://humana.wd5.myworkdayjobs.com/centerwell_external_career_site/job/remote-ohio/consultative-pharmacy-technician_r-441186)<br>**US (Arizona or Ohio)** | $40K to $52K | Dec 21 |
-| **Lenovo** | [Legal Director, Mobile Business Group (MBG)](https://jobs.lenovo.com/en_US/careers/JobDetail/84730)<br>**US** · listed in Chicago, IL · 15+ years | $238K to $365K | Dec 21 |
-| **AppliedVR** | [Patient Support Associate](https://www.appliedvr.io/careers/5517880008?gh_jid=5517880008)<br>**US** · 1+ years | $24 to $26 an hour | Dec 21 |
-| **Prompt** | [Sales Manager (SMB,New Business)](https://jobs.ashbyhq.com/Prompt/36750a41-a0c5-42e1-b72b-5ebae63fc505)<br>**US** · 5+ years | $140K | Dec 21 |
-| **Ketch** | [Partnerships Lead, Channel & Resellers](https://boards.greenhouse.io/ketch/jobs/4563125009)<br>**US** · up to 35% travel · 4+ years | $135K to $165K | Dec 21 |
-| **WNS** | [Nurse - Clinical Review](https://jobs.smartrecruiters.com/WNSGlobalServices144/744000168340159)<br>**US** · listed in Houston, TX · 2+ years | $65K to $75K | Dec 21 |
 | **Accelerated Automation** | [B2B Sales Executive (Remote, Inbound Leads)](https://app.idealtraits.com/career/Accelerated-Automation/384940CPG)<br>**US** · listed in Middleton, ID | $52K to $150K | Dec 21 |
 | **TimelyCare** | [W2 - Full-Time Mental Health Provider (TalkNow) 40 hrs. Sunday-Wednesday, 11 a.m.-9 p.m.](https://apply.clearcompany.com/timelycare?jobId=4c7e87c5-8d72-1ee9-0331-5369c4534510)<br>**US** | $60K to $68K | Dec 21 |
 | **Fleet Data Centers** | [Manager, Maintenance & Service Delivery](https://boards.greenhouse.io/fleet/jobs/4552151009)<br>**US** · up to 25% travel · 7+ years | $160K to $175K | Dec 21 |
@@ -334,8 +322,8 @@ Remote jobs open to people in the US. Some take only certain states.
 | **TechSoup** | [Instruc­tional Design & Production Lead (Europe, USA, Africa)](https://techsoup.applytojob.com/apply/2QixrYT4Xk/Instructional-Design-Production-Lead-Europe-USA-Africa)<br>**US** · 3+ years | PLN 9,000 to PLN 12K a month | Dec 21 |
 | **Movemedical** | [Key Account Director](https://movemedical.na.teamtailor.com/jobs/763057-key-account-director)<br>**US** · listed in San Diego, CA | $160K to $170K | Dec 21 |
 | **Dreamweaver** | [Inbound Sales Represe­ntative](https://careerspage.io/dreamweaver/inbound-sales-representative-dr101)<br>**US** | $20 to $25 an hour | Dec 21 |
-| **71 Wellness** | [Omni-Channel Marketing Manager - Walmart & Sam's Club (Remote) - 71 Wellness](https://jobdetails.nestle.com/job/Holbrook-Omni-Channel-Marketing-Manager-Walmart-&-Sam&amp;apos;s-Club-%28Remote%29-71-Wellness-NY-11741/1468066433)<br>**US** · listed in Holbrook, NY · 6+ years | $125K to $145K | Dec 21 |
-| **Thoughtworks** | [Market Maker - Strategic Sales](https://jobs.ashbyhq.com/thoughtworks/c9b84691-e612-443a-a1c9-1185340acf0e)<br>**US** · listed in Chicago, IL | $180K to $280K | Dec 21 |
+| **Codekeeper BV** | [Outbound SDR (US Time Zone)](https://codekeeper.applytojob.com/apply/OR9mLX61Ql/Outbound-SDR-US-Time-Zone)<br>**US** · 1+ years |  | Dec 22 |
+| **Red Hat** | [AI Sales Specialist - Telco & Cable](https://redhat.wd5.myworkdayjobs.com/jobs/job/atlanta---mso/ai-sales-specialist---telco---cable_r-060639-2)<br>**US** · listed in Atlanta, GA and 1 more |  | Dec 22 |
 | **ESM INSITE** | [Workers Compensation Claims Management Advocate](https://esm.bamboohr.com/careers/29)<br>**US (California)** · 3+ years |  | Dec 22 |
 | **GE Healthcare** | [Sales Leader](https://gehc.wd5.myworkdayjobs.com/gehc_externalsite/job/remote/sales-leader_r4051470-1)<br>**US** |  | Dec 22 |
 | **Step** | [Partner Operations Manager](https://step.com/careers/6304011004?gh_jid=6304011004)<br>**US** · 10+ years |  | Dec 22 |
@@ -725,8 +713,9 @@ Remote jobs open to people in the US. Some take only certain states.
 | **UBC** | [Associate Director, Business Development - Patient Services](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a158e395-baec-4e08-8f75-7d0702e34f73&jobId=598486)<br>**US** |  | Dec 21 |
 | **Triglid­etravel** | [Remote Travel Lifestyle Advisor](https://www.careers-page.com/triglidetravel/job/3WW5663V)<br>**US** · listed in Miami, FL |  | Dec 21 |
 | **UBC** | [Associate Director, Business Development - Specialty Pharmacy](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a158e395-baec-4e08-8f75-7d0702e34f73&jobId=598559)<br>**US** |  | Dec 21 |
+| **71 Wellness** | [Omni-Channel Marketing Manager - Walmart & Sam's Club (Remote) - 71 Wellness](https://jobdetails.nestle.com/job/Holbrook-Omni-Channel-Marketing-Manager-Walmart-&-Sam&amp;apos;s-Club-%28Remote%29-71-Wellness-NY-11741/1468066433)<br>**US** · listed in Holbrook, NY · 6+ years | $125K to $145K | Dec 21 |
+| **Thoughtworks** | [Market Maker - Strategic Sales](https://jobs.ashbyhq.com/thoughtworks/c9b84691-e612-443a-a1c9-1185340acf0e)<br>**US** · listed in Chicago, IL | $180K to $280K | Dec 21 |
 | **Nestlé** | [Omni-Channel Marketing Manager - Walmart & Sam's Club (Remote) - 71 Wellness](https://career2.successfactors.eu/career?career_job_req_id=431907&career_ns=job_listing&company=nestleHRprdBX&rcm_site_locale=en_US)<br>**US** · 6+ years | $125K to $145K | Dec 21 |
-| **71 Wellness** | [Senior Analyst, Finance Co-Pilot - Sales (Remote) - 71 Wellness](https://jobdetails.nestle.com/job/Holbrook-Senior-Analyst%2C-Finance-Co-Pilot-Sales-%28Remote%29-71-Wellness-NY-11741/1468063333)<br>**US** · listed in Holbrook, NY · 3+ years | $90K to $105K | Dec 21 |
 | **Allegheny Health Network** | [Credent­ialing and Privileging Specialist](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/pa-working-at-home---pennsylvania/credentialing-and-privileging-specialist_j293277)<br>**US (Pennsylvania)** · 3+ years | $22 to $34 an hour | Dec 21 |
 | **NPR** | [Editor I, NPR One](https://boards.greenhouse.io/nationalpublicradioinc/jobs/4755920005)<br>**US** · 3+ years | $103K to $110K | Dec 21 |
 | **SoundHound** | [Tax Manager](https://jobs.gem.com/soundhound/am9icG9zdDpKPyBBB7JKZXtEVbbjhMgL)<br>**US** · 8+ years | $105K to $155K | Dec 20 |
@@ -774,6 +763,7 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Fastmarkets** | [Price Reporter, Agriculture](https://jobs.smartrecruiters.com/Fastmarkets/744000168041189)<br>**US (some states)** · listed in Chicago, IL and 1 more |  | Dec 20 |
 | **Sprouts Farmers Market (SFN)** | [Talent Acquisition Advisor](https://sprouts.wd5.myworkdayjobs.com/sprouts/job/0348---broadview-il/talent-acquisition-advisor_jreq-417543-1)<br>**US** · listed in Broadview · 2+ years |  | Dec 20 |
 | **NTT DATA Services** | [AI Solutions and Go-to-Market Healthcare Senior Director - REMOTE role in US](https://careers-inc.nttdata.com/job/Plano-AI-Solutions-and-Go-to-Market-Healthcare-Senior-Director-REMOTE-role-in-US-TX/1442877900)<br>**US** · listed in Plano, TX · up to 25% travel · 8+ years |  | Dec 20 |
+| **71 Wellness** | [Senior Analyst, Finance Co-Pilot - Sales (Remote) - 71 Wellness](https://jobdetails.nestle.com/job/Holbrook-Senior-Analyst%2C-Finance-Co-Pilot-Sales-%28Remote%29-71-Wellness-NY-11741/1468063333)<br>**US** · listed in Holbrook, NY · 3+ years | $90K to $105K | Dec 21 |
 | **Nestlé** | [Senior Analyst, Finance Co-Pilot - Sales (Remote) - 71 Wellness](https://career2.successfactors.eu/career?career_job_req_id=431619&career_ns=job_listing&company=nestleHRprdBX&rcm_site_locale=en_US)<br>**US** · 3+ years | $90K to $105K | Dec 21 |
 | **Shutterfly** | [VP, General Counsel](https://jobs.jobvite.com/shutterfly-fr/job/o0NQAfwX)<br>**US (some states)** · listed in San Jose, CA and 4 more · 15+ years | $242K to $342K | Dec 20 |
 | **BCD Travel** | [T4M Program Manager](https://career2.successfactors.eu/career?career_job_req_id=11160&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**US or UK** · listed in London | $80K to $100K | Dec 20 |
@@ -1212,5 +1202,15 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Teladoc Health** | [Director Strategic Partnerships](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/usa---any-location-remote/director-strategic-partnerships_jr21347)<br>**US** · 9+ years | $150K to $170K | Dec 18 |
 | **Our Sunday Visitor** | [Senior Account Executive, Digital Sales](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6b4a989d-6658-4241-8343-2d6e6d877b43&jobId=573357)<br>**US** · 7+ years | $70K to $80K | Dec 18 |
 | **NewSchools** | [Director, Research & Learning](https://newschools.bamboohr.com/careers/42)<br>**US** · 12+ years | $175K to $205K | Dec 18 |
+| **WK Kellogg Co** | [Senior Manager Pureplay - TikTok Shop](https://career4.successfactors.com/career?career_job_req_id=18581&career_ns=job_listing&company=CCProd&rcm_site_locale=en_US)<br>**US** · listed in Battle Creek, MI · 6+ years | $144K to $180K | Dec 18 |
+| **Merit America** | [Grants and Reporting Manager](https://meritamerica.org/join-our-team/open-roles?gh_jid=6300150004)<br>**US** | $97K | Dec 18 |
+| **Ensemble Health Partners** | [Practice Optimization Supervisor](https://ensemblehp.wd5.myworkdayjobs.com/ensemblehealthpartnerscareers/job/remote---nationwide/practice-optimization-supervisor_r055620)<br>**US** · 3+ years | $78K to $117K | Dec 18 |
+| **Lincoln Electric** | [Technical Support Specialist](https://career2.successfactors.eu/career?career_job_req_id=30338&career_ns=job_listing&company=LEPROD&rcm_site_locale=en_US)<br>**US (Ohio)** · 5+ years | $42K to $77K | Dec 18 |
+| **Auguste Escoffier School of Culinary Arts** | [Admissions Represe­ntative](https://recruiting.paylocity.com/recruiting/jobs/Details/4743658/3837aaa9-e344-4c38-a9cc-c5013bbe0c94)<br>**US** · listed in SCHAUMBURG, IL | $26 to $31 an hour | Dec 18 |
+| **PlusOne Company** | [Remote Mortgage Customer Service Represe­ntative (NC Residents Only)](https://plusoneco.bamboohr.com/careers/102)<br>**US (North Carolina)** | $16 an hour | Dec 18 |
+| **UCHealth** | [Coord Quality Coding](https://css-uchealth-prd.inforcloudsuite.com/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%281000,434809,1%29.JobPostingDisplayNav?csk.HROrganization=1000&csk.JobBoard=EXTERNAL)<br>**US** · listed in Denver, CO · 3+ years | $34 to $51 an hour | Dec 18 |
+| **WesBanco** | [Loan Review Officer - Loan Review](https://wesbanco.wd504.myworkdayjobs.com/external/job/remote---bowie-md/loan-review-officer---loan-review_51-9985-1)<br>**US** · listed in Bowie · 3+ years | $72K to $76K | Dec 18 |
+| **Lemonade** | [Agency Partner Manager-Texas Region](https://jobs.ashbyhq.com/Lemonade/9f4dc00b-8148-4af3-b69c-31c3fc0bca48)<br>**US (Texas)** · 5+ years | $110K to $135K | Dec 18 |
+| **Connexus Resource Group** | [Customer Service Represe­ntative - Work From Home](https://www.paycomonline.net/v4/ats/web.php/portal/63E0831D18A487C550B6034F866C45DC/jobs/360929)<br>**US** | $12 to $14 an hour | Dec 18 |
 
 [Newer jobs](united-states-6.md) · [Older jobs](united-states-8.md)

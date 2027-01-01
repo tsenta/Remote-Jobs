@@ -4,7 +4,7 @@
 
 New grad roles, internships, and jobs that ask for a year of experience or less. Tech jobs come first.
 
-**2,442 jobs** from the last 30 days, the 170 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 3.
+**2,437 jobs** from the last 30 days, the 169 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 3.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,12 +12,6 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Diebold Nixdorf** | [Associate Payroll Analyst](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20980)<br>**Costa Rica** |  | Dec 17 |
-| **Topsarge Business Solutions** | [Junior Program Analyst](https://topsarge.applicantpro.com/jobs/4310878)<br>**US** · listed in Temple, TX |  | Dec 17 |
-| **Connie Health** | [Independent Medicare Agent- Remote](https://recruiting.paylocity.com/recruiting/jobs/Details/4741931/28c82b81-edfc-4e03-8227-8eaa0accdd92)<br>**US** · listed in Wilmington, DE and 40 more · 1+ years · Contract |  | Dec 17 |
-| **CorroHealth** | [Insurance Specialist (Remote - Hawaii)](https://corrohealth.wd1.myworkdayjobs.com/corro/job/hi-remote/insurance-specialist--remote---hawaii-_jr106836)<br>**US (Hawaii)** |  | Dec 17 |
-| **Fingerpaint** | [Account Coordinator - Market Access](https://jobs.ashbyhq.com/fingerpaint/b06caba6-b7bd-43af-9794-fc8a44edec2b)<br>**US** · 1+ years |  | Dec 17 |
-| **Cayuse** | [Business Development Represe­ntative (BDR)](https://boards.greenhouse.io/cayuse/jobs/8990995002)<br>**US** · 1+ years |  | Dec 17 |
 | **OrthoLo­neStar** | [Customer Service Represe­ntative-TX Resident](https://www.paycomonline.net/v4/ats/web.php/portal/40CADC92F98F274D3E2B5B4A232069BC/jobs/73191)<br>**US** · 1+ years |  | Dec 17 |
 | **PORTAL TELEMEDICINA LTDA** | [Auxiliar de Atendimento ao Cliente - 12x36 - Noturno](https://portaltelemedicina.vagas.solides.com.br/vaga/968228)<br>**Brazil** · listed in Barueri |  | Dec 17 |
 | **Peak Support LLC** | [Homecare Scheduling Coordinator \| Colombia](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741469)<br>**Colombia** |  | Dec 17 |
@@ -50,7 +44,6 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **Datavant** | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5502947008)<br>**US (Texas)** · also [US (Louisiana)](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5494871008), [US](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5481559008) | $15 an hour | Dec 17 |
 | **Alignment Health** | [Remote Spanish Bilingual Quality Retention Specialist (Must reside in the Nor-Cal area)](https://alignmenthealthcare.wd12.myworkdayjobs.com/ahc_external/job/remote-ca-outside-bay-area/remote-spanish-bilingual-quality-retention-specialist--must-reside-in-the-nor-cal-area-_r2858)<br>**US** · listed in California · 1+ years | $41K to $62K | Dec 17 |
 | **Amgen** | [Grad Intern - Global Regulatory Policy (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/careers/job/united-states---remote/grad-intern---global-regulatory-policy--summer-2027-_r-263543)<br>**US** · Internship | $35 to $41 an hour | Dec 17 |
-| **Optum** | [Patient Support Center Represe­ntative](https://uhg.taleo.net/careersection/10070/jobdetail.ftl?job=1064232&lang=en)<br>**US (some time zones)** · listed in Maryland Heights, MO and 5 more · 1+ years | $16 to $29 an hour | Dec 17 |
 | **Konecranes** | [Inside Agreement Sales Represe­ntative - Philadelphia, PA. or Remote](https://jobs.smartrecruiters.com/Konecranes/744000167747679)<br>**US** · listed in Collegeville · 1+ years |  | Dec 17 |
 | **PlanSource** | [GRC Analyst](https://boards.greenhouse.io/plansource/jobs/4532444009)<br>**US** · 1+ years |  | Dec 17 |
 | **Verve** | [Business Builder - Leadership Training Track (m/f/d)](https://boards.greenhouse.io/verve/jobs/8980975002)<br>**Germany** |  | Dec 17 |
@@ -59,6 +52,7 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **Amgen** | [Grad Intern - Office of the Chief Medical Office (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/careers/job/united-states---remote/grad-intern---office-of-the-chief-medical-office--summer-2027-_r-264778)<br>**US** · Internship | $35 to $41 an hour | Dec 17 |
 | **Amgen** | [Undergrad Intern - Office of the Chief Medical Office (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/careers/job/united-states---remote/undergrad-intern---office-of-the-chief-medical-office--summer-2027-_r-265061)<br>**US** · Internship | $29 an hour | Dec 17 |
 | **Amgen** | [Undergrad Intern - Regulatory Science Automation Associate (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/careers/job/united-states---remote/undergrad-intern---regulatory-science-automation-associate--summer-2027-_r-263617)<br>**US** · Internship | $29 an hour | Dec 17 |
+| **Optum** | [Outpatient Network Contractor - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2399968&lang=en)<br>**US** · 1+ years | $60K to $107K | Dec 17 |
 | **Youth Law Center** | [Fall 2027 Public Works Alliance/YLC Child Welfare Health Law Fellow](https://ylc.bamboohr.com/careers/38)<br>**US (California)** · Temporary | $79K to $88K | Dec 17 |
 | **Joe Jajou State Farm** | [Multi-Line Represe­ntative - State Farm Agent Team Member](https://josephjajou.careerplug.com/jobs/3738258)<br>**US** | $18 to $20 an hour | Dec 16 |
 | **Farmlink Project** | [Food Program Operations Specialist](https://jobs.gusto.com/postings/farmlink-project-food-program-operations-specialist-e4a88cb0-fafb-401c-afb3-086f3713f2e4)<br>**US** · 1+ years | $70K to $75K | Dec 16 |
@@ -172,8 +166,7 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **Chainguard** | [Business Development Represe­ntative - DACH](https://boards.greenhouse.io/chainguard/jobs/4735124006)<br>**Germany** · 1+ years |  | Dec 16 |
 | **Sunhat GmbH** | [Intern Customer Success (w/d/m) - ESG & Compliance](https://sunhat.jobs.personio.de/job/2936935)<br>**Germany** · listed in Köln · Internship |  | Dec 16 |
 | **tbi bank** | [Банков служител - Партньорска и търговска подкрепа](https://tbibank.recruitee.com/o/el7we58heb)<br>**Bulgaria** |  | Dec 16 |
-| **Exclusive Networks** | [Technical ISR](https://exclusivenetworks.wd103.myworkdayjobs.com/broadbean_external/job/auckland/technical-isr_jr2908-1)<br>**New Zealand** · listed in Auckland · also [Australia](https://exclusivenetworks.wd103.myworkdayjobs.com/broadbean_external/job/sydney/technical-isr_jr2907) · 1+ years |  | Dec 16 |
-| **Paytm** | [Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent)](https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02)<br>**India** · listed in Bengaluru · Internship |  | Dec 16 |
+| **Optum** | [Patient Support Center Represe­ntative](https://uhg.taleo.net/careersection/10070/jobdetail.ftl?job=1064232&lang=en)<br>**US (some time zones)** · listed in Maryland Heights, MO and 5 more · 1+ years | $16 to $29 an hour | Dec 17 |
 | **Nesbitt & Parrinello** | [Research Analyst 1 - Opposition Research (Non-Exempt)](https://nesbittparrinelloinc.applytojob.com/apply/wjfdzIgNUi/Research-Analyst-1-Opposition-Research-NonExempt)<br>**US** · Contract | $25 an hour | Dec 16 |
 | **Vendelux** | [SDR, Cold Call Specialist - Atlanta, GA](https://jobs.ashbyhq.com/Vendelux/05e1d944-582b-4514-9f02-df18ea2e4cc5)<br>**US (Georgia)** · listed in Atlanta, GA · 1+ years | $50K to $63K | Dec 16 |
 | **Brave Health** | [Registered Clinical Social Work Intern (RCSWI) - Remote - Spanish Speaking](https://jobs.ashbyhq.com/bravehealth/a91a28b9-38ec-4209-a0a7-29c3a37c0895)<br>**US (Florida)** · Internship | $55K to $57K | Dec 16 |
@@ -244,6 +237,8 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **knowmad mood** | [SOC Technician (IAM)](https://knowmadmood.teamtailor.com/jobs/8888357-soc-technician-iam)<br>**Spain** · listed in Madrid | €25K to €30K | Dec 15 |
 | **Genpact** | [Associate - BCM - Retirement 5A](https://genpact.wd108.myworkdayjobs.com/external_careers/job/3433-guss-llc-georgia-wfh---virtual-us/associate---bcm---retirement-5a_jr10040927)<br>**US** · listed in Georgia | $31K to $39K | Dec 15 |
 | **Iteris** | [Associate Engineer \[REMOTE within NJ\]](https://jobs.dayforcehcm.com/en-US/iteris/CANDIDATEPORTAL/jobs/5283)<br>**US (New Jersey)** | $82K to $95K | Dec 15 |
+| **Exclusive Networks** | [Technical ISR](https://exclusivenetworks.wd103.myworkdayjobs.com/broadbean_external/job/auckland/technical-isr_jr2908-1)<br>**New Zealand** · listed in Auckland · also [Australia](https://exclusivenetworks.wd103.myworkdayjobs.com/broadbean_external/job/sydney/technical-isr_jr2907) · 1+ years |  | Dec 16 |
+| **Paytm** | [Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent)](https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02)<br>**India** · listed in Bengaluru · Internship |  | Dec 16 |
 | **Okta** | [Deal Operations Support](https://www.okta.com/company/careers/job-listing?gh_jid=8486741)<br>**Philippines** · 1+ years |  | Dec 16 |
 | **Farmers Insurance** | [FBS (Mexico)-HR Operations Specialist](https://jobs.farmersinsurance.com/job/MX-Remote-Work-FBS-%28Mexico%29-HR-Operations-Specialist/1380257557)<br>**Mexico** · 1+ years |  | Dec 15 |
 | **Manay CPA** | [Jr. Sales Associate](https://jobs.lever.co/manaycpa.com/7ba43eef-d03d-42c6-87c9-ed5e55fc64c5)<br>**Turkey** · 1+ years |  | Dec 15 |
@@ -283,8 +278,6 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **Harris Computer Systems** | [Finance Officer](https://harriscomputer.wd3.myworkdayjobs.com/gbs/job/remote---philippines/finance-officer_r0475471-1)<br>**Philippines** · 1+ years |  | Dec 15 |
 | **regiocom SE** | [Kundenb­erater / Sales Agent (m/w/d) in Antalya gesucht! Start im Homeoffice!](https://karriereregiocom.softgarden.io/job/69395853)<br>**Turkey** · listed in Antalya |  | Dec 15 |
 | **STERRY** | [Junior Recruiter (Project-Based)](https://sterry.applytojob.com/apply/izVDRtF6gE/ProjectBased-Recruitment-Associate)<br>**Country not stated** · 1+ years |  | Dec 15 |
-| **Interview Kickstart** | [Intern - Agentic AI](https://jobs.ashbyhq.com/interview-kickstart/129ad76d-c5fd-4190-a5d9-688cafbe1916)<br>**India** · Internship |  | Dec 15 |
-| **KSB** | [Design Engineer-1](https://ksb.wd3.myworkdayjobs.com/ksb_externalcareersite/job/pimpri/design-engineer-1_jr_28427)<br>**India** · listed in Pimpri |  | Dec 15 |
 | **TigerTel** | [Overnight Remote Bilingual French Call Centre Represe­ntative - New Brunswick](https://tigertel.applicantpro.com/jobs/4307926)<br>**Canada** · listed in Moncton · 1+ years | C$22 an hour | Dec 15 |
 | **Connection** | [Renewals Associate](https://vizi.vizirecruiter.com/CONNECTION-3063/428844/index.html)<br>**US (Florida)** · Temporary | $27 to $29 an hour | Dec 15 |
 | **National Audubon Society (USA)** | [Navarre Beach Seabird Monitor](https://audubon.wd503.myworkdayjobs.com/audubon/job/audubon-florida---remote/navarre-beach-seabird-monitor_jr1311)<br>**US** · listed in Audubon, FL | $19 an hour | Dec 15 |
@@ -356,6 +349,8 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **The Magnum Ice Cream Company** | [Praktikant\*in Consumer Experience Ice Cream DACH (d/w/m)](https://tmicc.wd502.myworkdayjobs.com/magnum_external_career_site/job/remote-germany---hamburg/praktikant-in-consumer-experience-ice-cream-dach--d-w-m-_r-1928)<br>**Germany** · listed in Hamburg · Temporary | €1,300 to €2,409 a month | Dec 14 |
 | **AssessFirst** | [GTM Engineer](https://assessfirst.teamtailor.com/jobs/8879447-gtm-engineer)<br>**France** · listed in Paris · 1+ years | €60K to €75K | Dec 14 |
 | **GE Appliances** | [Bilingual Spanish Inbound Customer Service Agent - Consumer Relations (Remote)](https://haier.wd3.myworkdayjobs.com/asi/job/usa-rapid-city-sd/bilingual-spanish-inbound-customer-service-agent---consumer-relations--remote-_req-27559)<br>**US (some states)** · 1+ years | $18 an hour | Dec 14 |
+| **Interview Kickstart** | [Intern - Agentic AI](https://jobs.ashbyhq.com/interview-kickstart/129ad76d-c5fd-4190-a5d9-688cafbe1916)<br>**India** · Internship |  | Dec 15 |
+| **KSB** | [Design Engineer-1](https://ksb.wd3.myworkdayjobs.com/ksb_externalcareersite/job/pimpri/design-engineer-1_jr_28427)<br>**India** · listed in Pimpri |  | Dec 15 |
 | **Scotiabank** | [Global Wealth Management - Linguistic Services Internship/​Co-op - Summer 2027 - Québec Region](https://career17.sapsf.com/career?career_job_req_id=282255&career_ns=job_listing&company=scotiabank&rcm_site_locale=en_US)<br>**Canada** · listed in Saint-Paul-d'Abbotsford · Internship |  | Dec 15 |
 | **LaCroix Water** | [LaCroix Sparkling Water - MerchMX Represe­ntative - North Miami, FL](https://jobs.dayforcehcm.com/en-US/nationalbeverage/LACROIXSPARKLINGWATER/jobs/5991)<br>**US (Florida)** · listed in North Miami Beach, FL |  | Dec 15 |
 | **Dayforce** | [(PHL) Network Operations Centre Intern (Cyberse­curity Operations) 6 Months](https://jobs.dayforcehcm.com/en-AU/mydayforce/INDEEDJOBS/jobs/105863)<br>**Philippines** · listed in Manila and 1 more · Internship |  | Dec 15 |
@@ -409,8 +404,6 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **CoinPoker** | [Junior Poker Room Specialist](https://coinpoker.teamtailor.com/jobs/8880960-junior-poker-room-specialist)<br>**Belgium, Luxembourg, Netherlands and 20 more** |  | Dec 14 |
 | **Thermo Fisher Scientific** | [Contract Specialist I](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/prague-czechia/contract-specialist-i_r-01378211)<br>**Czechia** · listed in Prague |  | Dec 14 |
 | **AUTO1 Group** | [Call Center Agent (d/m/w)](https://job-boards.eu.greenhouse.io/auto1group/jobs/5074469101)<br>**Germany** · listed in Berlin |  | Dec 14 |
-| **Spinco Studio** | [Remote Content Assistant](https://careerspage.io/spinco-studio/remote-content-assistant-sp102)<br>**Bahamas** · listed in Freeport |  | Dec 14 |
-| **MiniMed Group** | [Sales Represe­ntative I](https://mdtkangaroo.wd108.myworkdayjobs.com/minimedcareers/job/osaka-shi-osaka-japan/sales-representative-i_r-802657)<br>**Japan** · listed in Osaka |  | Dec 14 |
 | **Jerry** | [Customer Care Associate - Retail & Hospitality Backgrounds Welcome (Remote)](https://jobs.ashbyhq.com/Jerry.ai/f7e27fee-3f84-49d2-a869-309fb06d6f70)<br>**US (some states)** · listed in New York and 5 more | $19 to $21 an hour | Dec 14 |
 | **BluePath Labs** | [Business Development Coordinator - Remote](https://bluepathlabs.isolvedhire.com/jobs/1922079)<br>**US** · listed in Washington, DC | $60K to $75K | Dec 14 |
 | **Humana** | [Provider Engagement Professional](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/remote-nationwide/provider-engagement-professional_r-439813)<br>**US** · 1+ years | $49K to $66K | Dec 14 |
@@ -429,7 +422,6 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **Tretmann** | [Werkstudent Influencer Marketing (m/w/d)](https://join.com/companies/tretmann/17010946-werkstudent-influencer-marketing-m-w-d)<br>**Germany** |  | Dec 14 |
 | **Beglaubigt.​de** | [Business Development Intern (m/w/d)](https://join.com/companies/beglaubigtde/17003860-business-development-intern-m-w-d)<br>**Germany** · Internship |  | Dec 14 |
 | **Binance** | [Binance Accelerator Program - Business Operations (Binance Pay)](https://job-boards.eu.greenhouse.io/binance/jobs/5077767101)<br>**China, Malaysia, Singapore and 1 more** · Internship |  | Dec 14 |
-| **Spinco Studio** | [Customer Service Associate](https://careerspage.io/spinco-studio/customer-service-associate-sp103)<br>**Country not stated** |  | Dec 14 |
 | **Jerry.ai** | [Remote Insurance Agent, Sales or Service (Tech Startup)](https://jobs.ashbyhq.com/Jerry.ai/755a3fca-0c49-4663-8b27-0ea90d5ebc77)<br>**US (some states)** · listed in Augusta, GA | $19 to $21 an hour | Dec 14 |
 | **Amgen** | [Graduate Intern - CMC (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/careers/job/united-states---remote/graduate-intern---cmc--summer-2027-_r-263380)<br>**US** · Internship | $35 to $41 an hour | Dec 14 |
 | **MGT** | [Business Development Represe­ntative - Inside Sales (Central or Mountain Time Zone; Technology)](https://recruiting.ultipro.com/MGT1000MGTA/JobBoard/4b946195-ec2c-4b23-8e32-2a80f1c11e99/OpportunityDetail?opportunityId=5ffc7e33-fff4-4497-bacd-89f3911e1a26)<br>**US (some time zones)** · 1+ years |  | Dec 14 |
@@ -444,10 +436,13 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **Molina Healthcare** | [Pharmacy Customer Service, Remote \*Must Reside in NM\*](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040540)<br>**US (New Mexico)** · 1+ years | $15 to $26 an hour | Dec 13 |
 | **UCHealth** | [Coder Inpatient](https://css-uchealth-prd.inforcloudsuite.com/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%281000,445978,1%29.JobPostingDisplayNav?csk.HROrganization=1000&csk.JobBoard=EXTERNAL)<br>**US** · listed in Denver, CO · 1+ years | $26 to $39 an hour | Dec 13 |
 | **RocketAMS** | [Amazon Account Analyst, Day Shift, Remote (PH)](https://apply.workable.com/j/A805511049)<br>**Philippines** | A$900 to A$1,200 a month | Dec 13 |
+| **Spinco Studio** | [Remote Content Assistant](https://careerspage.io/spinco-studio/remote-content-assistant-sp102)<br>**Bahamas** · listed in Freeport |  | Dec 14 |
+| **MiniMed Group** | [Sales Represe­ntative I](https://mdtkangaroo.wd108.myworkdayjobs.com/minimedcareers/job/osaka-shi-osaka-japan/sales-representative-i_r-802657)<br>**Japan** · listed in Osaka |  | Dec 14 |
 | **Avera Medical Group** | [Coder Specialist - Health Information Management](https://avera.wd5.myworkdayjobs.com/avera-careers/job/sioux-center-ia/coder-specialist---health-information-management_r-260032591)<br>**US** · listed in Sioux Center, IA |  | Dec 14 |
 | **Binance** | [Binance Accelerator Program - Creator Partnership](https://job-boards.eu.greenhouse.io/binance/jobs/5073956101)<br>**Kazakhstan or Kyrgyzstan** · Internship |  | Dec 13 |
 | **Vectoral** | [GTM Associate (SDR)](https://jobs.ashbyhq.com/vectoral/1be5b66a-4a2e-4fa6-8763-792687091488)<br>**US** |  | Dec 13 |
 | **The RRS Group** | [Industrial/​Organiz­ational Psychology Intern - Human Capital - R-2026111550](https://rodriguezservicesllc.applytojob.com/apply/CBqIjAdW3V/R2026111550-IndustrialOrganizational-Psychology-Intern-Human-Capital)<br>**US** · Internship |  | Dec 13 |
+| **Spinco Studio** | [Customer Service Associate](https://careerspage.io/spinco-studio/customer-service-associate-sp103)<br>**Country not stated** |  | Dec 14 |
 | **Katz Compliance, LLC** | [Compliance Associate](https://katz-compliance-llc.prismhr-hire.com/job/1072027/compliance-associate)<br>**US** · listed in Wichita, KS · 1+ years | $50K to $60K | Dec 12 |
 | **Allstate** | [Licensed Insurance Sales Represe­ntative - Western Region (PST/MST) (Remote / Home-Based)](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/usa---nv-remote/licensed-insurance-sales-representative---western-region--pst-mst---remote---home-based-_r38050)<br>**US (Nevada)** · 1+ years | $20 an hour | Dec 12 |
 | **Cleverly edu GmbH** | [Programm­iertutor/​Informat­iktutor (m/w/d) - complori](https://cleverlyandcomplori.factorial.com/job_posting/programmiertutor-informatiktutor-m-w-d-complori-319961)<br>**Country not stated** · Internship | €15 an hour | Dec 12 |
@@ -617,7 +612,6 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **Ma-domicil­iation.​fr** | [Juriste Formaliste Junior H/F](https://madomiciliation.teamtailor.com/jobs/8867100-juriste-formaliste-junior-h-f)<br>**France** · listed in Paris | €27K to €29K | Dec 10 |
 | **HS ImmoInvest GmbH** | [Duales Studium](https://hsimmoinvestgmbh.jobs.personio.de/job/2619638)<br>**Germany** · listed in Offenbach | €900 to €1,200 a month | Dec 10 |
 | **The Magnum Ice Cream Company** | [Praktikant\*in Brand Management Magnum (d/w/m)](https://tmicc.wd502.myworkdayjobs.com/magnum_external_career_site/job/remote-germany---hamburg/praktikant-in-brand-management-magnum--d-w-m-_r-1850)<br>**Germany** · listed in Hamburg · Temporary | €1,300 to €2,409 a month | Dec 10 |
-| **Postmedia Network Inc.** | [Summer Internship Journalist](https://jobs.dayforcehcm.com/en-CA/postmedia/PostmediaCareers/jobs/10739)<br>**Canada** · Internship | C$18 to C$35 an hour | Dec 10 |
 | **Rocket Companies** | [Real Estate Associate Agent (1099) - Poinciana](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/remote---florida/real-estate-associate-agent--1099----poinciana_r-083721)<br>**US (Florida)** |  | Dec 11 |
 | **goFLUENT** | [Corporate Korean Trainer](https://gofluentjobs-1737148459.teamtailor.com/jobs/8869801-corporate-korean-trainer)<br>**Saudi Arabia** · also [Oman](https://gofluentjobs-1737148459.teamtailor.com/jobs/8865393-corporate-korean-trainer), [Yemen](https://gofluentjobs-1737148459.teamtailor.com/jobs/8865389-corporate-korean-trainer), [New Zealand](https://gofluentjobs-1737148459.teamtailor.com/jobs/8865193-corporate-korean-trainer) and 12 more |  | Dec 10 |
 | **CorroHealth** | [Forms Completion Specialist - Remote](https://corrohealth.wd1.myworkdayjobs.com/corro/job/us---remote/forms-completion-specialist---remote_jr107046)<br>**US** · 1+ years |  | Dec 10 |
@@ -661,8 +655,6 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **Parexel** | [Feasibility and Recruitment Specialist I](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/malaysia-remote/feasibility-and-recruitment-specialist-i_r0000048456)<br>**Malaysia** · 1+ years |  | Dec 10 |
 | **KodeKloud** | [Finance Executive](https://kodekloud.careers.hibob.com/jobs/c5fcbcac-b82d-4ceb-a8fd-46bb82266c69)<br>**Singapore** |  | Dec 10 |
 | **Vialto Partners** | [HR People Operations Associate - Fixed Term](https://careers.vialto.com/careers/job/563602814109542)<br>**Argentina** · listed in Buenos Aires · 1+ years · Contract |  | Dec 10 |
-| **Hilo by Aktiia** | [Junior Medical Scientific Writer (m/f/d)](https://apply.workable.com/j/A6BFDE2333)<br>**Switzerland, Germany, Italy and 3 more** |  | Dec 10 |
-| **STERRY** | [Project-Based Recruitment Associate](https://sterry.applytojob.com/apply/zIJ3gd9H0r/ProjectBased-Recruitment-Associate)<br>**Country not stated** · 1+ years |  | Dec 10 |
 | **Friends of the Earth U.S.** | [2027 Arlie Schardt Climate & Energy Fellow](https://foe.bamboohr.com/careers/171)<br>**US** · listed in Washington, DC · Contract | $25 an hour | Dec 10 |
 | **Imagine360 Adminis­trators, LLC** | [Dispute Selection Specialist](https://imagine360.isolvedhire.com/jobs/1920246)<br>**US** · 1+ years | $50K to $55K | Dec 10 |
 | **The Home Depot** | [Machine Learning 2 (Remote)](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/louisiana---virtual---la01/machine-learning-2--remote-_req200423)<br>**US** · listed in Louisiana · 1+ years | $90K to $170K | Dec 10 |
@@ -676,6 +668,7 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **Friends of the Earth U.S.** | [2027 Arlie Schardt Public Affairs Fellow](https://foe.bamboohr.com/careers/174)<br>**US** · listed in Washington, DC · Contract | $25 an hour | Dec 10 |
 | **American Institutes for Research** | [Biochemistry Item Writer (Independent Consultant)](https://boards.greenhouse.io/americaninstitutesforresearch/jobs/5508252008)<br>**US** · 1+ years · Contract |  | Dec 10 |
 | **Friends of the Earth U.S.** | [2027 Arlie Schardt Economic Policy Fellow](https://foe.bamboohr.com/careers/170)<br>**US** · listed in Washington, DC · Contract | $25 an hour | Dec 10 |
+| **Postmedia Network Inc.** | [Summer Internship Journalist](https://jobs.dayforcehcm.com/en-CA/postmedia/PostmediaCareers/jobs/10739)<br>**Canada** · Internship | C$18 to C$35 an hour | Dec 10 |
 | **Moda Health** | [Dental CS Rep I](https://portal.brightmove.com/jb.do?companyGK=14095&portalGK=418&reqGK=27790482)<br>**US** · listed in Milwaukie, OR | $18 to $21 an hour | Dec 10 |
 | **Grand Canyon Education** | [Field Clinical Counselor - ABSN - Grand Canyon University - Remote](https://gcu.wd1.myworkdayjobs.com/gce/job/phoenix-az/field-clinical-counselor---absn---grand-canyon-university---remote_r000070080-1)<br>**US, near Phoenix** | $43K | Dec 9 |
 | **HealthVerity** | [Associate Account Executive, Commercial Accounts](https://healthverity.com/careers/jobs?gh_jid=5507414008)<br>**US (some states)** · 1+ years | $75K to $95K | Dec 9 |
@@ -721,6 +714,8 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **CACI** | [Intelligence Analyst Intern - Summer 2027](https://caci.eightfold.ai/careers/job/1443154998850)<br>**Country not stated** · also [US](https://caci.wd1.myworkdayjobs.com/external/job/remote-any-state/intelligence-analyst-intern---summer-2027_335844) · Internship | $40K to $80K | Dec 9 |
 | **Upsender** | [Denver Remote Sales Consultant - Customer Solutions](https://upsender.applicantpro.com/jobs/4300734)<br>**US** · listed in Denver, CO | $2,137 to $3,637 a week | Dec 9 |
 | **Clarvida** | [Temporary RCM Credent­ialing Coordinator](https://jobs.jobvite.com/pathways/job/oBecBfwm)<br>**US** · 1+ years · Temporary | $25 an hour | Dec 9 |
+| **Hilo by Aktiia** | [Junior Medical Scientific Writer (m/f/d)](https://apply.workable.com/j/A6BFDE2333)<br>**Switzerland, Germany, Italy and 3 more** |  | Dec 10 |
+| **STERRY** | [Project-Based Recruitment Associate](https://sterry.applytojob.com/apply/zIJ3gd9H0r/ProjectBased-Recruitment-Associate)<br>**Country not stated** · 1+ years |  | Dec 10 |
 | **Syndigo** | [Designer I](https://syndigo.com/open-positions?gh_jid=6281955004)<br>**India** |  | Dec 10 |
 | **Blyss Journeys** | [Remote Travel Advisor](https://www.careers-page.com/blyss-journeys-2/job/V679W9YR)<br>**US** |  | Dec 9 |
 | **Workana** | [Sales Adminis­trative Assistant - Account Executive Support](https://apply.workable.com/j/D584D28F96)<br>**Latin America** · Temporary |  | Dec 9 |
@@ -1108,7 +1103,6 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **Employmate** | [Paralegal](https://www.careers-page.com/employmate/job/63V6W3RR)<br>**South Africa** | ZAR 17K to ZAR 22K a month | Dec 3 |
 | **Legends EOR** | [Sales Development Represe­ntative (SDR)](https://recruiterflow.com/thelegendsagency/jobs/2506)<br>**South Africa** | ZAR 22K to ZAR 28K a month | Dec 3 |
 | **BARE Interna­tional** | [US Accounts & Customer Support Executive - Remote](https://bare.bamboohr.com/careers/643)<br>**India** | ₹336K to ₹540K | Dec 3 |
-| **MISUMI Americas** | [Associate Talent Business Partner](https://boards.greenhouse.io/fictiv/jobs/8970160002)<br>**US** | $75K to $90K | Dec 3 |
 | **YouSet** | [Bilingual Customer Service Specialist / Spécialiste du service à la clientèle bilingue](https://youset.breezy.hr/p/eef5c37b0d0b-bilingual-customer-service-specialist-specialiste-du-service-a-la-clientele-bilingue)<br>**Canada** · listed in Montreal |  | Dec 3 |
 | **Neighbo­rHealth Center** | [Scheduler](https://recruiting.paylocity.com/recruiting/jobs/Details/4709089/89b87da1-6d34-4ace-94bb-abc21a14975c)<br>**US (North Carolina)** |  | Dec 3 |
 | **Claims Management Resources** | [Auto Insurance Claims Adjuster - Work from Home!](https://www.paycomonline.net/v4/ats/web.php/portal/B89C36D56ADE5399E993B1276361B4E1/jobs/232516)<br>**US** |  | Dec 3 |
@@ -1148,7 +1142,6 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **Huron Consulting Group** | [Patient Service Represe­ntative - Bilingual](https://huron.wd1.myworkdayjobs.com/huroncareers/job/virtual-puerto-rico/patient-service-representative---bilingual_jr-0017400)<br>**US (Puerto Rico)** |  | Dec 3 |
 | **Precision AQ** | [MLR Submission Support Associate I](https://boards.greenhouse.io/precisionaq/jobs/6279338004)<br>**India** |  | Dec 3 |
 | **Precision Medicine Group** | [MLR Submission Support Associate I](https://boards.greenhouse.io/precisionmedicinegroup/jobs/6275316004)<br>**India** |  | Dec 3 |
-| **ixigo** | [Executive - Customer Experience](https://jobs.smartrecruiters.com/ixigo/744000164959579)<br>**India** · listed in Gurugram |  | Dec 3 |
 | **Modivcare** | [Care Center Represe­ntative - Remote, Oklahoma](https://modivcare.wd1.myworkdayjobs.com/careers/job/remote-oh/care-center-representative---remote--oklahoma_jr104095)<br>**US (Oklahoma)** | $15 an hour | Dec 3 |
 | **Fairground** | [SDR (Remote, Contract)](https://jobs.ashbyhq.com/Fairground/87feb4f2-3cf9-4588-848e-ce5ce939e5cf)<br>**US** · Contract | $24 to $26 an hour | Dec 3 |
 | **Claims Management Resources** | [Utility Invoicing Underground Specialist](https://www.paycomonline.net/v4/ats/web.php/portal/B89C36D56ADE5399E993B1276361B4E1/jobs/232474)<br>**Country not stated** · 1+ years | $12 to $13 an hour | Dec 3 |
@@ -1172,6 +1165,7 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **Law Offices of Robert S. Gitmeid & Assoc. PLLC** | [Associate Attorney, Kansas](https://safeguardlaw.pinpointhq.com/en/postings/b7c0f92c-43d6-4905-94e7-b1fd7746f288)<br>**US (Kansas)** · 1+ years | $90K | Dec 3 |
 | **Modivcare** | [Care Center Represe­ntative - Remote, Alabama](https://modivcare.wd1.myworkdayjobs.com/careers/job/remote-oh/care-center-representative---remote--alabama_jr104098-1)<br>**US (Alabama)** | $15 an hour | Dec 3 |
 | **Law Offices of Robert S. Gitmeid & Assoc. PLLC** | [Associate Attorney, Hawaii](https://safeguardlaw.pinpointhq.com/en/postings/e6a81bcc-bc9c-499f-b636-69015fcf599c)<br>**US (Hawaii)** · 1+ years | $100K | Dec 3 |
+| **MISUMI Americas** | [Associate Talent Business Partner](https://boards.greenhouse.io/fictiv/jobs/8970160002)<br>**US** | $75K to $90K | Dec 3 |
 | **Rhoda AI** | [Remote Robotics Teleope­ration Tech](https://jobs.ashbyhq.com/rhoda-ai/51180039-a804-4535-a04b-4c3f13c83805)<br>**US** · listed in Sunnyvale, CA · 1+ years | $34 to $40 an hour | Dec 2 |
 | **Coinbase** | [Analyst II, Treasury Operations](https://www.coinbase.com/careers/positions/8360494?gh_jid=8360494)<br>**US or Ireland** · 1+ years | $39 to $46 an hour | Dec 2 |
 | **Ruvixx** | [BRA - Anti-Piracy Associate](https://ruvixx.breezy.hr/p/80c6fc091e38-bra-anti-piracy-associate)<br>**Brazil** · 1+ years · Temporary | $800 a month | Dec 2 |
@@ -1207,10 +1201,16 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 | **TREUREAL Property Management** | [Assistenz WEG-Verwaltung / Immobilien­verwaltung (m/w/d) - Berlin](https://property.recruitee.com/o/assistenz-weg-verwaltung-immobilienverwaltung-mwd-berlin)<br>**Germany** | €2,800 to €3,000 a month | Dec 2 |
 | **Ledgebrook** | [Underwriting Support Analyst - Late Shift (US Market)](https://www.comeet.com/jobs/ledgebrook/D9.006/underwriting-support-analyst---late-shift-us-market/D0.676)<br>**Poland** · listed in Wrocław | PLN 12K to PLN 15K a month | Dec 2 |
 | **Baltic Assist** | [Finance Associate](https://baltic-assist.talentlyft.com/jobs/finance-associate-cmy2)<br>**Poland** | €1,200 to €1,900 a month | Dec 2 |
+| **ixigo** | [Executive - Customer Experience](https://jobs.smartrecruiters.com/ixigo/744000164959579)<br>**India** · listed in Gurugram |  | Dec 3 |
 | **Thermo Fisher Scientific** | [FSP Drug Safety Reporting Specialist (Day/​Mid/​Night Shift)](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-philippines/fsp-drug-safety-reporting-specialist--day-mid-night-shift-_r-01377548)<br>**Philippines** |  | Dec 2 |
 | **Rocket Companies** | [Real Estate Associate Agent (1099) - Yakima](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/remote---washington/real-estate-associate-agent--1099----yakima_r-085468)<br>**US (Washington)** |  | Dec 2 |
 | **AMSURG** | [Benefits Analyst](https://recruiting.ultipro.com/ams1004amsrg/JobBoard/501d296e-b63b-46ea-8576-a6cce616dfa5/OpportunityDetail?opportunityId=d03c0893-e5ed-4e14-b121-787d31d34788)<br>**US** · 1+ years |  | Dec 2 |
 | **Create Music Group** | [Business and Legal Affairs Intern](https://ats.rippling.com/createmusicgroup/jobs/1f81f6fa-7eeb-4bb4-8810-1c19f39aa782)<br>**US** · Internship |  | Dec 2 |
 | **Reliable Medical** | [Scheduler](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d091ab20180191b9e27a0d0454&id=8a7887a1a1ccdd3201a1d28a4edd55bb)<br>**US** · listed in Aurora, IL |  | Dec 2 |
+| **AnewHealth** | [Retention Specialist](https://exactcare.wd1.myworkdayjobs.com/anewhealth_career_site/job/oh---remote/retention-specialist_r-109215)<br>**US (Ohio)** · 1+ years |  | Dec 2 |
+| **Owner** | [App Onboarding Associate, Costa Rica](https://jobs.ashbyhq.com/owner/5302a69d-a764-4f99-b2b5-7037f866f63f)<br>**Costa Rica, Colombia or Mexico** |  | Dec 2 |
+| **TripleTen** | [Asesor/a Junior de Ventas Educativas \| Inicia tu carrera en TripleTen](https://www.comeet.com/jobs/tripleten/98.008/asesora-junior-de-ventas-educativas--inicia-tu-carrera-en-tripleten/41.678)<br>**Colombia** · listed in Bogota · also [Mexico](https://www.comeet.com/jobs/tripleten/98.008/asesora-junior-de-ventas-educativas--inicia-tu-carrera-en-tripleten/41.678-69.40C) |  | Dec 2 |
+| **Saint Francis Healthcare** | [Medical Billing Specialist](https://sfmc.wd1.myworkdayjobs.com/sfhs/job/usa-remote/medical-billing-specialist_2026-110573)<br>**US** · 1+ years |  | Dec 2 |
+| **ICON plc** | [Study Start Up Associate I](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/argentina-buenos-aires/study-start-up-associate-i_jr165653)<br>**Argentina** · listed in Buenos Aires |  | Dec 2 |
 
 [Newer jobs](entry-level.md) · [Older jobs](entry-level-3.md)

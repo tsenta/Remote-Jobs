@@ -2,7 +2,7 @@
 
 # Companies hiring remotely now
 
-Every company with a remote tech job in this list, those with the most first. **2,650 companies** from the last 30 days.
+Every company with a remote tech job in this list, those with the most first. **2,649 companies** from the last 30 days.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -2212,7 +2212,6 @@ Every company with a remote tech job in this list, those with the most first. **
 | **RhymeQ Technologies GmbH**<br>1 job | [Lead Software Engineer, Platform (m/f/d)](https://join.com/companies/rhymeqcom/17065316-lead-software-engineer-platform-m-f-d)<br>Germany |
 | **Rhythm Energy**<br>1 job | [Product Manager, Growth & Lifecycle](https://ats.rippling.com/rhythm-energy/jobs/156c6b35-c1ea-4ff3-88d1-7c8e78bdcc52)<br>US |
 | **Ripjar**<br>1 job | [Principal Engineer - Ripjar Screening](https://apply.workable.com/j/C8DB3A1DFE)<br>UK |
-| **Rise Broadband**<br>1 job | [Engineer, Software I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025c6b1c-d982-48ca-a361-edd0625dd097&jobId=958291)<br>US (Texas) |
 | **Rithum**<br>1 job | [Senior Strategy and Insights Analyst - B2B SaaS](https://boards.greenhouse.io/rithumliboard/jobs/8497295)<br>US |
 | **Rivian And Volkswagen Group Technologies**<br>1 job | [Sr. Product Launch Test Engineer](https://jobs.ashbyhq.com/rivianvw.tech/4efafbfe-ed02-402a-a514-6cd626234875)<br>Mexico |
 | **Roamless**<br>1 job | [QA Intern](https://jobs.gem.com/roamless/am9icG9zdDqmKWOSG5CRuSiyGTfitpg7)<br>Turkey |
