@@ -4,7 +4,7 @@
 
 # Remote jobs: Healthcare: Middle East and Africa
 
-**21 jobs**, the newest first.
+**19 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -13,8 +13,6 @@
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
 | **Ataraxis** | Medical Coder (Fully Remote, Long-Term) | Ethiopia<br><sub>also [South Africa](https://www.careers-page.com/ataraxismgmt/job/8XRV75WV), [Philippines](https://www.careers-page.com/ataraxismgmt/job/5W76R853), [Kenya](https://www.careers-page.com/ataraxismgmt/job/6389V675)</sub> |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/93VW47YY) [![Auto apply][auto]](https://openjobs.sh/j/06327ec3-4553-4a6d-a1d0-9bf4ca5d8ace?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
-| **Ataraxis** | Virtual Medical Receptionist (Fully Remote, Long-Term) | Ghana<br><sub>also [Egypt](https://www.careers-page.com/ataraxismgmt/job/W39W58R6), [Ethiopia](https://www.careers-page.com/ataraxismgmt/job/8XRV756V), [Philippines](https://www.careers-page.com/ataraxismgmt/job/93VW4X56) and 5 more</sub> |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/3W7468Y8) [![Auto apply][auto]](https://openjobs.sh/j/1042e2da-8973-41f9-b811-2c40fb044007?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
-| **Ataraxis** | Healthcare Virtual Assistant (Fully Remote, Long-Term) | Ethiopia<br><sub>also [Ghana](https://www.careers-page.com/ataraxismgmt/job/X97XY8VY), [Egypt](https://www.careers-page.com/ataraxismgmt/job/V67VY896), [Philippines](https://www.careers-page.com/ataraxismgmt/job/4R75865V) and 5 more</sub> |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/7X79W563) [![Auto apply][auto]](https://openjobs.sh/j/870b8636-9981-4290-a544-6fdbf9146338?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **ReWorks Solutions** | Quality Assurance Specialist | South Africa |  | [![Apply][apply]](https://apply.workable.com/j/595B3F6447) [![Auto apply][auto]](https://openjobs.sh/j/b7844864-e63e-4278-a7ed-2307ad46af2d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Fakeeh Care** | Insurance Coordinator LOCUM<br><sub>3+ years</sub> | UAE<br><sub>listed in Dubai</sub> |  | [![Apply][apply]](https://career23.sapsf.com/career?career_job_req_id=2597&career_ns=job_listing&company=FakeehCare&rcm_site_locale=en_US) [![Auto apply][auto]](https://openjobs.sh/j/a1620238-8ad2-4b00-9ade-56ceb074838a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **ReWorks Solutions** | Authori­zations Specialist | South Africa |  | [![Apply][apply]](https://apply.workable.com/j/9E6A9EE32A) [![Auto apply][auto]](https://openjobs.sh/j/aa005b9b-e897-4911-a1e3-6dd502f96d09?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |

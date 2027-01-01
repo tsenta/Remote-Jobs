@@ -4,7 +4,7 @@
 
 # 🇭🇳 Remote jobs in Honduras
 
-**28 jobs** open to people in Honduras. Jobs open to all of Latin America are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**31 jobs** open to people in Honduras. Jobs open to all of Latin America are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -12,10 +12,13 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
-| **Stayd Collective** | Guest Experience Specialist - Renjoy (Remote, San Pedro Sula, Honduras)<br><sub>3+ years</sub> | Latin America | $1,200 to $1,500 a month | [![Apply][apply]](https://www.careers-page.com/stayd-collective/job/93VW36X4) [![Auto apply][auto]](https://openjobs.sh/j/21790c06-49bf-42cf-ac87-e20785e31222?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
+| **Ataraxis** | Mental Health Practice Virtual Assistant (Fully Remote, Long-Term) | Honduras |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/RYW5755R) [![Auto apply][auto]](https://openjobs.sh/j/9244ffd9-a328-481b-8a3d-30451b93c12a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
+| **Ataraxis** | Virtual Medical Receptionist (Fully Remote, Long-Term) | Honduras |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/8XRV7VV3) [![Auto apply][auto]](https://openjobs.sh/j/a21a60a4-c6d0-4e12-a529-1288522b95f4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
+| **Ataraxis** | Healthcare Virtual Assistant (Fully Remote, Long-Term) | Honduras |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/6389V99W) [![Auto apply][auto]](https://openjobs.sh/j/aca8f4da-4f7b-4e11-be76-bf8642f3c02c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **The Flex** | Digital Marketing Manager | Honduras, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/46f083fb-2e53-4c1b-bfbc-13be11ca031d) [![Auto apply][auto]](https://openjobs.sh/j/3372561e-0ae6-4f5b-aa74-c21d0712dd62?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **The Flex** | Head of Growth | Honduras, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/8ae0e7b2-6b8a-46e0-8db1-af5bf596af24) [![Auto apply][auto]](https://openjobs.sh/j/b50fbef0-95a3-4ec3-bcec-ab99dd43cdbc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **The Flex** | Growth Marketing Manager | Honduras, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/6b943b88-9263-49cf-8cc2-d65091ad9f85) [![Auto apply][auto]](https://openjobs.sh/j/dad24c2a-0be4-4ad9-ac3c-b83b8e7fb297?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
+| **Stayd Collective** | Guest Experience Specialist - Renjoy (Remote, San Pedro Sula, Honduras)<br><sub>3+ years</sub> | Latin America | $1,200 to $1,500 a month | [![Apply][apply]](https://www.careers-page.com/stayd-collective/job/93VW36X4) [![Auto apply][auto]](https://openjobs.sh/j/21790c06-49bf-42cf-ac87-e20785e31222?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **ScaleSource** | Customer Service and Sales, U.S. Fence Company - Remote (LATAM)<br><sub>3+ years</sub> | Latin America | $1,250 to $1,500 a month | [![Apply][apply]](https://apply.workable.com/j/09D042C0FE) [![Auto apply][auto]](https://openjobs.sh/j/38a377dd-8775-4382-a101-17ba8a75da72?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **ScaleSource** | Customer Service Represe­ntative, U.S. Swim School - Remote (LATAM)<br><sub>3+ years</sub> | Latin America | $1,250 to $1,500 a month | [![Apply][apply]](https://apply.workable.com/j/B982E42772) [![Auto apply][auto]](https://openjobs.sh/j/3db7e000-2154-47e7-9b43-0f76d1519f28?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Sur Global** | Medical Virtual Assistant<br><sub>Contract</sub> | Latin America |  | [![Apply][apply]](https://apply.workable.com/j/0ACDAFECCE) [![Auto apply][auto]](https://openjobs.sh/j/6a640901-560a-46a9-b9a2-b8731d03931f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |

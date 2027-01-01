@@ -4,7 +4,7 @@
 
 # Remote jobs: Operations and admin: Anywhere
 
-**20 jobs**, the newest first.
+**23 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -25,6 +25,9 @@
 | **App and Website Pty Ltd** | Admin & Business Development Executive | Anywhere |  | [![Apply][apply]](https://appandwebsite.zohorecruit.com.au/jobs/Careers/9193000001770004/Admin-Business-Development-Executive) [![Auto apply][auto]](https://openjobs.sh/j/887cd770-0aed-49bb-a98d-9022c248f743?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 10d |
 | **360Dialog** | Internal AI Automation Specialist (Claude)<br><sub>Temporary</sub> | Anywhere |  | [![Apply][apply]](https://apply.workable.com/j/C5DA4DEB05) [![Auto apply][auto]](https://openjobs.sh/j/c831f77b-dc61-455b-92fb-f79aa873c48d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 10d |
 | **Supabase** | Support Associate | Anywhere |  | [![Apply][apply]](https://jobs.ashbyhq.com/supabase/14a394e1-2325-4a8d-9506-e109ed8d0902) [![Auto apply][auto]](https://openjobs.sh/j/94580f52-f3c3-4426-8395-234d8fd56eaa?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 13d |
+| **Accuserve** | Production Specialist<br><sub>3+ years</sub> | Anywhere | $19 to $21 an hour | [![Apply][apply]](https://recruiting.paylocity.com/recruiting/jobs/Details/4741306/9c17efd0-5ff8-4eb8-89df-8f27b236c7de) [![Auto apply][auto]](https://openjobs.sh/j/52172bdc-9ad3-41db-b36e-ac4f10c469f1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 14d |
+| **Direct Travel** | Manager, Workforce Management (WFM)<br><sub>10+ years</sub> | Anywhere |  | [![Apply][apply]](https://myjobs.adp.com/directtravel/cx/job-details?reqId=5001238121106) [![Auto apply][auto]](https://openjobs.sh/j/b37784b7-97be-450f-b17e-33c72b217abc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 14d |
+| **Direct Travel** | Global Client Services Director | Anywhere |  | [![Apply][apply]](https://myjobs.adp.com/directtravel/cx/job-details?reqId=5001241990106) [![Auto apply][auto]](https://openjobs.sh/j/22cdd29b-9c8d-4aa6-981d-2cb2acc839ad?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 16d |
 | **Trivium Group** | Head of Client Operations<br><sub>4+ years · Contract</sub> | Anywhere | $4,000 to $5,000 a month | [![Apply][apply]](https://apply.workable.com/j/FD751C39EF) [![Auto apply][auto]](https://openjobs.sh/j/43c9b321-eb99-40dc-96ff-2d7b463065af?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
 | **Rwazi, Inc.** | Quality Assurance Manager (AI Datasets)<br><sub>4+ years</sub> | Anywhere |  | [![Apply][apply]](https://jobs.ashbyhq.com/rwazi/5bd84902-9aca-48b4-9cfe-ac06fd66240c) [![Auto apply][auto]](https://openjobs.sh/j/99a704b4-3308-4082-813b-bb14ec4b115b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
 | **Rwazi, Inc.** | Head of Supply and Delivery<br><sub>8+ years</sub> | Anywhere |  | [![Apply][apply]](https://jobs.ashbyhq.com/rwazi/2309fb2a-5ef6-4808-9f36-a920171433bc) [![Auto apply][auto]](https://openjobs.sh/j/5a2e16aa-8b4c-4c4e-82df-d4604f135d92?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
