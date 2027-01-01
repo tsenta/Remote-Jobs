@@ -4,7 +4,7 @@
 
 # 🇮🇩 Remote jobs in Indonesia
 
-**54 jobs** open to people in Indonesia. Jobs open to all of Asia Pacific are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**53 jobs** open to people in Indonesia. Jobs open to all of Asia Pacific are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -43,7 +43,7 @@
 | **Maker Lab** | Senior Project Manager (Creative & Social)<br><sub>7+ years · Temporary</sub> | Indonesia |  | [![Apply][apply]](https://apply.workable.com/j/C18DC4926F) [![Auto apply][auto]](https://openjobs.sh/j/53d78f74-91db-4ea0-9213-8c456ac3a579?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 17d |
 | **Jiga** | Order Manager<br><sub>3+ years</sub> | Indonesia, Malaysia, Philippines and 1 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/jiga/f67cf7e1-3c50-4a02-864a-56506710b062) [![Auto apply][auto]](https://openjobs.sh/j/af362401-140b-4891-b197-7240615a7ac1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 17d |
 | **DotYeti Design** | Art Director | Indonesia |  | [![Apply][apply]](https://www.careers-page.com/dotyeti-design/job/X97V3Y6R) [![Auto apply][auto]](https://openjobs.sh/j/ec628bf5-dd62-43b8-a57a-c06ef2f8ad92?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 17d |
-| **Manifest Global** | University Enrolment Advisor, Indonesia<br><sub>2+ years</sub> | Indonesia<br><sub>listed in Jakarta</sub> |  | [![Apply][apply]](https://boards.greenhouse.io/manifestglobal/jobs/5280028004) [![Auto apply][auto]](https://openjobs.sh/j/4e390a56-fc83-4149-a7b9-38ccccb2da38?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 17d |
+| **Manifest Global** | University Enrolment Advisor, Indonesia<br><sub>2+ years</sub> | Indonesia<br><sub>listed in Jakarta</sub> |  | [![Apply][apply]](https://boards.greenhouse.io/manifestglobal/jobs/5280028004) [![Auto apply][auto]](https://openjobs.sh/j/4e390a56-fc83-4149-a7b9-38ccccb2da38?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 18d |
 | **Worley** | Field Engineer - Electrical O&M - Prudhoe Bay, AK<br><sub>10+ years</sub> | Indonesia, US, India and 2 more |  | [![Apply][apply]](https://jobs.worley.com/careers/job/1133917447355) | 18d |
 | **WorkMotion** | Global Payroll Operations Manager | Indonesia, Malaysia or Philippines (some time zones) |  | [![Apply][apply]](https://apply.workable.com/j/77D6076D2E) [![Auto apply][auto]](https://openjobs.sh/j/879443d1-c236-4c27-9bca-ac5101c7bf35?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 18d |
 | **TalentPop** | Zeitgeist - Customer Service (TalentPop Managed Service) \| German Fluency Required<br><sub>2+ years</sub> | Indonesia, Argentina, Bosnia & Herzegovina and 10 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/TalentPop/f788f9c6-dbea-4939-8f9d-fc9e72cedeba) [![Auto apply][auto]](https://openjobs.sh/j/01ddf021-8c73-45b7-84c2-c9cc13a005c6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 20d |
@@ -65,7 +65,6 @@
 | **Support­YourApp** | (C1 English and B2 Chinese) Product Support Consultant (Water Solutions, remote) | Indonesia, Singapore, Taiwan and 1 more |  | [![Apply][apply]](https://apply.workable.com/j/5A97D537C7) [![Auto apply][auto]](https://openjobs.sh/j/bf6f978c-ab59-4e3a-ad73-174913e2b515?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
 | **Zscaler** | Senior Partner Sales Specialist | Indonesia |  | [![Apply][apply]](https://boards.greenhouse.io/zscaler/jobs/5314631007) [![Auto apply][auto]](https://openjobs.sh/j/2aac9455-50e6-4332-b5ad-0378f22c224a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
 | **Shippit** | Senior Product Manager | Indonesia |  | [![Apply][apply]](https://shippit.bamboohr.com/careers/135) [![Auto apply][auto]](https://openjobs.sh/j/ce28b263-512d-4e35-95ef-71994629cda0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
-| **Wikimedia Foundation** | Legal Fellow (Summer 2027)<br><sub>Internship</sub> | Indonesia, US, Canada and 17 more | $36 to $55 an hour | [![Apply][apply]](https://boards.greenhouse.io/wikimedia/jobs/8430554) [![Auto apply][auto]](https://openjobs.sh/j/65b59efc-e67c-4727-aa39-0fcaa6de7475?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 
