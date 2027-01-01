@@ -4,7 +4,7 @@
 
 # 🇯🇵 Remote jobs in Japan
 
-**53 jobs** open to people in Japan. Jobs open to all of Asia Pacific are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**52 jobs** open to people in Japan. Jobs open to all of Asia Pacific are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -44,7 +44,7 @@
 | **Twilio** | Technical Support engineer 2<br><sub>3+ years</sub> | Japan |  | [![Apply][apply]](https://jobs.twilio.com/careers/job/1099557622542) [![Auto apply][auto]](https://openjobs.sh/j/16c0c77d-8f2b-429c-8fa6-b59bd18d3c31?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 21d |
 | **Filigran** | Senior Account Executive, Japan<br><sub>5+ years</sub> | Japan |  | [![Apply][apply]](https://jobs.ashbyhq.com/filigran/21209901-4e88-4b29-87f6-02c7d69eb008) [![Auto apply][auto]](https://openjobs.sh/j/c7636802-8407-462a-9af9-41933e2cb61b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 21d |
 | **Elsa** | AI Security Engineering Lead<br><sub>8+ years</sub> | Japan, US, India and 5 more |  | [![Apply][apply]](https://elsa.teamtailor.com/jobs/8870305-ai-security-engineering-lead) [![Auto apply][auto]](https://openjobs.sh/j/3abdecdc-ea53-4329-ad53-71bc707f9716?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 21d |
-| **Pebl** | Specialist, Experience | Japan |  | [![Apply][apply]](https://jobs.ashbyhq.com/pebl/b28746df-0d98-456d-ae99-efe8ddb71b25) [![Auto apply][auto]](https://openjobs.sh/j/c5b348b3-3477-4f6c-b91f-48d677a768e3?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 21d |
+| **Pebl** | Specialist, Experience | Japan |  | [![Apply][apply]](https://jobs.ashbyhq.com/pebl/b28746df-0d98-456d-ae99-efe8ddb71b25) [![Auto apply][auto]](https://openjobs.sh/j/c5b348b3-3477-4f6c-b91f-48d677a768e3?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Wiz** | Solutions Support Engineer, (Cloud Security & AI)<br><sub>5+ years</sub> | Japan |  | [![Apply][apply]](https://www.wiz.io/careers/job/4734396006/:title?gh_jid=4734396006) [![Auto apply][auto]](https://openjobs.sh/j/a35df14e-4094-484b-b7dc-d679229e2f5c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Holafly** | Affiliate Marketing Executive - Japan<br><sub>2+ years</sub> | Japan |  | [![Apply][apply]](https://holafly.teamtailor.com/jobs/8864190-affiliate-marketing-executive-japan) [![Auto apply][auto]](https://openjobs.sh/j/bfa67b50-c7f6-40cc-8fc5-efa7ad1c9fb3?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Amgen** | Medical information manager<br><sub>3+ years</sub> | Japan<br><sub>listed in Tokyo</sub> |  | [![Apply][apply]](https://amgen.wd1.myworkdayjobs.com/careers/job/japan---tokyo/medical-information-manager_r-263783-2) [![Auto apply][auto]](https://openjobs.sh/j/4009361d-0d81-4ccd-abcb-121f5342f24a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
@@ -64,7 +64,6 @@
 | **TuxCare** | Sales Engineer (Remote, APAC)<br><sub>3+ years</sub> | Asia Pacific |  | [![Apply][apply]](https://apply.workable.com/j/593AE8B964) [![Auto apply][auto]](https://openjobs.sh/j/e5ea80f5-574e-414c-b2f5-c18e3ad608f8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Sysdig** | Senior Sales Engineer<br><sub>5+ years</sub> | Japan |  | [![Apply][apply]](https://jobs.lever.co/sysdig/607d1a36-e3cb-4da9-bde6-b63f9b56fad4) [![Auto apply][auto]](https://openjobs.sh/j/60996126-2825-4074-a13e-5d3f7d644f87?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Autodesk** | License Compliance Sales Represe­ntative<br><sub>5+ years</sub> | Japan |  | [![Apply][apply]](https://autodesk.eightfold.ai/careers/job/1443154864184) [![Auto apply][auto]](https://openjobs.sh/j/3f7c38e8-8fe2-4107-a96e-6d75d304b066?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Guardant Health** | Regional Account Manager<br><sub>7+ years</sub> | Japan |  | [![Apply][apply]](https://gh.wd1.myworkdayjobs.com/gh/job/remote---japan/regional-account-manager_r-101205-1) [![Auto apply][auto]](https://openjobs.sh/j/418e4c03-4e77-4edf-8651-73effbbe295c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

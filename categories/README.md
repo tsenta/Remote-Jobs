@@ -8,22 +8,22 @@ Every kind of work, those with the most open jobs first.
 
 | Category | Jobs | New today | What is in it |
 |:--|:--|:--|:--|
-| **[Sales](sales/README.md)** | 3,933 | 42 | Account executives, sales development and partnerships. No jobs that pay only a commission, as far as we can see. |
-| **[Software engineering](software-engineering/README.md)** | 3,657 | 25 | Software engineers and developers of every kind, cloud, security, testing, architects and IT systems. |
-| **[Healthcare](healthcare/README.md)** | 2,296 | 57 | Telehealth, nursing, coding and billing, and clinical research. Most ask for a license in a state or country. |
-| **[Operations and admin](operations-and-admin/README.md)** | 2,260 | 23 | Operations, administrative assistants, procurement and logistics. |
-| **[Marketing](marketing/README.md)** | 1,740 | 46 | Growth, content, brand, social media and communications. |
-| **[Finance and accounting](finance-and-accounting/README.md)** | 1,582 | 16 | Accountants, analysts, payroll, tax and insurance. |
-| **[Customer support](customer-support/README.md)** | 870 | 13 | Customer service, technical support and customer success. |
-| **[Legal and compliance](legal-and-compliance/README.md)** | 823 | 7 | Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a state or country. |
-| **[Product and design](product-and-design/README.md)** | 766 | 9 | Product managers, technical program managers and product designers. |
-| **[HR and recruiting](hr-and-recruiting/README.md)** | 637 | 5 | Recruiters, HR partners and people operations. |
-| **[Project management](project-management/README.md)** | 558 | 2 | Project and program managers, coordinators and scrum masters. |
+| **[Sales](sales/README.md)** | 3,926 | 35 | Account executives, sales development and partnerships. No jobs that pay only a commission, as far as we can see. |
+| **[Software engineering](software-engineering/README.md)** | 3,647 | 21 | Software engineers and developers of every kind, cloud, security, testing, architects and IT systems. |
+| **[Healthcare](healthcare/README.md)** | 2,277 | 49 | Telehealth, nursing, coding and billing, and clinical research. Most ask for a license in a state or country. |
+| **[Operations and admin](operations-and-admin/README.md)** | 2,255 | 16 | Operations, administrative assistants, procurement and logistics. |
+| **[Marketing](marketing/README.md)** | 1,734 | 41 | Growth, content, brand, social media and communications. |
+| **[Finance and accounting](finance-and-accounting/README.md)** | 1,579 | 16 | Accountants, analysts, payroll, tax and insurance. |
+| **[Customer support](customer-support/README.md)** | 868 | 12 | Customer service, technical support and customer success. |
+| **[Legal and compliance](legal-and-compliance/README.md)** | 820 | 8 | Lawyers, paralegals, compliance and contracts. Most lawyers need a license in a state or country. |
+| **[Product and design](product-and-design/README.md)** | 765 | 7 | Product managers, technical program managers and product designers. |
+| **[HR and recruiting](hr-and-recruiting/README.md)** | 635 | 4 | Recruiters, HR partners and people operations. |
+| **[Project management](project-management/README.md)** | 557 | 1 | Project and program managers, coordinators and scrum masters. |
 | **[AI and data science](ai-and-data-science/README.md)** | 554 | 3 | Machine learning and AI engineers, data scientists and applied scientists. |
-| **[Data and analytics](data-and-analytics/README.md)** | 518 | 3 | Data engineers, data analysts and business intelligence. |
-| **[Teaching and training](teaching-and-training/README.md)** | 333 | 5 | Teachers, tutors, trainers, course designers and academic advisors. |
+| **[Data and analytics](data-and-analytics/README.md)** | 517 | 2 | Data engineers, data analysts and business intelligence. |
+| **[Teaching and training](teaching-and-training/README.md)** | 333 | 4 | Teachers, tutors, trainers, course designers and academic advisors. |
 | **[Chips and hardware](chips-and-hardware/README.md)** | 54 | 0 | Chip design and verification, embedded software, electronics and semiconductor process. |
-| **[More fields](more-fields/README.md)** | 2,732 | 14 | IT, consulting, engineering outside software, research, writing and everything else. |
+| **[More fields](more-fields/README.md)** | 2,722 | 10 | IT, consulting, engineering outside software, research, writing and everything else. |
 
 [All regions](../regions/README.md) · [All categories](../categories/README.md) · [Collections](../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

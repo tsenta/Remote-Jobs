@@ -8,14 +8,14 @@ A remote job is rarely open to the whole world. Each folder has the jobs that pe
 
 ## [Worldwide](worldwide/README.md)
 
-**302** jobs open to people anywhere.
+**300** jobs open to people anywhere.
 
 ## [North America](north-america/README.md)
 
-**16,319** jobs, 447 of them open to more than one country.
+**16,260** jobs, 446 of them open to more than one country.
 
 <table>
-<tr><td>🇺🇸 <a href="north-america/united-states/README.md">United States</a> <b>15,545</b></td><td>🇨🇦 <a href="north-america/canada/README.md">Canada</a> <b>1,212</b></td></tr>
+<tr><td>🇺🇸 <a href="north-america/united-states/README.md">United States</a> <b>15,488</b></td><td>🇨🇦 <a href="north-america/canada/README.md">Canada</a> <b>1,208</b></td></tr>
 </table>
 
 ## [Europe](europe/README.md)
@@ -38,11 +38,11 @@ A remote job is rarely open to the whole world. Each folder has the jobs that pe
 
 ## [Asia Pacific](asia-pacific/README.md)
 
-**1,474** jobs, 158 of them open to more than one country.
+**1,470** jobs, 157 of them open to more than one country.
 
 <table>
-<tr><td>🇮🇳 <a href="asia-pacific/india/README.md">India</a> <b>561</b></td><td>🇵🇭 <a href="asia-pacific/philippines/README.md">Philippines</a> <b>401</b></td><td>🇦🇺 <a href="asia-pacific/australia/README.md">Australia</a> <b>152</b></td><td>🇸🇬 <a href="asia-pacific/singapore/README.md">Singapore</a> <b>95</b></td></tr>
-<tr><td>🇲🇾 <a href="asia-pacific/malaysia/README.md">Malaysia</a> <b>93</b></td><td>🇨🇳 <a href="asia-pacific/china/README.md">China</a> <b>89</b></td><td>🇮🇩 <a href="asia-pacific/indonesia/README.md">Indonesia</a> <b>53</b></td><td>🇯🇵 <a href="asia-pacific/japan/README.md">Japan</a> <b>53</b></td></tr>
+<tr><td>🇮🇳 <a href="asia-pacific/india/README.md">India</a> <b>561</b></td><td>🇵🇭 <a href="asia-pacific/philippines/README.md">Philippines</a> <b>401</b></td><td>🇦🇺 <a href="asia-pacific/australia/README.md">Australia</a> <b>151</b></td><td>🇸🇬 <a href="asia-pacific/singapore/README.md">Singapore</a> <b>94</b></td></tr>
+<tr><td>🇲🇾 <a href="asia-pacific/malaysia/README.md">Malaysia</a> <b>93</b></td><td>🇨🇳 <a href="asia-pacific/china/README.md">China</a> <b>89</b></td><td>🇮🇩 <a href="asia-pacific/indonesia/README.md">Indonesia</a> <b>53</b></td><td>🇯🇵 <a href="asia-pacific/japan/README.md">Japan</a> <b>52</b></td></tr>
 <tr><td>🇻🇳 <a href="asia-pacific/vietnam/README.md">Vietnam</a> <b>46</b></td><td>🇵🇰 <a href="asia-pacific/pakistan/README.md">Pakistan</a> <b>45</b></td><td>🇳🇿 <a href="asia-pacific/new-zealand/README.md">New Zealand</a> <b>38</b></td><td>🇹🇼 <a href="asia-pacific/taiwan/README.md">Taiwan</a> <b>37</b></td></tr>
 <tr><td>🇰🇷 <a href="asia-pacific/south-korea/README.md">South Korea</a> <b>36</b></td><td>🇹🇭 <a href="asia-pacific/thailand/README.md">Thailand</a> <b>29</b></td><td>🇭🇰 <a href="asia-pacific/hong-kong/README.md">Hong Kong</a> <b>26</b></td><td>🇰🇿 <a href="asia-pacific/kazakhstan/README.md">Kazakhstan</a> <b>21</b></td></tr>
 <tr><td>🇧🇩 <a href="asia-pacific/bangladesh/README.md">Bangladesh</a> <b>11</b></td></tr>
@@ -50,10 +50,10 @@ A remote job is rarely open to the whole world. Each folder has the jobs that pe
 
 ## [Latin America](latin-america/README.md)
 
-**1,354** jobs, 360 of them open to more than one country.
+**1,350** jobs, 360 of them open to more than one country.
 
 <table>
-<tr><td>🇧🇷 <a href="latin-america/brazil/README.md">Brazil</a> <b>581</b></td><td>🇲🇽 <a href="latin-america/mexico/README.md">Mexico</a> <b>418</b></td><td>🇨🇴 <a href="latin-america/colombia/README.md">Colombia</a> <b>310</b></td><td>🇦🇷 <a href="latin-america/argentina/README.md">Argentina</a> <b>196</b></td></tr>
+<tr><td>🇧🇷 <a href="latin-america/brazil/README.md">Brazil</a> <b>578</b></td><td>🇲🇽 <a href="latin-america/mexico/README.md">Mexico</a> <b>416</b></td><td>🇨🇴 <a href="latin-america/colombia/README.md">Colombia</a> <b>310</b></td><td>🇦🇷 <a href="latin-america/argentina/README.md">Argentina</a> <b>196</b></td></tr>
 <tr><td>🇵🇪 <a href="latin-america/peru/README.md">Peru</a> <b>111</b></td><td>🇨🇷 <a href="latin-america/costa-rica/README.md">Costa Rica</a> <b>87</b></td><td>🇨🇱 <a href="latin-america/chile/README.md">Chile</a> <b>61</b></td><td>🇺🇾 <a href="latin-america/uruguay/README.md">Uruguay</a> <b>41</b></td></tr>
 <tr><td>🇬🇹 <a href="latin-america/guatemala/README.md">Guatemala</a> <b>38</b></td><td>🇭🇳 <a href="latin-america/honduras/README.md">Honduras</a> <b>32</b></td><td>🇧🇴 <a href="latin-america/bolivia/README.md">Bolivia</a> <b>29</b></td><td>🇪🇨 <a href="latin-america/ecuador/README.md">Ecuador</a> <b>28</b></td></tr>
 <tr><td>🇸🇻 <a href="latin-america/el-salvador/README.md">El Salvador</a> <b>22</b></td><td>🇳🇮 <a href="latin-america/nicaragua/README.md">Nicaragua</a> <b>21</b></td><td>🇩🇴 <a href="latin-america/dominican-republic/README.md">Dominican Republic</a> <b>20</b></td><td>🇵🇾 <a href="latin-america/paraguay/README.md">Paraguay</a> <b>12</b></td></tr>

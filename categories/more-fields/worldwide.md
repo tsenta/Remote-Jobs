@@ -4,7 +4,7 @@
 
 # Remote jobs: More fields: Anywhere
 
-**34 jobs**, the newest first.
+**33 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -41,11 +41,10 @@
 | **WebIndia Inc.** | AI Automation Specialist<br><sub>Contract</sub> | Anywhere | $500K to $700K | [![Apply][apply]](https://webindiainc.zohorecruit.in/jobs/Careers/194361000003195351/AI-Automation-Specialist) [![Auto apply][auto]](https://openjobs.sh/j/561addf9-cdbc-45d2-adc7-33aca77b5a6f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
 | **Dianthus Therapeutics, Inc.** | Senior Director, Combination Product Manufac­turing<br><sub>12+ years</sub> | Anywhere |  | [![Apply][apply]](https://boards.greenhouse.io/dianthustherapeutics/jobs/4761427005) [![Auto apply][auto]](https://openjobs.sh/j/55f9f4ca-8edd-4944-9f2c-a1920e0db19d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
 | **iLogos** | 2D UI Motion Designer / Spine Animator<br><sub>3+ years · Contract</sub> | Anywhere |  | [![Apply][apply]](https://careers.ilogos.biz/jobs/8845655-2d-ui-motion-designer-spine-animator) | 25d |
-| **Healthrise** | Director, Consulting Services - Client Engagement Lead<br><sub>10+ years</sub> | Anywhere |  | [![Apply][apply]](https://recruiting.paylocity.com/recruiting/jobs/Details/4711733/48835125-7fa0-4d7c-87a4-a1aeb66fd297) [![Auto apply][auto]](https://openjobs.sh/j/acc62323-70c7-4381-8677-12b96b6cbcab?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
+| **Healthrise** | Director, Consulting Services - Client Engagement Lead<br><sub>10+ years</sub> | Anywhere |  | [![Apply][apply]](https://recruiting.paylocity.com/recruiting/jobs/Details/4711733/48835125-7fa0-4d7c-87a4-a1aeb66fd297) [![Auto apply][auto]](https://openjobs.sh/j/acc62323-70c7-4381-8677-12b96b6cbcab?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Ruby Labs** | Senior AI Designer<br><sub>2+ years</sub> | Anywhere (some time zones) |  | [![Apply][apply]](https://jobs.ashbyhq.com/ruby-labs/38e2c20f-22cd-41ab-a04d-585e1b8ca5cc) [![Auto apply][auto]](https://openjobs.sh/j/081e8ae2-b63f-4522-9d41-9f43e2f0b986?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Incubyte** | Data Craftsperson/​PowerBI/​SQL - II/III<br><sub>3+ years</sub> | Anywhere |  | [![Apply][apply]](https://incubyte-incubyte.zohorecruit.in/jobs/Careers/141457000011782327/Data-CraftspersonPowerBISQL-IIIII) [![Auto apply][auto]](https://openjobs.sh/j/2d0bcedb-18f5-430f-8551-7a5571982df9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Supabase** | Detection & Response Lead | Anywhere |  | [![Apply][apply]](https://jobs.ashbyhq.com/supabase/b6a9e6ac-ec33-4cc6-9942-14626b80e0a2) [![Auto apply][auto]](https://openjobs.sh/j/95aa9810-4502-478d-8e0b-530ba828138d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **WellHive** | Hypercare & Service Desk Coordinator<br><sub>3+ years</sub> | Anywhere |  | [![Apply][apply]](https://wellhive.applytojob.com/apply/5BJs4Sp53b/Hypercare-Service-Desk-Coordinator) [![Auto apply][auto]](https://openjobs.sh/j/fa9ab9ab-71d8-429f-9af3-ee606bdf0e5f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 
