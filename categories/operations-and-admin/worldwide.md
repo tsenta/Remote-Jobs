@@ -4,7 +4,7 @@
 
 # Remote jobs: Operations and admin: Anywhere
 
-**16 jobs**, the newest first.
+**20 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -19,6 +19,10 @@
 | **Crystalia Glass LLC** | Business Assistant to CEO<br><sub>2+ years · Contract</sub> | Anywhere |  | [![Apply][apply]](https://apply.workable.com/j/301DF68422) [![Auto apply][auto]](https://openjobs.sh/j/5c11c24e-3769-472d-a383-9b8548145e9b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Virtuallyi­nCredible** | Executive Assistant - Remote Work<br><sub>4+ years</sub> | Anywhere |  | [![Apply][apply]](https://virtuallyincredible.zohorecruit.com/jobs/Careers/765808000008379044/Executive-Assistant-Remote-Work) [![Auto apply][auto]](https://openjobs.sh/j/2424c575-1871-4541-80a7-c30c9e7075fc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **Virtuallyi­nCredible** | Property Management Account Manager Virtual Assistant - 100% Work From Home | Anywhere |  | [![Apply][apply]](https://virtuallyincredible.zohorecruit.com/jobs/Careers/765808000008386001/Property-Management-Account-Manager-Virtual-Assistant-100-Work-From-Home) [![Auto apply][auto]](https://openjobs.sh/j/8e227722-78ea-48ee-b457-ea2af04f4387?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
+| **Hickson Endeavours** | Executive Assistant (Founder) | Anywhere | $75K to $105K | [![Apply][apply]](https://jobs.gusto.com/postings/hickson-endeavours-executive-assistant-founder-38a09f03-2322-4cc4-8025-3e305e7b45dc) [![Auto apply][auto]](https://openjobs.sh/j/eafd5d1b-6a47-48ea-854a-3bfe6a6a3f66?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 8d |
+| **RxBenefits** | PBM Strategic Relations Director - PBM Pricing & Procurement<br><sub>8+ years</sub> | Anywhere |  | [![Apply][apply]](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5c500a2b-27a7-4828-9817-166ddd8fb76e&jobId=957328) [![Auto apply][auto]](https://openjobs.sh/j/32395ca7-b575-4b5e-8baa-340b269ffd43?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 9d |
+| **iGaming NEXT** | Junior Conference Producer | Anywhere |  | [![Apply][apply]](https://igamingidol.bamboohr.com/careers/108) [![Auto apply][auto]](https://openjobs.sh/j/b0399451-0500-4c03-a3f7-76b518667d48?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 10d |
+| **App and Website Pty Ltd** | Admin & Business Development Executive | Anywhere |  | [![Apply][apply]](https://appandwebsite.zohorecruit.com.au/jobs/Careers/9193000001770004/Admin-Business-Development-Executive) [![Auto apply][auto]](https://openjobs.sh/j/887cd770-0aed-49bb-a98d-9022c248f743?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 10d |
 | **360Dialog** | Internal AI Automation Specialist (Claude)<br><sub>Temporary</sub> | Anywhere |  | [![Apply][apply]](https://apply.workable.com/j/C5DA4DEB05) [![Auto apply][auto]](https://openjobs.sh/j/c831f77b-dc61-455b-92fb-f79aa873c48d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 10d |
 | **Supabase** | Support Associate | Anywhere |  | [![Apply][apply]](https://jobs.ashbyhq.com/supabase/14a394e1-2325-4a8d-9506-e109ed8d0902) [![Auto apply][auto]](https://openjobs.sh/j/94580f52-f3c3-4426-8395-234d8fd56eaa?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 13d |
 | **Trivium Group** | Head of Client Operations<br><sub>4+ years · Contract</sub> | Anywhere | $4,000 to $5,000 a month | [![Apply][apply]](https://apply.workable.com/j/FD751C39EF) [![Auto apply][auto]](https://openjobs.sh/j/43c9b321-eb99-40dc-96ff-2d7b463065af?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
