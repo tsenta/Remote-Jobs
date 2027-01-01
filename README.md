@@ -2,18 +2,18 @@
 
 <p align="center"><a href="https://github.com/tsenta/Remote-Jobs"><img src=".github/assets/banner.svg" alt="Remote Jobs" width="100%"></a></p>
 
-<p align="center"><b>23,358</b> open jobs &nbsp;·&nbsp; <b>192</b> new today &nbsp;·&nbsp; <b>8,557</b> companies<br>Every job links to the company's own career page. ⭐ <b>Star this repo</b> to find it again.</p>
+<p align="center"><b>23,291</b> open jobs &nbsp;·&nbsp; <b>160</b> new today &nbsp;·&nbsp; <b>8,541</b> companies<br>Every job links to the company's own career page. ⭐ <b>Star this repo</b> to find it again.</p>
 
 <table align="center">
 <tr><td width="260" align="center"><b><a href="regions/README.md">Browse by region</a></b><br><sub>94 countries</sub></td><td width="260" align="center"><b><a href="categories/README.md">Browse by category</a></b><br><sub>16 kinds of work</sub></td><td width="260" align="center"><b><a href="collections/README.md">Collections</a></b><br><sub>Entry level, contract and more</sub></td></tr>
-<tr><td width="260" align="center"><b><a href="collections/new-today/README.md">New today</a></b><br><sub>192 jobs</sub></td><td width="260" align="center"><b><a href="regions/worldwide/README.md">Work from anywhere</a></b><br><sub>294 jobs</sub></td><td width="260" align="center"><b><a href="collections/pays-100k-or-more/README.md">Pays $100K or more</a></b><br><sub>5,807 jobs</sub></td></tr>
+<tr><td width="260" align="center"><b><a href="collections/new-today/README.md">New today</a></b><br><sub>160 jobs</sub></td><td width="260" align="center"><b><a href="regions/worldwide/README.md">Work from anywhere</a></b><br><sub>294 jobs</sub></td><td width="260" align="center"><b><a href="collections/pays-100k-or-more/README.md">Pays $100K or more</a></b><br><sub>5,790 jobs</sub></td></tr>
 </table>
 
 <p align="center"><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src=".github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="46"></a><br><sub><b>Apply</b> opens the company's own page. <b>Auto apply</b> has Tsenta fill in the form and send it for you. Your first 25 are free, no card needed.</sub></p>
 
 ## Just posted
 
-From every field and every part of the world. [See all 192 new jobs](collections/new-today/README.md)
+From every field and every part of the world. [See all 160 new jobs](collections/new-today/README.md)
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
@@ -28,7 +28,7 @@ From every field and every part of the world. [See all 192 new jobs](collections
 | **Peak Support LLC** | Healthcare Customer Support Represe­ntative \| Philippines | Philippines |  | [![Apply][apply]](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762299) [![Auto apply][auto]](https://openjobs.sh/j/be267d3b-fce6-4ac3-8ff0-cb6cf30462fb?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Americanflat** | Data & AI Engineer<br><sub>Contract</sub> | Latin America | $45K to $50K | [![Apply][apply]](https://americanflat.bamboohr.com/careers/217) [![Auto apply][auto]](https://openjobs.sh/j/86e3efc9-ec14-4550-ac71-0b45434302df?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 
-[See all 192 new jobs](collections/new-today/README.md)
+[See all 160 new jobs](collections/new-today/README.md)
 
 ## Work from anywhere
 
@@ -49,7 +49,7 @@ Open to people in any country. [See all 294 jobs](regions/worldwide/README.md)
 
 [See all 294 jobs](regions/worldwide/README.md)
 
-**23,338 more jobs:** [by region](regions/README.md) · [by category](categories/README.md) · [collections](collections/README.md)
+**23,271 more jobs:** [by region](regions/README.md) · [by category](categories/README.md) · [collections](collections/README.md)
 
 [apply]: .github/assets/apply.svg
 [auto]: .github/assets/auto-apply.svg

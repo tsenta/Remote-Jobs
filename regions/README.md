@@ -12,18 +12,18 @@ A remote job is rarely open to the whole world. Each folder has the jobs that pe
 
 ## [North America](north-america/README.md)
 
-**16,179** jobs, 446 of them open to more than one country.
+**16,122** jobs, 444 of them open to more than one country.
 
 <table>
-<tr><td>🇺🇸 <a href="north-america/united-states/README.md">United States</a> <b>15,414</b></td><td>🇨🇦 <a href="north-america/canada/README.md">Canada</a> <b>1,199</b></td></tr>
+<tr><td>🇺🇸 <a href="north-america/united-states/README.md">United States</a> <b>15,363</b></td><td>🇨🇦 <a href="north-america/canada/README.md">Canada</a> <b>1,192</b></td></tr>
 </table>
 
 ## [Europe](europe/README.md)
 
-**3,208** jobs, 722 of them open to more than one country.
+**3,207** jobs, 721 of them open to more than one country.
 
 <table>
-<tr><td>🇬🇧 <a href="europe/united-kingdom/README.md">United Kingdom</a> <b>1,054</b></td><td>🇩🇪 <a href="europe/germany/README.md">Germany</a> <b>876</b></td><td>🇪🇸 <a href="europe/spain/README.md">Spain</a> <b>402</b></td><td>🇵🇱 <a href="europe/poland/README.md">Poland</a> <b>376</b></td></tr>
+<tr><td>🇬🇧 <a href="europe/united-kingdom/README.md">United Kingdom</a> <b>1,053</b></td><td>🇩🇪 <a href="europe/germany/README.md">Germany</a> <b>877</b></td><td>🇪🇸 <a href="europe/spain/README.md">Spain</a> <b>402</b></td><td>🇵🇱 <a href="europe/poland/README.md">Poland</a> <b>376</b></td></tr>
 <tr><td>🇵🇹 <a href="europe/portugal/README.md">Portugal</a> <b>202</b></td><td>🇷🇴 <a href="europe/romania/README.md">Romania</a> <b>190</b></td><td>🇮🇪 <a href="europe/ireland/README.md">Ireland</a> <b>156</b></td><td>🇳🇱 <a href="europe/netherlands/README.md">Netherlands</a> <b>154</b></td></tr>
 <tr><td>🇫🇷 <a href="europe/france/README.md">France</a> <b>151</b></td><td>🇮🇹 <a href="europe/italy/README.md">Italy</a> <b>149</b></td><td>🇺🇦 <a href="europe/ukraine/README.md">Ukraine</a> <b>137</b></td><td>🇧🇬 <a href="europe/bulgaria/README.md">Bulgaria</a> <b>135</b></td></tr>
 <tr><td>🇷🇸 <a href="europe/serbia/README.md">Serbia</a> <b>106</b></td><td>🇨🇿 <a href="europe/czechia/README.md">Czechia</a> <b>99</b></td><td>🇭🇺 <a href="europe/hungary/README.md">Hungary</a> <b>96</b></td><td>🇧🇪 <a href="europe/belgium/README.md">Belgium</a> <b>80</b></td></tr>
@@ -50,11 +50,11 @@ A remote job is rarely open to the whole world. Each folder has the jobs that pe
 
 ## [Latin America](latin-america/README.md)
 
-**1,345** jobs, 360 of them open to more than one country.
+**1,340** jobs, 359 of them open to more than one country.
 
 <table>
-<tr><td>🇧🇷 <a href="latin-america/brazil/README.md">Brazil</a> <b>576</b></td><td>🇲🇽 <a href="latin-america/mexico/README.md">Mexico</a> <b>415</b></td><td>🇨🇴 <a href="latin-america/colombia/README.md">Colombia</a> <b>308</b></td><td>🇦🇷 <a href="latin-america/argentina/README.md">Argentina</a> <b>195</b></td></tr>
-<tr><td>🇵🇪 <a href="latin-america/peru/README.md">Peru</a> <b>111</b></td><td>🇨🇷 <a href="latin-america/costa-rica/README.md">Costa Rica</a> <b>87</b></td><td>🇨🇱 <a href="latin-america/chile/README.md">Chile</a> <b>61</b></td><td>🇺🇾 <a href="latin-america/uruguay/README.md">Uruguay</a> <b>41</b></td></tr>
+<tr><td>🇧🇷 <a href="latin-america/brazil/README.md">Brazil</a> <b>575</b></td><td>🇲🇽 <a href="latin-america/mexico/README.md">Mexico</a> <b>412</b></td><td>🇨🇴 <a href="latin-america/colombia/README.md">Colombia</a> <b>308</b></td><td>🇦🇷 <a href="latin-america/argentina/README.md">Argentina</a> <b>194</b></td></tr>
+<tr><td>🇵🇪 <a href="latin-america/peru/README.md">Peru</a> <b>111</b></td><td>🇨🇷 <a href="latin-america/costa-rica/README.md">Costa Rica</a> <b>86</b></td><td>🇨🇱 <a href="latin-america/chile/README.md">Chile</a> <b>61</b></td><td>🇺🇾 <a href="latin-america/uruguay/README.md">Uruguay</a> <b>41</b></td></tr>
 <tr><td>🇬🇹 <a href="latin-america/guatemala/README.md">Guatemala</a> <b>38</b></td><td>🇭🇳 <a href="latin-america/honduras/README.md">Honduras</a> <b>32</b></td><td>🇧🇴 <a href="latin-america/bolivia/README.md">Bolivia</a> <b>29</b></td><td>🇪🇨 <a href="latin-america/ecuador/README.md">Ecuador</a> <b>28</b></td></tr>
 <tr><td>🇸🇻 <a href="latin-america/el-salvador/README.md">El Salvador</a> <b>22</b></td><td>🇳🇮 <a href="latin-america/nicaragua/README.md">Nicaragua</a> <b>21</b></td><td>🇩🇴 <a href="latin-america/dominican-republic/README.md">Dominican Republic</a> <b>20</b></td><td>🇵🇾 <a href="latin-america/paraguay/README.md">Paraguay</a> <b>12</b></td></tr>
 <tr><td>🇯🇲 <a href="latin-america/jamaica/README.md">Jamaica</a> <b>11</b></td><td>🇵🇦 <a href="latin-america/panama/README.md">Panama</a> <b>11</b></td><td>🇻🇪 <a href="latin-america/venezuela/README.md">Venezuela</a> <b>10</b></td></tr>
@@ -62,7 +62,7 @@ A remote job is rarely open to the whole world. Each folder has the jobs that pe
 
 ## [Middle East and Africa](middle-east-and-africa/README.md)
 
-**456** jobs, 116 of them open to more than one country.
+**455** jobs, 115 of them open to more than one country.
 
 <table>
 <tr><td>🇿🇦 <a href="middle-east-and-africa/south-africa/README.md">South Africa</a> <b>161</b></td><td>🇹🇷 <a href="middle-east-and-africa/turkey/README.md">Turkey</a> <b>70</b></td><td>🇪🇬 <a href="middle-east-and-africa/egypt/README.md">Egypt</a> <b>56</b></td><td>🇦🇪 <a href="middle-east-and-africa/united-arab-emirates/README.md">United Arab Emirates</a> <b>52</b></td></tr>

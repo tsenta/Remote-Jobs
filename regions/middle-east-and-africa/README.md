@@ -4,7 +4,7 @@
 
 # Remote jobs in Middle East and Africa
 
-**456 jobs** open to people in Middle East and Africa. Pick your country. The table has the jobs open to more than one country, and those in a country with too few for a folder.
+**455 jobs** open to people in Middle East and Africa. Pick your country. The table has the jobs open to more than one country, and those in a country with too few for a folder.
 
 <table>
 <tr><td>🇿🇦 <a href="south-africa/README.md">South Africa</a> <b>161</b></td><td>🇹🇷 <a href="turkey/README.md">Turkey</a> <b>70</b></td><td>🇪🇬 <a href="egypt/README.md">Egypt</a> <b>56</b></td><td>🇦🇪 <a href="united-arab-emirates/README.md">United Arab Emirates</a> <b>52</b></td></tr>
@@ -17,7 +17,7 @@
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## More jobs in Middle East and Africa (135)
+## More jobs in Middle East and Africa (134)
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
@@ -154,7 +154,6 @@
 | **Fortrea** | Statistical Programming Opportu­nities \| Programmer II, Senior & Principal Levels<br><sub>2+ years</sub> | EMEA |  | [![Apply][apply]](https://fortrea.wd1.myworkdayjobs.com/fortrea/job/maidenhead/statistical-programming-opportunities---programmer-ii--senior---principal-levels_267246) [![Auto apply][auto]](https://openjobs.sh/j/3ab00956-a9f1-499d-9da6-35d8cbc307b1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **OKX** | Global Social Media Lead<br><sub>8+ years</sub> | EMEA |  | [![Apply][apply]](https://boards.greenhouse.io/okx/jobs/8223069003) [![Auto apply][auto]](https://openjobs.sh/j/64e3ba87-0499-4fb9-8559-0cb882f3ad26?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Percona** | Product Marketing Manager - PostgreSQL<br><sub>5+ years</sub> | EMEA |  | [![Apply][apply]](https://jobs.ashbyhq.com/percona/48302451-9369-4824-a6fa-70ce79b060d6) [![Auto apply][auto]](https://openjobs.sh/j/7d7bf6e4-43b8-4c63-8d8d-069880088e79?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Abracon** | Key Account Manager - EMEA<br><sub>5+ years</sub> | EMEA |  | [![Apply][apply]](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=43aa7b06-81b6-498a-802b-84ecdc345375&jobId=963532) [![Auto apply][auto]](https://openjobs.sh/j/b1808922-e2fc-4c4b-814e-a0398b87231b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **OKX** | Social & Motion Brand Designer<br><sub>5+ years</sub> | EMEA |  | [![Apply][apply]](https://boards.greenhouse.io/okx/jobs/8223101003) [![Auto apply][auto]](https://openjobs.sh/j/7cedd3a2-f698-4eeb-a3ee-b1bfa7db8023?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
