@@ -4,7 +4,7 @@
 
 # Remote jobs: Operations and admin: Anywhere
 
-**11 jobs**, the newest first.
+**16 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -13,7 +13,12 @@
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
 | **Resilia** | Phone Support Specialist (Voice) - Tier 1<br><sub>1+ years · Contract</sub> | Anywhere |  | [![Apply][apply]](https://boards.greenhouse.io/resilia/jobs/4571182009) [![Auto apply][auto]](https://openjobs.sh/j/f0289fa8-9160-4630-a8e8-cbdd531635a9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
+| **Invicta Software** | Remote Adminis­trative Assistant | Anywhere | $53K to $64K | [![Apply][apply]](https://jobs.polymer.co/invicta-software/42636) [![Auto apply][auto]](https://openjobs.sh/j/29b0fa71-5f7c-42f8-9738-59f936aeffc0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
+| **Invicta Software** | Remote Office Support Specialist | Anywhere | $51K to $64K | [![Apply][apply]](https://jobs.polymer.co/invicta-software/42635) [![Auto apply][auto]](https://openjobs.sh/j/3e6852c8-fecf-42ce-a004-3c71579d9f0d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
+| **Virtuallyi­nCredible** | Account Manager Virtual Assistant (Property Management) | Anywhere |  | [![Apply][apply]](https://virtuallyincredible.zohorecruit.com/jobs/Careers/765808000008398055/Account-Manager-Virtual-Assistant-Property-Management-REMOTE) [![Auto apply][auto]](https://openjobs.sh/j/068e1af9-485d-42ef-b381-a16b524ba8aa?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Crystalia Glass LLC** | Business Assistant to CEO<br><sub>2+ years · Contract</sub> | Anywhere |  | [![Apply][apply]](https://apply.workable.com/j/301DF68422) [![Auto apply][auto]](https://openjobs.sh/j/5c11c24e-3769-472d-a383-9b8548145e9b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
+| **Virtuallyi­nCredible** | Executive Assistant - Remote Work<br><sub>4+ years</sub> | Anywhere |  | [![Apply][apply]](https://virtuallyincredible.zohorecruit.com/jobs/Careers/765808000008379044/Executive-Assistant-Remote-Work) [![Auto apply][auto]](https://openjobs.sh/j/2424c575-1871-4541-80a7-c30c9e7075fc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
+| **Virtuallyi­nCredible** | Property Management Account Manager Virtual Assistant - 100% Work From Home | Anywhere |  | [![Apply][apply]](https://virtuallyincredible.zohorecruit.com/jobs/Careers/765808000008386001/Property-Management-Account-Manager-Virtual-Assistant-100-Work-From-Home) [![Auto apply][auto]](https://openjobs.sh/j/8e227722-78ea-48ee-b457-ea2af04f4387?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **360Dialog** | Internal AI Automation Specialist (Claude)<br><sub>Temporary</sub> | Anywhere |  | [![Apply][apply]](https://apply.workable.com/j/C5DA4DEB05) [![Auto apply][auto]](https://openjobs.sh/j/c831f77b-dc61-455b-92fb-f79aa873c48d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 10d |
 | **Supabase** | Support Associate | Anywhere |  | [![Apply][apply]](https://jobs.ashbyhq.com/supabase/14a394e1-2325-4a8d-9506-e109ed8d0902) [![Auto apply][auto]](https://openjobs.sh/j/94580f52-f3c3-4426-8395-234d8fd56eaa?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 13d |
 | **Trivium Group** | Head of Client Operations<br><sub>4+ years · Contract</sub> | Anywhere | $4,000 to $5,000 a month | [![Apply][apply]](https://apply.workable.com/j/FD751C39EF) [![Auto apply][auto]](https://openjobs.sh/j/43c9b321-eb99-40dc-96ff-2d7b463065af?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |

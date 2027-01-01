@@ -4,7 +4,7 @@
 
 # Remote jobs: Sales: Anywhere
 
-**13 jobs**, the newest first.
+**16 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -12,6 +12,9 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
+| **Nuvant Consulting Group** | Life Policy Advisor | Anywhere |  | [![Apply][apply]](https://nuvant.applytojob.com/apply/lwDdXY1kpZ/Life-Policy-Advisor) [![Auto apply][auto]](https://openjobs.sh/j/53ea576b-7eb9-4816-95aa-10b250d0358c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
+| **Nuvant Consulting Group** | Client Onboarding Specialist | Anywhere |  | [![Apply][apply]](https://nuvant.applytojob.com/apply/sFrDOwotb9/Client-Onboarding-Specialist) [![Auto apply][auto]](https://openjobs.sh/j/9d1c533b-5602-4484-98c4-d1efee6aa148?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
+| **Engine** | Sr. Revenue Enablement Manager<br><sub>4+ years</sub> | Anywhere | $116K to $160K | [![Apply][apply]](https://boards.greenhouse.io/engine/jobs/8243962003) [![Auto apply][auto]](https://openjobs.sh/j/2cd4ea08-eefd-479b-81ae-72f111c5cb7d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **360Dialog** | Senior Account Executive<br><sub>Contract</sub> | Anywhere | €9,996 to €16K a month | [![Apply][apply]](https://apply.workable.com/j/92F8B781A5) [![Auto apply][auto]](https://openjobs.sh/j/d5db2a05-b44c-4b23-92c3-61cc5c349585?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 10d |
 | **Yodo1** | Business Development Manager - AdTech<br><sub>3+ years</sub> | Anywhere |  | [![Apply][apply]](https://careers.yodo1.com/jobs/8920027-business-development-manager-adtech) | 11d |
 | **Ultrade** | BD/Sales Associate<br><sub>2+ years</sub> | Anywhere |  | [![Apply][apply]](https://ultrade.freshteam.com/jobs/0IBbnoLVZZ4d/bd-sales-associate-remote) | 15d |
