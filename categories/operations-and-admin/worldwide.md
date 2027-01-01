@@ -4,7 +4,7 @@
 
 # Remote jobs: Operations and admin: Anywhere
 
-**10 jobs**, the newest first.
+**11 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -12,6 +12,7 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
+| **Resilia** | Phone Support Specialist (Voice) - Tier 1<br><sub>1+ years · Contract</sub> | Anywhere |  | [![Apply][apply]](https://boards.greenhouse.io/resilia/jobs/4571182009) [![Auto apply][auto]](https://openjobs.sh/j/f0289fa8-9160-4630-a8e8-cbdd531635a9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Crystalia Glass LLC** | Business Assistant to CEO<br><sub>2+ years · Contract</sub> | Anywhere |  | [![Apply][apply]](https://apply.workable.com/j/301DF68422) [![Auto apply][auto]](https://openjobs.sh/j/5c11c24e-3769-472d-a383-9b8548145e9b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **360Dialog** | Internal AI Automation Specialist (Claude)<br><sub>Temporary</sub> | Anywhere |  | [![Apply][apply]](https://apply.workable.com/j/C5DA4DEB05) [![Auto apply][auto]](https://openjobs.sh/j/c831f77b-dc61-455b-92fb-f79aa873c48d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 10d |
 | **Supabase** | Support Associate | Anywhere |  | [![Apply][apply]](https://jobs.ashbyhq.com/supabase/14a394e1-2325-4a8d-9506-e109ed8d0902) [![Auto apply][auto]](https://openjobs.sh/j/94580f52-f3c3-4426-8395-234d8fd56eaa?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 13d |

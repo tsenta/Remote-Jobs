@@ -4,7 +4,7 @@
 
 # 🇨🇦 Remote jobs in Canada: Legal and compliance
 
-**22 jobs**, the newest first.
+**21 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -31,9 +31,8 @@
 | **Mira Care** | Regulatory Affairs Manager<br><sub>4+ years</sub> | Canada<br><sub>listed in Vancouver</sub> |  | [![Apply][apply]](https://miracare.na.teamtailor.com/jobs/758802-regulatory-operations-leader) [![Auto apply][auto]](https://openjobs.sh/j/15893db1-2e38-4386-93bb-b863c970163a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 18d |
 | **Wikimedia Foundation** | Trust & Safety Lead, Product and Community Practice | Canada, US, UK and 17 more | $120K to $183K | [![Apply][apply]](https://boards.greenhouse.io/wikimedia/jobs/8473395) [![Auto apply][auto]](https://openjobs.sh/j/b50a5b1e-48c5-4860-b00a-b466582a9f20?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 20d |
 | **Spellbook** | Legal Counsel<br><sub>2+ years</sub> | Canada | C$120K to C$160K | [![Apply][apply]](https://jobs.ashbyhq.com/spellbook.com/48981d45-7822-42d1-ac2f-f5aed9439f5c) [![Auto apply][auto]](https://openjobs.sh/j/3dc2b402-bead-4a00-bab5-44a8e6d9bfc5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 21d |
-| **National Police Federation** | Labour Relations Officer | Canada | C$115K | [![Apply][apply]](https://npffpn.bamboohr.com/careers/124) [![Auto apply][auto]](https://openjobs.sh/j/c3a5fb78-1442-427e-a3c4-f07097bf0c68?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 21d |
+| **National Police Federation** | Labour Relations Officer | Canada | C$115K | [![Apply][apply]](https://npffpn.bamboohr.com/careers/124) [![Auto apply][auto]](https://openjobs.sh/j/c3a5fb78-1442-427e-a3c4-f07097bf0c68?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **LastPass** | Staff GR&C Analyst | Canada |  | [![Apply][apply]](https://boards.greenhouse.io/lastpass/jobs/4760348005) [![Auto apply][auto]](https://openjobs.sh/j/5ff9af07-d19c-41c8-b999-c56655308198?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
-| **Support­YourApp** | (Native Mandarin & fluent English) KYC Specialist (Crypto, Remote)<br><sub>2+ years</sub> | Canada, India, Malaysia and 3 more<br><sub>listed in Delhi</sub> |  | [![Apply][apply]](https://apply.workable.com/j/81AD3A0A4E) [![Auto apply][auto]](https://openjobs.sh/j/402c51a5-3713-4824-ba2b-ee11b8619798?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

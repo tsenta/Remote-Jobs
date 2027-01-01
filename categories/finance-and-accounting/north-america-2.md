@@ -4,7 +4,7 @@
 
 # Remote jobs: Finance and accounting: North America
 
-**1,182 jobs**, the newest first. Page 2 of 2.
+**1,181 jobs**, the newest first. Page 2 of 2.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -42,7 +42,6 @@
 | **e123** | Financial Analyst<br><sub>3+ years</sub> | US |  | [![Apply][apply]](https://enrollment123-inc.breezy.hr/p/de4090c76c00-financial-analyst) [![Auto apply][auto]](https://openjobs.sh/j/5cbbd1d1-c5f0-452b-9631-c9f76184b9e6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Connexus Credit Union** | Collections Associate<br><sub>1+ years</sub> | US |  | [![Apply][apply]](https://connexuscu.wd1.myworkdayjobs.com/connexuscareers/job/remote/collections-associate_jr1703) [![Auto apply][auto]](https://openjobs.sh/j/2fb7afb6-49f6-4bc0-855b-4df43eea408a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Revecore** | Underpayment Analyst-Infusion Services | US (some states) |  | [![Apply][apply]](https://jobs.ashbyhq.com/Revecore/dbde0cf5-61bd-45f0-a02b-23cafd675192) [![Auto apply][auto]](https://openjobs.sh/j/0c2a6e9b-6ac0-4ccd-86e8-85647519cbd4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Glia** | Tax Manager, State and Local<br><sub>5+ years</sub> | US |  | [![Apply][apply]](https://jobs.ashbyhq.com/glia/f9ab66d0-53f1-4e91-b0c0-1cf70c9e5a45) [![Auto apply][auto]](https://openjobs.sh/j/d9dcb70f-cfe6-462f-b5ab-217b043d1c5e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Allstate** | Bodily Injury Adjuster - Represented, Moderate - CST/MST/PST | US | $54K to $85K | [![Apply][apply]](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/remote---remote/bodily-injury-adjuster---represented--moderate---mst-pst--remote-_r37561) [![Auto apply][auto]](https://openjobs.sh/j/e3b0accc-ca98-4600-a53b-ad30a22d54d3?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **HSP Group** | Senior Staff Accountant<br><sub>5+ years</sub> | US |  | [![Apply][apply]](https://boards.greenhouse.io/hspgroup/jobs/5499276008) [![Auto apply][auto]](https://openjobs.sh/j/b56341d3-2bc7-4e32-9fe4-f98d651b8665?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Memorial Healthcare System** | Senior Reimbur­sement Analyst - FT - Days - MHS<br><sub>5+ years</sub> | US |  | [![Apply][apply]](https://memorialhealthcare.wd1.myworkdayjobs.com/mhs_careers/job/memorial-executive-office-building/senior-reimbursement-analyst---ft---days---mhs_jr-25589-1) [![Auto apply][auto]](https://openjobs.sh/j/a4708f82-c934-4b5a-8209-86b53d669064?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |

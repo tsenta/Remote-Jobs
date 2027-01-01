@@ -4,7 +4,7 @@
 
 # 🇺🇸 Remote jobs in the United States: Chips and hardware
 
-**38 jobs**, the newest first.
+**37 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -49,7 +49,6 @@
 | **Central Business Solutions, Inc** | Physical Design Engineer<br><sub>5+ years · Contract</sub> | US<br><sub>listed in San Jose, CA</sub> |  | [![Apply][apply]](https://cbsinfosys.catsone.com/careers/4147/jobs/16480335) [![Auto apply][auto]](https://openjobs.sh/j/1850f1c6-8e68-4005-872d-a385e304051a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 26d |
 | **SonicWall** | Senior Director, Hardware<br><sub>15+ years</sub> | US |  | [![Apply][apply]](https://boards.greenhouse.io/sonicwall/jobs/8446860) [![Auto apply][auto]](https://openjobs.sh/j/bc41edcc-eed3-4d45-a7f6-9f905a159be2?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
 | **ZBETA Consulting** | Lead System Design Engineer<br><sub>5+ years</sub> | US | $130K to $145K | [![Apply][apply]](https://recruiting.paylocity.com/recruiting/jobs/Details/4713261/d6ee0d4c-6382-4d75-9546-626af3683b50) [![Auto apply][auto]](https://openjobs.sh/j/c731d383-fe4e-4700-97ad-ffb22f14cae4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
-| **CACI** | Hardware ServiceNow Architect<br><sub>15+ years</sub> | US | $115K to $252K | [![Apply][apply]](https://caci.eightfold.ai/careers/job/1443153373785) [![Auto apply][auto]](https://openjobs.sh/j/5c02ca52-24a8-4b21-bf7e-22806ad37a7e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

@@ -2,11 +2,11 @@
 
 <p align="center"><a href="https://github.com/tsenta/Remote-Jobs"><img src=".github/assets/banner.svg" alt="Remote Jobs" width="100%"></a></p>
 
-<p align="center"><b>23,927</b> open jobs &nbsp;·&nbsp; <b>516</b> new today &nbsp;·&nbsp; <b>8,691</b> companies<br>Every job links to the company's own career page. ⭐ <b>Star this repo</b> to find it again.</p>
+<p align="center"><b>23,878</b> open jobs &nbsp;·&nbsp; <b>516</b> new today &nbsp;·&nbsp; <b>8,685</b> companies<br>Every job links to the company's own career page. ⭐ <b>Star this repo</b> to find it again.</p>
 
 <table align="center">
 <tr><td width="260" align="center"><b><a href="regions/README.md">Browse by region</a></b><br><sub>94 countries</sub></td><td width="260" align="center"><b><a href="categories/README.md">Browse by category</a></b><br><sub>16 kinds of work</sub></td><td width="260" align="center"><b><a href="collections/README.md">Collections</a></b><br><sub>Entry level, contract and more</sub></td></tr>
-<tr><td width="260" align="center"><b><a href="collections/new-today/README.md">New today</a></b><br><sub>516 jobs</sub></td><td width="260" align="center"><b><a href="regions/worldwide/README.md">Work from anywhere</a></b><br><sub>111 jobs</sub></td><td width="260" align="center"><b><a href="collections/pays-100k-or-more/README.md">Pays $100K or more</a></b><br><sub>5,926 jobs</sub></td></tr>
+<tr><td width="260" align="center"><b><a href="collections/new-today/README.md">New today</a></b><br><sub>516 jobs</sub></td><td width="260" align="center"><b><a href="regions/worldwide/README.md">Work from anywhere</a></b><br><sub>112 jobs</sub></td><td width="260" align="center"><b><a href="collections/pays-100k-or-more/README.md">Pays $100K or more</a></b><br><sub>5,922 jobs</sub></td></tr>
 </table>
 
 <p align="center"><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src=".github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="46"></a><br><sub><b>Apply</b> opens the company's own page. <b>Auto apply</b> has Tsenta fill in the form and send it for you. Your first 25 are free, no card needed.</sub></p>
@@ -23,16 +23,16 @@ From every field and every part of the world. [See all 516 new jobs](collections
 | **Sunshine Behavioral Health** | Remote Call Center Represe­ntative (Missouri Residents Only) | US (Missouri) | $18 an hour | [![Apply][apply]](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7b19c21e-3228-4211-8da3-d229cec18cc6&jobId=667174) [![Auto apply][auto]](https://openjobs.sh/j/0f588b15-f829-4036-beee-3b1b5b4b942f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Mercy Corps** | Deputy Director, Corporate Partnerships - US | US | $77K to $91K | [![Apply][apply]](https://jobs.jobvite.com/mercycorps/job/oh7hBfw0) [![Auto apply][auto]](https://openjobs.sh/j/815f8d8a-bee4-4db7-82bb-c2dab3202cf8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Red Hat** | Job Description : AI Platform Senior Consultant - EMEA<br><sub>up to 40% travel</sub> | UK |  | [![Apply][apply]](https://redhat.wd5.myworkdayjobs.com/jobs/job/remote-uk/job-description---ai-platform-senior-consultant---emea_r-061089-1) [![Auto apply][auto]](https://openjobs.sh/j/23394ee2-84d9-4258-84e4-9be16883ec9c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
-| **TechInsights** | Compliance Specialist (US Export Controls and Sanctions Compliance) - Remote Canada<br><sub>3+ years</sub> | Canada | C$105K to C$115K | [![Apply][apply]](https://techinsights.applytojob.com/apply/uKiCap4Orf/Compliance-Specialist-US-Export-Controls-And-Sanctions-Compliance-Remote-Canada) [![Auto apply][auto]](https://openjobs.sh/j/482c5c9a-81fc-4dfe-8897-7d554ef94d9a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
-| **Peak Support LLC** | Healthcare Customer Support Represe­ntative \| Philippines | Philippines |  | [![Apply][apply]](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762299) [![Auto apply][auto]](https://openjobs.sh/j/be267d3b-fce6-4ac3-8ff0-cb6cf30462fb?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
+| **Guidewire Software** | Technical Program Manager<br><sub>5+ years</sub> | Ireland |  | [![Apply][apply]](https://guidewire.wd5.myworkdayjobs.com/external/job/ireland---remote/technical-program-manager_jr_15565) [![Auto apply][auto]](https://openjobs.sh/j/e2769120-104a-4d6a-98d7-9b441c29fad1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Datavail** | Power BI Developer<br><sub>Temporary</sub> | US |  | [![Apply][apply]](https://eifn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ExternalCareerSite/job/2059) [![Auto apply][auto]](https://openjobs.sh/j/d174ee26-ee88-4fe6-b0c9-8b0f731e93fc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
+| **Peak Support LLC** | Healthcare Customer Support Represe­ntative \| Philippines | Philippines |  | [![Apply][apply]](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762299) [![Auto apply][auto]](https://openjobs.sh/j/be267d3b-fce6-4ac3-8ff0-cb6cf30462fb?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Spherity** | Search & AI Visibility Manager (m/f/d) \| SEO · SEA · AEO · GEO<br><sub>3+ years</sub> | Germany |  | [![Apply][apply]](https://spherity.jobs.personio.de/job/2955378) [![Auto apply][auto]](https://openjobs.sh/j/def68fc0-ae4d-4bb3-bc9b-ddba3d6d03c9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 
 [See all 516 new jobs](collections/new-today/README.md)
 
 ## Work from anywhere
 
-Open to people in any country. [See all 111 jobs](regions/worldwide/README.md)
+Open to people in any country. [See all 112 jobs](regions/worldwide/README.md)
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
@@ -47,9 +47,9 @@ Open to people in any country. [See all 111 jobs](regions/worldwide/README.md)
 | **Peratera** | PHP Developer<br><sub>5+ years</sub> | Anywhere |  | [![Apply][apply]](https://peratera.jobs.personio.de/job/2928395) [![Auto apply][auto]](https://openjobs.sh/j/cbc23c00-f632-49f5-a85a-96a7864d56e4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **SweetSpot Heating and Cooling** | Senior Direct Response Video Editor | Anywhere | $3,000 to $5,000 a month | [![Apply][apply]](https://jobs.ashbyhq.com/sweetspot/f4fe97dd-72c1-45d7-921f-3572e6aa26fe) [![Auto apply][auto]](https://openjobs.sh/j/15e7a042-e68c-4155-b60a-d81c0f8ad5b1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 23d |
 
-[See all 111 jobs](regions/worldwide/README.md)
+[See all 112 jobs](regions/worldwide/README.md)
 
-**23,907 more jobs:** [by region](regions/README.md) · [by category](categories/README.md) · [collections](collections/README.md)
+**23,858 more jobs:** [by region](regions/README.md) · [by category](categories/README.md) · [collections](collections/README.md)
 
 [apply]: .github/assets/apply.svg
 [auto]: .github/assets/auto-apply.svg

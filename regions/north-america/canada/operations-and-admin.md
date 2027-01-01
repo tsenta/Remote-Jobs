@@ -4,7 +4,7 @@
 
 # 🇨🇦 Remote jobs in Canada: Operations and admin
 
-**91 jobs**, the newest first.
+**90 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -102,7 +102,6 @@
 | **RB Global** | Operations Excellence Specialist<br><sub>3+ years · up to 30% travel</sub> | Canada<br><sub>listed in Burnaby</sub> | C$22 to C$28 an hour | [![Apply][apply]](https://fa-exew-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12432) [![Auto apply][auto]](https://openjobs.sh/j/58404d8a-5546-4de8-a1f0-8755926720c7?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **TydeCo** | HCM Consultant<br><sub>3+ years · Contract</sub> | Canada<br><sub>listed in Toronto</sub> |  | [![Apply][apply]](https://apply.workable.com/j/22CB89E4C2) [![Auto apply][auto]](https://openjobs.sh/j/ad5cd463-c456-4c48-87df-6a11b67f6d2b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **TydeCo** | Sage Intacct Designer & Sales Solution Consultant<br><sub>3+ years</sub> | Canada, US or South Africa |  | [![Apply][apply]](https://apply.workable.com/j/C9F8C3A102) [![Auto apply][auto]](https://openjobs.sh/j/01f73256-da0b-49e9-a883-d45e326fa95f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Syneos Health** | Sr Director - Strategy & Delivery (Cell & Gene Therapy) - US/Canada<br><sub>up to 25% travel</sub> | Canada or US |  | [![Apply][apply]](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/usa-remote/sr-director---strategy---delivery--cell---gene-therapy----us-canada_25115243) [![Auto apply][auto]](https://openjobs.sh/j/4a6eef7e-f002-4406-af48-5305cdfb0b80?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

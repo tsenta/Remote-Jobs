@@ -4,7 +4,7 @@
 
 # Contract and temporary: Product and design
 
-**47 jobs**, the newest first.
+**46 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -57,7 +57,6 @@
 | **Panda Drum** | Technical Program Manager<br><sub>Contract</sub> | Not stated | $4,500 to $7,000 a month | [![Apply][apply]](https://pandadrum.recruitee.com/o/technical-program-manager) [![Auto apply][auto]](https://openjobs.sh/j/21309b8a-7ea9-45c8-b727-2b30196fe115?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
 | **Turner & Townsend** | Technical Project Manager - Network and Infra<br><sub>8+ years · Temporary</sub> | UK |  | [![Apply][apply]](https://jobs.smartrecruiters.com/TurnerTownsend/744000165195056) [![Auto apply][auto]](https://openjobs.sh/j/f0679c8d-8b82-480e-a059-4bf7526f40a9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Find Job Latam** | Product Manager, Advertiser Integrations AA-16<br><sub>4+ years · Contract</sub> | Latin America |  | [![Apply][apply]](https://www.careers-page.com/find-job-latam/job/X973Y75R) [![Auto apply][auto]](https://openjobs.sh/j/04e854c3-b4c5-4802-aa94-53df8c5a46a0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Selecto** | Middle/​Senior Product Designer position (contract)<br><sub>Temporary</sub> | Europe |  | [![Apply][apply]](https://selecto.talentlyft.com/jobs/middlesenior-product-designer-position-contract-cmzo) | 29d |
 | **IKONS GROUP** | UX/UI Designer<br><sub>Contract</sub> | Not stated | €100 to €150 a day | [![Apply][apply]](https://ikonsgroup-staffing.zohorecruit.eu/jobs/Careers/63157000008016214/UXUI-Designer) [![Auto apply][auto]](https://openjobs.sh/j/c652dde4-24b7-42c7-9a5d-a732df0f887c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)

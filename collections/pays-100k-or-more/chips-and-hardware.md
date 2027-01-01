@@ -4,7 +4,7 @@
 
 # Pays $100K or more: Chips and hardware
 
-**29 jobs**, the newest first.
+**28 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -40,7 +40,6 @@
 | **Encore Semi Inc** | Sr DFT Engineer<br><sub>8+ years</sub> | US<br><sub>listed in Irvine, CA and 16 more</sub> | $145K to $170K | [![Apply][apply]](https://encoresemi.catsone.com/careers/3349/jobs/16879310) [![Auto apply][auto]](https://openjobs.sh/j/834548fd-3693-49ff-a39c-b30e51e40b8c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
 | **Nvidia** | Senior Data Engineer, Operational Excellence - EDA Infrast­ructure<br><sub>5+ years</sub> | US (California) | $158K to $364K | [![Apply][apply]](https://nvidia.eightfold.ai/careers/job/893398668256) [![Auto apply][auto]](https://openjobs.sh/j/a102c576-8712-4664-8f7c-32f61b8958a8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 26d |
 | **ZBETA Consulting** | Lead System Design Engineer<br><sub>5+ years</sub> | US | $130K to $145K | [![Apply][apply]](https://recruiting.paylocity.com/recruiting/jobs/Details/4713261/d6ee0d4c-6382-4d75-9546-626af3683b50) [![Auto apply][auto]](https://openjobs.sh/j/c731d383-fe4e-4700-97ad-ffb22f14cae4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
-| **CACI** | Hardware ServiceNow Architect<br><sub>15+ years</sub> | US | $115K to $252K | [![Apply][apply]](https://caci.eightfold.ai/careers/job/1443153373785) [![Auto apply][auto]](https://openjobs.sh/j/5c02ca52-24a8-4b21-bf7e-22806ad37a7e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 
