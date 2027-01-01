@@ -4,7 +4,7 @@
 
 # 🇹🇼 Remote jobs in Taiwan
 
-**37 jobs** open to people in Taiwan. Jobs open to all of Asia Pacific are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**36 jobs** open to people in Taiwan. Jobs open to all of Asia Pacific are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -12,9 +12,9 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
-| **Law Offices of Sabrina Li, P.C.** | Legal Executive Assistant (Mandarin/​English)<br><sub>Contract</sub> | Taiwan or China |  | [![Apply][apply]](https://apply.workable.com/j/A32FA390B3) [![Auto apply][auto]](https://openjobs.sh/j/9dc3f97c-026e-45a0-8f64-046742aaf046?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 7d |
-| **Law Offices of Sabrina Li, P.C.** | Graphic Designer & Social Media Coordinator<br><sub>Temporary</sub> | Taiwan, China or Philippines |  | [![Apply][apply]](https://apply.workable.com/j/8C2CDEEE35) [![Auto apply][auto]](https://openjobs.sh/j/2ef93528-057c-4f35-84bc-6179655350f5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 8d |
+| **Law Offices of Sabrina Li, P.C.** | Legal Executive Assistant (Mandarin/​English)<br><sub>Contract</sub> | Taiwan or China |  | [![Apply][apply]](https://apply.workable.com/j/A32FA390B3) [![Auto apply][auto]](https://openjobs.sh/j/9dc3f97c-026e-45a0-8f64-046742aaf046?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 8d |
 | **Welocalize, Inc.** | English to Traditional Chinese (Taiwan) UI & Marketing Linguist<br><sub>2+ years · Contract</sub> | Taiwan |  | [![Apply][apply]](https://jobs.lever.co/weloglobal/c9f57359-5cc5-4ebd-9ee9-a6749041a456) [![Auto apply][auto]](https://openjobs.sh/j/0ccd37f8-616a-467a-9f65-090f89859495?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 8d |
+| **Law Offices of Sabrina Li, P.C.** | Graphic Designer & Social Media Coordinator<br><sub>Temporary</sub> | Taiwan, China or Philippines |  | [![Apply][apply]](https://apply.workable.com/j/8C2CDEEE35) [![Auto apply][auto]](https://openjobs.sh/j/2ef93528-057c-4f35-84bc-6179655350f5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 8d |
 | **Law Offices of Sabrina Li, P.C.** | Client Intake Specialist (Mandarin & English)<br><sub>2+ years · Contract</sub> | Taiwan, China or Malaysia |  | [![Apply][apply]](https://apply.workable.com/j/FF52214B0B) [![Auto apply][auto]](https://openjobs.sh/j/1bca916d-4fc2-4018-bf39-cb5ba23255c9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 8d |
 | **Fiserv** | Technical Consultant<br><sub>10+ years</sub> | Taiwan |  | [![Apply][apply]](https://fiserv.wd5.myworkdayjobs.com/ext/job/remote-taiwan/technical-consultant_r-10363287) [![Auto apply][auto]](https://openjobs.sh/j/08286233-96de-4965-b285-6f9f2ed50808?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 9d |
 | **Binance** | Affiliate BD Manager (Taiwan)<br><sub>3+ years</sub> | Taiwan |  | [![Apply][apply]](https://job-boards.eu.greenhouse.io/binance/jobs/5079287101) [![Auto apply][auto]](https://openjobs.sh/j/3d85e62b-2c32-4b82-b71a-7f4ddb231cc0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 9d |
@@ -48,7 +48,6 @@
 | **SearchApi** | AI Search Engineer | Taiwan, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/e1c8024a-30a8-4ed2-aec5-9439aaa8b1e3) [![Auto apply][auto]](https://openjobs.sh/j/7ea86851-2380-40b0-9a8a-af20294cf476?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
 | **SearchApi** | Reverse Engineer | Taiwan, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/607b1bdb-9bef-47e1-a2a1-174a205c8b35) [![Auto apply][auto]](https://openjobs.sh/j/37129819-4145-4e67-a12c-f238cfd4840c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
 | **SearchApi** | Captcha Solver Engineer | Taiwan, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/39902e45-c012-464b-bc08-b39177d5ad00) [![Auto apply][auto]](https://openjobs.sh/j/d2906f7a-4593-4078-ba18-a963e83f539e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
-| **Slasify** | People & Culture Specialist (Mandarin-Speaking)<br><sub>3+ years</sub> | Taiwan |  | [![Apply][apply]](https://apply.workable.com/slasify/j/ADD4E0FB81) [![Auto apply][auto]](https://openjobs.sh/j/df8d2545-0a7b-4e06-95ba-a581365554ff?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

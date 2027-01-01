@@ -12,7 +12,7 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
-| **Planet** | PCB Design Engineer<br><sub>5+ years</sub> | Canada or US | C$104K to C$130K | [![Apply][apply]](https://boards.greenhouse.io/planetlabs/jobs/8470546) [![Auto apply][auto]](https://openjobs.sh/j/c0a0fb66-aca3-43d7-9a62-1014c5b48501?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
+| **Planet** | PCB Design Engineer<br><sub>5+ years</sub> | Canada or US | C$104K to C$130K | [![Apply][apply]](https://boards.greenhouse.io/planetlabs/jobs/8470546) [![Auto apply][auto]](https://openjobs.sh/j/c0a0fb66-aca3-43d7-9a62-1014c5b48501?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 23d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 
