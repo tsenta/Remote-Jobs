@@ -4,7 +4,7 @@
 
 Teachers, tutors, trainers, course designers and academic advisors.
 
-**341 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
+**342 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,9 +12,11 @@ Teachers, tutors, trainers, course designers and academic advisors.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
+| **National University** | [Enrollment Advisor I (February Start)](https://nus.wd1.myworkdayjobs.com/careers/job/remote-usa/enrollment-advisor-i--february-start-_r20263797-1)<br>**US** | $20 to $24 an hour | Jan 1 |
 | **SAIC** | [Training Analyst](https://saiccareers.ttcportals.com/jobs/18613402)<br>**US** · listed in Little Rock, AR · also [US (California)](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2619669), [US (Virginia)](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2619665) · 3+ years | $40K to $80K | Dec 31 |
 | **Hudson Global Scholars** | [Digital Community & Engagement Specialist - Contract Consultant](https://hudsonglobalscholars.com/careers?gh_jid=8247729003)<br>**US** · 2+ years · Contract | $20 an hour | Dec 31 |
 | **Supalifeco** | [Educational and Training Professional](https://supalifeco.jobsoid.com/j/138917/educational-and-training-professional)<br>**US** · 5+ years · Contract |  | Dec 31 |
+| **National University** | [Academic and Finance Counselor I (February Start)](https://nus.wd1.myworkdayjobs.com/careers/job/remote-usa/academic-and-finance-counselor-i--february-start-_r20263798-1)<br>**US** · 3+ years | $23 to $28 an hour | Jan 1 |
 | **Supalifeco** | [Education and Training Professional](https://supalifeco.jobsoid.com/j/138916/education-and-training-professional)<br>**US** · 5+ years · Contract |  | Dec 31 |
 | **Ledgebrook** | [Claims Training Manager](https://www.comeet.com/jobs/ledgebrook/D9.006/claims-training-manager/E9.771)<br>**US** · 7+ years | $120K to $180K | Dec 30 |
 | **Ballard Spahr** | [Learning Technologies Specialist](https://ballardspahr.wd5.myworkdayjobs.com/ballard_spahr_llp/job/pa---philadelphia/learning-technology-specialist_req-522)<br>**US** · listed in Philadelphia, PA and 2 more · 5+ years | $95K to $110K | Dec 30 |
@@ -98,7 +100,6 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **mci group** | [Director of Education and Credent­ialing, NARPM](https://career2.successfactors.eu/career?career_job_req_id=2553&career_ns=job_listing&company=mcisuisses&rcm_site_locale=en_US)<br>**US** · 7+ years | $90K to $95K | Dec 21 |
 | **Miaplaza** | [Health Curriculum Developer](https://miaplaza.recruitee.com/o/health-curriculum-developer)<br>**US** | $30 to $33 an hour | Dec 21 |
 | **WCG Interna­tional Consultants** | [Curriculum Development Specialist](https://jobs.smartrecruiters.com/WCGInternationalConsultantsLtd/3743990017564886)<br>**Canada** · listed in Toronto · 3+ years | C$70K to C$75K | Dec 21 |
-| **Mutual of Omaha** | [Leadership & Professional Development Consultant](https://mutualofomaha.wd108.myworkdayjobs.com/external/job/leadership---professional-development-consultant----omaha--ne_jr100387)<br>**US** · 3+ years | $75K to $85K | Dec 21 |
 | **General Dynamics Information Technology** | [CSFE Instruc­tional Developer for Seabee Engineering Aide (EA)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/csfe-instructional-developer-for-seabee-engineering-aide--ea-_rq234400-1)<br>**US** · 15+ years | $65K to $81K | Dec 21 |
 | **Stride** | [High School English Teacher](https://strideinc.wd1.myworkdayjobs.com/sk/job/us---fl---remote/high-school-english-teacher_jr117152)<br>**US (Florida)** · also [US (Virginia)](https://strideinc.wd1.myworkdayjobs.com/sk/job/us---va---remote/high-school-english-teacher_jr117196) | $26K to $48K | Dec 21 |
 | **The College Board** | [Director, AP Credit and Placement Outreach](https://collegeboard.wd1.myworkdayjobs.com/cbcareers/job/remote---usa/director--ap-credit-and-placement-outreach_req003099)<br>**US** · 7+ years | $80K to $135K | Dec 21 |
@@ -123,7 +124,6 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **Covista** | [BSN Online Program Mentor](https://jobs.smartrecruiters.com/Covista/744000167949429)<br>**US** · 5+ years | $74K to $87K | Dec 18 |
 | **InterVarsity** | [Area Ministry Director -- Tennessee and Kentucky (Undergr­aduate Ministry)](https://intervarsity.wd1.myworkdayjobs.com/intervarsitychristianfellowshipcareers/job/remote---usa/area-ministry-director----tennessee-and-kentucky--undergraduate-ministry---evergreen-_r0001906)<br>**US** · 3+ years | $57K to $76K | Dec 18 |
 | **College Board** | [Director, AP Growth Resources](https://collegeboard.wd1.myworkdayjobs.com/careers/job/remote---usa/director--ap-growth-resources_req003086)<br>**US** · 7+ years | $80K to $125K | Dec 18 |
-| **FAIN Bildungs-GmbH** | [Dozent Schutz und Sicherheit (m/w/d) \| Homeoffice \| Live-Online-Unterricht](https://fain.jobs.personio.de/job/2686829)<br>**Country not stated** | €37 to €60 an hour | Dec 18 |
 | **Communities in Schools of Tennessee** | [Regional Program Director - East](https://portal.brightmove.com/jb.do?companyGK=56775&portalGK=48599&reqGK=27791253)<br>**US** · listed in Nashville, TN · 4+ years |  | Dec 19 |
 | **Study.com** | [Practice Test Content Editor, Education (Contract)](https://boards.greenhouse.io/studycontractors/jobs/4948266008)<br>**US** · 3+ years · Contract |  | Dec 18 |
 | **Fullmind** | [Virtual Italian Language Educator (Cert Required)](https://apply.workable.com/j/90B0F754D7)<br>**US** · listed in Buffalo, NY · 3+ years · Contract |  | Dec 18 |
@@ -132,12 +132,13 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **Divine Mercy University** | [Admissions Advisor, Ph.D. in Counselor Education and Supervision Program](https://recruiting.paylocity.com/recruiting/jobs/Details/4744610/81ea7622-fbf5-4e47-9dd1-361ca717571c)<br>**Country not stated** · 3+ years |  | Dec 18 |
 | **Rishi Immigration** | [Student Counsellor- Onshore](https://career.rishiimmigration.ca/jobs/Careers/614448000011564043/Student-Counsellor-Onshore)<br>**Country not stated** · 1+ years |  | Dec 18 |
 | **Cambium Learning** | [Sr. Test Developer - ELA](https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/remote/sr-test-developer---ela_req-4751)<br>**US** · 5+ years |  | Dec 18 |
+| **FAIN Bildungs-GmbH** | [Dozent Schutz und Sicherheit (m/w/d) \| Homeoffice \| Live-Online-Unterricht](https://fain.jobs.personio.de/job/2686829)<br>**Country not stated** |  | Dec 18 |
 | **n8n** | [Partner Enablement Manager (Remote EMEA)](https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79)<br>**EMEA** |  | Dec 18 |
 | **Stride** | [Elementary School Special Education Teacher - Compliance](https://strideinc.wd1.myworkdayjobs.com/sk/job/us---fl---remote/elementary-school-special-education-teacher---compliance_jr116937)<br>**US (Florida)** | $26K to $49K | Dec 18 |
 | **Fullmind** | [Virtual Italian Educator (NY Certified)](https://apply.workable.com/j/DCA7DFA371)<br>**US** · listed in New York, NY · 3+ years · Contract |  | Dec 18 |
 | **Fullmind** | [Virtual Japanese Language Educator (Certifi­cation Required)](https://apply.workable.com/j/A7CBC5D3AF)<br>**US** · listed in Duluth, GA · 3+ years · Contract | $60 to $63 an hour | Dec 18 |
 | **Fullmind** | [Virtual Japanese Instructor (GA Certified)](https://apply.workable.com/j/2758087179)<br>**US** · listed in Savannah, GA · 3+ years · Contract | $60 to $63 an hour | Dec 18 |
-| **Fullmind** | [Virtual Math Educator (Middle School Certified)](https://apply.workable.com/j/FB5AC81305)<br>**US** · listed in Atlanta, GA · 3+ years · Contract | $150 an hour | Dec 17 |
+| **Fullmind** | [Virtual Math Educator (Middle School Certified)](https://apply.workable.com/j/FB5AC81305)<br>**US** · listed in Atlanta, GA · 3+ years · Contract | $150 a day | Dec 17 |
 | **Instruction Partners** | [District Coherence and Adult Learning Consultant (CONTRACT POSITION)](https://instructionpartners.applytojob.com/apply/ZCA9Z03DPD/District-Coherence-And-Adult-Learning-Consultant-CONTRACT-POSITION)<br>**US** · Contract | $150 an hour | Dec 17 |
 | **Nightingale Education Group** | [Assistant Professor, Didactic](https://boards.greenhouse.io/nightingalecollege/jobs/4546701009)<br>**Country not stated** · 1+ years | $83K to $87K | Dec 17 |
 | **Eleos Health** | [Customer Academy Manager (US-Remote)](https://job-boards.eu.greenhouse.io/eleoshealth/jobs/4599979101)<br>**US** · up to 25% travel · 1+ years | $80K to $95K | Dec 17 |
@@ -150,7 +151,6 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **Fairbanks Morse Defense** | [AI Training and Enablement Lead REMOTE](https://jobs.dayforcehcm.com/en-US/fairbanksmorse/CANDIDATEPORTAL/jobs/9119)<br>**US** · listed in Beloit, WI · 5+ years |  | Dec 17 |
 | **Molina Healthcare** | [Trainer, National Quality Improvement (Remote)](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2040717)<br>**US** · 3+ years |  | Dec 17 |
 | **TransPerfect** | [Junior Instruc­tional Designer](https://tgs.recruitee.com/o/junior-instructional-designer-1)<br>**Country not stated** · 1+ years · Contract |  | Dec 17 |
-| **Tus Media** | [Profesor de Inteligencia Artificial \| Con o Sin Experiencia Docente](https://tusclasesparticulares.teamtailor.com/jobs/8900878-profesor-de-inteligencia-artificial-con-o-sin-experiencia-docente)<br>**Spain** |  | Dec 17 |
 | **Fullmind** | [Virtual Math Educator (Certifi­cation Required)](https://apply.workable.com/j/D4331D07D6)<br>**US** · listed in Charlotte, NC · 3+ years · Contract |  | Dec 17 |
 | **The AI Education Project** | [Lead, Professional Learning](https://boards.greenhouse.io/aiedu/jobs/5329451007)<br>**US** · 5+ years | $110K to $120K | Dec 16 |
 | **Aceable** | [Instructor of Record / School Director (Contract)](https://boards.greenhouse.io/aceable/jobs/8989661002)<br>**Country not stated** · Contract | $300 a month | Dec 16 |
@@ -161,6 +161,7 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **Stride** | [High School Intervention Specialist](https://strideinc.wd1.myworkdayjobs.com/sk/job/us---oh---remote/high-school-intervention-specialist_jr117221-1)<br>**US (Ohio)** · 1+ years | $42K | Dec 16 |
 | **Ensemble Health Partners** | [Instruc­tional Designer](https://ensemblehp.wd5.myworkdayjobs.com/ensemblehealthpartnerscareers/job/remote---nationwide/instructional-designer_r055748-1)<br>**US** · 2+ years | $63K to $88K | Dec 16 |
 | **Code.org** | [Curriculum Content Developer](https://boards.greenhouse.io/codeorg/jobs/4764269005)<br>**US** · listed in Seattle, WA · 4+ years | $88K to $111K | Dec 16 |
+| **Tus Media** | [Profesor de Inteligencia Artificial \| Con o Sin Experiencia Docente](https://tusclasesparticulares.teamtailor.com/jobs/8900878-profesor-de-inteligencia-artificial-con-o-sin-experiencia-docente)<br>**Spain** |  | Dec 17 |
 | **Fullmind** | [Virtual Extensive Support Needs Educator (CA Certified)](https://apply.workable.com/j/F2480259A8)<br>**US** · listed in Sacramento, CA · 3+ years · Contract |  | Dec 17 |
 | **ABC Financial** | [Client Training Specialist](https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/australia/client-training-specialist_req-1699)<br>**Australia** |  | Dec 16 |
 | **ActiveP­rospect** | [GTM Trainer & Enablement](https://activeprospect.applytojob.com/apply/5831anEC5z/GTM-Trainer-Enablement)<br>**Country not stated** · 3+ years |  | Dec 16 |
@@ -173,13 +174,9 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **WBS Training** | [Dozent:in / Ausbilder:in - Kaufleute im Gesundhe­itswesen (m/w/d)](https://wbs-training.softgarden.io/job/69448698)<br>**Germany** |  | Dec 16 |
 | **Education Partners** | [Dozent (m/w/d) Umschulung Kaufmann/zur Kauffrau für Büroman­agement](https://education-partners.jobs.personio.de/job/2938896)<br>**Germany** |  | Dec 16 |
 | **Speexx** | [Online Spanish Language Trainer (d/f/m)](https://apply.workable.com/j/C418E9968F)<br>**Germany** · listed in Munich · Contract |  | Dec 16 |
-| **StartSteps Digital Education GmbH** | [Trainer - SAP Production Planning (PP) - full-time](https://join.com/companies/startsteps/17045177-trainer-sap-production-planning-pp-full-time)<br>**Germany** · 2+ years · Contract |  | Dec 16 |
-| **Cloud Software Group** | [Senior Education Content Developer](https://tibco.wd5.myworkdayjobs.com/cloud_software_group/job/france---home-office/senior-education-content-developer_r105303-1)<br>**France** · 3+ years |  | Dec 16 |
-| **KodeKloud** | [Manager, Curriculum (Cloud)](https://kodekloud.careers.hibob.com/jobs/a8baa73d-0b22-42af-a244-15e256a944ab)<br>**Country not stated** · 5+ years |  | Dec 16 |
 | **Fullmind** | [Virtual Moderate/​Severe SPED Educator (CA Certified)](https://apply.workable.com/j/21039692E0)<br>**US** · listed in Los Angeles, CA · 3+ years · Contract |  | Dec 17 |
 | **ActiveP­rospect** | [Product Trainer & Enablement](https://activeprospect.applytojob.com/apply/Tx9tcaevQb/Product-Trainer-Enablement)<br>**Country not stated** · 3+ years |  | Dec 16 |
 | **University of Wisconsin-Madison** | [Lecturer at SASLI (South Asia Summer Language Institute)](https://wisconsin.wd1.myworkdayjobs.com/uw_madison/job/madison-wi/lecturer-at-sasli--south-asia-summer-language-institute-_jr10017560)<br>**US** · listed in Madison · Temporary |  | Dec 16 |
-| **KodeKloud** | [Manager, Curriculum (AI)](https://kodekloud.careers.hibob.com/jobs/91bc0418-c771-4ca5-a899-e438247fc323)<br>**Country not stated** · 5+ years |  | Dec 16 |
 | **University of Wisconsin-Madison** | [Lecturer at MEDLI (Middle Eastern and Mediter­ranean Language Institute)](https://wisconsin.wd1.myworkdayjobs.com/uw_madison/job/madison-wi/lecturer-at-medli--middle-eastern-and-mediterranean-language-institute-_jr10017574-1)<br>**US** · listed in Madison · Temporary |  | Dec 16 |
 | **University of Wisconsin-Madison** | [Lecturer at SEASSI (Southeast Asian Studies Summer Institute)](https://wisconsin.wd1.myworkdayjobs.com/uw_madison/job/madison-wi/lecturer-at-seassi--southeast-asian-studies-summer-institute-_jr10017564)<br>**US** · listed in Madison · Temporary |  | Dec 16 |
 | **ASU Preparatory Academy** | [Digital High School Physics Teacher](https://asuprep.wd503.myworkdayjobs.com/asup/job/us-remote-posting-location/digital-high-school-physics-teacher_jr2188)<br>**US** | $50K to $60K | Dec 15 |
@@ -192,6 +189,9 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **Johns Hopkins University** | [Admissions Officer (WSE-Academic Affairs Grad)](https://career4.successfactors.com/career?career_job_req_id=123295&career_ns=job_listing&company=jhu&rcm_site_locale=en_US)<br>**Country not stated** · also [US](https://hiring.jhu.edu/careers/job/1133917263563) · 1+ years | $49K to $86K | Dec 15 |
 | **Tailscale** | [Technical Writer](https://boards.greenhouse.io/tailscale/jobs/4764781005)<br>**US** · also [Canada](https://boards.greenhouse.io/tailscale/jobs/4763214005) · 7+ years | $119K to $149K | Dec 15 |
 | **University of Rochester** | [Admissions Reader](https://rochester.wd5.myworkdayjobs.com/ur_staff/job/wallis-hall/admissions-reader_r277059)<br>**US** · 1+ years | $19 to $27 an hour | Dec 15 |
+| **StartSteps Digital Education GmbH** | [Trainer - SAP Production Planning (PP) - full-time](https://join.com/companies/startsteps/17045177-trainer-sap-production-planning-pp-full-time)<br>**Country not stated** · 2+ years · Contract |  | Dec 16 |
+| **Cloud Software Group** | [Senior Education Content Developer](https://tibco.wd5.myworkdayjobs.com/cloud_software_group/job/france---home-office/senior-education-content-developer_r105303-1)<br>**France** · 3+ years |  | Dec 16 |
+| **KodeKloud** | [Manager, Curriculum (Cloud)](https://kodekloud.careers.hibob.com/jobs/a8baa73d-0b22-42af-a244-15e256a944ab)<br>**Country not stated** · 5+ years |  | Dec 16 |
 | **Onto Innovation** | [Senior L&D Technical Trainer](https://onto.wd1.myworkdayjobs.com/onto_careers/job/remote-korea/senior-learning-experience-designer_r-6903)<br>**South Korea** · up to 30% travel · 3+ years |  | Dec 15 |
 | **Stride** | [At Risk Coordinator](https://strideinc.wd1.myworkdayjobs.com/sk/job/us---wv---remote/at-risk-coordinator_jr117202)<br>**US (West Virginia)** |  | Dec 15 |
 | **Maximus** | [Trainer I - Remote (Temporary)](https://maximus.avature.net/careers/FolderDetail/45605)<br>**US** · 3+ years · Contract |  | Dec 15 |
@@ -201,6 +201,7 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **Phibro Animal Health** | [Digital Product Training Specialist](https://career4.successfactors.com/career?career_job_req_id=3535&career_ns=job_listing&company=PhibroProd&rcm_site_locale=en_US)<br>**US** · listed in Teaneck, NJ · 5+ years |  | Dec 15 |
 | **Stride** | [Elementary School Counselor](https://strideinc.wd1.myworkdayjobs.com/sk/job/us---al---remote/elementary-school-counselor_jr117121)<br>**US (Alabama)** · 3+ years | $26K to $55K | Dec 15 |
 | **Success Education Colleges** | [Full-Time - RN Pediatrics Theory Instructor - MFSON BF](https://www.paycomonline.net/v4/ats/web.php/portal/022C1369EAFAF05544656F0556F20942/jobs/359870)<br>**US (California)** | $55 to $60 an hour | Dec 15 |
+| **KodeKloud** | [Manager, Curriculum (AI)](https://kodekloud.careers.hibob.com/jobs/91bc0418-c771-4ca5-a899-e438247fc323)<br>**Country not stated** · 5+ years |  | Dec 16 |
 | **Success Education Colleges** | [Full-Time - RN Mental Health Theory Instructor - MFSON BF](https://www.paycomonline.net/v4/ats/web.php/portal/022C1369EAFAF05544656F0556F20942/jobs/359862)<br>**US (California)** | $55 to $60 an hour | Dec 15 |
 | **Stride** | [Elementary Academic Coordinator](https://strideinc.wd1.myworkdayjobs.com/sk/job/us---mi---remote/elementary-academic-coordinator_jr117185)<br>**US (Michigan)** · 5+ years |  | Dec 15 |
 | **Stride** | [Middle School Math Teacher](https://strideinc.wd1.myworkdayjobs.com/sk/job/us---fl---remote/middle-school-math-teacher_jr117165)<br>**US (Florida)** | $26K to $48K | Dec 15 |
@@ -259,8 +260,6 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **Stride** | [Elementary School Teacher](https://strideinc.wd1.myworkdayjobs.com/sk/job/us---mi---remote/elementary-school-teacher_jr117110)<br>**US (Michigan)** · also [US (Indiana)](https://strideinc.wd1.myworkdayjobs.com/sk/job/us---in---remote/elementary-school-teacher_jr117055) |  | Dec 10 |
 | **Correlation One** | [Teaching Assistant: Foundational Digital Skills (Somali speaking)](https://boards.greenhouse.io/correlationone/jobs/6288357004)<br>**Country not stated** · 1+ years |  | Dec 10 |
 | **JoVE** | [Lead Content Producer - Business Skills](https://apply.workable.com/j/1CB9B6C282)<br>**India** · 10+ years |  | Dec 10 |
-| **Chaosology** | [Online IGCSE Economics Instructor (Grade 8)](https://chaosology.zohorecruit.com/jobs/Careers/569149000016375034/Online-IGCSE-Economics-Instructor-Grade-8)<br>**Country not stated** · 1+ years |  | Dec 10 |
-| **Uniathena** | [Learning Facilitator - Management Programs](https://uniathena.keka.com/careers/jobdetails/100012)<br>**Country not stated** |  | Dec 10 |
 | **CrowdStrike** | [Curriculum Developer (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/curriculum-developer--remote-_r31224)<br>**US** | $86K to $140K | Dec 11 |
 | **Correlation One** | [Lead Instructor: Foundational Digital Skills (Somali speaking)](https://boards.greenhouse.io/correlationone/jobs/6288355004)<br>**Country not stated** · 3+ years |  | Dec 10 |
 | **Grand Canyon Education** | [Field Clinical Counselor - ABSN - Grand Canyon University - Remote](https://gcu.wd1.myworkdayjobs.com/gce/job/phoenix-az/field-clinical-counselor---absn---grand-canyon-university---remote_r000070080-1)<br>**US, near Phoenix** | $43K | Dec 9 |
@@ -269,6 +268,8 @@ Teachers, tutors, trainers, course designers and academic advisors.
 | **SentinelOne** | [Technical Partner Trainer](https://www.sentinelone.com/jobs?gh_jid=8216721003)<br>**US** · 5+ years | $86K to $118K | Dec 9 |
 | **Common App** | [State Report Program Manager (2-yr Grant-Funded) - U.S. Based Remote Opportunity](https://apply.workable.com/j/6614266D6E)<br>**US** · listed in Arlington, VA · 5+ years · Temporary | $115K to $120K | Dec 9 |
 | **Index Analytics** | [Instruc­tional Designer (51811)](https://www.paycomonline.net/v4/ats/web.php/portal/F631D597336939B4041FBF6F99B99804/jobs/197164)<br>**US** · 4+ years | $78K to $95K | Dec 9 |
+| **Chaosology** | [Online IGCSE Economics Instructor (Grade 8)](https://chaosology.zohorecruit.com/jobs/Careers/569149000016375034/Online-IGCSE-Economics-Instructor-Grade-8)<br>**Country not stated** · 1+ years |  | Dec 10 |
+| **Uniathena** | [Learning Facilitator - Management Programs](https://uniathena.keka.com/careers/jobdetails/100012)<br>**Country not stated** |  | Dec 10 |
 | **Campus** | [Legal Teaching Assistant](https://jobs.ashbyhq.com/campus/74d8bb50-1201-4061-8f82-70871d5dda7f)<br>**US** · Contract |  | Dec 9 |
 | **Teaching Strategies** | [Associate Instruc­tional Designer and Technical Writer (Remote)](https://teaching-strategies.pinpointhq.com/en/postings/13d9a498-c385-4b05-aa80-0d51b608d452)<br>**US** · 1+ years |  | Dec 9 |
 | **Stride** | [Student Support Advisor](https://strideinc.wd1.myworkdayjobs.com/sk/job/us---mi---remote/student-support-advisor_jr117133)<br>**US (Michigan)** · up to 25% travel · 2+ years |  | Dec 9 |

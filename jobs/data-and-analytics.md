@@ -4,7 +4,7 @@
 
 Data engineers, data analysts and business intelligence.
 
-**529 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
+**526 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -71,8 +71,8 @@ Data engineers, data analysts and business intelligence.
 | **Bigcommerce** | [Senior Data Analyst](https://bigcommerce.wd12.myworkdayjobs.com/commerce/job/mexico---remote/senior-data-analyst_jr102933)<br>**Mexico** · 5+ years |  | Dec 28 |
 | **APV** | [Data Analytics - Human Resources](https://secure6.saashr.com/ta/6198131.careers?ShowJob=738602625)<br>**US** · 5+ years |  | Dec 28 |
 | **Syneos Health** | [Principal Statistical Programmer](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/ind-remote/principal-statistical-programmer_25115826)<br>**India** |  | Dec 28 |
-| **Sun King** | [Data Engineer](https://sunking.pinpointhq.com/en/postings/f7e01475-8b33-485c-b116-a1d2883b15a5)<br>**India** · 2+ years |  | Dec 28 |
 | **Omada Health** | [Director, Clinical & Product Analytics](https://boards.greenhouse.io/omadahealth/jobs/8264986)<br>**US** · 12+ years | $169K to $243K | Dec 28 |
+| **Sun King** | [Data Engineer](https://sunking.pinpointhq.com/en/postings/f7e01475-8b33-485c-b116-a1d2883b15a5)<br>**India** · 2+ years |  | Dec 28 |
 | **phData** | [Sr. Data Engineer](https://www.phdata.io/jobs?gh_jid=8154775)<br>**India** · 5+ years |  | Dec 27 |
 | **University of Miami** | [Manager, Business Intelligence (H)](https://umiami.wd1.myworkdayjobs.com/umcareerstaff/job/medley-fl/manager--business-intelligence--h-_r100104385)<br>**US** · listed in Medley, FL · 5+ years |  | Dec 27 |
 | **Datavail** | [Senior Data Engineer](https://eifn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2058)<br>**US** · 12+ years |  | Dec 27 |
@@ -91,7 +91,6 @@ Data engineers, data analysts and business intelligence.
 | **Keppri** | [Ingeniero DataOps - Openshift y GitHub Actions (Remoto)(Exp en Banca) K1226](https://www.careers-page.com/keppri/job/638Y587W)<br>**Colombia** · also [Peru](https://www.careers-page.com/keppri/job/8XR48RW3) · 3+ years |  | Dec 24 |
 | **Pygio** | [Senior Data Engineer](https://pygio.factorial.com/job_posting/senior-data-engineer-340449)<br>**South Africa** · 6+ years |  | Dec 24 |
 | **Genpact** | [Lead Data Engineer 4C](https://genpact.wd108.myworkdayjobs.com/external_careers/job/1401-gipl-prestige-technology-park-iv-bangalore/lead-data-engineer-4c_jr10042972)<br>**India** · listed in Bengaluru · 12+ years |  | Dec 24 |
-| **Syneos Health** | [Pr Statistical Programmer](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/ind-remote/pr-statistical-programmer_25115736)<br>**India** |  | Dec 24 |
 | **NTT DATA Services** | [Senior Data Analyst - AI & Data Quality (Healthcare Data) - Remote](https://careers-inc.nttdata.com/job/Plano-Senior-Data-Analyst-AI-&-Data-Quality-%28Healthcare-Data%29-Remote-TX/1453511900)<br>**US** · 6+ years | $111K to $206K | Dec 24 |
 | **Pygio** | [Principal Data Engineer](https://pygio.factorial.com/job_posting/principal-data-engineer-340448)<br>**South Africa** · 10+ years |  | Dec 24 |
 | **Jazz Pharmace­uticals** | [Data Architect, Patient Services & Commercial Data Platforms](https://vhr-jazz.wd1.myworkdayjobs.com/jazzpharmaceuticals/job/us---home-based---pa/data-architect--patient-services---commercial-data-platforms_r040463)<br>**US (Pennsylvania or California)** · 4+ years | $144K to $216K | Dec 23 |
@@ -110,6 +109,7 @@ Data engineers, data analysts and business intelligence.
 | **Leidos** | [Data Governance Specialist](https://leidos.wd5.myworkdayjobs.com/external/job/6314-remoteteleworker-us/data-governance-specialist_r-00199770)<br>**US** · 2+ years | $61K to $110K | Dec 23 |
 | **Guidehouse** | [Finance Transfo­rmation Data Solutions Architect & Data Integration Lead](https://guidehouse.wd1.myworkdayjobs.com/external/job/us---remote-any-location/finance-transformation-data-solutions-architect---data-integration-lead_47390)<br>**US** · 8+ years | $149K to $248K | Dec 23 |
 | **TriWest Healthcare Alliance** | [VP Enterprise Data and Quality](https://recruiter.triwest.com/psc/hrprdcg/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Action=U&FOCUS=Applicant&JobOpeningId=31864&Page=HRS_APP_JBPST_FL&PostingSeq=1&SiteId=1)<br>**US (some states)** · listed in Phoenix, AZ · 10+ years | $236K to $277K | Dec 23 |
+| **Syneos Health** | [Pr Statistical Programmer](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/ind-remote/pr-statistical-programmer_25115736)<br>**India** |  | Dec 24 |
 | **Reliance Management Services, LLC** | [BI Engineer](https://secure7.saashr.com/ta/6217851.careers?ShowJob=654833350)<br>**US (Florida)** · 5+ years |  | Dec 23 |
 | **Lightforce Orthodontics** | [Data Scientist/ Data Engineer](https://boards.greenhouse.io/lightforceorthodontics/jobs/5326435007)<br>**Israel** · also [Ukraine](https://boards.greenhouse.io/lightforceorthodontics/jobs/5326451007) · 2+ years |  | Dec 23 |
 | **ICON plc** | [Clinical Data Risk Analyst](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/argentina-buenos-aires/clinical-data-risk-analyst_jr167240-1)<br>**Argentina** · listed in Buenos Aires |  | Dec 23 |
@@ -324,7 +324,6 @@ Data engineers, data analysts and business intelligence.
 | **PLATO** | [Data Engineer- Level 2](https://careers.platotech.com/jobs/8890353-data-engineer-level-2)<br>**Canada** · 5+ years · Contract | C$65 to C$75 an hour | Dec 15 |
 | **Tripleseat** | [Data Engineer-2](https://recruit.hirebridge.com/v3/application/AppLink.aspx?cid=7905&jid=613278)<br>**US** · 2+ years | $100K to $120K | Dec 15 |
 | **LITIT** | [SENIOR JAVA/KOTLIN ENGINEER - (REAL-TIME DATA STREAMING)](https://litit.recruitee.com/o/senior-javakotlin-engineer-real-time-data-streaming)<br>**Lithuania** | €3,000 to €5,000 a month | Dec 15 |
-| **Ember** | [Energy Data Analyst, Japan (Remote)](https://apply.workable.com/j/6936B578CA)<br>**Japan** | £35K | Dec 15 |
 | **Trust Wallet** | [Senior Data Engineer](https://jobs.ashbyhq.com/trust-wallet/aec7dcb2-241d-4e76-a876-a45db14a1851)<br>**Anywhere** · 3+ years |  | Dec 16 |
 | **Dayforce** | [Data and AI Platform Architect Sr](https://jobs.dayforcehcm.com/en-AU/mydayforce/INDEEDJOBS/jobs/105953)<br>**US** · 7+ years |  | Dec 16 |
 | **Occam Solutions, Inc.** | [Data Engineer](https://occam.bamboohr.com/careers/262)<br>**US (Virginia)** · 5+ years |  | Dec 15 |
@@ -339,8 +338,8 @@ Data engineers, data analysts and business intelligence.
 | **Molina Healthcare** | [Senior Fraud/​Waste/​Abuse Analyst, Data & Analytics - Power BI/​Databricks - Remote](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2040650)<br>**US** · 4+ years |  | Dec 15 |
 | **Capgemini** | [Senior Data Engineer](https://career5.successfactors.eu/career?career_job_req_id=615832&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_GB)<br>**Ukraine** · listed in Odesa and 3 more |  | Dec 15 |
 | **CoW DAO** | [Junior Software/​Data Engineer](https://jobs.ashbyhq.com/cow-dao/c4e8320d-9032-4777-84d5-95abc29f8ad8)<br>**Europe** |  | Dec 15 |
-| **Nasstar** | [Data Engineer](https://nasstar.pinpointhq.com/en/postings/160cfaf1-e481-495d-a451-6b7c9a2872ed)<br>**UK** |  | Dec 15 |
 | **Cushman & Wakefield** | [Principal Data Governance Architect](https://cw.wd1.myworkdayjobs.com/external/job/remote-cw-site---usa---flexible-united-states/principal-data-governance-architect_r343254)<br>**US** · 10+ years | $171K to $201K | Dec 15 |
+| **Ember** | [Energy Data Analyst, Japan (Remote)](https://apply.workable.com/j/6936B578CA)<br>**Japan** | £35K | Dec 15 |
 | **Care Continuity** | [Director of Data & Analytics](https://carecontinuity.applicantpro.com/jobs/4306582)<br>**US** · listed in Dallas, TX · 8+ years | $150K to $190K | Dec 14 |
 | **Vibrant Emotional Health** | [Data Engineer II](https://vibrant.wd5.myworkdayjobs.com/veh_external_career_site/job/remote-usa/data-engineer-ii_jr100346-1)<br>**US** · 3+ years | $88K to $117K | Dec 14 |
 | **Perdoceo Education Corporation** | [Analytics Manager - Paid Media](https://myjobs.adp.com/pec/cx/job-details?reqId=5001237497406)<br>**US** · 3+ years | $75K to $105K | Dec 14 |
@@ -352,6 +351,7 @@ Data engineers, data analysts and business intelligence.
 | **Lockwood Publishing** | [Lead Data Engineer](https://apply.workable.com/j/F3F2151624)<br>**UK** | £85K to £100K | Dec 14 |
 | **Robots and Pencils** | [Staff Data Engineer - Semantic Layer/​Ontology](https://boards.greenhouse.io/robotsandpencils/jobs/5509351008)<br>**US** · 4+ years | $175K to $225K | Dec 14 |
 | **Spring Health** | [Data Analyst II, Provider Operations](https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/85e54fec-15b3-4985-80c6-946c31101c8a)<br>**US** · 3+ years | $107K to $118K | Dec 14 |
+| **Nasstar** | [Data Engineer](https://nasstar.pinpointhq.com/en/postings/160cfaf1-e481-495d-a451-6b7c9a2872ed)<br>**UK** |  | Dec 15 |
 | **flexEngage INC** | [Senior Data Engineer](https://flexengage.clearcompany.com/careers/jobs/274e8174-6749-7067-a941-1652ca5ecb60?source=CJB-0)<br>**US** · 3+ years |  | Dec 14 |
 | **Risepoint** | [Operations Analytics Manager](https://risepoint.wd503.myworkdayjobs.com/risepoint/job/us---remote/operations-analytics-manager_jr101412)<br>**US** · 4+ years |  | Dec 14 |
 | **A P Ventures LLC** | [Data Analyst](https://secure6.saashr.com/ta/6198131.careers?ShowJob=705046794)<br>**US** · 5+ years |  | Dec 14 |
@@ -526,7 +526,6 @@ Data engineers, data analysts and business intelligence.
 | **Ascend Technologies** | [Data Architect](https://teamascend.applytojob.com/apply/7uu4jHWzVL/Data-Architect)<br>**US** · 5+ years | $140K | Dec 2 |
 | **Coleson Corp** | [Salesforce Data Analyst II](https://colesoncorp.isolvedhire.com/jobs/1915211)<br>**US** · listed in Fort Meade, MD · 3+ years | $80K to $100K | Dec 2 |
 | **Allied Benefit Systems** | [Director, Data Strategy and AI Readiness](https://www.paycomonline.net/v4/ats/web.php/portal/518A90CE68B712867516B5A3986512DA/jobs/276735)<br>**US** · 10+ years | $150K to $190K | Dec 2 |
-| **Joko** | [Data Engineer (Senior /Staff level)](https://jobs.ashbyhq.com/joko/40c27ae8-4225-4656-99e9-c86fe05feb62)<br>**France or Spain** · 7+ years | €70K to €100K | Dec 2 |
 | **MicroVention-Terumo** | [Principal Sales Power BI Data Analyst, NA Commercial (Remote)](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?jobid=928860&PageType=JobDetails&partnerid=25987&siteid=5297)<br>**US** · listed in Aliso Viejo, CA |  | Dec 2 |
 | **Supabase** | [Engineering Manager - Data API](https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc)<br>**Anywhere** · 5+ years |  | Dec 2 |
 | **Foundever** | [Insight Analyst](https://jobs.foundever.com/job/UK-Remote-%28Sitel%29-Insight-Analyst-Any/1455435200)<br>**UK** · 2+ years |  | Dec 2 |
@@ -538,8 +537,6 @@ Data engineers, data analysts and business intelligence.
 | **HighLevel** | [Sr. GTM Insights Analyst](https://jobs.lever.co/gohighlevel/fa30a2e2-5813-4295-b3a7-450b6c852ec5)<br>**India** · 5+ years |  | Dec 2 |
 | **CWS** | [Master Data & Data Governance Lead (m/f/d)](https://wd3.myworkdaysite.com/recruiting/cws/cws_jobs/job/dreieich-plaza-1a/master-data---data-governance-lead--m-f-d-_jr1015024)<br>**Germany, Croatia, Czechia and 5 more** · listed in Dreieich and 9 more |  | Dec 2 |
 | **Aker Systems** | [Lead Data Analyst](https://job-boards.eu.greenhouse.io/akersystems/jobs/4906045101)<br>**UK** · 5+ years |  | Dec 2 |
-| **Cloud Synapps** | [Informatica Architect](https://ats.rippling.com/cloud-synapps-inc/jobs/e2a56f1f-9057-4917-b540-72f4d87f3574)<br>**Canada** · listed in Mississauga · 10+ years · Contract |  | Dec 2 |
-| **WebBeds** | [Senior Data Analyst](https://webtravelgroup.wd103.myworkdayjobs.com/webbeds_jobs/job/bulgaria/senior-data-analyst_jr00000413)<br>**Bulgaria** · 5+ years |  | Dec 2 |
 | **CWS** | [Master Data Manager (m/f/d)](https://wd3.myworkdaysite.com/recruiting/cws/cws_jobs/job/dreieich-plaza-1a/master-data-manager--m-f-d-_jr1015023)<br>**Germany, Croatia, Czechia and 5 more** · listed in Dreieich and 9 more · 3+ years |  | Dec 2 |
 
 [Back to all remote jobs](../README.md)

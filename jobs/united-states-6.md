@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the US. Some take only certain states.
 
-**16,023 jobs** from the last 30 days, the 3,461 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 6 of 10.
+**16,013 jobs** from the last 30 days, the 3,461 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 6 of 10.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,6 +12,10 @@ Remote jobs open to people in the US. Some take only certain states.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
+| **Ledn** | [Senior Lifecycle & Marketing Ops Manager](https://jobs.deel.com/ledn/job-details/473368aa-7503-492e-9a24-8bb2af885152/overview)<br>**US (some time zones)** · 6+ years | $125K to $155K | Dec 23 |
+| **Certum Legal Solutions** | [Director of Brand & Content](https://boards.greenhouse.io/certumlegalsolutions/jobs/4566930009)<br>**US** · 5+ years | $150K to $180K | Dec 23 |
+| **Forbes** | [Reporter, Accolades](https://boards.greenhouse.io/forbes/jobs/6278980004)<br>**US (California, Colorado and 15 more)** · 1+ years | $70K | Dec 23 |
+| **Macnica Americas** | [Account Manager- West](https://pivotandedge.recruitee.com/o/account-manager-west)<br>**US** | $76K to $147K | Dec 23 |
 | **INS Engineering** | [Senior Power Systems Engineer, Modeling](https://ins-engineering.com/careers?gh_jid=4566363009)<br>**US** · 2+ years | $115K to $155K | Dec 23 |
 | **Information Sciences Consulting, Inc (ISCI)** | [Payroll and HR Specialist](https://teamisciusa.catsone.com/careers/153168/jobs/16884550)<br>**US** · 3+ years | $65K to $75K | Dec 23 |
 | **Currance** | [Account Resolution Specialist III](https://recruiting.paylocity.com/recruiting/jobs/Details/4750953/c1f24677-c655-47f5-a7f4-a1e1945e46cb)<br>**US (some states)** · 3+ years | $21 to $24 an hour | Dec 23 |
@@ -944,7 +948,6 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Cintra** | [AWS Partner Manager](https://careers.cintra.com/jobs/8933992-aws-partner-manager)<br>**US** |  | Dec 22 |
 | **Toddle** | [Associate Director, School Success](https://toddle.keka.com/careers/jobdetails/101488)<br>**US or India** |  | Dec 22 |
 | **Quantum Machines** | [Product Solutions Physicist - Technical Marketing](https://www.comeet.com/jobs/quantummachines/D6.000/product-solutions-physicist---technical-marketing/9D.67F-4E.504)<br>**US** · also [US (some states)](https://www.comeet.com/jobs/quantummachines/D6.000/product-solutions-physicist---technical-marketing/9D.67F-85.30F) · 3+ years |  | Dec 22 |
-| **Syneos Health** | [Early Phase External Site Feasibility Lead](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/can-remote/early-phase-external-site-feasibility-lead_25115773)<br>**US or Canada** · listed in Morrisville, NC and 1 more · up to 25% travel · 10+ years |  | Dec 22 |
 | **Optum** | [Vice President, RCM Intelligence - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2385117&lang=en)<br>**US** · up to 25% travel · 10+ years | $159K to $273K | Dec 23 |
 | **Launch Potato** | [Content Syndication Specialist](https://boards.greenhouse.io/launch2/jobs/6304971004)<br>**US** · listed in Arlington, VA and 25 more · 3+ years | $60K to $85K | Dec 22 |
 | **Gotham Enterprises** | [Licensed Marriage & Family Therapist (LMFT)](https://apply.workable.com/j/93FADF1CEF)<br>**US** · listed in Garden Grove, CA · also [US (California)](https://apply.workable.com/j/8B81804AAD) · 2+ years | $115K to $120K | Dec 22 |
@@ -1086,7 +1089,6 @@ Remote jobs open to people in the US. Some take only certain states.
 | **KinderCare Learning Companies** | [Remote Subsidy Tuition Coordinator - Must live in NJ, NY or PA](https://kindercare.wd5.myworkdayjobs.com/externalcareersite/job/work-from-home-nj/remote-subsidy-tuition-coordinator---must-live-in-nj--ny-or-pa_jr60174)<br>**US (New Jersey, New York and 1 more)** · listed in Mabank, TX | $18 to $22 an hour | Dec 22 |
 | **GitLab** | [Strategic Account Executive - Texas](https://boards.greenhouse.io/gitlab/jobs/8993011002)<br>**US (Texas)** | $115K to $172K | Dec 22 |
 | **Sargent & Lundy** | [Lead EHV Transmission Line Engineer 2 - Grid](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/lead-ehv-transmission-line-engineer-2---grid_jr-2026-28183)<br>**US** · 12+ years | $135K to $206K | Dec 22 |
-| **Flodesk** | [Growth Lead, Social Ads](https://boards.greenhouse.io/flodesk/jobs/5518202008)<br>**US or Vietnam** | $140K to $180K | Dec 22 |
 | **Allara** | [Remote Collabo­rating Physician, IM/FM (1099)](https://jobs.ashbyhq.com/allarahealth/b50cd7e6-86b7-4db7-84d1-50823d0baf8d)<br>**US** · 2+ years · Contract |  | Dec 22 |
 | **StorMagic** | [Channel Development Manager](https://stormagic.bamboohr.com/careers/152)<br>**US** · listed in New York, NY · 5+ years |  | Dec 22 |
 | **Kitsch** | [Product Developer, Supplements](https://kitsch.applytojob.com/apply/2MDaoYpyex/Product-Developer-Supplements-Remote)<br>**US** · 3+ years |  | Dec 22 |
@@ -1158,6 +1160,7 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Sargent & Lundy** | [Project Manager 1 - Substation & Transmission](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/little-rock-ar/project-manager-1---substation---transmission_jr-2026-27387)<br>**US** · listed in Little Rock, AR · up to 25% travel · 7+ years | $100K to $153K | Dec 22 |
 | **Sargent & Lundy** | [Project Manager 1 - Substation (STATCOM)](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/project-manager-1---substation--statcom-_jr-2026-28520-1)<br>**US** · up to 25% travel · 7+ years | $100K to $153K | Dec 22 |
 | **Sargent & Lundy** | [Process/​Chemical Engineering Consultant 2 - Government Services](https://sargentlundy.wd503.myworkdayjobs.com/sargentlundycareers/job/remote/process-chemical-engineering-consultant-2---government-services_jr-2026-30443)<br>**US** · 10+ years | $145K to $222K | Dec 22 |
+| **Flodesk** | [Growth Lead, Social Ads](https://boards.greenhouse.io/flodesk/jobs/5518202008)<br>**US or Vietnam** | $140K to $180K | Dec 22 |
 | **Independence Pet Group** | [Product Filing Analyst](https://independencepetgroup.wd12.myworkdayjobs.com/careers/job/ohio/product-filing-analyst_jr103286)<br>**US** · 3+ years | $74K to $93K | Dec 22 |
 | **Genpact** | [Associate Principal - Industry Advisory 3](https://genpact.wd108.myworkdayjobs.com/external_careers/job/3409-genpact-llc-florida-wfh---virtual-us/associate-principal---industry-advisory-3_jr10041717-1)<br>**US** · listed in Florida | $81K to $100K | Dec 22 |
 | **Porch Group** | [Insurance Senior Product Consultant](https://porch.wd1.myworkdayjobs.com/careers/job/us-wa-remote---non-seattle/product-operation-consultant_jr101074)<br>**US (some states)** · listed in Seattle, WA · 4+ years | $113K to $158K | Dec 22 |
@@ -1209,8 +1212,5 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Cloud Software Group** | [Principal Performance Marketing Manager](https://tibco.wd5.myworkdayjobs.com/cloud_software_group/job/ft-lauderdale-fl/principal-performance-marketing-manager_r105171-1)<br>**US** · 7+ years | $148K to $222K | Dec 21 |
 | **Western Resource Advocates** | [Lands and Rivers Director](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fcff33b7-0f48-4744-b27b-0a70af8b27f3&jobId=626988)<br>**US** · 8+ years | $139K to $163K | Dec 21 |
 | **Flourish Health** | [Associate Director of Patient Outreach](https://careers.flourish.health/jobs/763496-associate-director-of-patient-outreach)<br>**US** · listed in Ann Arbor, MI · 8+ years | $94K to $120K | Dec 21 |
-| **PlanetScale** | [Growth Marketer](https://boards.greenhouse.io/planetscale/jobs/4563115009)<br>**US** · 3+ years | $150K to $200K | Dec 21 |
-| **ARIVE** | [Customer Support Analyst](https://boards.greenhouse.io/arive/jobs/4006292008)<br>**US** · 2+ years | $50K to $65K | Dec 21 |
-| **TaxRise** | [Remote Tax Preparer Associate (Texas Residents Only)](https://boards.greenhouse.io/taxrise/jobs/4563113009)<br>**US (Texas)** · 1+ years | $20 to $24 an hour | Dec 21 |
 
 [Newer jobs](united-states-5.md) · [Older jobs](united-states-7.md)

@@ -4,7 +4,7 @@
 
 Remote jobs open to people in Canada.
 
-**1,432 jobs** from the last 30 days, the 402 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
+**1,430 jobs** from the last 30 days, the 402 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -134,7 +134,6 @@ Remote jobs open to people in Canada.
 | **Cencora** | [Program Manager](https://myhrabc.wd5.myworkdayjobs.com/global/job/remote-on/program-manager_r2620939-1)<br>**Canada** · listed in Ontario |  | Dec 4 |
 | **Veeam Software** | [Sr Manager, Global MSP (Remote: US or Canada)](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5054963101)<br>**US or Canada** · 10+ years |  | Dec 4 |
 | **SKELAR** | [Product Marketing Manager](https://jobs.ashbyhq.com/SKELAR/b8e75a85-e1f1-4ad3-beec-76a847ef01cf)<br>**Anywhere** |  | Dec 4 |
-| **Thermo Fisher Scientific** | [Research Associate III](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-massachusetts-usa/research-associate-iii_r-01376222)<br>**US, Canada or UK** · listed in Waltham, MA · 1+ years |  | Dec 4 |
 | **GR0** | [Campaign Manager, SEO (Canada)](https://jobs.lever.co/gr0/686b884e-514b-4e67-9688-9837533dcff3)<br>**Canada** · 1+ years | C$65K to C$78K | Dec 5 |
 | **Instacart** | [Retail Partner Lead](https://instacart.careers/job?gh_jid=8448090)<br>**Canada (some provinces)** · listed in Ontario · 5+ years | C$135K to C$143K | Dec 4 |
 | **Tailscale** | [Senior Compensation Analyst](https://boards.greenhouse.io/tailscale/jobs/4761033005)<br>**Canada** · 6+ years | C$190K to C$268K | Dec 4 |
@@ -162,6 +161,7 @@ Remote jobs open to people in Canada.
 | **Versaterm** | [Customer Success Manager](https://boards.greenhouse.io/versaterm/jobs/5500100008)<br>**Canada** · 3+ years | C$85K to C$110K | Dec 3 |
 | **The Nature Conservancy** | [Senior Technical Policy Associate](https://nature.wd108.myworkdayjobs.com/externalcareers/job/remote-united-kingdom/senior-technical-policy-associate_jr104478-1)<br>**Anywhere** · 4+ years | $78K to $103K | Dec 3 |
 | **storm ideas** | [Social Coordination and Operations Manager](https://stormideas.applytojob.com/apply/d39OBvVigQ/Social-Coordination-And-Operations-Manager)<br>**Canada** · Contract | C$50K to C$65K | Dec 3 |
+| **Thermo Fisher Scientific** | [Research Associate III](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-massachusetts-usa/research-associate-iii_r-01376222)<br>**US, Canada or UK** · listed in Waltham, MA · 1+ years |  | Dec 4 |
 | **Alpaca** | [Product Counsel, Tokenization & Digital Assets](https://boards.greenhouse.io/alpaca/jobs/6280466004)<br>**Americas** · 5+ years |  | Dec 3 |
 | **YouSet** | [Bilingual Customer Service Specialist / Spécialiste du service à la clientèle bilingue](https://youset.breezy.hr/p/eef5c37b0d0b-bilingual-customer-service-specialist-specialiste-du-service-a-la-clientele-bilingue)<br>**Canada** · listed in Montreal |  | Dec 3 |
 | **Verndale** | [Senior Manager, Lifecycle Marketing](https://ats.rippling.com/verndale-llc/jobs/5231cb27-158e-468f-9423-6042632ecc98)<br>**Canada** · 6+ years |  | Dec 3 |
@@ -181,13 +181,11 @@ Remote jobs open to people in Canada.
 | **Appcom** | [Analyste d'affaires TI](https://appcom.bamboohr.com/careers/33)<br>**Canada** · listed in Longueuil |  | Dec 3 |
 | **Quanticate** | [Contract Principal/​Expert Medical Writer](https://apply.workable.com/quanticate/j/C8D3E72C99)<br>**North America or Europe** · 10+ years · Contract |  | Dec 3 |
 | **3P Learning** | [Account Manager - Maternity Leave](https://3p.bamboohr.com/careers/227)<br>**Canada** · listed in Alberta · Temporary |  | Dec 3 |
-| **Percona** | [Product Marketing Manager - MongoDB (Remote)](https://jobs.ashbyhq.com/percona/01fe8a03-ba07-4419-b8d5-42c3c74c0b4b)<br>**Anywhere** · 5+ years |  | Dec 3 |
 | **Hopper** | [Senior Technical Account Manager - Travel Supply](https://jobs.ashbyhq.com/hopper/0a28c6dd-a141-4f83-96f6-bb153087860b)<br>**Canada** · listed in Ontario · 3+ years | C$120K to C$170K | Dec 3 |
 | **OpenAI** | [Program Manager, Critical Harm Operations - Toronto](https://jobs.ashbyhq.com/openai/3c273445-0166-4d79-9a09-355629b43cc5)<br>**Canada** · listed in Ontario · 8+ years | C$170K to C$188K | Dec 3 |
 | **Dropbox** | [Finance Transfo­rmation Project Manager, Order to Cash](https://jobs.dropbox.com/listing/8386763?gh_jid=8386763)<br>**Canada** · 5+ years | C$102K to C$138K | Dec 3 |
 | **Verndale** | [VP, Revenue Operations](https://ats.rippling.com/verndale-llc/jobs/dbfd68b1-3048-48e7-b5de-8069fb52e029)<br>**Canada** · 10+ years |  | Dec 3 |
 | **Opswat** | [Director of Marketing - Storage Security](https://www.opswat.com/jobs/4760421005?gh_jid=4760421005)<br>**Americas** · 8+ years |  | Dec 3 |
-| **Percona** | [Product Marketing Manager, MySQL (Remote)](https://jobs.ashbyhq.com/percona/bd4ba8c4-0c13-4ac3-86c6-c4b502bf0a79)<br>**Anywhere** |  | Dec 3 |
 | **OpenAI** | [Device Safety & Risk Operations Fraud Specialist - Toronto](https://jobs.ashbyhq.com/openai/e3f811af-474c-45dd-8563-ba9877e78046)<br>**Canada** · listed in Ontario · 8+ years | C$170K to C$188K | Dec 3 |
 | **Dropbox** | [Finance Transfo­rmation Project Manager, FP&A, Record to Report & Internal Audit](https://jobs.dropbox.com/listing/8381093?gh_jid=8381093)<br>**Canada** · 8+ years | C$128K to C$174K | Dec 3 |
 | **Owner** | [Manager, Creator Partnerships & Influencer Growth](https://jobs.ashbyhq.com/owner/4c4db5f8-328a-4c59-a232-1db526ca78ea)<br>**US or Canada** · 4+ years | $130K to $155K | Dec 2 |
@@ -204,6 +202,7 @@ Remote jobs open to people in Canada.
 | **Wikimedia Foundation** | [Legal Fellow (Summer 2027)](https://boards.greenhouse.io/wikimedia/jobs/8430554)<br>**US, Canada, UK and 17 more** · Internship | $36 to $55 an hour | Dec 2 |
 | **Zen Educate** | [Customer Support Represe­ntative](https://jobs.lever.co/zeneducate/a53c510c-6f13-4950-90c4-8ecff4646afd)<br>**Canada** · listed in Nova Scotia | C$53K | Dec 2 |
 | **Crawford & Company** | [Property Desk Adjuster](https://fa-esau-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5852)<br>**Canada** · 3+ years | C$50K to C$76K | Dec 2 |
+| **Percona** | [Product Marketing Manager - MongoDB (Remote)](https://jobs.ashbyhq.com/percona/01fe8a03-ba07-4419-b8d5-42c3c74c0b4b)<br>**Anywhere** · 5+ years |  | Dec 3 |
 | **Input Global** | [PR Manager (Finance & Technology)](https://inputglobal.bamboohr.com/careers/53)<br>**Canada** · listed in Toronto · 2+ years · Contract |  | Dec 3 |
 | **Pellera Technologies** | [Managed Services Account Executive](https://jobs.dayforcehcm.com/en-US/converge/CANDIDATEPORTAL/jobs/3500)<br>**Canada** |  | Dec 3 |
 | **Syneos Health** | [Sponsor Dedicated Senior Medical Writer- Canada Remote Based](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/can-remote/sponsor-dedicated-senior-medical-writer--canada-remote-based_25114110)<br>**Canada** · 3+ years |  | Dec 2 |
@@ -231,14 +230,13 @@ Remote jobs open to people in Canada.
 | **Guru Studio** | [Layout Artist: 2D Comedy](https://gurustudio.bamboohr.com/careers/216)<br>**Canada** · listed in Toronto · Temporary | C$1,400 to C$1,500 a week | Dec 2 |
 | **Sailor Health** | [Health Services Enrollment Coordinator](https://jobs.ashbyhq.com/sailorhealth/7b6bc198-4fe6-42a2-b502-96b1dd8d87ed)<br>**Canada** | $40K to $50K | Dec 2 |
 | **Crawford & Company** | [Senior Casualty Adjuster](https://fa-esau-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5832)<br>**Canada** · listed in Ontario · 5+ years | C$80K to C$90K | Dec 2 |
+| **Percona** | [Product Marketing Manager, MySQL (Remote)](https://jobs.ashbyhq.com/percona/bd4ba8c4-0c13-4ac3-86c6-c4b502bf0a79)<br>**Anywhere** |  | Dec 3 |
 | **TydeCo** | [Sage Intacct Designer & Sales Solution Consultant](https://apply.workable.com/j/C9F8C3A102)<br>**US, Canada or South Africa** · 3+ years |  | Dec 2 |
 | **Syneos Health** | [Sr Director - Strategy & Delivery (Cell & Gene Therapy) - US/Canada](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/usa-remote/sr-director---strategy---delivery--cell---gene-therapy----us-canada_25115243)<br>**US or Canada** · up to 25% travel |  | Dec 2 |
 | **Input Global** | [Social Media Manager & Executive Ghostwriter (Finance & Digital Assets)](https://inputglobal.bamboohr.com/careers/52)<br>**Latin America, US or Canada** · 2+ years · Contract |  | Dec 2 |
-| **ChainGPT** | [Marketing Lead HeyBrain - North America](https://apply.workable.com/j/1B4419446B)<br>**US or Canada** |  | Dec 2 |
 | **Guru Studio** | [2D Background Artist: 2D Comedy](https://gurustudio.bamboohr.com/careers/217)<br>**Canada** · listed in Toronto · Temporary | C$1,400 to C$1,500 a week | Dec 2 |
 | **Sailor Health** | [Intake & Scheduling Coordinator - Healthcare](https://jobs.ashbyhq.com/sailorhealth/beeb4620-2764-4e4b-9431-87853d680882)<br>**Canada** | $40K to $50K | Dec 2 |
 | **Dropbox** | [Senior Program Manager, Talent Acquisition Strategy](https://jobs.dropbox.com/listing/8405840?gh_jid=8405840)<br>**Canada** · 10+ years | C$166K to C$225K | Dec 2 |
-| **ChainGPT** | [Marketing Lead HeyBrain - Americas](https://apply.workable.com/j/955FF45604)<br>**Canada, Argentina, Brazil and 3 more** |  | Dec 2 |
 | **Guru Studio** | [Rigging Artist: 2D Comedy](https://gurustudio.bamboohr.com/careers/214)<br>**Canada** · listed in Toronto · 2+ years · Temporary | C$1,450 to C$1,600 a week | Dec 2 |
 | **Sailor Health** | [Care Coordinator, Health Navigation](https://jobs.ashbyhq.com/sailorhealth/4aa096f4-af60-4d2b-b42b-395c0760618d)<br>**Canada** | $40K to $50K | Dec 2 |
 | **Guru Studio** | [2D Animator: 2D Comedy](https://gurustudio.bamboohr.com/careers/213)<br>**Canada** · listed in Toronto · 2+ years · Temporary | C$1,400 to C$1,550 a week | Dec 2 |

@@ -2,7 +2,7 @@
 
 # Companies hiring remotely now
 
-Every company with a remote tech job in this list, those with the most first. **2,647 companies** from the last 30 days.
+Every company with a remote tech job in this list, those with the most first. **2,642 companies** from the last 30 days.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -21,8 +21,8 @@ Every company with a remote tech job in this list, those with the most first. **
 | **Digital Forms**<br>28 jobs | [iOS Developer (Mid)](https://digitalforms.recruitee.com/o/ios-developer-mid)<br>Country not stated |
 | **Nvidia**<br>27 jobs | [Senior Infrast­ructure Engineer, Kubernetes Platform - EDA](https://nvidia.eightfold.ai/careers/job/893399656048)<br>US (California) |
 | **Coinbase**<br>25 jobs | [Staff Network Engineer - IT Ops Engineering](https://www.coinbase.com/careers/positions/8496999?gh_jid=8496999)<br>US |
-| **knowmad mood**<br>25 jobs | [AWS Cloud Operations Engineer (100% Remoto)](https://knowmadmood.teamtailor.com/jobs/8937553-aws-cloud-operations-engineer-100-remoto)<br>Spain |
 | **General Dynamics Information Technology**<br>24 jobs | [Software Developer Principal - Cloud Contact Center & AI Solutions](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/software-developer-principal---cloud-contact-center---ai-solutions_rq234316-1)<br>US |
+| **knowmad mood**<br>24 jobs | [AWS Cloud Operations Engineer (100% Remoto)](https://knowmadmood.teamtailor.com/jobs/8937553-aws-cloud-operations-engineer-100-remoto)<br>Spain |
 | **Infosys**<br>23 jobs | [Industry Principal SAP CLM & RE-FX consultant](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?jobid=2255824&PageType=JobDetails&partnerid=25633&siteid=5531)<br>US |
 | **Cisco**<br>21 jobs | [Technical Consulting Engineering Technical Leader (Remote) \| ThousandEyes](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/mexico-city-mexico/technical-consulting-engineering-technical-leader--remote----thousandeyes_2033395-1)<br>Mexico |
 | **Twilio**<br>21 jobs | [Software Engineer (L3)](https://jobs.twilio.com/careers/job/1099557675236)<br>US |
@@ -54,12 +54,12 @@ Every company with a remote tech job in this list, those with the most first. **
 | **Grafana Labs**<br>12 jobs | [Senior Solutions Engineer \| France \| Remote](https://boards.greenhouse.io/grafanalabs/jobs/6302324004)<br>France |
 | **Mirantis**<br>12 jobs | [Senior Product Manager - AI Infrast­ructure Management](https://jobs.smartrecruiters.com/Mirantis/744000168625777)<br>US |
 | **Miratech**<br>12 jobs | [Junior Amazon Connect Developer](https://jobs.smartrecruiters.com/Miratech1/744000169261074)<br>India |
-| **Snowflake**<br>12 jobs | [Senior Solution Engineer](https://jobs.ashbyhq.com/snowflake/a8d42eba-34cf-4188-a5fb-0d73ea1df2cf)<br>US (Colorado) |
 | **Xcelerate Solutions**<br>12 jobs | [Machine Learning Ops/Data Platform Engineer - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oeWhBfwM)<br>US |
 | **Cardinal Health**<br>11 jobs | [Analyst, Data Analytics](https://cardinalhealth.wd1.myworkdayjobs.com/ext/job/us-nationwide-field/analyst--data-analytics_20193068)<br>US |
 | **Keppri**<br>11 jobs | [Adminis­trador Técnico de Plataformas - Salesforce y Marketing Cloud (Remoto)(Exp en Banca) K1226](https://www.careers-page.com/keppri/job/V67R97R8)<br>Peru |
 | **Northrop Grumman**<br>11 jobs | [Senior Data Migration Analyst](https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/united-states-remote/senior-data-migration-analyst_r10263583)<br>US |
 | **ServiceTitan**<br>11 jobs | [Senior Staff Product Manager, Billing](https://jobs.ashbyhq.com/ServiceTitan/4a36ac10-a3c4-4d6d-a4c0-af1ccd4a0466)<br>US (New York) |
+| **Snowflake**<br>11 jobs | [Senior Solution Engineer](https://jobs.ashbyhq.com/snowflake/a8d42eba-34cf-4188-a5fb-0d73ea1df2cf)<br>US (Colorado) |
 | **Tailscale**<br>11 jobs | [Software Engineer, Infrast­ructure & Tooling](https://boards.greenhouse.io/tailscale/jobs/4766957005)<br>US |
 | **Thomson Reuters**<br>11 jobs | [Senior Product Manager, CRM & GTM Systems](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/united-kingdom-london/senior-product-manager--crm---gtm-systems_jreq206478-1)<br>Canada, UK, India and 1 more |
 | **Vultr**<br>11 jobs | [Strategic Accounts Storage Engineer](https://jobs.ashbyhq.com/Vultr/d2f35517-fa6d-473b-a52f-b017aa78a6ed)<br>US |
@@ -88,7 +88,6 @@ Every company with a remote tech job in this list, those with the most first. **
 | **SS&C Technologies**<br>9 jobs | [Senior Solution Engineer](https://ssctech.wd1.myworkdayjobs.com/ssctechnologies/job/remote---texas-us/senior-solution-engineer_r47804)<br>US (Texas or Florida) |
 | **VivSoft Technologies**<br>9 jobs | [Application Support Analyst (Tier 1)](https://vivsofttechnologiesfa.applytojob.com/apply/h2E1g2vo9d/Application-Support-Analyst-Tier-1)<br>US |
 | **Zallpy Digital**<br>9 jobs | [Senior Software Developer Progress OpenEdge](https://zallpy.inhire.app/vagas/af878e31-9279-4e36-8c39-8d6744d5e354/senior-software-developer-progress-openedge)<br>Country not stated |
-| **Alliant Insurance Services**<br>8 jobs | [Senior Security Engineer (Remote)](https://jobs.dayforcehcm.com/en-US/allianthcm/CANDIDATEPORTAL/jobs/45522)<br>US |
 | **Allwyn Corporation**<br>8 jobs | [Dynatrace Adminis­tration & Solution Architecture](https://jobs.ashbyhq.com/allwyn-corp/892b7820-24a9-4d83-baee-c19e99f75ffe)<br>US |
 | **Alpaca**<br>8 jobs | [Product Manager, Global Stocks (APAC)](https://boards.greenhouse.io/alpaca/jobs/6295605004)<br>Asia Pacific |
 | **Applaudo Studios**<br>8 jobs | [QA Functional Engineer](https://jobs.smartrecruiters.com/ApplaudoStudios/744000168896093)<br>El Salvador |
@@ -112,6 +111,7 @@ Every company with a remote tech job in this list, those with the most first. **
 | **VetsEZ**<br>8 jobs | [Applied AI Solution Architect (Remote Opportunity)](https://vetsez.breezy.hr/p/5772d31cee4a01-applied-ai-solution-architect-remote-opportunity)<br>US |
 | **vCluster**<br>8 jobs | [People Engineer (AI Engineer for HR)](https://jobs.ashbyhq.com/vClusterLabs/3e372ebf-b7d7-4bec-bf9c-3e77f049bbb0)<br>US |
 | **Allegheny Health Network**<br>7 jobs | [Senior Information Security Engineer - Secure SDLC](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/pa-working-at-home---pennsylvania/senior-information-security-engineer---secure-sdlc_j291251-1)<br>US |
+| **Alliant Insurance Services**<br>7 jobs | [Senior Security Engineer (Remote)](https://jobs.dayforcehcm.com/en-US/allianthcm/CANDIDATEPORTAL/jobs/45522)<br>US |
 | **Arctic Wolf**<br>7 jobs | [Incident Response Engagement Manager](https://arcticwolf.wd1.myworkdayjobs.com/external/job/remote-ireland/incident-response-engagement-manager_r26_1402)<br>Ireland |
 | **BeyondTrust**<br>7 jobs | [Sr Solutions Architect](https://boards.greenhouse.io/beyondtrust/jobs/8509745)<br>Country not stated |
 | **Bigcommerce**<br>7 jobs | [Senior Data Analyst](https://bigcommerce.wd12.myworkdayjobs.com/commerce/job/mexico---remote/senior-data-analyst_jr102933)<br>Mexico |
@@ -126,7 +126,6 @@ Every company with a remote tech job in this list, those with the most first. **
 | **JustMarkets**<br>7 jobs | [Group Engineering Manager](https://job-boards.eu.greenhouse.io/justmarkets/jobs/5082659101)<br>Europe |
 | **Lyncas**<br>7 jobs | [AI Builder Junior (Engenheiro de IA) - Remoto](https://lyncas.inhire.app/vagas/ca5c909e-a880-47bc-8344-e6b6c2d45fc9/ai-builder-junior-engenheiro-de-ia-remoto)<br>Brazil |
 | **MANTECH**<br>7 jobs | [Senior Data Platform Engineer](https://careers.mantech.com/en_US/careers/JobDetail/67718)<br>Country not stated |
-| **Motive**<br>7 jobs | [Manager, Solutions Engineering - Mid Market](https://boards.greenhouse.io/gomotive/jobs/8995727002)<br>US |
 | **Onebrief**<br>7 jobs | [Senior Manager, Data and Business Intelligence](https://jobs.ashbyhq.com/onebrief/df8d20ac-1825-4746-a61d-0536efe43e8e)<br>US |
 | **Oportun**<br>7 jobs | [Staff Software Engineer (R14423)](https://boards.greenhouse.io/oportun/jobs/4766685005)<br>Mexico |
 | **Potawatomi Federal Solutions**<br>7 jobs | [Site Reliability Engineer](https://phf.tbe.taleo.net/phf01/ats/careers/requisition.jsp?cws=37&org=PFS&rid=4457)<br>US |
@@ -151,6 +150,7 @@ Every company with a remote tech job in this list, those with the most first. **
 | **Innovecture**<br>6 jobs | [Senior Salesforce Platform Engineer](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d06a0eda09016a129a6f9e014a&id=8a78839fa2397dff01a25f04963f3b21)<br>India |
 | **Invoca**<br>6 jobs | [Senior Software Engineer I/II, Data Platform](https://careers.kula.ai/invoca/71652)<br>US |
 | **Life360**<br>6 jobs | [Senior Product Manager, Ads Platform](https://boards.greenhouse.io/life360/jobs/8989216002)<br>US or Canada |
+| **Motive**<br>6 jobs | [Manager, Solutions Engineering - Mid Market](https://boards.greenhouse.io/gomotive/jobs/8995727002)<br>US |
 | **Mozilla**<br>6 jobs | [Staff Product Manager - Firefox Enterprise](https://boards.greenhouse.io/mozilla/jobs/8502654)<br>UK |
 | **NICE Systems**<br>6 jobs | [AI Interactions Engineer, CX](https://boards.eu.greenhouse.io/nice/jobs/5082190101?gh_jid=5082190101)<br>US |
 | **NSS**<br>6 jobs | [Cloud Solution Architect](https://nssfed.catsone.com/careers/1396/jobs/16886052)<br>Country not stated |
@@ -161,7 +161,7 @@ Every company with a remote tech job in this list, those with the most first. **
 | **Presidio**<br>6 jobs | [Delivery Center Engineer](https://recruiting.ultipro.com/pre1019prsd/JobBoard/4c05f321-903e-43d5-a4c0-5d9dd55dc34d/OpportunityDetail?opportunityId=fde260f3-1ca0-4afb-8be9-22053aab86c6)<br>US |
 | **Robots and Pencils**<br>6 jobs | [Sr. AI Product Manager, Retail](https://boards.greenhouse.io/robotsandpencils/jobs/5519016008)<br>Colombia |
 | **Sembi**<br>6 jobs | [Senior AI Architect](https://sembi.applytojob.com/apply/EoV2OFxuQg/Senior-AI-Architect)<br>Country not stated |
-| **Shutterfly**<br>6 jobs | [Senior Principal Software Engineer](https://jobs.jobvite.com/shutterfly-fr/job/oDBsAfw0)<br>US (some states) |
+| **Shutterfly**<br>6 jobs | [Senior Security Operations Center Analyst I (2nd Shift)](https://jobs.jobvite.com/shutterfly-fr/job/o0jaBfwO)<br>US (some states) |
 | **Supabase**<br>6 jobs | [Senior Product Designer](https://jobs.ashbyhq.com/supabase/5fba74d3-460a-49e5-86cf-d566599bc631)<br>Anywhere |
 | **The Nielsen Company**<br>6 jobs | [Senior Product Manager, Gracenote Sports](https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017536336)<br>UK |
 | **Tripleseat**<br>6 jobs | [DevSecOps Engineer I](https://recruit.hirebridge.com/v3/application/AppLink.aspx?cid=7905&jid=613301)<br>US |
@@ -619,7 +619,6 @@ Every company with a remote tech job in this list, those with the most first. **
 | **Citizant**<br>2 jobs | [Senior Database / ETL Specialist (Fully Remote)](https://recruiting.paylocity.com/recruiting/jobs/Details/4758628/d53b156c-ccf3-4b1c-a468-d1755679aecd)<br>US |
 | **ClassDojo**<br>2 jobs | [Head of Analytics Engineering](https://jobs.ashbyhq.com/ClassDojo/a56caa1c-dc5d-4636-b4c6-2a02878c67e2)<br>US |
 | **ClassPass**<br>2 jobs | [Senior Product Manager, Growth](https://jobs.ashbyhq.com/ClassPass/edbc4a3a-fe10-408b-8e51-112ccee00b32)<br>US |
-| **Cloud Synapps**<br>2 jobs | [Azure DevOps Engineer](https://ats.rippling.com/cloud-synapps-inc/jobs/a8c4894d-a9ae-49a8-8304-5713dfe94e06)<br>US |
 | **CoSourcing Partners**<br>2 jobs | [AWS Full-Stack Developer - Secure File Transfer Rebuild (Java \| Serverless \| Modern UI)](https://cosourcingpartners.catsone.com/careers/8557/jobs/16880237)<br>Country not stated |
 | **Coalesce**<br>2 jobs | [VP of Engineering](https://jobs.ashbyhq.com/Coalesce/a0508a2f-ff99-437b-a872-490c78b77e22)<br>US |
 | **Code and Theory**<br>2 jobs | [Lead Engineer, Data Platform (US)](https://www.codeandtheory.com/careers/8988348002?gh_jid=8988348002)<br>US |
@@ -630,7 +629,7 @@ Every company with a remote tech job in this list, those with the most first. **
 | **Commence**<br>2 jobs | [Technical Business Analyst](https://recruiting.paylocity.com/recruiting/jobs/Details/4742329/9900928c-281f-44fc-acbb-7eefed2c4e24)<br>Country not stated |
 | **Community Tech Alliance**<br>2 jobs | [Cloud Engineer, FoT](https://cta.recruitee.com/o/cloud-engineer-fot)<br>US |
 | **CompQsoft**<br>2 jobs | [Citrix System Adminis­tration (Remote)](https://recruiting.paylocity.com/recruiting/jobs/Details/4739049/00e0b164-fd9f-4a58-a01b-68e6d7e33896)<br>US |
-| **Concord USA**<br>2 jobs | [Senior Software Engineer - Python](https://concordusa.applytojob.com/apply/1f7hVfBVO3/Senior-Software-Engineer-Python)<br>Colombia |
+| **Concord USA**<br>2 jobs | [Senior Software Engineer - Python](https://concordusa.applytojob.com/apply/1f7hVfBVO3/Senior-Software-Engineer-Python)<br>Latin America |
 | **Cone Health**<br>2 jobs | [Application Analyst Intermediate - Cadence](https://conehealth.wd12.myworkdayjobs.com/cone_health-careers/job/market-street---4411/application-analyst-intermediate---cadence_jr159132)<br>US |
 | **Contentstack**<br>2 jobs | [Sr. Product Manager](https://www.contentstack.com/company/careers/8235003003?gh_jid=8235003003)<br>US or UK (some time zones) |
 | **CopilotIQ**<br>2 jobs | [IT Engineer](https://copilotiq.com/careers?gh_jid=5327951007)<br>US |
@@ -740,7 +739,7 @@ Every company with a remote tech job in this list, those with the most first. **
 | **Inovalon**<br>2 jobs | [Product Manager (Care Management)](https://jobs.ashbyhq.com/Inovalon/d2cbcfc1-589b-48a1-b79b-cd1e7a8c58f0)<br>US |
 | **Insider One**<br>2 jobs | [Staff Software Engineer](https://jobs.lever.co/insiderone/3bebb2cd-4b22-4ac1-a75c-8cb640ee9d03)<br>Turkey |
 | **Insight Therapy Solutions**<br>2 jobs | [Full-Stack Developer (IN)](https://freeaccinsighttherapysolutions.zohorecruit.com/jobs/Careers/702024000008963161/Full-Stack-Developer-IN)<br>Country not stated |
-| **Inspectiv**<br>2 jobs | [Continuous Testing Security Consultant](https://jobs.ashbyhq.com/Inspectiv/2333386e-0183-4d95-a847-1933d8725499)<br>Bulgaria |
+| **Inspectiv**<br>2 jobs | [Continuous Testing Security Consultant](https://jobs.ashbyhq.com/Inspectiv/2333386e-0183-4d95-a847-1933d8725499)<br>US or Bulgaria |
 | **Inspira Financial**<br>2 jobs | [Conversation Design Specialist (Remote)](https://myjobs.adp.com/inspiracareers/cx/job-details?reqId=5001240103806)<br>US |
 | **Installation Made Easy, Inc.**<br>2 jobs | [Director of Information Security](https://apply.workable.com/j/5AADD66600)<br>US |
 | **Integris**<br>2 jobs | [Security Consultant](https://apply.clearcompany.com/integris?jobId=c569551f-ced7-ca69-b805-4ab0842a6a4a)<br>US |
@@ -868,7 +867,7 @@ Every company with a remote tech job in this list, those with the most first. **
 | **Rapid7**<br>2 jobs | [Senior Director, Software Engineering (US remote)](https://mymoose.wd1.myworkdayjobs.com/careers/job/us---ca---remote/senior-director--software-engineering--us-remote-_r12540)<br>US |
 | **Raya**<br>2 jobs | [Senior Backend Engineer, Core Engagement](https://jobs.lever.co/raya/c742b737-fe41-4fc5-a364-1d5c00b0a5a5)<br>US |
 | **Really Great Reading**<br>2 jobs | [Product Manager, Commercia­lization (Nova)](https://boards.greenhouse.io/reallygreatreading/jobs/4566941009)<br>US or Canada |
-| **Rebuy, Inc.**<br>2 jobs | [Information Security Manager (m/f/x)](https://rebuy.recruitee.com/o/information-security-manager-mfd)<br>Germany |
+| **Rebuy, Inc.**<br>2 jobs | [Information Security Manager (m/f/x)](https://rebuy.recruitee.com/o/information-security-manager-mfd)<br>Country not stated |
 | **Red Cell Partners**<br>2 jobs | [Head of Solutions Engineering](https://boards.greenhouse.io/redcellpartners/jobs/5331492007)<br>US |
 | **Redcare Pharmacy**<br>2 jobs | [Senior ERP Engineer - Microsoft Dynamics 365 Finance (m/f/d)](https://jobs.smartrecruiters.com/Redcare-Pharmacy/744000168489155)<br>Germany |
 | **Redox**<br>2 jobs | [Staff Security Engineer](https://jobs.lever.co/redoxengine/01cf09b5-fb5e-43af-8b92-8fa0988be800)<br>US |
@@ -1048,7 +1047,6 @@ Every company with a remote tech job in this list, those with the most first. **
 | **AF Group**<br>1 job | [Architect II](https://vizi.vizirecruiter.com/AF-Group-2793/429294/index.html)<br>Country not stated |
 | **AG1**<br>1 job | [Senior Data Analyst, Interna­tional](https://boards.greenhouse.io/ag1/jobs/5481839008)<br>Ireland |
 | **AI2CYBER**<br>1 job | [5G Embedded Software Engineer - External Consultant (B2B)](https://apply.workable.com/j/447E32588D)<br>Greece |
-| **ALS**<br>1 job | [ERP Integration Developer](https://alsglobal.wd103.myworkdayjobs.com/external/job/lisboa-portugal/erp-integration-developer_r11166)<br>Portugal |
 | **AM Pierce & Associates**<br>1 job | [Technical Lead/Chief Architect](https://ampierce.applicantpro.com/jobs/4300317)<br>US |
 | **AND Digital**<br>1 job | [Contract Finance Software Engineer/​Developer](https://apply.workable.com/j/C1CD4C8581)<br>UK |
 | **APV**<br>1 job | [Data Analytics - Human Resources](https://secure6.saashr.com/ta/6198131.careers?ShowJob=738602625)<br>US |
@@ -1132,7 +1130,7 @@ Every company with a remote tech job in this list, those with the most first. **
 | **ApexIT**<br>1 job | [SCM Oracle Cloud Architect and Enterprise Contracts Lead](https://boards.greenhouse.io/apexit/jobs/4540646009)<br>US |
 | **Apheris**<br>1 job | [Cloud Platform Engineer](https://apheris.jobs.personio.de/job/2949299)<br>Country not stated |
 | **Aplazo**<br>1 job | [Lead Engineer, Fullstack](https://jobs.ashbyhq.com/aplazo/6a70d585-0b7e-4973-9e9a-638affd27e3f)<br>Mexico |
-| **Apollo GraphQL**<br>1 job | [Staff Security Engineer](https://jobs.ashbyhq.com/apollo-graphql/ef31be52-3c71-46c2-bfad-1e900864dc1e)<br>Country not stated |
+| **Apollo GraphQL**<br>1 job | [Staff Security Engineer](https://jobs.ashbyhq.com/apollo-graphql/ef31be52-3c71-46c2-bfad-1e900864dc1e)<br>US or Canada (some time zones) |
 | **Apollo Information Systems**<br>1 job | [Senior Forensic (DFIR) Analyst](https://jobs.ashbyhq.com/apollo-information-systems/8bfa368f-87a6-439b-b986-7e5de3ebac35)<br>US |
 | **Apollo.io**<br>1 job | [Staff Data Scientist, Fraud](https://jobs.ashbyhq.com/apollo/f70d3dbf-9267-491a-99d7-291fea625ca1)<br>US or Canada |
 | **Appalachian Mountain Club**<br>1 job | [Product Manager](https://www.paycomonline.net/v4/ats/web.php/portal/BBCC05572F3551CD7692FCADEA3B8414/jobs/319345)<br>US |
@@ -1336,6 +1334,7 @@ Every company with a remote tech job in this list, those with the most first. **
 | **ClinChoice**<br>1 job | [Principal Statistical Programmer/​Analyst Consultant-Oncology (Remote)](https://job-boards.eu.greenhouse.io/clinchoice/jobs/5083357101)<br>US |
 | **Clinical Ink**<br>1 job | [Sr. Manager, Information Security](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826752b0003a0152d305414414ee&id=8a78839ea2397fdc01a2a3f1d77a5eed)<br>US |
 | **ClosedWon**<br>1 job | [VP Engineering (Full-time, Remote)](https://closedwon.freshteam.com/jobs/x_IRBNvXppxg/vp-engineering-full-time-remote)<br>Country not stated |
+| **Cloud Synapps**<br>1 job | [Azure DevOps Engineer](https://ats.rippling.com/cloud-synapps-inc/jobs/a8c4894d-a9ae-49a8-8304-5713dfe94e06)<br>US |
 | **Cloud5 Communi­cations**<br>1 job | [Service Delivery Engineer - HSIA](https://www.paycomonline.net/v4/ats/web.php/portal/60FF9CD7315450A9B1CA88F8F04FAE02/jobs/392521)<br>Country not stated |
 | **CloudRaft**<br>1 job | [Cloud Native Database Engineer](https://jobs.gem.com/cloudraft/am9icG9zdDqoc9k_A9PaO4QqSgXqMscl)<br>India |
 | **Clover Health**<br>1 job | [Senior Software Developer, Interope­rability](https://boards.greenhouse.io/cloverhealth/jobs/8466435)<br>Canada |
@@ -1762,7 +1761,6 @@ Every company with a remote tech job in this list, those with the most first. **
 | **Johnson & Johnson**<br>1 job | [Lead Technical Product Owner](https://jj.wd5.myworkdayjobs.com/jj/job/so-paulo-brazil/lead-technical-product-owner_r-117642-1)<br>Brazil |
 | **Join**<br>1 job | [Desenvo­lvedor Full Stack Java Pleno](https://jointecnologia.gupy.io/jobs/13041252)<br>Brazil |
 | **Joint Strategic Technologies**<br>1 job | [Oracle Developer](https://jstcorp.applicantpro.com/jobs/4321386)<br>US |
-| **Joko**<br>1 job | [Data Engineer (Senior /Staff level)](https://jobs.ashbyhq.com/joko/40c27ae8-4225-4656-99e9-c86fe05feb62)<br>France or Spain |
 | **Jump App**<br>1 job | [Sr. Product Manager](https://jobs.ashbyhq.com/jump-app/d6d07755-c7cf-4df5-a28f-391e4a5f677d)<br>US |
 | **Jupiter Medical Center**<br>1 job | [Epic Care Analyst Ambulatory - Remote](https://jupitermed.wd1.myworkdayjobs.com/external/job/jupiter-medical-center-inc/epic-care-analyst-ambulatory---remote_jr110926)<br>US |
 | **Juvare**<br>1 job | [Senior DevOps Engineer - Cloud & Data Platforms](https://boards.greenhouse.io/juvare/jobs/4761304005)<br>Country not stated |
@@ -2323,7 +2321,6 @@ Every company with a remote tech job in this list, those with the most first. **
 | **Sophos**<br>1 job | [Threat Intelligence Analyst](https://jobs.ashbyhq.com/sophos/26f7fb91-6b65-4a88-8679-fb4f2d45dd5b)<br>US |
 | **SouthEast Bank**<br>1 job | [Tableau Engineer (74808)](https://www.paycomonline.net/v4/ats/web.php/portal/FAF4CC9CE64AE0FFC7E5A8748EA026D0/jobs/560201)<br>US |
 | **Sparkhound**<br>1 job | [Endpoint Engineer - Tier 2](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4763192)<br>Country not stated |
-| **Sparteo**<br>1 job | [Senior Mobile SDK Engineer](https://sparteo.teamtailor.com/jobs/8824155-senior-mobile-sdk-engineer)<br>France |
 | **Spatial Front**<br>1 job | [Senior Full-Stack Software Engineer (Node.js)](https://recruiting.paylocity.com/recruiting/jobs/Details/4745747/ce35ef51-5752-4310-b3bc-cd8d405a1de1)<br>US |
 | **Spear AI**<br>1 job | [Data Engineer, Platform](https://jobs.ashbyhq.com/spear-ai/a1623f72-f162-474e-9eb2-9e7640c5a0ed)<br>US |
 | **Specright**<br>1 job | [Associate AI Product Manager](https://jobs.ashbyhq.com/specright/54122557-582a-438a-abe9-6408aab2debb)<br>Egypt |
@@ -2435,7 +2432,6 @@ Every company with a remote tech job in this list, those with the most first. **
 | **Topgolf**<br>1 job | [Infrast­ructure Engineer I](https://topgolf.wd501.myworkdayjobs.com/topgolfcareers/job/tg---remote/infrastructure-engineer-i_jr2023-23926)<br>US |
 | **Torrero**<br>1 job | [Senior Python Developer (Payments) - Remote](https://torrero.bamboohr.com/careers/436)<br>Serbia |
 | **Tort Experts**<br>1 job | [Data Analyst](https://ats.rippling.com/tort-experts/jobs/a8752191-b783-4e8d-8b74-d10562083c10)<br>Argentina |
-| **Tothemoon**<br>1 job | [DevSecOps Engineer](https://tothemoon.applytojob.com/apply/ZMTdhRzP0c/DevSecOps-Engineer)<br>Country not stated |
 | **Track Hospitality**<br>1 job | [Senior Product Manager](https://boards.greenhouse.io/trackhospitality/jobs/4555510009)<br>US |
 | **TradeCentric**<br>1 job | [Director of IT & AI Transfo­rmation](https://tradecentric.pinpointhq.com/en/postings/0b5947f1-9384-4fde-a7f2-095b46b66be6)<br>US |
 | **Traject**<br>1 job | [Product Manager](https://boards.greenhouse.io/asg/jobs/8970771002)<br>UK |
@@ -2551,7 +2547,6 @@ Every company with a remote tech job in this list, those with the most first. **
 | **WeMaintain**<br>1 job | [Senior Product Manager - Systems & Problem Solving - Europe Remote](https://www.wemaintain-jobs.com/jobs/8950731-senior-product-manager-systems-problem-solving-europe-remote)<br>Europe |
 | **Wealth Enhancement Group**<br>1 job | [Sr. Security Engineer](https://wealthenhancement.wd1.myworkdayjobs.com/weg_careers/job/remote/sr-security-engineer_r-102917)<br>US |
 | **Wealthsimple**<br>1 job | [Senior Software Developer, Family Products](https://jobs.ashbyhq.com/wealthsimple/8e3b93ba-4e96-47eb-8f88-d53bd1b1b225)<br>US or Canada |
-| **WebBeds**<br>1 job | [Senior Data Analyst](https://webtravelgroup.wd103.myworkdayjobs.com/webbeds_jobs/job/bulgaria/senior-data-analyst_jr00000413)<br>Bulgaria |
 | **WebCreek**<br>1 job | [Senior Customer Experience Research & Insights Analyst (NPS & Qualtrics)](https://www.careers-page.com/webcreek/job/4R793Y7V)<br>Latin America or US |
 | **WebIndia Inc.**<br>1 job | [Zoho Developer](https://webindiainc.zohorecruit.in/jobs/Careers/194361000003612092/Zoho-Developer)<br>Country not stated |
 | **Webflow**<br>1 job | [Senior Forward Deployed Engineer, Partners](https://jobs.ashbyhq.com/webflow/b9d5ffc3-6a7a-4c0e-8506-7548c7397a71)<br>US |
@@ -2604,7 +2599,7 @@ Every company with a remote tech job in this list, those with the most first. **
 | **Zoetis**<br>1 job | [Principal Scientist, Bioinfo­rmatics and Data Science](https://zoetis.wd5.myworkdayjobs.com/broadbean_external/job/us-mi-remote/principal-scientist--bioinformatics-and-data-science_jr00022410)<br>US (Michigan) |
 | **ZoomInfo Technologies**<br>1 job | [Senior Software Engineer](https://www.zoominfo.com/careers?gh_jid=8979156002)<br>Country not stated |
 | **Zywave**<br>1 job | [Senior Product Manager, New Products](https://secure4.saashr.com/ta/6165823.careers?ShowJob=1074023252)<br>US |
-| **aedifion GmbH**<br>1 job | [Senior Salesforce Developer (f/m/d)](https://aedifion.recruitee.com/o/senior-salesforce-developer-fmd-1)<br>Germany |
+| **aedifion GmbH**<br>1 job | [Senior Salesforce Developer (f/m/d)](https://aedifion.recruitee.com/o/senior-salesforce-developer-fmd-1)<br>Country not stated |
 | **anton**<br>1 job | [DevOps Engineer / System-Adminis­trator:​in (w/m/d)](https://anton.jobs.personio.de/job/2207898)<br>Germany |
 | **b.well**<br>1 job | [Application Security Lead](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d077592447017763c3f0f91146&id=8a7885a8a1f5f45301a23219b92b17fb)<br>Country not stated |
 | **bitformer GmbH**<br>1 job | [Senior Software Developer MS Dynamics 365 Business Central (m/w/d)](https://bitformer.factorialhr.de/job_posting/senior-software-developer-ms-dynamics-365-business-central-m-w-d-312966)<br>Country not stated |

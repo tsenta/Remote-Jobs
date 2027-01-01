@@ -4,7 +4,7 @@
 
 Even the low end of the pay in the posting is $100,000 a year or more. Other currencies are turned into dollars.
 
-**5,974 jobs** from the last 30 days, the 1,940 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 5.
+**5,972 jobs** from the last 30 days, the 1,940 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 2 of 5.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -941,8 +941,6 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **Boston Medical Center (BMC)** | [WellSense Compliance Officer](https://bmc.wd1.myworkdayjobs.com/bmc/job/remote/wellsense-compliance-officer_52998)<br>**US** · 8+ years | $153K to $222K | Dec 30 |
 | **Proliance Surgeons** | [Manager of Benefits and Leave of Absence](https://jobs.dayforcehcm.com/en-US/proliance/PROLIANCECAREERSITE/jobs/16530)<br>**US (Washington)** · listed in Seattle, WA · 5+ years | $125K to $145K | Dec 30 |
 | **DailyPay** | [Manager - Technical Engagement](https://jobs.ashbyhq.com/dailypay/b1508b65-7f34-47f5-bf97-06ccba65be44)<br>**US** · 5+ years | $114K to $180K | Dec 30 |
-| **Gartner** | [Client Executive, LE, GTS](https://gartner.wd5.myworkdayjobs.com/ext/job/remote---california/client-executive--le--gts_116967)<br>**US (California)** · 10+ years | $144K to $184K | Dec 30 |
-| **CrowdStrike** | [Sr. Analyst, Falcon Complete (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/sr-analyst--falcon-complete--remote-_r31531)<br>**US** | $125K to $180K | Dec 30 |
 | **Omnicell** | [Counsel II](https://omnicell.eightfold.ai/careers/job/1133917366157)<br>**US** · listed in Pittsburgh, PA · 5+ years | $160K to $180K | Dec 30 |
 | **CSAA Insurance Group** | [Senior Manager, Commercial Product Development and Innovation - Remote](https://aaaie.wd1.myworkdayjobs.com/csaacareers/job/arizona---home-teleworkers/senior-manager--commercial-product-development-and-innovation---remote_r8173)<br>**US** · 10+ years | $160K to $214K | Dec 30 |
 | **BeOne** | [Senior Director, Regulatory Affairs, CMC](https://beigene.wd5.myworkdayjobs.com/beigene/job/remote-us/senior-director-regulatory-affairs--cmc_r33421)<br>**US** · 12+ years | $211K to $281K | Dec 30 |
@@ -956,6 +954,8 @@ Even the low end of the pay in the posting is $100,000 a year or more. Other cur
 | **SHI Interna­tional** | [Manager - Security Advisors](https://shi.wd12.myworkdayjobs.com/shicareers/job/us---remote/manager---security-advisors_jr4234)<br>**US** | $150K to $200K | Dec 30 |
 | **Ledgebrook** | [Claims Training Manager](https://www.comeet.com/jobs/ledgebrook/D9.006/claims-training-manager/E9.771)<br>**US** · 7+ years | $120K to $180K | Dec 30 |
 | **Ledgebrook** | [Claims Audit Manager](https://www.comeet.com/jobs/ledgebrook/D9.006/claims-audit-manager/E9.770)<br>**US** · 7+ years | $120K to $180K | Dec 30 |
+| **Gartner** | [Client Executive, LE, GTS](https://gartner.wd5.myworkdayjobs.com/ext/job/remote---california/client-executive--le--gts_116967)<br>**US (California)** · 10+ years | $144K to $184K | Dec 30 |
+| **CrowdStrike** | [Sr. Analyst, Falcon Complete (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/sr-analyst--falcon-complete--remote-_r31531)<br>**US** | $125K to $180K | Dec 30 |
 | **VIATechnik** | [VDC Manager, M&P](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741638)<br>**US** · listed in Chicago, IL | $100K to $130K | Dec 29 |
 | **Cobalt Benefits Group** | [Healthcare TPA - Senior Director of Client Services](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761644)<br>**US** · listed in Hartford, CT · 10+ years | $125K to $175K | Dec 29 |
 | **The Trevor Project** | [Senior Director, TrevorSpace](https://jobs.lever.co/thetrevorproject/05a47345-3681-4cfd-8081-d6bfb338b5f9)<br>**US** · 10+ years | $135K to $170K | Dec 29 |

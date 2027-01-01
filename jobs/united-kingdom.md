@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the UK.
 
-**1,376 jobs** from the last 30 days, the 388 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 2.
+**1,380 jobs** from the last 30 days, the 389 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 1 of 2.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -27,7 +27,6 @@ Remote jobs open to people in the UK.
 | **ICS.AI** | [Associate AI Service Engineer](https://icsai.bamboohr.com/careers/158)<br>**UK** | £30K | Dec 29 |
 | **DTACT** | [Fullstack Data Engineer](https://jobs.ashbyhq.com/dtact/738ff1d0-3649-46f0-8cf8-aba506e79c4d)<br>**Americas or Europe** | €55K to €85K | Dec 29 |
 | **tem** | [Senior Security Analyst](https://jobs.ashbyhq.com/tem/4c643625-7ec6-4c22-ac37-c0a8ab27a854)<br>**UK** | £82K | Dec 29 |
-| **WeMaintain** | [Senior Product Manager - Systems & Problem Solving - Europe Remote](https://www.wemaintain-jobs.com/jobs/8950731-senior-product-manager-systems-problem-solving-europe-remote)<br>**Europe** | £60K to £85K | Dec 29 |
 | **Ruby Labs** | [Head of Product](https://jobs.ashbyhq.com/ruby-labs/6dbf6b18-8fe9-4bc0-a343-1ace1a6d259c)<br>**Anywhere (some time zones)** · 3+ years |  | Dec 29 |
 | **Upsun** | [Product Manager](https://platform.sh/company/careers/job?gh_jid=9001222002)<br>**UK, France, Germany and 1 more** |  | Dec 29 |
 | **Thomson Reuters** | [Senior Product Manager, CRM & GTM Systems](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/united-kingdom-london/senior-product-manager--crm---gtm-systems_jreq206478-1)<br>**Canada, UK, India and 1 more** · listed in London · 8+ years |  | Dec 29 |
@@ -36,13 +35,14 @@ Remote jobs open to people in the UK.
 | **BeyondTrust** | [VP, Solutions Engineering](https://boards.greenhouse.io/beyondtrust/jobs/8506162)<br>**UK** · 10+ years |  | Dec 29 |
 | **intive** | [Senior OpenShift Virtual­ization Engineer](https://intive.wd3.myworkdayjobs.com/intive/job/remote-united-kingdom/senior-openshift-virtualization-engineer_jr102036)<br>**UK** |  | Dec 29 |
 | **Boosta** | [Product Manager (Payments Infrast­ructure) \| FlintN](https://job-boards.eu.greenhouse.io/boosta/jobs/5087098101)<br>**Europe** |  | Dec 29 |
-| **Prolific** | [DevEx Engineering Manager](https://job-boards.eu.greenhouse.io/prolific/jobs/5089886101)<br>**UK** |  | Dec 29 |
 | **ICS.AI** | [AI Technical Transfo­rmation Lead](https://icsai.bamboohr.com/careers/157)<br>**UK** · 3+ years | £55K to £65K | Dec 29 |
 | **tem** | [Deputy Platform Architect](https://jobs.ashbyhq.com/tem/be80be71-a06b-494a-ab1d-1e74600d2f75)<br>**UK** | £132K | Dec 29 |
-| **Ruby Labs** | [Senior Backend Engineer](https://jobs.ashbyhq.com/ruby-labs/db6b25c2-5013-46cb-8d95-1adf3fee09c1)<br>**Anywhere (some time zones)** |  | Dec 29 |
 | **ICS.AI** | [AI Service Engineer](https://icsai.bamboohr.com/careers/156)<br>**UK** | £50K to £60K | Dec 29 |
+| **WeMaintain** | [Senior Product Manager - Systems & Problem Solving - Europe Remote](https://www.wemaintain-jobs.com/jobs/8950731-senior-product-manager-systems-problem-solving-europe-remote)<br>**Europe** | £60K to £85K | Dec 29 |
 | **Arctic Wolf** | [Incident Response Engagement Manager](https://arcticwolf.wd1.myworkdayjobs.com/external/job/remote-united-kingdom/incident-response-engagement-manager_r26_1398)<br>**UK** · 5+ years | £76K to £114K | Dec 28 |
 | **Affirm** | [Senior Product Manager](https://boards.greenhouse.io/affirm/jobs/8240896003)<br>**UK** | £120K to £168K | Dec 28 |
+| **Prolific** | [DevEx Engineering Manager](https://job-boards.eu.greenhouse.io/prolific/jobs/5089886101)<br>**UK** |  | Dec 29 |
+| **Ruby Labs** | [Senior Backend Engineer](https://jobs.ashbyhq.com/ruby-labs/db6b25c2-5013-46cb-8d95-1adf3fee09c1)<br>**Anywhere (some time zones)** |  | Dec 29 |
 | **CovertSwarm** | [Offensive Security Manager (Hive Leader) - UK / Europe](https://covertswarm.bamboohr.com/careers/106)<br>**Europe** |  | Dec 28 |
 | **GR8 Tech** | [Middle QA Engineer (with Payment/​Fintech experience)](https://jobs.ashbyhq.com/GR8-TECH/7ab402f2-d7ce-4d2e-a5fa-be920dd5723a)<br>**Europe** · 3+ years |  | Dec 28 |
 | **CommandLink** | [Principal Software Engineer](https://ats.rippling.com/commandlink/jobs/610b56ad-54ea-444b-ac3c-140f106226ff)<br>**UK** |  | Dec 28 |
@@ -51,13 +51,12 @@ Remote jobs open to people in the UK.
 | **Langchain** | [Senior Software Engineer, Database Query Performance (SmithDB)](https://jobs.ashbyhq.com/langchain/f7ac2b20-e069-420c-89a3-3e17efe1483b)<br>**Europe** |  | Dec 27 |
 | **Ruby Labs** | [Senior Data Analyst](https://jobs.ashbyhq.com/ruby-labs/9c8fd615-955e-4fe5-b21e-b1afbbf84d6a)<br>**Anywhere (some time zones)** · 3+ years |  | Dec 25 |
 | **Atos** | [Industry Chief Technology Officer](https://jobs.atos.net/job/Remote-Home-Industry-Chief-Technology-Officer/1469274733)<br>**UK** |  | Dec 24 |
-| **Yopeso** | [SAP Finance Consultant - General Ledger & Process Automation](https://careers.yopeso.com/o/sap-finance-consultant-general-ledger-process-automation)<br>**Europe** · Contract |  | Dec 24 |
-| **Yopeso** | [SAP Finance Consultant - General Ledger & Process Automation \| UK](https://careers.yopeso.com/o/sap-finance-consultant-general-ledger-process-automation-uk)<br>**UK** · Contract |  | Dec 24 |
 | **Model N** | [Sr. Product Manager](https://jobs.lever.co/modeln/e2ba36cb-670b-48cf-95ab-4b4a32e1d4a3)<br>**Europe** · 6+ years | $122K to $160K | Dec 23 |
 | **Censys** | [Security Researcher - Rapid Response](https://boards.greenhouse.io/censys/jobs/8999326002)<br>**EMEA** | $95K to $150K | Dec 23 |
 | **360Dialog** | [Senior AI-Native Engineer \| Remote](https://apply.workable.com/j/625EEA839D)<br>**Anywhere** · Contract | €4,000 to €10K a month | Dec 23 |
 | **Harris Computer** | [Technical Product Owner](https://harriscomputer.wd3.myworkdayjobs.com/1/job/remote---uk/technical-product-owner_r0475541)<br>**UK** | £60K to £70K | Dec 23 |
 | **MillTech** | [Front End Engineer](https://milltech.bamboohr.com/careers/199)<br>**UK, Hungary, Italy and 3 more** | £50K to £65K | Dec 23 |
+| **Yopeso** | [SAP Finance Consultant - General Ledger & Process Automation](https://careers.yopeso.com/o/sap-finance-consultant-general-ledger-process-automation)<br>**Europe** · Contract |  | Dec 24 |
 | **Overstory** | [Senior Software Engineer](https://jobs.ashbyhq.com/overstory/a001fbdb-0ca9-4735-8e31-c1410f200c17)<br>**US, Canada, UK and 7 more (some time zones)** |  | Dec 23 |
 | **Tailscale** | [Senior Solutions Engineer, Enterprise](https://boards.greenhouse.io/tailscale/jobs/4766955005)<br>**UK** · 5+ years |  | Dec 23 |
 | **Analogue Insight** | [Custom Standard Cells Design Engineer (Senior Staff/​Principal/​Senior Principal)](https://analogueinsight.careers.hibob.com/jobs/40d35149-ad90-4c21-b000-905cb7828942)<br>**UK** · 10+ years |  | Dec 23 |
@@ -73,6 +72,7 @@ Remote jobs open to people in the UK.
 | **M-KOPA** | [Senior Backend Engineer III (.NET)](https://jobs.ashbyhq.com/M-KOPA/4550111b-d86e-4e6a-bce2-4d0929c34cdc)<br>**UK, Spain, Netherlands and 2 more** · listed in London |  | Dec 23 |
 | **Zenzero** | [Cloud Operations Engineer: Azure (3rd Line)](https://zenzero.careers.hibob.com/jobs/ac5e14e3-f8ed-4bcb-bb9b-7cb6c934a183)<br>**UK** |  | Dec 23 |
 | **MillTech** | [Senior Full Stack Engineer](https://milltech.bamboohr.com/careers/196)<br>**UK, Hungary, Italy and 3 more** | £80K to £100K | Dec 23 |
+| **Yopeso** | [SAP Finance Consultant - General Ledger & Process Automation \| UK](https://careers.yopeso.com/o/sap-finance-consultant-general-ledger-process-automation-uk)<br>**UK** · Contract |  | Dec 24 |
 | **Mimica** | [Senior/Lead AI Engineer - Remote (LATAM)](https://jobs.ashbyhq.com/mimica/19b0334a-0d1d-4ca6-83c2-031ffd2b8905)<br>**Europe or Americas (some time zones)** |  | Dec 23 |
 | **GitLab** | [Engineering Manager, Trigger and Catalogue](https://boards.greenhouse.io/gitlab/jobs/8976312002)<br>**UK** |  | Dec 23 |
 | **M-KOPA** | [Senior Backend Engineer II (.NET)](https://jobs.ashbyhq.com/M-KOPA/ccbafd70-ddbd-4edf-92da-21599d09ae31)<br>**UK, Spain, Netherlands and 2 more** · listed in London |  | Dec 23 |
@@ -130,10 +130,10 @@ Remote jobs open to people in the UK.
 | **Kleos** | [Information Security Lead](https://careers.kleos.io/jobs/8918875-information-security-lead)<br>**UK (some time zones)** · listed in London · 10+ years |  | Dec 21 |
 | **Mimica** | [Senior/Lead Python Engineer - Remote (LATAM)](https://jobs.ashbyhq.com/mimica/25479acf-84a1-477b-9bf9-13d6974755dc)<br>**Europe or Americas (some time zones)** · 8+ years |  | Dec 21 |
 | **KOPE AI** | [Lead Software Engineer](https://apply.workable.com/j/EB08F58718)<br>**UK** |  | Dec 21 |
-| **GitLab** | [Staff Backend Engineer (Go), Application Lifecycle](https://boards.greenhouse.io/gitlab/jobs/8982684002)<br>**UK** |  | Dec 21 |
 | **Mimica** | [Senior/Lead Python Engineer - Remote (UK)](https://jobs.ashbyhq.com/mimica/9fb373af-fcb0-42f0-8803-83fbf7bb961b)<br>**Europe or Americas (some time zones)** · 8+ years |  | Dec 21 |
 | **KOPE AI** | [Software Engineer - Computa­tional](https://apply.workable.com/j/B8C9A1F0A9)<br>**UK** |  | Dec 21 |
 | **KOPE AI** | [Product Manager](https://apply.workable.com/j/5F201DCE74)<br>**UK** · 5+ years |  | Dec 21 |
+| **GitLab** | [Staff Backend Engineer (Go), Application Lifecycle](https://boards.greenhouse.io/gitlab/jobs/8982684002)<br>**UK** |  | Dec 21 |
 | **Sport Alliance** | [Senior Backend Software Engineer - Stripe POS Integration (m/f/d)](https://jobs.eu.lever.co/sportalliance/647cccac-f116-4594-9a37-f8e40cab1063)<br>**UK** · Contract |  | Dec 21 |
 | **Cirata** | [Product Management Director](https://cirata.applytojob.com/apply/Ra8jcZFhzk/Product-Management-Director)<br>**UK** · 10+ years |  | Dec 21 |
 | **ATPCO** | [Test Engineer](https://atpco.wd503.myworkdayjobs.com/careers/job/london-main-office/test-engineer_r-00033)<br>**UK** · listed in London |  | Dec 20 |
@@ -177,16 +177,17 @@ Remote jobs open to people in the UK.
 | **JustMarkets** | [Group Engineering Manager](https://job-boards.eu.greenhouse.io/justmarkets/jobs/5082659101)<br>**Europe** · 7+ years |  | Dec 17 |
 | **Autodesk** | [Principal Software Engineer](https://autodesk.eightfold.ai/careers/job/1443155100232)<br>**UK** · 8+ years |  | Dec 17 |
 | **IRIS Software Group** | [Engineering Lead - Accountancy](https://jobs.ashbyhq.com/irissoftwaregroup/80979f39-e3cd-40df-8a34-be92d82ed20b)<br>**UK** · 6+ years |  | Dec 17 |
-| **Nasstar** | [Senior Applied AI Engineer](https://nasstar.pinpointhq.com/en/postings/cbc47dcd-c343-401b-89f7-e374ebd358fa)<br>**UK** |  | Dec 17 |
-| **Cognizant** | [Workday Financials Principal Consultant](https://collaborative.wd1.myworkdayjobs.com/collaborative_solutions/job/gbr---united-kingdom---remote/workday-financials-principal-consultant_jr-17494)<br>**UK** · 5+ years |  | Dec 17 |
 | **GitLab** | [Senior Backend Engineer (Python), AI Platform: AI Model Services](https://boards.greenhouse.io/gitlab/jobs/8988355002)<br>**UK or Poland** | PLN 272K to PLN 408K | Dec 17 |
 | **Wire IT** | [Network Deployment & Integration Engineer](https://www.careers-page.com/wire-it/job/93V8Y9Y6)<br>**Europe** · 3+ years |  | Dec 17 |
 | **Arrow Electronics** | [Global Google Cloud Product Manager](https://arrow.wd1.myworkdayjobs.com/ac/job/uk-united-kingdom---remote/global-google-cloud-product-manager_r249987)<br>**UK** |  | Dec 17 |
 | **Pencil** | [Senior Product Designer (Dashboards & Insights) - Remote - EMEA](https://jobs.ashbyhq.com/pencil/0d65fbd2-9be8-4bb6-b5cd-a80134b6d299)<br>**EMEA** |  | Dec 17 |
 | **Nucleus Group** | [Senior AI Developer](https://nucleusfinancial.careers.hibob.com/jobs/af1d09a5-43dc-4bf3-9f37-65fe9dfa4e67)<br>**UK** |  | Dec 17 |
 | **Wire IT** | [Connectivity & Network Engineer](https://www.careers-page.com/wire-it/job/Y679YYV5)<br>**Europe** |  | Dec 17 |
+| **Wire IT** | [System Integration Specialist / Solution Engineer](https://www.careers-page.com/wire-it/job/V6795WV8)<br>**Europe** · 3+ years |  | Dec 17 |
 | **Jane Software** | [Senior Cloud Security Engineer](https://jobs.ashbyhq.com/jane/e4bb611d-fdc0-4e42-bad5-de876cdeab89)<br>**US, Canada or UK** | C$128K to C$200K | Dec 16 |
 | **Darogan** | [Graduate QA Engineer](https://darogantalent.zohorecruit.eu/jobs/Careers/67439000004968044/Graduate-QA-Engineer)<br>**UK** · listed in Bangor | £29K | Dec 16 |
+| **Nasstar** | [Senior Applied AI Engineer](https://nasstar.pinpointhq.com/en/postings/cbc47dcd-c343-401b-89f7-e374ebd358fa)<br>**UK** |  | Dec 17 |
+| **Cognizant** | [Workday Financials Principal Consultant](https://collaborative.wd1.myworkdayjobs.com/collaborative_solutions/job/gbr---united-kingdom---remote/workday-financials-principal-consultant_jr-17494)<br>**UK** · 5+ years |  | Dec 17 |
 | **CoinMar­ketCap** | [Smart Contracts & Backend Engineer - Atlas](https://jobs.lever.co/coinmarketcap/410c3285-0f31-4667-8544-932dd51ebc8b)<br>**Anywhere** · 3+ years |  | Dec 16 |
 | **Rithum** | [Senior Strategy and Insights Analyst - B2B SaaS](https://boards.greenhouse.io/rithumliboard/jobs/8497301)<br>**UK** · 3+ years |  | Dec 16 |
 | **Picarro** | [Senior Solutions Architect - Oil & Gas and Chemicals](https://www.picarro.com/company/careers/job-openings/apply?gh_jid=5513304008)<br>**Europe** · up to 30% travel · 10+ years |  | Dec 16 |
@@ -201,12 +202,12 @@ Remote jobs open to people in the UK.
 | **Mimica** | [Lead/Staff Product Designer](https://jobs.ashbyhq.com/mimica/28f7e977-bce1-4d1e-9cf4-0501a24417dd)<br>**Europe or Americas (some time zones)** · 6+ years |  | Dec 16 |
 | **M-KOPA** | [Product Security Lead](https://jobs.ashbyhq.com/M-KOPA/9d8a87b2-2bad-4e48-9796-efbe6e8c7db7)<br>**UK, Spain, Netherlands and 2 more (some time zones)** · listed in London · 8+ years |  | Dec 16 |
 | **Rocket Software** | [Director, Product Management](https://rocket.wd5.myworkdayjobs.com/rocket_careers/job/united-kingdom-remote/director--product-management_r2026-6819)<br>**UK** · 8+ years |  | Dec 16 |
-| **Phoenix Software Limited** | [Cloud Support Engineer](https://apply.workable.com/j/7BE76B900C)<br>**UK** |  | Dec 16 |
 | **Nucleus Group** | [Senior Manager of AI Engineering](https://nucleusfinancial.careers.hibob.com/jobs/ab01f769-c503-4e5a-8729-db419753dcdd)<br>**UK** |  | Dec 16 |
 | **M-KOPA** | [Lead Security Engineer](https://jobs.ashbyhq.com/M-KOPA/0eeee9fc-9f67-4840-a8a7-7d08838c45bc)<br>**UK, Spain, Portugal and 1 more (some time zones)** · listed in London · 8+ years |  | Dec 16 |
 | **Jane Software** | [Group Product Manager - Insurance](https://jobs.ashbyhq.com/jane/49ae2709-d954-4ef5-94db-8b8397632eb4)<br>**US, Canada or UK** · 5+ years | C$146K to C$229K | Dec 15 |
 | **Contentstack** | [Sr. Product Manager](https://www.contentstack.com/company/careers/8235003003?gh_jid=8235003003)<br>**US or UK (some time zones)** · 8+ years | $170K to $190K | Dec 15 |
 | **DTACT** | [Software Engineer, Rust & Go](https://jobs.ashbyhq.com/dtact/4599bf31-3ed8-43a9-a528-6523f1eac7a3)<br>**UK, Netherlands, Chile and 7 more** | €57K | Dec 15 |
+| **Phoenix Software Limited** | [Cloud Support Engineer](https://apply.workable.com/j/7BE76B900C)<br>**UK** |  | Dec 16 |
 | **Trust Wallet** | [Senior Data Engineer](https://jobs.ashbyhq.com/trust-wallet/aec7dcb2-241d-4e76-a876-a45db14a1851)<br>**Anywhere** · 3+ years |  | Dec 16 |
 | **Rimini Street** | [Sr. Solution Engineer, AMS](https://riministreet.wd1.myworkdayjobs.com/riministreet/job/remote-united-kingdom/sr-solution-engineer--ams_r-102557)<br>**UK** · 15+ years |  | Dec 15 |
 | **GitLab** | [Senior Product Manager, Authent­ication](https://boards.greenhouse.io/gitlab/jobs/8987324002)<br>**UK** |  | Dec 15 |
@@ -219,7 +220,6 @@ Remote jobs open to people in the UK.
 | **Sanity** | [Senior Growth Engineer, Acquisitions](https://jobs.ashbyhq.com/sanity/84b6f857-f733-443a-8306-748d4652ba2f)<br>**Europe** |  | Dec 15 |
 | **Cimpress** | [Lead AI Engineer, Platform Engineering, UK- Remote](https://jobs.vista.com/Vista/job/London-Lead-AI-Engineer%2C-Platform-Engineering%2C-UK-Remote-ECR4R-1-BR/1458775700)<br>**UK** · listed in London |  | Dec 15 |
 | **AeroVect** | [Staff Software Engineer, Localization](https://jobs.ashbyhq.com/AeroVect/edde2784-8b0b-44cc-b6e4-d96421c819e2)<br>**US, Canada, UK and 2 more** · 8+ years |  | Dec 15 |
-| **Phoenix Software Limited** | [Cloud Services Analyst](https://apply.workable.com/j/F07FB09559)<br>**UK** |  | Dec 15 |
 | **CoW DAO** | [Junior Software/​Data Engineer](https://jobs.ashbyhq.com/cow-dao/c4e8320d-9032-4777-84d5-95abc29f8ad8)<br>**Europe** |  | Dec 15 |
 | **Topdeck Travel** | [Product Manager - Cycling & Adventure Travel (Grasshopper Adventures)](https://topdecktravel.applytojob.com/apply/r42z1DH16R/Product-Manager-Grasshopper-Adventures)<br>**Anywhere** · 3+ years · Temporary |  | Dec 15 |
 | **refurbed** | [(Senior) Product Manager - Platform & Risk (f/m/x) - remote](https://www.refurbed.de/jobs?gh_jid=5079341101)<br>**Europe** · 5+ years |  | Dec 15 |
@@ -234,12 +234,13 @@ Remote jobs open to people in the UK.
 | **Sysdig** | [Senior Infrast­ructure Engineer](https://jobs.lever.co/sysdig/76a2d621-e8aa-443f-965d-aef6af4d48a5)<br>**Anywhere** · 5+ years |  | Dec 15 |
 | **Grafana Labs** | [Senior Solutions Engineer \| UK \| Remote](https://boards.greenhouse.io/grafanalabs/jobs/6292935004)<br>**UK** · 5+ years |  | Dec 15 |
 | **GR8 Tech** | [Lead/Senior Quantitative Analyst/ Sports Betting Mathema­tician](https://jobs.ashbyhq.com/GR8-TECH/8722efe2-ed9a-4508-84b6-f7ce665595c6)<br>**Europe** · 5+ years |  | Dec 15 |
-| **Nasstar** | [Data Engineer](https://nasstar.pinpointhq.com/en/postings/160cfaf1-e481-495d-a451-6b7c9a2872ed)<br>**UK** |  | Dec 15 |
+| **Phoenix Software Limited** | [Cloud Services Analyst](https://apply.workable.com/j/F07FB09559)<br>**UK** |  | Dec 15 |
 | **GR8 Tech** | [Java Tech Lead](https://jobs.ashbyhq.com/GR8-TECH/18591f85-2536-41e8-abd1-24cbc3f6377b)<br>**Europe** · 7+ years |  | Dec 15 |
 | **Mozilla** | [Senior Software Engineer, DOM LWS](https://boards.greenhouse.io/mozilla/jobs/8468972)<br>**UK** · 4+ years | £66K to £87K | Dec 14 |
 | **Arbor Education** | [Principal Product Manager (Maternity Cover)](https://apply.workable.com/j/1FCBE27071)<br>**UK** · Temporary | £100K | Dec 14 |
 | **Lockwood Publishing** | [Lead Data Engineer](https://apply.workable.com/j/F3F2151624)<br>**UK** | £85K to £100K | Dec 14 |
 | **GiveDirectly** | [Senior Technical Program Manager, Emergency Cash \[Limited-term Maternity Cover\]](https://boards.greenhouse.io/givedirectly/jobs/4764226005)<br>**US, UK or Kenya** · 5+ years · Temporary | $121K | Dec 14 |
+| **Nasstar** | [Data Engineer](https://nasstar.pinpointhq.com/en/postings/160cfaf1-e481-495d-a451-6b7c9a2872ed)<br>**UK** |  | Dec 15 |
 | **DeepJudge** | [Product Manager - In-House Legal](https://jobs.ashbyhq.com/deepjudge/ae97a494-0b42-45e5-a0e2-b2990b7770b1)<br>**UK** · listed in London |  | Dec 15 |
 | **Runware** | [Product Lead - LLM Inference](https://apply.workable.com/j/48D193A991)<br>**UK** |  | Dec 15 |
 | **Red Hat** | [Senior Solution Architect](https://redhat.wd5.myworkdayjobs.com/jobs/job/remote-uk/senior-solution-architect_r-060203-1)<br>**UK** |  | Dec 14 |
@@ -274,10 +275,10 @@ Remote jobs open to people in the UK.
 | **IRIS Software Group** | [Principal Engineer](https://jobs.ashbyhq.com/irissoftwaregroup/c9c71380-8bfe-42d2-b2f5-b6bbe2fa864f)<br>**UK** |  | Dec 11 |
 | **Synthlane Technologies Private Limited** | [Agentic AI Lead (Architect)](https://synthlane.zohorecruit.in/jobs/Careers/193311000001981033/Agentic-AI-Lead-Architect)<br>**EMEA or Asia Pacific** · Contract |  | Dec 11 |
 | **NEAR AI** | [Senior Site Reliability Engineer](https://job-boards.eu.greenhouse.io/nearai/jobs/5075555101)<br>**Europe (some time zones)** |  | Dec 11 |
-| **Vodafone** | [Vodafon­eThree - Senior Manager, Managed Engineering Services](https://career5.successfactors.eu/career?career_job_req_id=290338&career_ns=job_listing&company=vodafoneprP&rcm_site_locale=en_GB)<br>**UK** |  | Dec 11 |
 | **Nebius** | [Senior Software Engineer (AI Tooling Platform)](https://careers.nebius.com/?gh_jid=5076472101)<br>**Europe** · 5+ years |  | Dec 11 |
 | **Nebius** | [Senior Software Engineer (Internal Developer Platform team)](https://careers.nebius.com/?gh_jid=5076067101)<br>**Europe** · 5+ years |  | Dec 11 |
 | **Affirm** | [Staff Machine Learning Engineer (Credit Interna­tional ML)](https://boards.greenhouse.io/affirm/jobs/8231491003)<br>**UK** · 8+ years | £142K to £190K | Dec 10 |
+| **Vodafone** | [Vodafon­eThree - Senior Manager, Managed Engineering Services](https://career5.successfactors.eu/career?career_job_req_id=290338&career_ns=job_listing&company=vodafoneprP&rcm_site_locale=en_GB)<br>**UK** |  | Dec 11 |
 | **Sitecore** | [Senior Solution Engineer - DACH](https://jobs.ashbyhq.com/sitecore/579f2179-4c87-4d09-b7d9-bbd188691cdf)<br>**UK or Switzerland** |  | Dec 11 |
 | **GitLab** | [Senior Backend Engineer, GitLab Orbit](https://boards.greenhouse.io/gitlab/jobs/8974592002)<br>**UK** |  | Dec 10 |
 | **Lattice Semicon­ductor** | [Principal Software Development Engineer](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/united-kingdom---remote/principal-software-development-engineer_r-103788)<br>**UK** · 5+ years |  | Dec 10 |
@@ -332,12 +333,12 @@ Remote jobs open to people in the UK.
 | **Moreton Capital Partners** | [Quantitative Researcher / Signal Generator - Alpha Signal Program](https://apply.workable.com/j/14774D84EC)<br>**US, Canada, UK and 2 more** |  | Dec 8 |
 | **Cisco** | [Software Engineer Technical Lead, Load Balancing and Gateway Networking - Isovalent](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/zurich-switzerland/software-engineer-technical-lead--load-balancing-and-gateway-networking---isovalent-_2031034)<br>**UK, Switzerland, Belgium and 16 more** · listed in Brussels and 16 more · 5+ years |  | Dec 8 |
 | **Rwazi, Inc.** | [Forward Deployed Engineer](https://jobs.ashbyhq.com/rwazi/222f784d-85a6-42ef-b3cc-da9d4b7ff991)<br>**Anywhere** · 3+ years |  | Dec 8 |
-| **CrowdStrike** | [Platform Architect - SIEM, Observa­bility & Security Operations](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/united-kingdom---remote/platform-architect---siem--observability---security-operations_r31174)<br>**UK** · 8+ years |  | Dec 8 |
 | **Veriforce** | [Technical Business Analyst](https://alcumus.pinpointhq.com/en/postings/7b22b8f9-457a-4477-b489-6810ba6c8dd6)<br>**UK** |  | Dec 8 |
 | **GitLab** | [Intermediate Backend Engineer](https://boards.greenhouse.io/gitlab/jobs/8955470002)<br>**UK** |  | Dec 8 |
 | **Tailscale** | [GTM Engineer](https://boards.greenhouse.io/tailscale/jobs/4761528005)<br>**UK** | £113K to £141K | Dec 7 |
 | **EY** | [SAP Alliance Deal Architect - Director](https://career5.successfactors.eu/career?career_job_req_id=1767731&career_ns=job_listing&company=EYHRISPRD1&rcm_site_locale=en_US)<br>**US or UK** · listed in Chicago, IL and 78 more · 12+ years | $308K to $677K | Dec 7 |
 | **Sano Genetics** | [Solutions Engineer](https://sanogenetics-1700496574.teamtailor.com/jobs/8851040-solutions-engineer)<br>**UK** · listed in London | £50K to £55K | Dec 7 |
+| **CrowdStrike** | [Platform Architect - SIEM, Observa­bility & Security Operations](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/united-kingdom---remote/platform-architect---siem--observability---security-operations_r31174)<br>**UK** · 8+ years |  | Dec 8 |
 | **Smartcat** | [AI First Developer](https://www.smartcat.com/career?gh_jid=6280851004)<br>**Europe** |  | Dec 7 |
 | **Datasite** | [Growth Product Manager (maternity cover) - Sherpany](https://datasite.wd1.myworkdayjobs.com/datasite/job/pol---poland-work-from-home/growth-product-manager--maternity-cover----sherpany_r36523)<br>**UK, Poland, Portugal and 1 more** · listed in London · Temporary |  | Dec 7 |
 | **Qorelo** | [SAP Senior Consultant/​Manager (f/m/d)](https://jobs.ashbyhq.com/qorelo/75a70ab6-f430-4817-b038-0c9213583281)<br>**UK** · 4+ years · Temporary |  | Dec 7 |
@@ -414,13 +415,12 @@ Remote jobs open to people in the UK.
 | **Global Knowledge** | [Group Financial Controller](https://ats.rippling.com/global-knowledge/jobs/c4815697-292c-48e0-abb5-fcb6403501db)<br>**UK** |  | Dec 31 |
 | **Astreya** | [Contracts Adminis­trator IV](https://astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities/job/remote-united-kingdom/contracts-administrator-iv_r0019168)<br>**UK** · 8+ years |  | Dec 31 |
 | **PTC** | [Principal Regional Enablement Lead Sales](https://ptc.wd1.myworkdayjobs.com/ptc/job/remote-united-kingdom/principal-regional-enablement-lead-sales_jr113416)<br>**UK** · 8+ years |  | Dec 31 |
-| **Medefer** | [Specialist Registrar Rheumatology. Remote working opportunity!](https://medefer.teamtailor.com/jobs/8957032-specialist-registrar-rheumatology-remote-working-opportunity)<br>**UK** · 1+ years |  | Dec 31 |
 | **tem** | [GM - Buy Side](https://jobs.ashbyhq.com/tem/ab2a7f41-aab9-4124-8a3e-04b5be872d58)<br>**UK** |  | Dec 31 |
 | **The Flex** | [Head of Growth](https://jobs.ashbyhq.com/The-Flex/8ae0e7b2-6b8a-46e0-8db1-af5bf596af24)<br>**US, Canada, UK and 115 more** · listed in London |  | Dec 31 |
 | **The Flex** | [Growth Marketing Manager](https://jobs.ashbyhq.com/The-Flex/6b943b88-9263-49cf-8cc2-d65091ad9f85)<br>**US, Canada, UK and 115 more** · listed in London |  | Dec 31 |
 | **BCD Travel** | [Senior Project Manager II, IPCM](https://career2.successfactors.eu/career?career_job_req_id=11149&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**US, Canada, UK and 6 more** | $55K to $100K | Dec 30 |
 | **Questel** | [Linguist - English to French](https://questel.bamboohr.com/careers/1100)<br>**UK** | £26K to £27K | Dec 30 |
-| **Driftrock** | [Client Partner](https://apply.workable.com/j/5E74AB77B8)<br>**UK** · listed in London | £55K to £70K | Dec 30 |
+| **Medefer** | [Specialist Registrar Rheumatology. Remote working opportunity!](https://medefer.teamtailor.com/jobs/8957032-specialist-registrar-rheumatology-remote-working-opportunity)<br>**UK** · 1+ years |  | Dec 31 |
 | **Gartner** | [Executive Partner Member Aquisition - CPO (Chief Procurement Officer)](https://gartner.wd5.myworkdayjobs.com/ext/job/remote---united-kingdom/executive-partner-member-aquisition---cpo--chief-procurement-officer-_117086-1)<br>**UK** · 20+ years |  | Dec 30 |
 | **Support­YourApp** | [(English C1) Customer Support Consultant (EMEA, Remote)](https://apply.workable.com/supportyourapp/j/A389F56FE9)<br>**EMEA** · 3+ years · Contract |  | Dec 30 |
 | **Ketch** | [Enterprise Account Executive (remote, London)](https://boards.greenhouse.io/ketch/jobs/4572846009)<br>**UK** · 5+ years |  | Dec 30 |
@@ -437,6 +437,7 @@ Remote jobs open to people in the UK.
 | **TutorSpace GmbH** | [Tutor and Community Management (UK)](https://join.com/companies/tutorspace/17082967-tutor-and-community-management-uk)<br>**UK** |  | Dec 30 |
 | **Global Payments** | [Telemar­keting Executive - Remote](https://tsys.wd1.myworkdayjobs.com/tsys/job/remote---united-kingdom/telemarketing-executive---remote_r0078485)<br>**UK** · 1+ years |  | Dec 30 |
 | **Okendo** | [Agency Partner Manager - London, Remote](https://jobs.lever.co/okendo/e472a5be-824f-4e49-bd27-8ffa0e6392b2)<br>**UK** · listed in London · 3+ years |  | Dec 30 |
+| **Driftrock** | [Client Partner](https://apply.workable.com/j/5E74AB77B8)<br>**UK** · listed in London | £55K to £70K | Dec 30 |
 | **Cin7** | [Business Development Represe­ntative](https://jobs.lever.co/cin7/0f9deb50-8290-4ba6-8228-d40c8e9f810a)<br>**UK** · listed in London | £35K to £40K | Dec 29 |
 | **Maximus** | [Referral Coordinator UK](https://maximus.avature.net/careers/FolderDetail?folderId=45715)<br>**UK** | £25K | Dec 29 |
 | **Sky Spy** | [Head of Sales (Europe ; Defense & Government Markets)](https://skyspyai.applytojob.com/apply/MLsxwtRHUX/Head-Of-Sales-Europe-Defense-Government-Markets)<br>**Europe** · 8+ years | $120K to $160K | Dec 29 |
@@ -474,8 +475,8 @@ Remote jobs open to people in the UK.
 | **doola** | [Security & Compliance Specialist (GRC + IT)](https://jobs.lever.co/doola/eab0c25a-cb55-427e-8265-26abce260f9d)<br>**Europe** · 2+ years · Contract |  | Dec 28 |
 | **Avicado** | [e-Builder Analyst - APAC](https://ats.rippling.com/avicado-join-our-team/jobs/bfe76261-6291-484b-8c3d-a032e904427a)<br>**EMEA** |  | Dec 28 |
 | **SKELAR** | [SMM Growh Manager](https://jobs.ashbyhq.com/skelar/c4baa708-eb37-41e4-9b40-529a82afd9be)<br>**Anywhere** |  | Dec 28 |
-| **n8n** | [Senior Customer Success Manager - French speaking (Remote)](https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776)<br>**Europe** |  | Dec 28 |
 | **BC Platforms** | [Site Engagement & Operations Specialist, Healthcare Research](https://careers.bcplatforms.com/jobs/8898438-site-engagement-operations-specialist-healthcare-research)<br>**UK** · listed in Manchester · 3+ years | £30K to £40K | Dec 27 |
+| **n8n** | [Senior Customer Success Manager - French speaking (Remote)](https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776)<br>**Europe** |  | Dec 28 |
 | **Game Lounge** | [Market Operations Manager (UK)](https://gamelounge.bamboohr.com/careers/338)<br>**UK** · Contract |  | Dec 28 |
 | **AEB SE** | [Business Development Manager](https://aebjobs.softgarden.io/job/69607446/Business-Development-Manager?l=en)<br>**UK** · listed in Warwick |  | Dec 28 |
 | **Supalifeco** | [Nursing Supervisor - Remote](https://supalifeco.jobsoid.com/j/138872/nursing-supervisor-remote)<br>**UK** · 5+ years · Contract |  | Dec 27 |
@@ -487,7 +488,6 @@ Remote jobs open to people in the UK.
 | **Reed.co.uk** | [L&D Executive](https://reed.wd3.myworkdayjobs.com/reed_in_partnership_careers/job/rinp-remote-working/l-d-executive_jr10007129-1)<br>**UK** | £34K to £36K | Dec 24 |
 | **School Space** | [Credit Controller](https://schoolspace.bamboohr.com/careers/403)<br>**UK** · Temporary | £35K | Dec 24 |
 | **Xsolla** | [Program Manager, Shop Builder](https://jobs.lever.co/xsolla/efdc3f6a-3eed-4460-a260-038f28efcf47)<br>**UK** · listed in London · 6+ years | $40K to $70K | Dec 24 |
-| **Monzo** | [Disputes Expert](https://boards.greenhouse.io/monzo/jobs/8405454)<br>**UK** · 1+ years | £28K to £36K | Dec 24 |
 | **Novee Security** | [Technical Account Manager (UK)](https://www.comeet.com/jobs/noveesecurity/AA.008/technical-account-manager-uk/88.476)<br>**EMEA** · 5+ years |  | Dec 25 |
 | **TENTENS Tech** | [SMM Growh Manager](https://jobs.ashbyhq.com/tentens-tech/69ab142e-8234-4b60-aac7-b15c6b5fe6bc)<br>**Anywhere** |  | Dec 24 |
 | **Parexel** | [Proposals and Contracts Manager - Clinical Research](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/united-kingdom-london-gridiron-remote/proposals-and-contracts-manager---clinical-research_r0000049010)<br>**UK** · listed in London |  | Dec 24 |
@@ -503,13 +503,12 @@ Remote jobs open to people in the UK.
 | **Team Industrial Services** | [Valve Planner - HPC](https://gusea1p01.rec.pro.ukg.net/TEA1500TEMI/JobBoard/a9bd01f6-f049-4ffa-851b-ec1d06dc206a/OpportunityDetail?opportunityId=dbb26eac-b8fe-488e-b23e-a3bda78b8f95)<br>**UK** · 5+ years · Temporary |  | Dec 24 |
 | **SKELAR** | [Review Specialist](https://jobs.ashbyhq.com/skelar/6f8f92e7-275d-4ddd-9db5-09f932ecdd13)<br>**Anywhere** · 1+ years |  | Dec 24 |
 | **Prosci** | [Client Operations Coordinator, UK](https://apply.workable.com/j/3FF1D8AEBF)<br>**UK** |  | Dec 24 |
-| **SailPoint** | [Enterprise Sales Executive](https://sailpoint.wd1.myworkdayjobs.com/sailpoint/job/remote-united-kingdom/enterprise-sales-executive_r014607)<br>**UK** |  | Dec 24 |
 | **Health & Care Management LTD (HCML)** | [Client Liaison Manager (Rehabil­itation Case Management)](https://healthcaremanagement-1748525036.teamtailor.com/jobs/8944140-client-liaison-manager-rehabilitation-case-management)<br>**UK** · 3+ years | £29K to £33K | Dec 24 |
 | **Exclusive Networks** | [Regional Marketing Funding Specialist](https://exclusivenetworks.wd103.myworkdayjobs.com/broadbean_external/job/alton/regional-marketing-funding-specialist_jr2956)<br>**UK** · listed in Alton |  | Dec 24 |
 | **Boosta** | [Ad Accounts Team Lead \| Partner Company](https://job-boards.eu.greenhouse.io/boosta/jobs/5084211101)<br>**Europe** · 1+ years |  | Dec 24 |
 | **Novee Security** | [Channel Manager- EMEA](https://www.comeet.com/jobs/noveesecurity/AA.008/channel-manager--emea/98.374)<br>**EMEA** · 5+ years |  | Dec 24 |
 | **Prosci** | [Client Operations Coordinator, German Speaking, UK (6 months)](https://apply.workable.com/j/3C39C745C7)<br>**UK** · Temporary |  | Dec 24 |
-| **SailPoint** | [Enterprise Sales Represe­ntative](https://sailpoint.wd1.myworkdayjobs.com/sailpoint/job/remote-united-kingdom/enterprise-sales-representative_r014747)<br>**UK** |  | Dec 24 |
+| **Monzo** | [Disputes Expert](https://boards.greenhouse.io/monzo/jobs/8405454)<br>**UK** · 1+ years | £28K to £36K | Dec 24 |
 | **EY** | [AID&E - AI & Data Finance - Senior Manager - Consulting - Open Location](https://career5.successfactors.eu/career?career_job_req_id=1773363&career_ns=job_listing&company=EYHRISPRD1&rcm_site_locale=en_US)<br>**US or UK** · listed in New York, NY and 78 more · 8+ years | $173K to $359K | Dec 23 |
 | **Syndigo** | [Senior Account Executive](https://syndigo.com/open-positions?gh_jid=6306441004)<br>**UK** · 5+ years | £100K to £112K | Dec 23 |
 | **DeepHealth** | [AI Clinical Application Specialist, UK&I](https://deephealth.recruitee.com/o/ai-clinical-application-specialist-uki)<br>**UK** | £55K to £65K | Dec 23 |
@@ -520,7 +519,7 @@ Remote jobs open to people in the UK.
 | **Field Studies Council** | [Biodiversity Training Coordinator](https://fieldstudiescouncil.current-vacancies.com/Jobs/Advert/4416411?cid=2021)<br>**UK** | £27K | Dec 23 |
 | **Taranto Systems** | [Brand and Creative Designer](https://modaxo.wd3.myworkdayjobs.com/tarantosystems/job/remote-united-kingdom-englandwales/brand-and-creative-designer_r60947-1)<br>**UK** · listed in Wales · 3+ years | £40K | Dec 23 |
 | **Education Development Trust** | [Senior Marketing Executive](https://edtweb.eploy.net/vacancies/3643/senior-marketing-executive.html)<br>**UK** · Temporary | £33K to £34K | Dec 23 |
-| **FYUL** | [Senior Digital Designer, FYUL Brand](https://careers.fyul.com/jobs/8939110-senior-digital-designer-fyul-brand)<br>**Europe** · 4+ years | €2,900 to €3,300 a month | Dec 23 |
+| **SailPoint** | [Enterprise Sales Executive](https://sailpoint.wd1.myworkdayjobs.com/sailpoint/job/remote-united-kingdom/enterprise-sales-executive_r014607)<br>**UK** |  | Dec 24 |
 | **Rounds** | [Product Engineer (Mobile)](https://www.comeet.com/jobs/rounds/59.005/product-engineer-mobile/27.778)<br>**Europe** · 5+ years |  | Dec 24 |
 | **ICON plc** | [Director Study Leader](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/uk-reading/director-study-leader_jr166428)<br>**UK** · listed in Reading · up to 25% travel |  | Dec 24 |
 | **The RepTrak Company** | [Sales Director (EMEA)](https://reptrak.bamboohr.com/careers/85)<br>**UK** · listed in London · 8+ years |  | Dec 24 |
@@ -557,11 +556,13 @@ Remote jobs open to people in the UK.
 | **Booksy** | [Pricing & Monetisation Strategy Manager (m/f/d)](https://apply.workable.com/j/273A8AE47D)<br>**UK or Poland** · 5+ years |  | Dec 23 |
 | **Tandem** | [Arrears Executive - Remote](https://boards.greenhouse.io/tandemmoneylimited/jobs/8996610002)<br>**UK** |  | Dec 23 |
 | **CORE** | [Sales & Marketing Director](https://coreuk.bamboohr.com/careers/247)<br>**UK** |  | Dec 23 |
+| **SailPoint** | [Enterprise Sales Represe­ntative](https://sailpoint.wd1.myworkdayjobs.com/sailpoint/job/remote-united-kingdom/enterprise-sales-representative_r014747)<br>**UK** |  | Dec 24 |
 | **Thermo Fisher Scientific** | [Manager UK Clinical Operations](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-united-kingdom/manager-clinical-operations_r-01377942)<br>**UK** · 5+ years |  | Dec 23 |
 | **Nebius** | [Editorial Partnerships Lead](https://careers.nebius.com/?gh_jid=5086183101)<br>**Europe** |  | Dec 23 |
 | **ICON plc** | [Study Start Up Manager](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/uk-reading/study-start-up-manager_jr167038)<br>**UK** · listed in Reading · 5+ years |  | Dec 23 |
 | **Thermo Fisher Scientific** | [Remote Electrical Support Specialist \_ Italian & Spanish Speaking](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-france/l1-tech-support-specialist-ii_r-01378672)<br>**UK, France, Portugal and 3 more** |  | Dec 23 |
 | **Thermo Fisher Scientific** | [FSP Associate Director Centralized Monitoring](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-poland/fsp-associate-director-centralized-monitoring_r-01377794)<br>**UK, Poland, Bulgaria and 3 more** · listed in Warsaw and 5 more |  | Dec 23 |
+| **FYUL** | [Senior Digital Designer, FYUL Brand](https://careers.fyul.com/jobs/8939110-senior-digital-designer-fyul-brand)<br>**Europe** · 4+ years | €2,900 to €3,300 a month | Dec 23 |
 | **CrowdStrike** | [Technical Sales Lab Architect (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/france---remote/technical-sales-lab-architect--remote-_r31398)<br>**UK, France or Spain** · 7+ years | €56K to €85K | Dec 22 |
 | **Wikimedia Foundation** | [Program Manager, Affiliate Ecosystem Support (Contract)](https://boards.greenhouse.io/wikimedia/jobs/8501752)<br>**US, Canada, UK and 17 more** · 2+ years · Contract | $41 to $63 an hour | Dec 22 |
 | **Kisimul Group** | [Business Development Business Partner](https://kisimulweb.eploy.net/vacancies/4080/business-development-business-partner.html)<br>**UK** · listed in Swinderby · Contract | £50K to £55K | Dec 22 |
@@ -619,9 +620,6 @@ Remote jobs open to people in the UK.
 | **A-Gas** | [Account Manager](https://agaseurope.recruitee.com/o/account-manager)<br>**UK** |  | Dec 22 |
 | **Amey** | [Marketing Campaigns Manager](https://careers.amey.co.uk/job/Remote-Marketing-Campaigns-Manager-REMOTE/1382004755)<br>**UK** |  | Dec 22 |
 | **JLL** | [PFI Technical Services Manager](https://jll.wd1.myworkdayjobs.com/jllcareers/job/london-gbr/pfi-technical-services-manager_req556282)<br>**UK** · listed in London |  | Dec 22 |
-| **Customer Analytics Italia** | [Strategic Consulting Intern / Associate - Customer Operations & Sales](https://app.dover.com/apply/customeranalytics/3202fca3-207d-4766-99e7-17127e70a5c3)<br>**Europe** · Internship |  | Dec 22 |
-| **Climate KIC** | [NetZero­Cities Programme Finance Officer (maternity/​parental leave cover)](https://climatekic.recruitee.com/o/netzerocities-programme-finance-officer-maternityparental-leave-cover)<br>**UK, Netherlands, Belgium and 5 more** · Temporary |  | Dec 22 |
-| **Lumen Technologies** | [SR SPECIALIZED SALES-ALKIRA](https://careers.lumen.com/careers/job/1133917406702)<br>**UK** · 3+ years |  | Dec 22 |
 | **Wikimedia Foundation** | [Committee Support Specialist, Affiliations Committee (Contract)](https://boards.greenhouse.io/wikimedia/jobs/8501766)<br>**US, Canada, UK and 17 more** · 2+ years · Contract | $34 to $52 an hour | Dec 22 |
 | **Generation** | [Global Design Manager, Digital Learning Solutions (12-month Fixed-term/​Remote)](https://generation.bamboohr.com/careers/196)<br>**Europe** · 3+ years · Temporary |  | Dec 22 |
 | **Twilio** | [Director, New Business Sales North](https://jobs.twilio.com/careers/job/1099557918338)<br>**UK** · up to 25% travel · 5+ years |  | Dec 22 |
@@ -638,8 +636,9 @@ Remote jobs open to people in the UK.
 | **Inspired Education** | [Curriculum Designer - French (A Level)](https://career2.successfactors.eu/career?career_job_req_id=10624&career_ns=job_listing&company=inspireded&rcm_site_locale=en_GB)<br>**UK** · listed in London · Contract | £34K to £39K | Dec 21 |
 | **Resend** | [Recruiter](https://jobs.ashbyhq.com/resend/404cec1c-35bb-4a66-8778-a47f93521724)<br>**Europe (some time zones)** · 5+ years | $125K to $200K | Dec 21 |
 | **English Football League** | [Programme Development Manager - Enrichment Expansion/​Connections Through Gaming](https://eflweb.eploy.net/vacancies/3599/programme-development-manager--enrichment-expansion-connections-through-gaming.html)<br>**UK** · Contract | £35K | Dec 21 |
-| **Simply Conveyancing** | [Experienced Property Lawyer - Homebased](https://apply.careers.simplyconveyancing.co.uk/jobs/8918215-experienced-property-lawyer-homebased)<br>**UK** · listed in Daventry · 3+ years | £30K to £48K | Dec 21 |
-| **Monzo** | [Principal, Business Borrowing & Underwriting](https://boards.greenhouse.io/monzo/jobs/8498913)<br>**UK** | £125K to £170K | Dec 21 |
+| **Customer Analytics Italia** | [Strategic Consulting Intern / Associate - Customer Operations & Sales](https://app.dover.com/apply/customeranalytics/3202fca3-207d-4766-99e7-17127e70a5c3)<br>**Europe** · Internship |  | Dec 22 |
+| **Climate KIC** | [NetZero­Cities Programme Finance Officer (maternity/​parental leave cover)](https://climatekic.recruitee.com/o/netzerocities-programme-finance-officer-maternityparental-leave-cover)<br>**UK, Netherlands, Belgium and 5 more** · Temporary |  | Dec 22 |
+| **Lumen Technologies** | [SR SPECIALIZED SALES-ALKIRA](https://careers.lumen.com/careers/job/1133917406702)<br>**UK** · 3+ years |  | Dec 22 |
 | **Thermo Fisher Scientific** | [Sales Training Specialist II](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-italy/sales-training-specialist-ii_r-01376869)<br>**UK or Italy** · up to 40% travel · 2+ years |  | Dec 22 |
 | **Reacher** | [Senior Account Executive](https://jobs.ashbyhq.com/reacher/69a3db57-8991-44bb-b1cf-f2ba999b2eb8)<br>**US, Canada or UK** · 5+ years |  | Dec 22 |
 | **Real-Time Innovations** | [Sales Team Lead, Aerospace & Defense](https://boards.greenhouse.io/rti/jobs/8508360)<br>**UK, Germany or Spain** · 10+ years |  | Dec 21 |
@@ -694,6 +693,8 @@ Remote jobs open to people in the UK.
 | **Runware** | [Growth Marketing Manager](https://apply.workable.com/j/1AFEF37964)<br>**UK, Poland, Sweden and 2 more** · 3+ years |  | Dec 21 |
 | **Cambridge Spark** | [Enterprise Account Executive (Financial Services)](https://cambridgespark.applytojob.com/apply/rmIp8aIq4p/Enterprise-Account-Executive-Financial-Services)<br>**UK** |  | Dec 21 |
 | **Cambridge Spark** | [Learner Onboarding Specialist (1 year FTC)](https://cambridgespark.applytojob.com/apply/WkEhHGuTX3/Learner-Onboarding-Specialist-1-Year-FTC)<br>**UK** · Contract |  | Dec 21 |
+| **Simply Conveyancing** | [Experienced Property Lawyer - Homebased](https://apply.careers.simplyconveyancing.co.uk/jobs/8918215-experienced-property-lawyer-homebased)<br>**UK** · listed in Daventry · 3+ years | £30K to £48K | Dec 21 |
+| **Monzo** | [Principal, Business Borrowing & Underwriting](https://boards.greenhouse.io/monzo/jobs/8498913)<br>**UK** | £125K to £170K | Dec 21 |
 | **uMotif** | [Scientific Advisor / Senior Scientific Advisor (remote-based)](https://umotif.jobs.personio.de/job/2944962)<br>**UK or Ireland** · listed in Wales | £70K to £100K | Dec 21 |
 | **MailerLite** | [Senior Product Marketing Manager](https://mailerlite.recruitee.com/o/sr-product-marketing-manager)<br>**Europe** · 4+ years | $55K to $75K | Dec 21 |
 | **BCD Travel** | [T4M Program Manager](https://career2.successfactors.eu/career?career_job_req_id=11160&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**US or UK** · listed in London | $80K to $100K | Dec 20 |
@@ -742,6 +743,7 @@ Remote jobs open to people in the UK.
 | **Voodoo** | [Publishing Manager - Eastern Europe (remote)](https://jobs.ashbyhq.com/voodoo/747259c6-ce96-45c4-9de7-95098f801e75)<br>**Europe (some time zones)** · 3+ years |  | Dec 18 |
 | **INSTANDA** | [Snr Financial Controller/​Finance Director \| 12m FTC \| FT/PT - Jan 2027 start](https://apply.workable.com/j/630C82595A)<br>**UK** · listed in London · 8+ years · Temporary |  | Dec 18 |
 | **Adaptavist** | [Senior Services Project Manager](https://jobs.smartrecruiters.com/TheAdaptavistGroup/744000167879628)<br>**UK** |  | Dec 18 |
+| **1NCE** | [Sr. Account Executive - UK & Ireland (all)](https://1nce.jobs.personio.de/job/1008127)<br>**UK** · 5+ years |  | Dec 18 |
 | **Thesis** | [People Partner](https://thesis.careers.hibob.com/jobs/b1ba9eb5-4dc9-4180-a991-f0fce6f55f10)<br>**UK** · Temporary |  | Dec 18 |
 | **SkyCell AG** | [Business Analyst](https://skycellag.recruitee.com/o/business-analyst-4)<br>**UK, Poland, Spain and 2 more** |  | Dec 18 |
 | **Holiday­Pirates Group** | [Content & Social Marketing Manager (m/f/d) - US Market](https://holidaypirates.jobs.personio.de/job/2942965)<br>**US, UK, Germany and 2 more** |  | Dec 18 |
@@ -753,8 +755,6 @@ Remote jobs open to people in the UK.
 | **ICON plc** | [SEM Lead](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/uk-reading/sem-lead_jr166582)<br>**UK** · listed in Reading · up to 25% travel |  | Dec 18 |
 | **n8n** | [Partner Enablement Manager (Remote EMEA)](https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79)<br>**EMEA** |  | Dec 18 |
 | **ITV** | [Production Coordinator](https://fa-euup-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1770)<br>**UK** · Contract |  | Dec 18 |
-| **GR8 Tech** | [CRM Team Lead](https://jobs.ashbyhq.com/GR8-TECH/7b1f0436-c94d-4d00-8cf4-98103d9d831c)<br>**Europe** · 2+ years |  | Dec 18 |
-| **Ampa** | [Costs Consultant](https://ampagroup.pinpointhq.com/en/postings/826c88a1-89e6-4dde-9cb4-fbdd717eee1b)<br>**UK** · listed in Birmingham · 2+ years |  | Dec 18 |
 | **ShareGate** | [Account Manager, EMEA Channel - ShareGate](https://boards.greenhouse.io/sharegateen/jobs/5326378007)<br>**EMEA** · 3+ years | £55K to £65K | Dec 18 |
 | **Livekit** | [Sales Development Represe­ntative (French Speaking)](https://jobs.ashbyhq.com/livekit/7cec26d7-186a-4af8-8f2d-9e1eceff5ec5)<br>**UK** · listed in London · 3+ years | £98K to £132K | Dec 18 |
 | **HeroDevs** | [EMEA Commercial Account Executive - Ireland](https://herodevsinc.applytojob.com/apply/bfhqqxK9T2/EMEA-Commercial-Account-Executive-Ireland)<br>**EMEA** · 2+ years |  | Dec 18 |
@@ -780,6 +780,8 @@ Remote jobs open to people in the UK.
 | **Workwell Outsourcing** | [Sales Director - MAT Cover](https://workwell.careers.hibob.com/jobs/c2d35e3c-c314-4050-b94d-bf855e4f7cd5)<br>**UK** · 4+ years · Temporary | £70K to £80K | Dec 17 |
 | **Sovereign & Bale** | [Senior Supply Chain Development and Contracting Manager](https://recruiterflow.com/db_e53edcf609a75c4b7c8f19a68abfdb2f/jobs/819)<br>**UK** · listed in London | £60K to £72K | Dec 17 |
 | **Juniper Training** | [Progressions (Work Experience) Coordinator - Traineeships (9-12month contract)](https://junipertraining.teamtailor.com/jobs/8901647-progressions-work-experience-coordinator-traineeships-9-12month-contract)<br>**UK** | £26K to £30K | Dec 17 |
+| **GR8 Tech** | [CRM Team Lead](https://jobs.ashbyhq.com/GR8-TECH/7b1f0436-c94d-4d00-8cf4-98103d9d831c)<br>**Europe** · 2+ years |  | Dec 18 |
+| **Ampa** | [Costs Consultant](https://ampagroup.pinpointhq.com/en/postings/826c88a1-89e6-4dde-9cb4-fbdd717eee1b)<br>**UK** · listed in Birmingham · 2+ years |  | Dec 18 |
 | **Dotworld** | [Media App Buyer](https://dotworld.teamtailor.com/jobs/8909625-media-app-buyer)<br>**Europe** · 5+ years · Contract |  | Dec 18 |
 | **Kinly** | [Service Request and IT Asset Manager](https://kinly.recruitee.com/o/service-request-and-it-asset-manager-1)<br>**UK** |  | Dec 18 |
 | **Vodafone** | [Vodafon­eThree - Business Development Manager](https://career5.successfactors.eu/career?career_job_req_id=294346&career_ns=job_listing&company=vodafoneprP&rcm_site_locale=en_GB)<br>**UK** |  | Dec 18 |
@@ -797,12 +799,14 @@ Remote jobs open to people in the UK.
 | **Sectigo** | [MSP Sales Specialist](https://jobs.smartrecruiters.com/Sectigo/3743990017510256)<br>**UK** · listed in London · up to 30% travel · 5+ years |  | Dec 17 |
 | **Jua** | [Head of Sales](https://jobs.ashbyhq.com/jua/8cf3e3e3-260b-42e1-9a8a-2e3957dadf26)<br>**UK** · listed in London · 5+ years |  | Dec 17 |
 | **SPD Technology** | [Client Partner](https://apply.workable.com/j/DA4B865369)<br>**US, Canada, UK and 3 more** · 5+ years |  | Dec 17 |
+| **ACAPS** | [MEL Consultant - Impact reporting](https://stichtingacaps.jobs.personio.de/job/2940924)<br>**UK, France, Senegal and 6 more** · 10+ years · Temporary |  | Dec 17 |
 | **Ashfield MedComms** | [Associate Scientific Director](https://boards.greenhouse.io/ashfieldmedcomms/jobs/8255700)<br>**UK** |  | Dec 17 |
 | **Xylem** | [Site Estimating Engineer](https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/farnborough/site-estimating-engineer_r52020)<br>**UK** · listed in Farnborough |  | Dec 17 |
 | **Pencil** | [Legal Counsel - Remote - UK](https://jobs.ashbyhq.com/pencil/b9ced6ec-1076-4c66-9091-a56c67d5c188)<br>**UK** · 4+ years |  | Dec 17 |
 | **Fortrea** | [Senior Principal Biostati­stician - HEOR Consulting Team](https://fortrea.wd1.myworkdayjobs.com/fortrea/job/maidenhead/senior-principal-biostatistician---heor-consulting-team_267543)<br>**UK** · listed in Maidenhead |  | Dec 17 |
 | **BreachLock Inc** | [Sales Engineer - Offensive Security (UK & Ireland, Remote)](https://apply.workable.com/j/413A09D376)<br>**UK** · 3+ years |  | Dec 17 |
 | **Support Revolution** | [Enterprise Sales Represe­ntative](https://supportrevolution.applytojob.com/apply/PEk5tCGJKi/Enterprise-Sales-Representative)<br>**UK** · 5+ years |  | Dec 17 |
+| **Hexagon** | [Aftermarket Support Manager (f/m/d)](https://career74.sapsf.eu/career?career_job_req_id=3447&career_ns=job_listing&company=hexagon&rcm_site_locale=en_GB)<br>**EMEA** · up to 30% travel · 8+ years |  | Dec 17 |
 | **Kintiga** | [HR & Recruitment Advisor](https://kintiga.bamboohr.com/careers/107)<br>**UK** |  | Dec 17 |
 | **Vitalograph** | [Global Portfolio Manager - comPAS PFT Solutions (UK)](https://vitalograph.careers.hibob.com/jobs/9708bae3-4bbd-4a3d-9dc1-719f196dba26)<br>**UK** · 7+ years |  | Dec 17 |
 | **Financial Europeans** | [Junior Account Manager](https://app.dover.com/apply/6f2f831a-a759-4bd9-9a1d-5068ef1feeab/9846c846-8a6a-4784-9d6b-a67a16af8fcf)<br>**Europe** |  | Dec 17 |
@@ -812,7 +816,6 @@ Remote jobs open to people in the UK.
 | **Indero** | [Medical Lead, Dermatology](https://www.comeet.com/jobs/innovaderm/15.003/medical-lead-dermatology/F0.77E)<br>**Europe** · 5+ years |  | Dec 17 |
 | **Mitel Networks Corporation** | [Credit Control Clerk with German](https://mitel.wd3.myworkdayjobs.com/mitelcareers/job/caldicot-remote/credit-control-clerk-with-german_r013262)<br>**UK or India** · listed in Caldicot and 3 more |  | Dec 17 |
 | **Thermo Fisher Scientific** | [Senior Medical Writer/​Principal Medical Writer (Regulatory) - Multi-Sponsor](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-spain/senior-medical-writer-principal-medical-writer--regulatory----multi-sponsor_r-01379851)<br>**UK, Spain, Greece and 5 more** · listed in Madrid · 5+ years |  | Dec 17 |
-| **Zoetis** | [Clinical Pathologist](https://zoetis.wd5.myworkdayjobs.com/broadbean_external/job/united-kingdom-remote/clinical-pathologist_jr00022421-2)<br>**UK** |  | Dec 17 |
 | **Nexus Mods** | [Senior Malware Analyst](https://nexusmods.careers.hibob.com/jobs/7d71a631-3fc3-4eda-9b06-637cde87d639)<br>**UK** | £70K to £78K | Dec 17 |
 | **Nando's** | [Regional People Partner - Central Region](https://nandos.wd3.myworkdayjobs.com/nandos/job/remote-location---england/regional-people-partner---central-region_r0000054983-1)<br>**UK** · 5+ years |  | Dec 17 |
 | **Phaidra** | [Technical Recruiter](https://careers.kula.ai/phaidra/71008)<br>**UK** · 3+ years | £68K to £100K | Dec 16 |
@@ -830,7 +833,7 @@ Remote jobs open to people in the UK.
 | **C Teleport** | [Recruiter (Based in Europe, Remote)](https://careers.cteleport.com/jobs/8896059-recruiter-based-in-europe-remote)<br>**Europe** · 2+ years · Contract | €2,800 to €4,000 a month | Dec 16 |
 | **Lockwood Publishing** | [Senior Cinematic Artist](https://apply.workable.com/j/2382CD65FC)<br>**EU or UK** · Temporary | €30K to €60K | Dec 16 |
 | **GiveDirectly** | [Social Content Producer (Manager)](https://boards.greenhouse.io/givedirectly/jobs/4764689005)<br>**US, UK or Kenya** · 3+ years | $100K | Dec 16 |
-| **ClaimSorted** | [Senior Fraud Handler // UK](https://jobs.ashbyhq.com/claimsorted/cc644bd0-0bc7-4507-a092-4976371c572b)<br>**UK** · 5+ years | £25K to £35K | Dec 16 |
+| **Zoetis** | [Clinical Pathologist](https://zoetis.wd5.myworkdayjobs.com/broadbean_external/job/united-kingdom-remote/clinical-pathologist_jr00022421-2)<br>**UK** |  | Dec 17 |
 | **TransPerfect** | [Chinese-to-English Game Localization Expert & Copywriter \| Remote](https://transperfect.recruitee.com/o/chinese-to-english-game-localization-expert-copywriter-remote)<br>**US, UK or China** · 2+ years · Contract |  | Dec 17 |
 | **World Fuel Services** | [Category Manager, Indirect Procurement - Marketing & Professional Services](https://wfscorp.wd5.myworkdayjobs.com/wfscareers/job/london-canary-wharf-uk-remote/category-manager--indirect-procurement---marketing---professional-services_r23227)<br>**UK** · listed in London · 8+ years |  | Dec 16 |
 | **Rewind** | [Partner Account Manager (Europe)](https://jobs.ashbyhq.com/rewind/4945f6e5-ec94-4bee-915f-b1aaf779547e)<br>**Europe** · 3+ years |  | Dec 16 |
@@ -866,21 +869,21 @@ Remote jobs open to people in the UK.
 | **ICON plc** | [Global Project Manager - Managed Access](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/uk-reading/global-project-manager---managed-access_jr166417)<br>**UK, Poland or Spain** · listed in Reading and 2 more |  | Dec 16 |
 | **Solidgate** | [Payment Performance Lead](https://jobs.ashbyhq.com/solidgate/e32b090b-395e-4ccc-b515-3d010032a32c)<br>**Europe** · 5+ years |  | Dec 16 |
 | **Primer** | [Integrations Lead](https://jobs.ashbyhq.com/primer.io/4221cf39-84bd-4e10-9d36-2750739b0415)<br>**UK, South Africa or Ireland** |  | Dec 16 |
+| **Planet A** | [Brand & Storytelling Associate (m/f/d)](https://join.com/companies/planet-a/17044984-brand-and-communications-associate-m-f-d)<br>**Europe** · Contract |  | Dec 16 |
 | **Red Hat** | [Strategic Accounts Manager - UK Defence Primes](https://redhat.wd5.myworkdayjobs.com/jobs/job/london/strategic-accounts-manager---uk-defence-primes_r-058204-1)<br>**UK** · listed in London · 3+ years |  | Dec 16 |
 | **Volta** | [Senior Manager, Mechanical Engineering](https://jobs.ashbyhq.com/volta/7a358406-7776-476d-89a5-c97fbe664bb5)<br>**UK** |  | Dec 16 |
 | **IRIS Software Group** | [3rd Line Customer Services Analyst](https://jobs.ashbyhq.com/irissoftwaregroup/5d7efd72-b2c2-436d-b540-d1fcd7dbcc0b)<br>**UK** |  | Dec 16 |
 | **Ping Identity** | [Contracts Specialist](https://boards.greenhouse.io/pingidentity/jobs/8987122002)<br>**UK** · 3+ years · Contract |  | Dec 16 |
-| **Bitrise** | [Growth Marketing Manager, Platform (Developer Tools)](https://bitrise.bamboohr.com/careers/179)<br>**Anywhere** · 5+ years |  | Dec 16 |
 | **EY** | [OpenAI Alliance Deal Architect - Director](https://career5.successfactors.eu/career?career_job_req_id=1767742&career_ns=job_listing&company=EYHRISPRD1&rcm_site_locale=en_US)<br>**US or UK** · listed in Dallas, TX and 78 more · 12+ years | $308K to $677K | Dec 16 |
 | **Serco Plc** | [Asset Development Manager](https://career2.successfactors.eu/career?career_job_req_id=314106&career_ns=job_listing&company=SercoGroup&rcm_site_locale=en_GB)<br>**UK** | £80K to £90K | Dec 16 |
 | **Monzo** | [Senior Operations Manager, Complaints](https://boards.greenhouse.io/monzo/jobs/8493840)<br>**UK** · Contract | £68K to £87K | Dec 16 |
 | **Generation** | [Global Payroll & HR Specialist (12 months Fixed-Term/​Remote)](https://generation.bamboohr.com/careers/176)<br>**UK** · 8+ years · Temporary |  | Dec 16 |
 | **Sophos** | [Product Marketing Manager, Security Operations](https://jobs.ashbyhq.com/sophos/ccd59fa9-d17d-4f7e-95ce-d388927fa192)<br>**UK** · 3+ years |  | Dec 16 |
 | **Unisys** | [Principal Sales Executive (New Logo)](https://unisys.wd5.myworkdayjobs.com/external/job/remote-united-kingdom/principal-sales-executive--new-logo-_req577673)<br>**UK** |  | Dec 16 |
-| **Five9** | [Channel Sales Manager](https://www.five9.com/about/careers/job-detail?gh_jid=6295608004)<br>**UK** · 5+ years |  | Dec 16 |
 | **EY** | [OpenAI Alliance Go to Market Leader](https://career5.successfactors.eu/career?career_job_req_id=1767746&career_ns=job_listing&company=EYHRISPRD1&rcm_site_locale=en_US)<br>**US or UK** · listed in Hoboken, NJ and 78 more · 12+ years | $308K to $677K | Dec 16 |
 | **Serco Plc** | [Asset Operations Manager](https://career2.successfactors.eu/career?career_job_req_id=314105&career_ns=job_listing&company=SercoGroup&rcm_site_locale=en_GB)<br>**UK** | £65K to £75K | Dec 16 |
 | **Serco Plc** | [Customer Experience Development Manager](https://career2.successfactors.eu/career?career_job_req_id=314104&career_ns=job_listing&company=SercoGroup&rcm_site_locale=en_GB)<br>**UK** | £70K to £75K | Dec 16 |
+| **ClaimSorted** | [Senior Fraud Handler // UK](https://jobs.ashbyhq.com/claimsorted/cc644bd0-0bc7-4507-a092-4976371c572b)<br>**UK** · 5+ years | £25K to £35K | Dec 16 |
 | **Amgen** | [Health Economics & Outcomes Research Senior Manager, Metabolic Conditions](https://amgen.wd1.myworkdayjobs.com/careers/job/united-states---remote/health-economics---outcomes-research-senior-manager--metabolic-conditions_r-263674-1)<br>**US or UK** · listed in Thousand Oaks, CA and 1 more · 2+ years | $160K to $217K | Dec 15 |
 | **August** | [AI Deployment Strategist (UK)](https://jobs.ashbyhq.com/august/4ffcceb1-e0e5-4e7c-a064-3edb0588edd8)<br>**UK** · 1+ years | £60K to £95K | Dec 15 |
 | **EY** | [US Seasonal Tax - Global Compliance and Reporting Senior Manager](https://career5.successfactors.eu/career?career_job_req_id=1770072&career_ns=job_listing&company=EYHRISPRD1&rcm_site_locale=en_US)<br>**US or UK** · listed in New York, NY and 78 more · 7+ years · Contract | $120 to $150 an hour | Dec 15 |
@@ -891,6 +894,7 @@ Remote jobs open to people in the UK.
 | **Camunda** | [Senior Customer Success Manager - UK](https://jobs.ashbyhq.com/camunda/fcb7abb2-527f-4601-aff2-e3fe6d4b8729)<br>**UK** · 6+ years | £90K to £148K | Dec 15 |
 | **Nebuly** | [Demand Generation Manager, ABM (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/a3a1432b-4a60-4d47-8965-c27aaccb40da)<br>**Europe** · 3+ years | €60K to €80K | Dec 15 |
 | **Global Payments** | [Sales Executive - Business Funding](https://tsys.wd1.myworkdayjobs.com/tsys/job/stockport--united-kingdom/sales-executive---business-funding_r0078533)<br>**UK** · listed in Stockport and 1 more | £30K | Dec 15 |
+| **Bitrise** | [Growth Marketing Manager, Platform (Developer Tools)](https://bitrise.bamboohr.com/careers/179)<br>**Anywhere** · 5+ years |  | Dec 16 |
 | **Nucleus Group** | [Senior Manager - Incident Management](https://nucleusfinancial.careers.hibob.com/jobs/df55e512-2c6f-40aa-9f76-42c73c4ef477)<br>**UK** |  | Dec 16 |
 | **Binance** | [Senior Privacy Counsel](https://job-boards.eu.greenhouse.io/binance/jobs/5051849101)<br>**UK** · 7+ years |  | Dec 15 |
 | **GitLab** | [Recruiter, Sales (EMEA) - German Speaking](https://boards.greenhouse.io/gitlab/jobs/8986265002)<br>**UK, Netherlands or Ireland** |  | Dec 15 |
@@ -934,8 +938,6 @@ Remote jobs open to people in the UK.
 | **Atlas Copco Group** | [Compliance & Regulatory Affairs Manager](https://career5.successfactors.eu/career?career_job_req_id=177469&career_ns=job_listing&company=atlascopcoP&rcm_site_locale=en_US)<br>**UK** · listed in London |  | Dec 15 |
 | **Boosta** | [Middle Project Manager \| Traffic7](https://job-boards.eu.greenhouse.io/boosta/jobs/5072925101)<br>**Anywhere** |  | Dec 15 |
 | **ZF Group** | [Business Development Manager](https://career5.successfactors.eu/career?career_job_req_id=93174&career_ns=job_listing&company=zffriedric&rcm_site_locale=en_US)<br>**UK** · listed in Nottingham |  | Dec 15 |
-| **Veeam Software** | [Director, Public Sector - UK&I](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5078915101)<br>**UK** · 3+ years |  | Dec 15 |
-| **Ping Identity** | [Support Account Manager](https://boards.greenhouse.io/pingidentity/jobs/8975123002)<br>**UK** |  | Dec 15 |
 | **BSI** | [Strategic Business Development Manager - Assurance UKI (12-month FTC)](https://wd3.myworkdaysite.com/recruiting/bsigroup/bsi_careers/job/united-kingdom/strategic-business-development-manager---assurance-uki--12-month-ftc-_jr0021437)<br>**UK** · Contract | £52K to £68K | Dec 15 |
 | **Nebuly** | [Product Marketing Manager (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/d0053a38-7ab0-4f8b-af28-39ba98957d77)<br>**Europe** · 3+ years | €70K to €90K | Dec 15 |
 | **Nixtla** | [Senior Technical Customer Success Manager](https://apply.workable.com/j/747421B806)<br>**US, UK, Germany and 2 more** · 5+ years |  | Dec 15 |
@@ -946,12 +948,9 @@ Remote jobs open to people in the UK.
 | **Nebius** | [Site Selection Manager, Nordics](https://careers.nebius.com/?gh_jid=5079177101)<br>**Europe** · 5+ years |  | Dec 15 |
 | **Five9** | [Director, AI Solutions - Sales](https://www.five9.com/about/careers/job-detail?gh_jid=6293026004)<br>**UK** · 10+ years |  | Dec 15 |
 | **AI Acquisition** | [Account Manager](https://apply.workable.com/ai-acquisition/j/E6779B85D7)<br>**US, Canada, UK and 1 more** |  | Dec 15 |
-| **Autodesk** | [Senior Director, Global Sales, Central Europe](https://autodesk.eightfold.ai/careers/job/1443154982984)<br>**EMEA** · up to 40% travel · 12+ years |  | Dec 15 |
-| **Ping Identity** | [Senior Technical Account Manager](https://boards.greenhouse.io/pingidentity/jobs/8974587002)<br>**UK** |  | Dec 15 |
 | **AI Acquisition** | [Client Onboarding Concierge/​SDR](https://apply.workable.com/j/8A105B84D1)<br>**US, Canada, UK and 1 more** · Contract | $2,000 a month | Dec 15 |
 | **Five9** | [Sr AI Evangelist - Sales](https://www.five9.com/about/careers/job-detail?gh_jid=6293020004)<br>**UK** · 6+ years |  | Dec 15 |
 | **GR8 Tech** | [Licensing and Product Compliance Senior Specialist](https://jobs.ashbyhq.com/GR8-TECH/0175a0cb-aefc-4849-9cd3-360662929e3d)<br>**Europe** · 5+ years |  | Dec 15 |
-| **GitLab** | [Senior Renewals Manager - France](https://boards.greenhouse.io/gitlab/jobs/8985127002)<br>**UK, France, Germany and 2 more** |  | Dec 15 |
 | **AI Acquisition** | [Community Growth Manager](https://apply.workable.com/j/1C14A317A7)<br>**US, Canada, UK and 1 more** · 3+ years · Contract |  | Dec 15 |
 | **GR8 Tech** | [M&A and Corporate Transaction Senior Lawyer](https://jobs.ashbyhq.com/GR8-TECH/db6f267a-ba36-4759-86d0-4dd8ee555e20)<br>**Europe** · 4+ years |  | Dec 15 |
 | **Optima Health** | [Occupational Health Physician](https://careers.optimahealth.co.uk/jobs/vacancy/occupational-health-physician-3140-remote/3158/description)<br>**UK** | £85K to £135K | Dec 15 |
@@ -962,6 +961,10 @@ Remote jobs open to people in the UK.
 | **The HALO Trust** | [Partnerships Officer (Europe)](https://apply.workable.com/j/1C5DB04E85)<br>**UK** · Temporary | £33K | Dec 14 |
 | **ev** | [Financial Controller](https://evenergy.careers.hibob.com/jobs/12d9612e-0192-479e-bafc-6d55e5290736)<br>**UK** | £75K to £90K | Dec 14 |
 | **Mindler** | [Remote Psychol­ogical Wellbeing Practit­ioners (PWP) - Care UK](https://mindler.teamtailor.com/jobs/8882506-remote-psychological-wellbeing-practitioners-pwp-care-uk)<br>**UK** · 1+ years · Temporary | £27 an hour | Dec 14 |
+| **Veeam Software** | [Director, Public Sector - UK&I](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5078915101)<br>**UK** · 3+ years |  | Dec 15 |
+| **Autodesk** | [Senior Director, Global Sales, Central Europe](https://autodesk.eightfold.ai/careers/job/1443154982984)<br>**EMEA** · up to 40% travel · 12+ years |  | Dec 15 |
+| **Ping Identity** | [Support Account Manager](https://boards.greenhouse.io/pingidentity/jobs/8975123002)<br>**UK** |  | Dec 15 |
+| **GitLab** | [Senior Renewals Manager - France](https://boards.greenhouse.io/gitlab/jobs/8985127002)<br>**UK, France, Germany and 2 more** |  | Dec 15 |
 | **Kayzen** | [Customer Success Manager- Apps (m/f/d)](https://job-boards.eu.greenhouse.io/kayzen/jobs/5078922101)<br>**EMEA** · 4+ years |  | Dec 15 |
 | **Wellhub** | [Senior PR Manager, Europe](https://boards.greenhouse.io/gympass/jobs/8970248002)<br>**UK** · 8+ years |  | Dec 15 |
 | **Adhoq** | [Senior Account Manager / Affiliate Manager \| Remote (Europe, ±3h CET overlap)](https://join.com/companies/adhoq/17041585-senior-account-manager-affiliate-manager-dating-or-remote-europe-3h-cet-overlap)<br>**Europe** · 3+ years · Contract |  | Dec 14 |
@@ -992,13 +995,14 @@ Remote jobs open to people in the UK.
 | **Amiqus** | [Business Development Manager](https://amiqus.jobs.personio.de/job/2933865)<br>**UK** |  | Dec 14 |
 | **JumpCloud** | [Manager, Channel Sales - United Kingdom](https://jobs.lever.co/jumpcloud/c96b9794-2198-4a86-a6fd-2f111fb6562a)<br>**UK** · listed in London · 8+ years |  | Dec 14 |
 | **Cambridge Spark** | [Talent Acquisition Coordinator (6 Month FTC)](https://cambridgespark.applytojob.com/apply/vF8Jt9xA8h/Talent-Acquisition-Coordinator-6-Month-FTC)<br>**UK** · Temporary |  | Dec 14 |
-| **CoinPoker** | [Midweight Creative Designer](https://coinpoker.teamtailor.com/jobs/8879760-midweight-creative-designer)<br>**Europe** |  | Dec 14 |
-| **Nebius** | [Regional Operational Excellence Manager EMEA](https://careers.nebius.com/?gh_jid=5037066101)<br>**Europe** · 8+ years |  | Dec 14 |
-| **Davies** | [Subsidence Consultant](https://davies.pinpointhq.com/en/postings/5f628f04-03e6-4428-8a10-92f977a58419)<br>**UK** |  | Dec 14 |
 | **Multiplier** | [Sales Director - MM/​Enterprise - UK and Ireland](https://careers.kula.ai/usemultiplier/70848)<br>**UK or Ireland** · listed in London · up to 25% travel | £210K to £270K | Dec 14 |
+| **Ping Identity** | [Senior Technical Account Manager](https://boards.greenhouse.io/pingidentity/jobs/8974587002)<br>**UK** |  | Dec 15 |
 | **Cloud Software Group** | [Endpoint Sales Specialist](https://tibco.wd5.myworkdayjobs.com/cloud_software_group/job/uk---home-office/endpoint-sales-specialist_r105253-1)<br>**UK** · 12+ years |  | Dec 14 |
 | **CrowdStrike** | [Sr. Intelligence Analyst (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/united-kingdom---remote/sr-intelligence-analyst--remote-_r31293-1)<br>**UK or Ireland** · 3+ years |  | Dec 14 |
 | **Pershing Consultants** | [Senior / Principal / Associate Project Manager \| Centre of Excellence Lead](https://pershingconsultants.zohorecruit.eu/jobs/Careers/88284000001853005/Senior-Principal-Associate-Project-Manager-Centre-of-Excellence-Lead)<br>**UK** | £45K to £90K | Dec 13 |
+| **CoinPoker** | [Midweight Creative Designer](https://coinpoker.teamtailor.com/jobs/8879760-midweight-creative-designer)<br>**Europe** |  | Dec 14 |
+| **Nebius** | [Regional Operational Excellence Manager EMEA](https://careers.nebius.com/?gh_jid=5037066101)<br>**Europe** · 8+ years |  | Dec 14 |
+| **Davies** | [Subsidence Consultant](https://davies.pinpointhq.com/en/postings/5f628f04-03e6-4428-8a10-92f977a58419)<br>**UK** |  | Dec 14 |
 | **Bybit** | [Wallet and Custody Expert](https://job-boards.eu.greenhouse.io/bybit/jobs/5077650101)<br>**Asia Pacific, Europe or UAE** |  | Dec 14 |
 | **Nucleus Group** | [Technical Investments Team Manager - 12 Month FTC](https://nucleusfinancial.careers.hibob.com/jobs/84d6589e-e556-43c8-ae52-b035e89560fa)<br>**UK** · Temporary |  | Dec 14 |
 | **Pershing Consultants** | [Senior/​Principal Project Manager \| DCO/NSIP Projects](https://pershingconsultants.zohorecruit.eu/jobs/Careers/88284000001853014/SeniorPrincipal-Project-Manager-DCONSIP-Projects)<br>**UK** | £45K to £90K | Dec 13 |
@@ -1043,13 +1047,9 @@ Remote jobs open to people in the UK.
 | **Perceptive** | [Senior Payroll & Benefits Specialist](https://calyx.wd1.myworkdayjobs.com/perceptive/job/remote-uk/senior-payroll---benefits-specialist_jr105124)<br>**UK** · 3+ years |  | Dec 11 |
 | **Voodoo** | [2D/UI Artist - Midcore Game](https://jobs.ashbyhq.com/voodoo/10328f4d-4dee-46b8-9c68-54b9fdacfe3f)<br>**UK, Spain, Serbia and 21 more** · listed in Barcelona · 5+ years |  | Dec 11 |
 | **ICON plc** | [Project Manager - Risk Surveillance Team](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/spain-madrid/project-manager---risk-surveillance-team_jr166226)<br>**EU or UK** |  | Dec 11 |
-| **Volta** | [Product­isation Director](https://jobs.ashbyhq.com/volta/1f4fe7f8-8dd1-44c8-a3ee-318d54f2d616)<br>**UK** |  | Dec 11 |
-| **SGS** | [Global Head Of Sales - FoodNexus](https://jobs.smartrecruiters.com/SGS/744000166605774)<br>**UK** · listed in Ellesmere Port · up to 35% travel · 10+ years |  | Dec 11 |
-| **Tanium** | [Senior Counsel, Employment and Compliance](https://boards.greenhouse.io/tanium/jobs/8457824)<br>**UK** · 4+ years |  | Dec 11 |
 | **Kooth** | [Marketing Operations Manager, Experiential](https://apply.workable.com/j/8989229271)<br>**UK** | £53K | Dec 11 |
 | **Wikimedia Foundation** | [Product Marketing Designer (Contract)](https://boards.greenhouse.io/wikimedia/jobs/8472765)<br>**US, Canada, UK and 17 more** · 6+ years · Temporary | $96K to $149K | Dec 11 |
 | **Autodesk** | [Senior Director, License Compliance, AMER and EMEA](https://autodesk.eightfold.ai/careers/job/1443155033319)<br>**US, UK or Spain** · listed in Barcelona · 10+ years | €173K to €253K | Dec 11 |
-| **Volta** | [Data Center Innovation and Design Technology Director](https://jobs.ashbyhq.com/volta/c91a7df0-9575-4ced-bb0e-f58e5051d8dc)<br>**UK** |  | Dec 11 |
 | **Canal & River Trust** | [Partner Analyst](https://jobs.dayforcehcm.com/en-GB/canalriver/120958/jobs/5846)<br>**UK** · Contract | £50K | Dec 11 |
 | **Project Expedition** | [Front Line Client Experience Associate \| February 2027 Start Date (UK)](https://jobs.ashbyhq.com/project-expedition/782513d3-6402-4188-8ce5-82deafdf526c)<br>**UK** | £28K to £30K | Dec 10 |
 | **Raspberry Pi Foundation** | [Code Club Community Coordinator (Scotland)](https://apply.workable.com/raspberrypifoundation/j/DB15470DCD)<br>**UK** · Contract | £31K to £36K | Dec 10 |
@@ -1059,6 +1059,9 @@ Remote jobs open to people in the UK.
 | **EY** | [National - Tech Consulting - AI Finance - Microsoft Fabric Planning - Manager](https://career5.successfactors.eu/career?career_job_req_id=1767690&career_ns=job_listing&company=EYHRISPRD1&rcm_site_locale=en_US)<br>**US or UK** · listed in New York, NY and 78 more · 4+ years | $139K to $278K | Dec 10 |
 | **Soar With Us** | [Senior Creative Strategist](https://apply.workable.com/j/86E33B57E2)<br>**UK** · 5+ years | £55K to £65K | Dec 10 |
 | **Monzo** | [Senior Credit Analyst, Credit Decisioning Platform](https://boards.greenhouse.io/monzo/jobs/8472795)<br>**UK** | £77K to £108K | Dec 10 |
+| **Volta** | [Product­isation Director](https://jobs.ashbyhq.com/volta/1f4fe7f8-8dd1-44c8-a3ee-318d54f2d616)<br>**UK** |  | Dec 11 |
+| **SGS** | [Global Head Of Sales - FoodNexus](https://jobs.smartrecruiters.com/SGS/744000166605774)<br>**UK** · listed in Ellesmere Port · up to 35% travel · 10+ years |  | Dec 11 |
+| **Tanium** | [Senior Counsel, Employment and Compliance](https://boards.greenhouse.io/tanium/jobs/8457824)<br>**UK** · 4+ years |  | Dec 11 |
 | **Nvidia** | [Senior Venture Capital Alliance Business Development, EMEA](https://nvidia.eightfold.ai/careers/job/893392344971)<br>**UK** · 8+ years |  | Dec 11 |
 | **Turnitin** | [Payroll Specialist - 12 Month Fixed Term (Philippines Remote) - EMEA, US Experience](https://jobs.smartrecruiters.com/TurnitinLLC/744000166595979)<br>**EMEA or Philippines** · 3+ years · Temporary |  | Dec 11 |
 | **Chainguard** | [Commercial Account Executive - UKI](https://boards.greenhouse.io/chainguard/jobs/4735236006)<br>**UK** |  | Dec 11 |
@@ -1086,7 +1089,6 @@ Remote jobs open to people in the UK.
 | **Preventx** | [Preventx Specialist Sexual Health Nurse](https://preventx.bamboohr.com/careers/97)<br>**UK** · listed in Sheffield · Temporary |  | Dec 10 |
 | **Danaher** | [Senior Manager, Channel Partners](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/gbr---remote/senior-manager--channel-partners_r1323925-1)<br>**UK** · up to 30% travel |  | Dec 10 |
 | **BCD Travel** | [Manager, Internal Communi­cations](https://career2.successfactors.eu/career?career_job_req_id=10926&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**UK, Belgium, Germany and 9 more** |  | Dec 10 |
-| **SGS** | [Global Strategic Sales Manager - SGS FoodNexus](https://jobs.smartrecruiters.com/SGS/744000166451259)<br>**UK** · listed in Ellesmere Port · up to 30% travel · 8+ years |  | Dec 10 |
 | **Ortus Health** | [Founders Associate](https://apply.workable.com/j/6B8018ADC9)<br>**UK** · 2+ years |  | Dec 10 |
 | **Foodforecast** | [Sales & Customer Success Manager (UK) (m/f/d)](https://foodforecast.jobs.personio.de/job/2929833)<br>**UK** |  | Dec 10 |
 | **Filigran** | [Account Executive - UK&I](https://jobs.ashbyhq.com/filigran/9db07dbd-3fdc-4be6-b686-44f5ce197816)<br>**UK** · 5+ years |  | Dec 10 |
@@ -1098,14 +1100,11 @@ Remote jobs open to people in the UK.
 | **Percona** | [Agile Facilitator (Remote)](https://jobs.ashbyhq.com/percona/f5b2c0df-b73f-491e-bcda-3bc1acd25ab6)<br>**EMEA** · 5+ years |  | Dec 10 |
 | **iProov** | [Content & Digital Programmes Lead](https://jobs.gohire.io/FzOa1LIW/309862)<br>**UK** · listed in London · 3+ years |  | Dec 10 |
 | **Chaos** | [Account Executive, UK (m/f/d)](https://chaos.recruitee.com/o/senior-enterprise-account-executive-uk)<br>**UK** |  | Dec 10 |
-| **Vesta Software Group** | [Sales Director (Jonas Fintech)](https://talentmanagementsolution.wd3.myworkdayjobs.com/vestauk/job/remote---uk-vesta/sales-director--jonas-fintech-_r55965)<br>**UK** |  | Dec 10 |
-| **Equiniti** | [Standby Consultant](https://equiniti.wd3.myworkdayjobs.com/opportunities/job/uk---remote/standby-consultant_r18396)<br>**UK** |  | Dec 10 |
-| **Boston Scientific** | [Solution Partner, HS&P (UK)](https://career4.successfactors.com/career?career_job_req_id=638404&career_ns=job_listing&company=BScientific&rcm_site_locale=en_US)<br>**UK** |  | Dec 10 |
-| **JD Power** | [Customer Success Executive - French Speaking](https://jdpa.wd501.myworkdayjobs.com/jdpower/job/uk---remote-av/customer-success-executive---french-speaking_r-100611)<br>**UK** |  | Dec 10 |
 | **Canal & River Trust** | [Finance Business Partner](https://jobs.dayforcehcm.com/en-GB/canalriver/120958/jobs/5837)<br>**UK** · Contract | £58K | Dec 11 |
-| **SGS** | [Global Partner & Channel Sales Manager - SGS FoodNexus](https://jobs.smartrecruiters.com/SGS/744000166449511)<br>**UK** · listed in Ellesmere Port · up to 25% travel · 6+ years |  | Dec 10 |
+| **Volta** | [Data Center Innovation and Design Technology Director](https://jobs.ashbyhq.com/volta/c91a7df0-9575-4ced-bb0e-f58e5051d8dc)<br>**UK** |  | Dec 11 |
+| **SGS** | [Global Strategic Sales Manager - SGS FoodNexus](https://jobs.smartrecruiters.com/SGS/744000166451259)<br>**UK** · listed in Ellesmere Port · up to 30% travel · 8+ years |  | Dec 10 |
 | **Easyship** | [Senior Enterprise Account Executive](https://boards.greenhouse.io/easyship/jobs/4735418006?gh_jid=4735418006)<br>**Europe** · 7+ years |  | Dec 10 |
-| **Boston Scientific** | [Solutions Partner HS&P (UK)](https://bostonscientific.eightfold.ai/careers/job/563602814004105)<br>**UK** |  | Dec 10 |
+| **SGS** | [Global Partner & Channel Sales Manager - SGS FoodNexus](https://jobs.smartrecruiters.com/SGS/744000166449511)<br>**UK** · listed in Ellesmere Port · up to 25% travel · 6+ years |  | Dec 10 |
 | **NextRoll** | [Principal Strategic Account Executive](https://boards.greenhouse.io/nextroll/jobs/8930360002)<br>**UK** · 8+ years | £81K to £103K | Dec 9 |
 | **Wikimedia Foundation** | [Lead HR Business Partner (Contract)](https://boards.greenhouse.io/wikimedia/jobs/8465178)<br>**US, Canada, UK and 17 more** · 8+ years · Contract | $116K to $175K | Dec 9 |
 | **PLOS** | [Publishing Operations Analyst](https://job-boards.eu.greenhouse.io/plos/jobs/5059210101)<br>**UK (some states)** | $75K to $83K | Dec 9 |
@@ -1116,6 +1115,10 @@ Remote jobs open to people in the UK.
 | **Reed** | [Talent Acquisition Specialist - Legal](https://reed.wd3.myworkdayjobs.com/reed_specialist_recruitment_careers/job/rsr---bristol/talent-acquisition-specialist---legal_jr10007151-1)<br>**UK** · listed in Bristol | £40K to £50K | Dec 9 |
 | **Medtronic** | [Inside Sales Represe­ntative](https://medtronic.wd1.myworkdayjobs.com/medtroniccareers/job/watford-hertfordshire-united-kingdom/inside-sales-representative_r82933-1)<br>**UK** · listed in Watford | £34K to £51K | Dec 9 |
 | **Cochrane** | [Community and Methods Co-ordinator](https://jobs.deel.com/Cochrane/job-details/ed29815b-cafb-458f-b6eb-0fb8eb118c21/overview)<br>**Anywhere** · Temporary | £40K | Dec 9 |
+| **Vesta Software Group** | [Sales Director (Jonas Fintech)](https://talentmanagementsolution.wd3.myworkdayjobs.com/vestauk/job/remote---uk-vesta/sales-director--jonas-fintech-_r55965)<br>**UK** |  | Dec 10 |
+| **Equiniti** | [Standby Consultant](https://equiniti.wd3.myworkdayjobs.com/opportunities/job/uk---remote/standby-consultant_r18396)<br>**UK** |  | Dec 10 |
+| **Boston Scientific** | [Solution Partner, HS&P (UK)](https://career4.successfactors.com/career?career_job_req_id=638404&career_ns=job_listing&company=BScientific&rcm_site_locale=en_US)<br>**UK** |  | Dec 10 |
+| **JD Power** | [Customer Success Executive - French Speaking](https://jdpa.wd501.myworkdayjobs.com/jdpower/job/uk---remote-av/customer-success-executive---french-speaking_r-100611)<br>**UK** |  | Dec 10 |
 | **Lead Exposure Elimination Project** | [Head of Source Priorit­isation Research](https://leadelimination.pinpointhq.com/en/postings/097d5f3a-b148-4b36-abbd-f3ee01165abc)<br>**UK (some time zones)** · 8+ years |  | Dec 10 |
 | **Helm Operations** | [Project Manager](https://volarisgroup.wd3.myworkdayjobs.com/helmoperations/job/united-kingdom---remote-englandwales/project-manager_r73285-1)<br>**UK** · listed in Wales · 5+ years |  | Dec 9 |
 | **RealAdvisor S.A.** | [AI-Native Social Media Producer - English C2 + Spanish and/or French](https://apply.workable.com/realadvisor/j/607F7DC6E5)<br>**Europe** |  | Dec 9 |
@@ -1142,8 +1145,8 @@ Remote jobs open to people in the UK.
 | **ecosio** | [Junior Sales Represe­ntative - DACH (f/m/d)](https://job-boards.eu.greenhouse.io/ecosio/jobs/5024923101)<br>**UK, Austria, Germany and 5 more** |  | Dec 9 |
 | **GKN Aerospace** | [Global Disaster Recovery Manager](https://career2.successfactors.eu/career?career_job_req_id=28109&career_ns=job_listing&company=gknaerospa&rcm_site_locale=en_US)<br>**UK** · listed in Bristol |  | Dec 9 |
 | **n8n** | [Head of Support Engineering (Remote Europe)](https://jobs.ashbyhq.com/n8n/c0d382eb-aaab-49ac-b184-b2725144050c)<br>**Europe** |  | Dec 9 |
-| **Rubrik** | [Enterprise Sales Engineer](https://www.rubrik.com/company/careers/departments/job.8438350?gh_jid=8438350)<br>**UK** · 3+ years |  | Dec 9 |
 | **Summit Therapeutics** | [Medical Director](https://boards.greenhouse.io/summittherapeutics/jobs/4539630009)<br>**UK or Ireland** · listed in Oxford · 3+ years | $10 to $20 an hour | Dec 9 |
+| **Boston Scientific** | [Solutions Partner HS&P (UK)](https://bostonscientific.eightfold.ai/careers/job/563602814004105)<br>**UK** |  | Dec 10 |
 | **Lead Exposure Elimination Project** | [Program Manager (Francophone)](https://leadelimination.pinpointhq.com/en/postings/d268c0cf-606c-48e2-8fbf-396ab37b114a)<br>**UK** |  | Dec 10 |
 | **Ensono** | [Technical Programe Manager](https://ensono.com/company/careers/jobs-board?gh_jid=4762110005)<br>**US, UK or Poland** |  | Dec 9 |
 | **ecosio** | [Junior Sales Represe­ntative - German Speaker (f/m/d)](https://job-boards.eu.greenhouse.io/ecosio/jobs/5024922101)<br>**UK, Austria, Germany and 5 more** |  | Dec 9 |
@@ -1156,6 +1159,7 @@ Remote jobs open to people in the UK.
 | **EY** | [Eco-Systems Deal Architect - Director](https://career5.successfactors.eu/career?career_job_req_id=1767736&career_ns=job_listing&company=EYHRISPRD1&rcm_site_locale=en_US)<br>**US or UK** · listed in Dallas, TX and 78 more · 12+ years | $308K to $677K | Dec 8 |
 | **Mapon** | [Head of Sales Development & New Markets \| remote (EU)](https://mapon.breezy.hr/p/54826e17daea-head-of-sales-development-new-markets-remote-eu)<br>**Anywhere** · 2+ years | €4,500 a month | Dec 8 |
 | **Centre for Effective Altruism** | [Associate General Counsel](https://jobs.ashbyhq.com/centreforeffectivealtruism/83ca98d5-6984-428f-be48-8b282062f95a)<br>**US or UK** · 7+ years | $200K | Dec 8 |
+| **Rubrik** | [Enterprise Sales Engineer](https://www.rubrik.com/company/careers/departments/job.8438350?gh_jid=8438350)<br>**UK** · 3+ years |  | Dec 9 |
 | **Vimachem** | [Business Development Represe­ntative - (Native English-speaking)](https://ats.rippling.com/vimachem/jobs/60fbd07d-6f9c-4e45-bfc8-fa37b222d7bc)<br>**UK** · 2+ years |  | Dec 9 |
 | **Higgsfield AI** | [Associate General Counsel, B2B Enterprise](https://jobs.ashbyhq.com/higgsfieldai/e889f7cd-1ea4-4939-bcb1-2c29621d5c51)<br>**UK** · 10+ years |  | Dec 8 |
 | **Rime** | [Member of Technical Team, Infrast­ructure](https://jobs.ashbyhq.com/rime/5f4fbb85-0a57-4620-9643-938a3432aa5c)<br>**Anywhere** |  | Dec 8 |
@@ -1186,10 +1190,6 @@ Remote jobs open to people in the UK.
 | **goFLUENT** | [Corporate Flemish Trainer](https://gofluentjobs-1737148459.teamtailor.com/jobs/8853805-corporate-flemish-trainer)<br>**Europe** |  | Dec 8 |
 | **Boosta** | [Middle Creative Marketing Manager \| Brainer](https://job-boards.eu.greenhouse.io/boosta/jobs/5072195101)<br>**Anywhere** · 1+ years |  | Dec 8 |
 | **MoonPay** | [Privacy Counsel](https://jobs.lever.co/moonpay/2719469d-a6c5-40f7-a7ed-2b3ba1fd729e)<br>**UK, Netherlands or Ireland** · 6+ years |  | Dec 8 |
-| **CrowdStrike** | [Regional Sales Director UK&I](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/united-kingdom---remote/regional-sales-director-uk-i_r31162)<br>**UK** |  | Dec 8 |
-| **Precision AQ** | [Medical Writer / Sr Medical Writer](https://boards.greenhouse.io/aq-international/jobs/6279596004)<br>**UK** · 1+ years |  | Dec 8 |
-| **Confirm** | [Mid-Market Customer Value Manager](https://recruit.hirebridge.com/v3/application/AppLink.aspx?cid=8484&jid=355217)<br>**UK** |  | Dec 8 |
-| **Everpure** | [System Engineering Manager, Strategics - FSI - UK](https://boards.greenhouse.io/purestorage/jobs/8404284)<br>**UK** |  | Dec 8 |
 | **SweetSpot Heating and Cooling** | [Direct Response Video Editor](https://jobs.ashbyhq.com/sweetspot/513604b6-e4ee-4993-a687-15c70f5a6537)<br>**Anywhere** | $2,000 a month | Dec 8 |
 | **Forbes Advisor** | [VP, Commercial Development (Remote)](https://ats.rippling.com/forbes-advisor/jobs/b295b605-8ec4-4c26-859f-99d52cdbe4a1)<br>**UK** · listed in London |  | Dec 8 |
 | **Arista Networks** | [Event Marketing Specialist - Remote](https://jobs.smartrecruiters.com/AristaNetworks/744000166009909)<br>**Europe** · 3+ years · Contract |  | Dec 8 |
@@ -1197,20 +1197,20 @@ Remote jobs open to people in the UK.
 | **Loadsmart** | [Marketing Demand Generation Manager, Europe](https://jobs.lever.co/loadsmart/cd15092d-d78b-425b-ac3c-d5300bf2e5da)<br>**UK** · 5+ years · Contract |  | Dec 8 |
 | **Nvidia** | [Senior Technical Customer Program Manager - AI Datacenter](https://nvidia.eightfold.ai/careers/job/893399160133)<br>**UK** · 8+ years |  | Dec 8 |
 | **Boosta** | [Senior Creative Marketing Manager \| Brainer](https://job-boards.eu.greenhouse.io/boosta/jobs/5072167101)<br>**Anywhere** · 3+ years |  | Dec 8 |
-| **CrowdStrike** | [Professional Services Principal Consultant - Incident Response (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/united-kingdom---remote/professional-services-principal-consultant---incident-response--remote-_r31161)<br>**UK** |  | Dec 8 |
-| **CrowdStrike** | [Regional Sales Manager, New Accounts (Remote, GBR)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/united-kingdom---remote/regional-sales-manager--new-accounts--remote--gbr-_r31132)<br>**UK** · 8+ years |  | Dec 8 |
 | **Technolo­gyAdvice** | [Client Success Manager](https://technologyadvice.com/careers/opportunities/6280649004?gh_jid=6280649004)<br>**UK** · 2+ years | £40K to £46K | Dec 7 |
 | **Trivium Group** | [Head of Client Operations](https://apply.workable.com/j/FD751C39EF)<br>**Anywhere** · 4+ years · Contract | $4,000 to $5,000 a month | Dec 7 |
 | **EY** | [FY27 Seasonal Tax - FSO Financial Services - Private Client Services - Tax Manager](https://career5.successfactors.eu/career?career_job_req_id=1767419&career_ns=job_listing&company=EYHRISPRD1&rcm_site_locale=en_US)<br>**US or UK** · listed in New York, NY and 78 more · 4+ years · Contract | $90 to $120 an hour | Dec 7 |
 | **Health & Case Management** | [Specialist Case Manager - East/North London (Complex Brain or Spinal Injuries)](https://healthcaremanagement-1748525036.teamtailor.com/jobs/8851646-specialist-case-manager-east-north-london-complex-brain-or-spinal-injuries)<br>**UK** · 5+ years | £45K | Dec 7 |
 | **Future** | [Senior Sub Editor](https://apply.workable.com/j/07A0C777BE)<br>**UK** | £30K | Dec 7 |
+| **CrowdStrike** | [Regional Sales Director UK&I](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/united-kingdom---remote/regional-sales-director-uk-i_r31162)<br>**UK** |  | Dec 8 |
+| **Precision AQ** | [Medical Writer / Sr Medical Writer](https://boards.greenhouse.io/aq-international/jobs/6279596004)<br>**UK** · 1+ years |  | Dec 8 |
+| **Confirm** | [Mid-Market Customer Value Manager](https://recruit.hirebridge.com/v3/application/AppLink.aspx?cid=8484&jid=355217)<br>**UK** |  | Dec 8 |
+| **Everpure** | [System Engineering Manager, Strategics - FSI - UK](https://boards.greenhouse.io/purestorage/jobs/8404284)<br>**UK** |  | Dec 8 |
 | **goFLUENT** | [Corporate Dutch (Flemish) Trainer](https://gofluentjobs-1737148459.teamtailor.com/jobs/8852351-corporate-dutch-flemish-trainer)<br>**Europe** |  | Dec 8 |
 | **Dispensed** | [Consultant Psychiatrist](https://ats.rippling.com/dispensed-careers/jobs/59e6b9a1-69cc-4cbb-b3b4-6bd2c25a6d70)<br>**UK** · Contract |  | Dec 7 |
 | **Wiser Solutions** | [Enterprise Account Executive](https://jobs.smartrecruiters.com/WiserSolutions/744000165859479)<br>**UK** · listed in London · 5+ years |  | Dec 7 |
 | **Lime** | [Marketing Science Manager](https://jobs.ashbyhq.com/lime/6eec18a0-1abf-4bbd-bf7b-434452ef7562)<br>**UK** · 5+ years |  | Dec 7 |
 | **Yoodli** | [Senior Channel Partner Manager, EMEA](https://boards.greenhouse.io/yoodliinc/jobs/4538715009)<br>**UK** · listed in London · 6+ years |  | Dec 7 |
 | **Omnicom** | [Account Director](https://interpublic.wd5.myworkdayjobs.com/omc/job/london-london-united-kingdom/account-director_r20113)<br>**UK** · listed in London |  | Dec 7 |
-| **Rwazi, Inc.** | [Quality Assurance Manager (AI Datasets)](https://jobs.ashbyhq.com/rwazi/5bd84902-9aca-48b4-9cfe-ac06fd66240c)<br>**Anywhere** · 4+ years |  | Dec 7 |
-| **Muse Group** | [Publishing Partnerships Operations Coordinator](https://www.comeet.com/jobs/musegroup/FA.001/publishing-partnerships-operations-coordinator/E1.676)<br>**Europe** |  | Dec 7 |
 
 [Older jobs](united-kingdom-2.md)

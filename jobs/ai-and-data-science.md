@@ -21,18 +21,17 @@ Machine learning and AI engineers, data scientists and applied scientists.
 | **COGNNA** | [Staff AI Engineer](https://apply.workable.com/j/E0F0840DA9)<br>**India, Egypt, Pakistan and 1 more** · 12+ years |  | Dec 31 |
 | **Newsweek** | [AI Engineer](https://boards.greenhouse.io/newsweek/jobs/4739366006)<br>**India** |  | Dec 31 |
 | **Koantek** | [Senior AI Forward Deployed Engineer](https://koantek.zohorecruit.com/jobs/Careers/793183000006709034/Senior-AI-Forward-Deployed-Engineer)<br>**US (Massach­usetts)** · 4+ years |  | Dec 31 |
-| **Astreya** | [AI/ML Engineer II](https://astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities/job/remote-india/ai-ml-engineer-ii_r0018927-1)<br>**India** · 1+ years |  | Dec 31 |
 | **Echelon** | [AI Engineer](https://www.paycomonline.net/v4/ats/web.php/portal/7B1A0D487842F2BDD3764C5CF71B7DE1/jobs/389123)<br>**US** · 3+ years | $125K to $140K | Dec 30 |
 | **Zillow Group** | [Principal Machine Learning Engineer (Agent Orchest­ration)](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/remote-usa/principal-machine-learning-engineer--agentic-ai_p747954)<br>**US** · 5+ years | $199K to $335K | Dec 30 |
 | **Triunity Software, Inc.** | [AI/ML Engineer](https://103.careerplug.com/jobs/3754797)<br>**US** · listed in Austin | $100K to $110K | Dec 30 |
 | **IT Hub** | [AI Engineer - Agentic AI & Azure AI Foundry](https://jobs.gusto.com/postings/it-hub-inc-ai-engineer-agentic-ai-azure-ai-foundry-43e20a83-814f-4ab7-bed3-632fcbdcc6a8)<br>**US** · 3+ years | $55 to $60 an hour | Dec 30 |
 | **Vertosoft** | [AI Development Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4763217)<br>**US** | $85K to $130K | Dec 30 |
+| **Astreya** | [AI/ML Engineer II](https://astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities/job/remote-india/ai-ml-engineer-ii_r0018927-1)<br>**India** · 1+ years |  | Dec 31 |
 | **Analytica** | [Data Scientist- NLP](https://careers.kula.ai/analytica/71909)<br>**US** · listed in Washington, DC · 4+ years · Temporary |  | Dec 30 |
 | **Xcelerate Solutions** | [Machine Learning Ops/Data Platform Engineer - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oeWhBfwM)<br>**US** · listed in McLean, VA · 5+ years |  | Dec 30 |
 | **Cisco** | [Software Engineer - AI/ML](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/bangalore-india/software-engineer---ai-ml_2033880)<br>**India** · listed in Bengaluru |  | Dec 30 |
 | **Sparq** | [Principal AI Solution Architect](https://ats.rippling.com/sparq/jobs/ddadb671-9687-4058-81df-7a2587e919cb)<br>**US** |  | Dec 30 |
 | **Blue Rose Consulting Group** | [AI Developer Enablement Engineer 2](https://ats.rippling.com/blue-rose/jobs/4a8d0504-dada-46d5-ba29-0d4aba25124b)<br>**US** · 10+ years |  | Dec 30 |
-| **Ciklum** | [Senior Data Scientist](https://ialmme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5484)<br>**Poland** · also [Romania](https://ialmme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5481), [Ukraine](https://ialmme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5462) · 8+ years |  | Dec 30 |
 | **UnitedHealth Group** | [Lead AI/ML Engineer - Remote - Basking Ridge NJ](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2410259&lang=en)<br>**US, near Basking Ridge, NJ** · 15+ years | $146K to $250K | Dec 29 |
 | **RGA (Reinsurance Group of America)** | [Senior AI Engineer](https://rgare.wd1.myworkdayjobs.com/careers/job/united-states-chesterfield-mo-rga-hq/senior-ai-engineer_j29901)<br>**US** · listed in Chesterfield, MO · 5+ years | $107K to $159K | Dec 29 |
 | **Stitch Fix** | [Principal Full-Stack Data Scientist - Foundational Models](https://www.stitchfix.com/careers/jobs?gh_jid=8521715&gh_jid=8521715)<br>**US** · 3+ years | $200K to $237K | Dec 29 |
@@ -44,6 +43,7 @@ Machine learning and AI engineers, data scientists and applied scientists.
 | **Nexera** | [Consultant, Applied AI Engineer](https://jobs.gusto.com/postings/nexera-consultant-applied-ai-engineer-f6281b43-8f5c-4cff-8415-65009c745258)<br>**US** | $60K to $115K | Dec 29 |
 | **E.ON** | [Software Engineer, GTM AI Systems](https://job-boards.eu.greenhouse.io/eonio/jobs/5054474101)<br>**US** · 3+ years | $170K to $300K | Dec 29 |
 | **Wex** | [AI Principal Engineer](https://wexinc.wd5.myworkdayjobs.com/wexinc/job/us---remote/ai-principal-engineer_r21940)<br>**US** · 15+ years | $250K to $289K | Dec 29 |
+| **Ciklum** | [Senior Data Scientist](https://ialmme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5484)<br>**Poland** · also [Romania](https://ialmme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5481), [Ukraine](https://ialmme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5462) · 8+ years |  | Dec 30 |
 | **National Credit Center** | [AI Software Engineer II (Credit)](https://nationalcreditcenter.applytojob.com/apply/uIF8KkB2dU/AI-Software-Engineer-II-Credit)<br>**US** · 2+ years |  | Dec 29 |
 | **Itential** | [AI GTM Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761335)<br>**US** · 3+ years |  | Dec 29 |
 | **Crate & Barrel** | [Lead Data Scientist](https://crateandbarrel.wd1.myworkdayjobs.com/cbh/job/remote---texas/lead-data-scientist_r27838)<br>**US (Texas)** · 8+ years |  | Dec 29 |
@@ -252,7 +252,6 @@ Machine learning and AI engineers, data scientists and applied scientists.
 | **Zepz** | [Senior Data Scientist](https://zepz.careers.hibob.com/jobs/22db109a-219d-4885-927d-5dd517482090)<br>**US (some time zones)** · 6+ years |  | Dec 17 |
 | **Tether Operations Limited** | [AI Researcher (100% remote - Worldwide)](https://tether.recruitee.com/o/ai-researcher-worldwide)<br>**UK, India, Albania and 37 more** |  | Dec 17 |
 | **Nucleus Group** | [Senior Manager AI Solutions Consultant](https://nucleusfinancial.careers.hibob.com/jobs/01ae1411-4ca7-40ae-971b-cbd1fad92a7a)<br>**UK** |  | Dec 17 |
-| **Nasstar** | [Senior Applied AI Engineer](https://nasstar.pinpointhq.com/en/postings/cbc47dcd-c343-401b-89f7-e374ebd358fa)<br>**UK** |  | Dec 17 |
 | **Hopper** | [Staff Machine Learning Engineer, Pricing and Customi­zation](https://jobs.ashbyhq.com/hopper/c26fd4a6-a361-4086-b498-3713a1bc9759)<br>**Spain** · also [UK](https://jobs.ashbyhq.com/hopper/e240c421-c857-43dc-bff7-32581d77619d), [Canada](https://jobs.ashbyhq.com/hopper/f650e801-e173-449e-b770-816e40279ec1), [US](https://jobs.ashbyhq.com/hopper/b9b82feb-fd3f-4461-a4f6-b2e7c6af02f3) | €233K to €280K | Dec 17 |
 | **Aflac** | [AI Applied Engineer III (Agentic AI)](https://careers.aflac.com/job/AI-Applied-Engineer-III-%28Agentic-AI%29-GA-31999/1459366300)<br>**US (Oregon)** · 4+ years | $175K to $200K | Dec 17 |
 | **MKS2 Technologies** | [AI Ops Engineer (Remote)](https://www.mks2.com/job/6298226004?gh_jid=6298226004)<br>**US** · Temporary |  | Dec 17 |
@@ -271,6 +270,7 @@ Machine learning and AI engineers, data scientists and applied scientists.
 | **Top Talent Consulting** | [Full-Stack Web and AI Developer](https://www.careers-page.com/top-talent-consulting/job/4R79WY47)<br>**Mexico or Philippines** | $1,800 a month | Dec 16 |
 | **CDW** | [AI Forward Deployed Engineer - Managing Consultant - Customer Pod](https://cdw.wd5.myworkdayjobs.com/careers/job/remote--usa/ai-forward-deployed-engineer---managing-consultant---customer-pod_r26_00003736)<br>**US** · 7+ years | $144K to $202K | Dec 16 |
 | **BigPanda** | [Senior Software Engineer, AI SRE](https://jobs.gem.com/bigpanda/am9icG9zdDrPJzjVu5nLg7vnF0CdeAQJ)<br>**US** | $187K to $220K | Dec 16 |
+| **Nasstar** | [Senior Applied AI Engineer](https://nasstar.pinpointhq.com/en/postings/cbc47dcd-c343-401b-89f7-e374ebd358fa)<br>**UK** |  | Dec 17 |
 | **Wrike** | [Senior Data Scientist](https://boards.greenhouse.io/wrike/jobs/4765347005)<br>**Estonia** · 4+ years |  | Dec 17 |
 | **Fortive** | [Manager, AI Architecture & Enablement](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/11603)<br>**US** · 8+ years |  | Dec 16 |
 | **Virtasant** | [Senior Software Engineer - ML Distributed Training Platform](https://virtasant.teamtailor.com/jobs/8899322-senior-software-engineer-ml-distributed-training-platform)<br>**Latin America** · 10+ years |  | Dec 16 |
@@ -287,7 +287,6 @@ Machine learning and AI engineers, data scientists and applied scientists.
 | **Nucleus Group** | [AI Developer](https://nucleusfinancial.careers.hibob.com/jobs/5663c8cc-773d-43dd-b6d7-d1ef48ed85e5)<br>**UK** |  | Dec 16 |
 | **Capgemini** | [Generative AI Engineer / Data Scientist (Operative Insights)](https://career5.successfactors.eu/career?career_job_req_id=616877&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_GB)<br>**Ukraine** · listed in Kyiv and 3 more |  | Dec 16 |
 | **RapidSOS** | [Senior Software Engineer, AI](https://boards.greenhouse.io/rapidsos/jobs/5328548007)<br>**Europe** · also [US](https://boards.greenhouse.io/rapidsos/jobs/5314908007) |  | Dec 16 |
-| **Vira Games** | [AI Gamedev Agents Engineer](https://viragames.teamtailor.com/jobs/8893010-ai-gamedev-agents-engineer)<br>**Ukraine** · listed in Kyiv |  | Dec 16 |
 | **Jirav** | [Lead Software Engineer (Agentic AI & Full-Stack)](https://apply.workable.com/j/DFE003ED06)<br>**US** · 7+ years | $170K to $200K | Dec 16 |
 | **Oportun** | [Sr. Machine Learning Scientist (R14407)](https://boards.greenhouse.io/oportun/jobs/4765133005)<br>**India** · 5+ years |  | Dec 16 |
 | **Robots and Pencils** | [Principal AI Architect](https://boards.greenhouse.io/robotsandpencils/jobs/5512651008)<br>**US** · 9+ years |  | Dec 16 |
@@ -304,6 +303,7 @@ Machine learning and AI engineers, data scientists and applied scientists.
 | **Sharp Performance** | [Staff Software Engineer, AI & Platform Engineering](https://ats.rippling.com/sharp-performance/jobs/9384ee71-9025-4a3b-b1ff-f58791725b98)<br>**US** · 8+ years | $200K to $225K | Dec 15 |
 | **The Nielsen Company** | [Senior AI Remediation Engineer, Product Security](https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017448606)<br>**Poland** · listed in Warsaw | PLN 160K to PLN 267K | Dec 15 |
 | **DTACT** | [AI Forward Deployed Engineer](https://jobs.ashbyhq.com/dtact/35e01862-3f1c-4c36-81cc-1eabe6aa26b1)<br>**Netherlands** · 5+ years | €81K to €95K | Dec 15 |
+| **Vira Games** | [AI Gamedev Agents Engineer](https://viragames.teamtailor.com/jobs/8893010-ai-gamedev-agents-engineer)<br>**Ukraine** · listed in Kyiv |  | Dec 16 |
 | **Central Business Solutions, Inc** | [Senior Agentic AI Engineer-GR](https://cbsinfosys.catsone.com/careers/4147/jobs/16881930)<br>**India** · 6+ years |  | Dec 16 |
 | **EKWA MARKETING.** | [AI Product Specialist (App Builder) : Sri Lanka (Remote)](https://ekwamarketinginc.applytojob.com/apply/J9PLTzQtz7/AI-Product-Specialist-App-Builder-Sri-Lanka-Remote)<br>**Sri Lanka** · listed in Colombo · 1+ years |  | Dec 15 |
 | **Improvado** | [AI Principal InfoSec Engineer](https://improvado.applytojob.com/apply/mxvUBtrk9g/AI-Principal-InfoSec-Engineer)<br>**Country not stated** |  | Dec 15 |
@@ -319,7 +319,6 @@ Machine learning and AI engineers, data scientists and applied scientists.
 | **Rubrik** | [GTM Tech Lead - AI](https://www.rubrik.com/company/careers/departments/job.8487278?gh_jid=8487278)<br>**EMEA** · 5+ years |  | Dec 15 |
 | **Mutt Data** | [#16 MLOps Platform Engineer Lead (Databricks)](https://jobs.lever.co/muttdata/c7907985-c1c5-44fc-9342-3628dbb59930)<br>**Latin America** · Contract |  | Dec 15 |
 | **GR8 Tech** | [Lead/Senior Quantitative Analyst/ Sports Betting Mathema­tician](https://jobs.ashbyhq.com/GR8-TECH/8722efe2-ed9a-4508-84b6-f7ce665595c6)<br>**Europe** · 5+ years |  | Dec 15 |
-| **Ensemble Health Partners** | [Lead Scientist, Artificial Intelligence Research](https://ensemblehp.wd5.myworkdayjobs.com/ensembleindia/job/remote---india/lead-scientist--artificial-intelligence-research_r049548)<br>**India** · 5+ years |  | Dec 15 |
 | **Shield AI** | [Staff Engineer, AI Governance & Operations](https://jobs.ashbyhq.com/shield/9b8e37a3-1903-42e6-97e3-c9fbbacfc3be)<br>**US** · 7+ years | $200K to $300K | Dec 15 |
 | **Galaxies** | [Senior Research Engineer · Models & Inference](https://galaxies.inhire.app/vagas/3fc4d6e3-1cee-4254-a51d-419a9b42c901/senior-research-engineer-models-inference)<br>**Brazil** · Contract |  | Dec 15 |
 | **Galaxies** | [Senior Data Scientist · Evals](https://galaxies.inhire.app/vagas/6a05ff6e-261e-4aee-a480-6bc3cedac061/senior-data-scientist-evals)<br>**Brazil** · Contract |  | Dec 15 |
@@ -333,6 +332,7 @@ Machine learning and AI engineers, data scientists and applied scientists.
 | **VCG.IT** | [Senior Data Scientist AWS](https://recruiting.zohorecruit.eu/jobs/Careers/59347000005768014/Senior-Data-Scientist-AWS)<br>**Italy** · listed in Milan | €230 a day | Dec 14 |
 | **Spring Health** | [Senior Data Scientist](https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/497cf63e-2aaf-4cb5-beda-59dad2234365)<br>**US** · 5+ years | $159K to $179K | Dec 14 |
 | **Persist Bio** | [Machine Learning Scientist](https://join.com/companies/persistbioai/17010041-machine-learning-scientist)<br>**US** | $5,000 to $11,000 a month | Dec 14 |
+| **Ensemble Health Partners** | [Lead Scientist, Artificial Intelligence Research](https://ensemblehp.wd5.myworkdayjobs.com/ensembleindia/job/remote---india/lead-scientist--artificial-intelligence-research_r049548)<br>**India** · 5+ years |  | Dec 15 |
 | **Oxydata Software Sdn Bhd** | [AI Full Stack Engineer](https://www.careers-page.com/oxy/job/63854VRR)<br>**Malaysia** · listed in Petaling Jaya · 1+ years |  | Dec 15 |
 | **Oportun** | [Staff Machine Learning Scientist (R14406)](https://boards.greenhouse.io/oportun/jobs/4764518005)<br>**India** · 8+ years |  | Dec 14 |
 | **Fortive** | [Senior Software Engineer AI](https://fortive.eightfold.ai/careers/job/893399285578)<br>**Brazil** · 5+ years |  | Dec 14 |
@@ -382,7 +382,6 @@ Machine learning and AI engineers, data scientists and applied scientists.
 | **Dropbox** | [FDE & AI Platform Engineering Manager, Corp IT](https://jobs.dropbox.com/listing/8328489?gh_jid=8328489)<br>**Mexico** · also [US (some states)](https://jobs.dropbox.com/listing/8328491?gh_jid=8328491), [Canada](https://jobs.dropbox.com/listing/8328492?gh_jid=8328492) · 5+ years |  | Dec 11 |
 | **Valiant Integrated Services** | [AI Solutions Architect](https://myjobs.adp.com/valiantexternalcareersite/cx/job-details?reqId=5001222978406)<br>**US** |  | Dec 11 |
 | **Synthlane Technologies Private Limited** | [Agentic AI Lead (Architect)](https://synthlane.zohorecruit.in/jobs/Careers/193311000001981033/Agentic-AI-Lead-Architect)<br>**EMEA or Asia Pacific** · Contract |  | Dec 11 |
-| **etalytics** | [Solution Architect USA remote - AI-Based Energy Management](https://etalyticsgmbh1.recruitee.com/o/solution-architect-usa-remote-ai-based-energy-management)<br>**US** |  | Dec 11 |
 | **EVS** | [AI Solutions Engineer](https://evs.wd108.myworkdayjobs.com/evsengineeringcareers/job/india-remote/ai-solutions-engineer_jr1285)<br>**India** · 2+ years |  | Dec 11 |
 | **Nebius** | [Senior Software Engineer (AI Tooling Platform)](https://careers.nebius.com/?gh_jid=5076472101)<br>**Europe** · 5+ years |  | Dec 11 |
 | **FICO** | [Senior Research Engineer - Applied AI - Formal Verification (Reasoning & Verification)](https://fico.wd1.myworkdayjobs.com/external/job/work-from-home-canada/senior-research-engineer---applied-ai---formal-verification--reasoning---verification-_32463)<br>**Canada** | C$140K to C$220K | Dec 10 |
@@ -399,6 +398,7 @@ Machine learning and AI engineers, data scientists and applied scientists.
 | **HHA eXchange** | [Principal Software AI Engineer - Identity Access Management](https://jobs.lever.co/hhaexchange/eac9024d-ed1a-462c-a8c6-65fbc55cda2f)<br>**US (some time zones)** · 8+ years | $165K to $180K | Dec 10 |
 | **GitLab** | [Staff Backend Engineer, Trusted Agentic Development](https://boards.greenhouse.io/gitlab/jobs/8978340002)<br>**Poland** | PLN 248K to PLN 372K | Dec 10 |
 | **Affirm** | [Staff Machine Learning Engineer (Credit Interna­tional ML)](https://boards.greenhouse.io/affirm/jobs/8231491003)<br>**UK** · also [Spain](https://boards.greenhouse.io/affirm/jobs/8231488003) · 8+ years | £142K to £190K | Dec 10 |
+| **etalytics** | [Solution Architect USA remote - AI-Based Energy Management](https://etalyticsgmbh1.recruitee.com/o/solution-architect-usa-remote-ai-based-energy-management)<br>**US** |  | Dec 11 |
 | **Elsa** | [AI Security Engineering Lead](https://elsa.teamtailor.com/jobs/8870305-ai-security-engineering-lead)<br>**US, India, Vietnam and 5 more** · 8+ years |  | Dec 11 |
 | **Outgoing** | [Senior Product Engineer - Agentic Consumer Experience](https://app.dover.com/apply/outgoing/19573952-65d4-46de-83b0-4839e4b66de3)<br>**US** |  | Dec 10 |
 | **Félix** | [Senior AI Engineer (Agentic Systems)](https://jobs.gem.com/felix/am9icG9zdDohSObFjP40mBaJ3XyJ_Alg)<br>**Brazil** · 7+ years |  | Dec 10 |
@@ -406,7 +406,6 @@ Machine learning and AI engineers, data scientists and applied scientists.
 | **ePlus** | [Agentic AI Engineering Manager, Req #1513](https://boards.greenhouse.io/eplusinc/jobs/4546667009)<br>**India** |  | Dec 10 |
 | **Mondelez Interna­tional** | [Senior Data Scientist](https://mdlz.wd3.myworkdayjobs.com/external/job/india-remote/senior-data-scientist_r-183653-1)<br>**India** · 5+ years |  | Dec 10 |
 | **Talentopia** | [AI / Machine Learning Engineer](https://jobs.ashbyhq.com/talentopia/ddb4252f-7cfc-4ce7-bf31-ff43fb225834)<br>**Country not stated** |  | Dec 10 |
-| **Workana** | [Software Developer - AI Integrations & Automation](https://apply.workable.com/workana-premium/j/22E24AE432)<br>**Argentina** · Contract |  | Dec 10 |
 | **HHA eXchange** | [Principal Software AI Engineer - Integrations](https://jobs.lever.co/hhaexchange/a03a17ce-6771-4d20-b2d2-2d81ece9ffe9)<br>**US (some time zones)** · 8+ years | $165K to $180K | Dec 10 |
 | **Mondelez Interna­tional** | [Data Scientist](https://mdlz.wd3.myworkdayjobs.com/external/job/india-remote/data-scientist_r-183652-1)<br>**India** · 3+ years |  | Dec 10 |
 | **Mozilla** | [Senior Machine Learning Engineer](https://boards.greenhouse.io/mozilla/jobs/8471779)<br>**Canada** · also [US](https://boards.greenhouse.io/mozilla/jobs/8462997) · 4+ years | C$115K to C$170K | Dec 9 |
@@ -418,6 +417,7 @@ Machine learning and AI engineers, data scientists and applied scientists.
 | **Netflix** | [Machine Learning Engineer 5 - Content Enterprise](https://netflix.eightfold.ai/careers/job/790319955593)<br>**US** · 7+ years | $500K to $860K | Dec 9 |
 | **Ensono** | [Platform Engineer, Agentic AI](https://ensono.com/company/careers/jobs-board?gh_jid=4761232005)<br>**US, UK or Poland** · 5+ years | $129K to $168K | Dec 9 |
 | **NBCUniversal** | [Staff Software Engineer (Python, Azure, Enterprise AI Agents)](https://jobs.smartrecruiters.com/NBCUniversal3/744000166239571)<br>**US** · listed in Universal City, CA · 7+ years | $130K to $170K | Dec 9 |
+| **Workana** | [Software Developer - AI Integrations & Automation](https://apply.workable.com/workana-premium/j/22E24AE432)<br>**Argentina** · Contract |  | Dec 10 |
 | **NavGurukul** | [Tech Team Lead - AI Learning Labs](https://recruiterflow.com/navgurukul/jobs/357)<br>**India** · up to 30% travel · 8+ years |  | Dec 10 |
 | **NextGen Healthcare** | [Sr Engineer II, Enterprise AI Platform](https://nextgen.wd5.myworkdayjobs.com/nextgen_careers/job/work-from-anywhere-india/sr-engineer-ii--enterprise-ai-platform_r-101860)<br>**India** · 6+ years |  | Dec 10 |
 | **Neara** | [Product Data Scientist](https://jobs.ashbyhq.com/neara/60d79092-d72f-458b-9eff-73ab9b4adc85)<br>**Australia** · 5+ years |  | Dec 9 |
@@ -492,13 +492,13 @@ Machine learning and AI engineers, data scientists and applied scientists.
 | **PriceLabs** | [Data Scientist (Remote)](https://apply.workable.com/j/ED755D756A)<br>**India** · listed in Bengaluru · 4+ years |  | Dec 7 |
 | **Holtzbrinck** | [SENIOR AI ENGINEER (FULL-STACK) (m/f/d)](https://holtzbrinck-careers.softgarden.io/job/69217477)<br>**Germany** · listed in Berlin |  | Dec 7 |
 | **JustMarkets** | [Group Engineering Manager (Data Science)](https://job-boards.eu.greenhouse.io/justmarkets/jobs/5056962101)<br>**Europe** · 8+ years |  | Dec 7 |
-| **Entrada AI** | [Senior Semantic Layer & GenAI Engineer (Cube, RAG & Azure)](https://app.dover.com/apply/entrada/81a8e94b-adaf-40fe-86a1-8f4b8eca1fba)<br>**Poland, Greece or Romania** · 7+ years · Contract |  | Dec 7 |
-| **Alliant Insurance Services** | [Divisional Artificial Intelligence Engineer II](https://jobs.dayforcehcm.com/en-US/allianthcm/ALLIANT/jobs/45288)<br>**US** · 2+ years |  | Dec 7 |
 | **Armstrong World Industries** | [Machine Learning Engineer](https://career4.successfactors.com/career?career_job_req_id=45897&career_ns=job_listing&company=Armstrong&rcm_site_locale=en_US)<br>**US** · 4+ years | $115K to $145K | Dec 7 |
 | **Givzey** | [Machine Learning Engineer](https://boards.greenhouse.io/givzey/jobs/4531064009)<br>**US** · 3+ years |  | Dec 7 |
-| **Alliant Insurance Services** | [Divisional Artificial Intelligence Engineer III](https://jobs.dayforcehcm.com/en-US/allianthcm/ALLIANT/jobs/45282)<br>**US** · 5+ years |  | Dec 7 |
+| **Entrada AI** | [Senior Semantic Layer & GenAI Engineer (Cube, RAG & Azure)](https://app.dover.com/apply/entrada/81a8e94b-adaf-40fe-86a1-8f4b8eca1fba)<br>**Poland, Greece or Romania** · 7+ years · Contract |  | Dec 7 |
+| **Alliant Insurance Services** | [Divisional Artificial Intelligence Engineer II](https://jobs.dayforcehcm.com/en-US/allianthcm/ALLIANT/jobs/45288)<br>**US** · 2+ years |  | Dec 7 |
 | **Binance** | [Algorithm Engineer](https://job-boards.eu.greenhouse.io/binance/jobs/5025513101)<br>**Japan, Singapore or Taiwan** · 1+ years |  | Dec 7 |
 | **Mend.io** | [AI Engineer](https://jobs.ashbyhq.com/mend-io/ecee541c-0462-41f5-8cc1-08557a4f3089)<br>**Poland** |  | Dec 6 |
+| **Alliant Insurance Services** | [Divisional Artificial Intelligence Engineer III](https://jobs.dayforcehcm.com/en-US/allianthcm/ALLIANT/jobs/45282)<br>**US** · 5+ years |  | Dec 7 |
 | **Binance** | [AI Intrusion Detection Engineer](https://job-boards.eu.greenhouse.io/binance/jobs/5040880101)<br>**Australia, Japan, Singapore and 1 more** · 1+ years |  | Dec 7 |
 | **SearchApi** | [AI Loop Engineer](https://jobs.ashbyhq.com/SearchApi/49bcea08-b6b0-46c4-87c2-57f896cce7dd)<br>**Canada, UK, Lithuania and 55 more** |  | Dec 5 |
 | **SearchApi** | [AI Search Engineer](https://jobs.ashbyhq.com/SearchApi/e1c8024a-30a8-4ed2-aec5-9439aaa8b1e3)<br>**Canada, UK, Lithuania and 55 more** |  | Dec 5 |
