@@ -4,7 +4,7 @@
 
 Remote jobs open to people in the US. Some take only certain states.
 
-**15,986 jobs** from the last 30 days, the 3,456 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 4 of 10.
+**15,973 jobs** from the last 30 days, the 3,454 tech jobs first. The first 12,000 are listed. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 4 of 10.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,8 +12,6 @@ Remote jobs open to people in the US. Some take only certain states.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Cadence** | [Medical Assistant - Hawaii](https://boards.greenhouse.io/cadencehealth/jobs/4739529006)<br>**US (Hawaii)** · 5+ years |  | Dec 31 |
-| **Altasciences** | [Lead Clinical Research Associate (Lead CRA)](https://altasciences.wd1.myworkdayjobs.com/careers/job/overland-park-kansas/lead-clinical-research-associate--lead-cra-_r103510)<br>**US** · listed in Overland Park, KS · 5+ years |  | Dec 31 |
 | **Rex** | [Chief of Staff to Peter Rex, Strategic Projects](https://jobs.gem.com/rex/am9icG9zdDqNyJKzsO-3_qdMv0h4reok)<br>**US** · 5+ years |  | Dec 31 |
 | **Classavo** | [Classavo Student Videographer ’27](https://jobs.ashbyhq.com/classavo/da56b5b5-795a-47da-8aba-0d971502a945)<br>**US** |  | Dec 31 |
 | **Red Carrot** | [Program Manager](https://redcarrot.applytojob.com/apply/pzaQSTC7Ai/Program-Manager)<br>**US** · 7+ years |  | Dec 31 |
@@ -85,7 +83,6 @@ Remote jobs open to people in the US. Some take only certain states.
 | **VetsEZ** | [Senior Technical Recruiter (Remote Opportunity)](https://vetsez.breezy.hr/p/f5b5f291521f01-technical-recruiter-remote-opportunity)<br>**US** · 2+ years |  | Dec 31 |
 | **EmpiRx Health** | [Benefits Manager](https://jobs.ashbyhq.com/empirx-health/181f50f0-0d54-4676-a055-a30910fc61c2)<br>**US** · 5+ years |  | Dec 31 |
 | **TailorMed** | [TMC Lead](https://www.comeet.com/jobs/tailormed/E5.009/tmc-lead/1A.77A)<br>**US** |  | Dec 31 |
-| **Virtualite Business Process Outsourcing Services** | [Work from home Sales Agent](https://virtualitebusinessprocessoutsourcingservices.applytojob.com/apply/BMe0drhTRK/Work-From-Home-Sales-Agent)<br>**US** |  | Dec 31 |
 | **National University** | [Academic and Finance Counselor I (February Start)](https://nus.wd1.myworkdayjobs.com/careers/job/remote-usa/academic-and-finance-counselor-i--february-start-_r20263798-1)<br>**US** · 3+ years | $23 to $28 an hour | Jan 1 |
 | **Intelli­source Colorado LLC** | [Virtual Senior Outbound Business Sales Represe­ntative](https://secure7.saashr.com/ta/6106576.careers?ShowJob=671559759)<br>**US (Nevada)** · also [US (New Jersey)](https://secure7.saashr.com/ta/6106576.careers?ShowJob=671559758), [US (Maryland)](https://secure7.saashr.com/ta/6106576.careers?ShowJob=671559757), [US (Georgia)](https://secure7.saashr.com/ta/6106576.careers?ShowJob=671559755) and 2 more · 1+ years | $34 an hour | Jan 1 |
 | **Sunshine Behavioral Health** | [Remote Call Center Represe­ntative (Wyoming Residents Only)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7b19c21e-3228-4211-8da3-d229cec18cc6&jobId=667173)<br>**US (Wyoming)** | $18 an hour | Dec 31 |
@@ -480,8 +477,7 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Rausch Sturm** | [Associate Attorney - Oklahoma](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7f963812-b3de-489b-a920-f0a68592613e&jobId=472514)<br>**US (Oklahoma)** | $85K to $95K | Dec 30 |
 | **Affect Therapeutics** | [Alaska \| Addiction Counselor \| Telehealth](https://boards.greenhouse.io/joinaffect/jobs/5521690008)<br>**US (Alaska)** | $55K to $70K | Dec 30 |
 | **Christiana Care Health Systems** | [Nocturnist Radiologist - 100% Remote 7 on 14 off schedule \| Earn $850,000+ annually w/ Sign-On Bonus!](https://christianacare.wd5.myworkdayjobs.com/cchs/job/christiana---finance-location/ed-radiologist-100--remote-nocturnist_jr69900)<br>**US** · listed in Christiana, TN | $500K to $850K | Dec 30 |
-| **Boston Medical Center (BMC)** | [WellSense Compliance Officer](https://bmc.wd1.myworkdayjobs.com/bmc/job/remote/wellsense-compliance-officer_52998)<br>**US** · 8+ years | $153K to $222K | Dec 30 |
-| **Proliance Surgeons** | [Manager of Benefits and Leave of Absence](https://jobs.dayforcehcm.com/en-US/proliance/PROLIANCECAREERSITE/jobs/16530)<br>**US (Washington)** · listed in Seattle, WA · 5+ years | $125K to $145K | Dec 30 |
+| **Virtualite Business Process Outsourcing Services** | [Work from home Sales Agent](https://virtualitebusinessprocessoutsourcingservices.applytojob.com/apply/BMe0drhTRK/Work-From-Home-Sales-Agent)<br>**US** |  | Dec 31 |
 | **Ivy Kids Early Learning Center** | [Director of Real Estate and Construction](https://ivy-kids-careers.careerplug.com/jobs/3751124)<br>**US** · 7+ years |  | Dec 31 |
 | **Wheel** | [Telehealth Physician - 1099 Contract (Weekend)](https://web.fountain.com/wheel/apply/remote-general-practice-telemedicine-physician-1099-contract-weekend)<br>**US** · 2+ years · Contract |  | Dec 31 |
 | **BuzzTech Media** | [Remote Account Development Consultant](https://buzztechmedia.applytojob.com/apply/xTKAvyFBkm/Remote-Account-Development-Consultant)<br>**US** |  | Dec 31 |
@@ -614,7 +610,6 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Prisma Health** | [Registered Nurse (RN) - Discharge Care, FT, Variable Weekends, Remote](https://prismahealth.wd5.myworkdayjobs.com/prismahealthcorporate/job/columbia-sc/registered-nurse--rn----discharge-care--ft--variable-weekends--remote_r1151573)<br>**US** · listed in Columbia, SC and 1 more · 1+ years |  | Dec 30 |
 | **Innovative Network of Knowledge** | [Teacher](https://nphosting.wd5.myworkdayjobs.com/inkcareers/job/remote-tx/teacher_req-027887)<br>**US (Texas)** · 2+ years |  | Dec 30 |
 | **Singing River Health System** | [Payroll Manager](https://mysrhs.wd108.myworkdayjobs.com/srhs/job/remote-mississippi/payroll-manager_jr101842)<br>**US (Mississippi, Alabama and 4 more)** · 3+ years |  | Dec 30 |
-| **IndieFolio** | [Account Executive](https://indiefolio.keka.com/careers/jobdetails/132459)<br>**US** · 1+ years |  | Dec 30 |
 | **Omnicell** | [Counsel II](https://omnicell.eightfold.ai/careers/job/1133917366157)<br>**US** · listed in Pittsburgh, PA · 5+ years | $160K to $180K | Dec 30 |
 | **Vynca** | [Senior Project Manager](https://jobs.ashbyhq.com/vynca/5ef05e46-c731-46e6-9681-b6e35e0c8260)<br>**US (some states)** · 5+ years | $120K to $140K | Dec 30 |
 | **UnitedHealth Group** | [Member Experience Represe­ntative - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2404992&lang=en)<br>**US** · 1+ years | $18 to $32 an hour | Dec 30 |
@@ -766,6 +761,8 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Zillow Group** | [Remote Mortgage Loan Officer (Ohio)](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/remote-oh/remote-mortgage-loan-officer--ohio-_p749586-1)<br>**US (Ohio)** · 3+ years | $11 to $24 an hour | Dec 30 |
 | **Zillow Group** | [Remote Mortgage Loan Officer (Indiana)](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/remote-in/remote-mortgage-loan-officer--indiana-_p749577-1)<br>**US (Indiana)** · 3+ years |  | Dec 30 |
 | **Zillow Group** | [Learning Operations Manager](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/remote-usa/learning-operations-manager_p752422-1)<br>**US** · 7+ years | $107K to $180K | Dec 30 |
+| **Boston Medical Center (BMC)** | [WellSense Compliance Officer](https://bmc.wd1.myworkdayjobs.com/bmc/job/remote/wellsense-compliance-officer_52998)<br>**US** · 8+ years | $153K to $222K | Dec 30 |
+| **Proliance Surgeons** | [Manager of Benefits and Leave of Absence](https://jobs.dayforcehcm.com/en-US/proliance/PROLIANCECAREERSITE/jobs/16530)<br>**US (Washington)** · listed in Seattle, WA · 5+ years | $125K to $145K | Dec 30 |
 | **DailyPay** | [Manager - Technical Engagement](https://jobs.ashbyhq.com/dailypay/b1508b65-7f34-47f5-bf97-06ccba65be44)<br>**US** · 5+ years | $114K to $180K | Dec 30 |
 | **Gartner** | [Client Executive, LE, GTS](https://gartner.wd5.myworkdayjobs.com/ext/job/remote---california/client-executive--le--gts_116967)<br>**US (California)** · 10+ years | $144K to $184K | Dec 30 |
 | **CrowdStrike** | [Sr. Analyst, Falcon Complete (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/sr-analyst--falcon-complete--remote-_r31531)<br>**US** | $125K to $180K | Dec 30 |
@@ -1022,7 +1019,7 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Gigamon** | [Sr. Product Marketing Manager - Remote](https://jobs.jobvite.com/gigamon/job/oSvgBfwY)<br>**US** | $155K to $194K | Dec 29 |
 | **GFT** | [Transmission Line Engineer](https://gftinc.wd5.myworkdayjobs.com/gft_careers/job/monroeville-pa/transmission-line-engineer_jr-292)<br>**US** · listed in Monroeville, PA and 5 more · 4+ years | $90K to $125K | Dec 29 |
 | **IOU Billing Services** | [Maryland PRP & Behavioral Health Specialist](https://iou-billing-services.careerplug.com/jobs/3752105)<br>**US** · listed in Montgomery · 5+ years | $25 to $30 an hour | Dec 29 |
-| **Advania UK** | [Customer Lifecycle Manager - Unified Communi­cations](https://belong.advania.co.uk/jobs/8951288-customer-lifecycle-manager-unified-communications)<br>**US** | $65K to $75K | Dec 29 |
+| **IndieFolio** | [Account Executive](https://indiefolio.keka.com/careers/jobdetails/132459)<br>**US** · 1+ years |  | Dec 30 |
 | **Alpine Specialty** | [VP of Operations](https://jobs.gusto.com/postings/alpine-specialty-vp-of-operations-0a630111-5ae1-41f5-a424-78660494ac6b)<br>**US** · listed in Raleigh, NC · 8+ years |  | Dec 30 |
 | **Orion Associates** | [Support Broker - Morning Sun Financial Services](https://jobs.dayforcehcm.com/en-US/orionassoc/ORICAREERS/jobs/13752)<br>**US (Tennessee)** · listed in Nashville, TN · 1+ years |  | Dec 30 |
 | **Vanderbilt University Medical Center** | [Inpatient Coding Specialist II (Coding Certifi­cation Required) - REMOTE](https://vumc.wd1.myworkdayjobs.com/vumccareers/job/nashville-tn/inpatient-coding-specialist-ii--coding-certification-required----remote_r-74181-1)<br>**US** · listed in Nashville, TN · 5+ years |  | Dec 30 |
@@ -1153,7 +1150,6 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Eventus WholeHealth** | [VP, Strategy and M&A](https://gusea1p01.rec.pro.ukg.net/EVE1500EVEW/JobBoard/477175d5-314e-4f47-9310-11848f9cd31b/OpportunityDetail?opportunityId=189d1c22-59fc-45ae-b94e-f41e5ca16b0a)<br>**US** · 8+ years |  | Dec 29 |
 | **Temenos** | [New Logo Senior Sales Executive - U.S. Regional Banks](https://temenos.wd103.myworkdayjobs.com/temenoscareers/job/united-states-remote/senior-sales-executive_jr1210-1)<br>**US** |  | Dec 29 |
 | **Radiology Partners** | [Remote MSK Radiologist - Days - Consultants in Radiology P.A.](https://radpartners.wd108.myworkdayjobs.com/radpartners_careers/job/remote---tx/radiologist--msk---cirpa_jr101241-1)<br>**US (Texas)** |  | Dec 29 |
-| **Ultimate Balance** | [Transfor­mational Success Consultant](https://ultimatebalance.jobsoid.com/j/138888/transformational-success-consultant)<br>**US** |  | Dec 29 |
 | **Sunshine Behavioral Health** | [Remote Call Center Represe­ntative (Florida Residents Only)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7b19c21e-3228-4211-8da3-d229cec18cc6&jobId=667067)<br>**US (Florida)** | $18 an hour | Dec 30 |
 | **VIATechnik** | [VDC Project Manager, M&P](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741589)<br>**US** · listed in Chicago, IL | $95K to $116K | Dec 29 |
 | **UnitedHealth Group** | [Staffing Assistant](https://uhg.taleo.net/careersection/10070/jobdetail.ftl?job=2406783&lang=en)<br>**US (New York)** | $18 to $32 an hour | Dec 29 |
@@ -1212,5 +1208,9 @@ Remote jobs open to people in the US. Some take only certain states.
 | **Brown & Root** | [Operations Director](https://myjobs.adp.com/brownandrootexternal/cx/job-details?reqId=5001245444806)<br>**US** · 10+ years |  | Dec 29 |
 | **Xcelerate Solutions** | [Program Manager - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oczgBfwm)<br>**US** · listed in McLean, VA · 7+ years |  | Dec 29 |
 | **Newfold Digital** | [Senior Lifecycle Marketing Manager, Campaigns](https://web.wd1.myworkdayjobs.com/externalcareersite/job/united-states---remote/senior-lifecycle-marketing-manager--campaigns_r15702)<br>**US** · 7+ years |  | Dec 29 |
+| **VIATechnik** | [Senior VDC Manager, M&P](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731408)<br>**US** | $118K to $139K | Dec 29 |
+| **UnitedHealth Group** | [Compliance Consultant - Investigator Eden Prairie, MN, DC, Remote Considered](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2409043&lang=en)<br>**US (Minnesota or District of Columbia)** · listed in Eden Prairie, MN · 5+ years | $92K to $164K | Dec 29 |
+| **Allstate** | [Property Adjuster - Inside Coordinated Contents (CST/EST)](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/us---remote/property-adjuster---inside-coordinated-contents--cst-est-_r38395)<br>**US (some time zones)** · 3+ years | $60K to $118K | Dec 29 |
+| **VivSoft Technologies** | [Configu­ration and Data Manager](https://vivsofttechnologiesfa.applytojob.com/apply/vuOkeVFbta/Configuration-And-Data-Manager)<br>**US** · 3+ years | $110K to $120K | Dec 29 |
 
 [Newer jobs](united-states-3.md) · [Older jobs](united-states-5.md)

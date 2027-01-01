@@ -4,7 +4,7 @@
 
 New grad roles, internships, and jobs that ask for a year of experience or less. Tech jobs come first.
 
-**2,422 jobs** from the last 30 days, the 167 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
+**2,420 jobs** from the last 30 days, the 167 tech jobs first. The last 24 hours come first, and each day starts with the jobs that show their pay. Page 3 of 3.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -12,8 +12,6 @@ New grad roles, internships, and jobs that ask for a year of experience or less.
 
 | Company | Role and where you can live | Pay | Posted |
 |---|---|---|---|
-| **Geordie AI** | [Business Developement Represe­nitive - East](https://jobs.ashbyhq.com/geordieai/51b06635-0c9a-4f86-b47c-9d8ee731ec78)<br>**US** · 1+ years |  | Dec 2 |
-| **VExpenses** | [Analista de Implantação - Onboarding de Clientes - Jr. (Remoto)](https://vexpenses.gupy.io/jobs/12973369)<br>**Brazil** |  | Dec 2 |
 | **Connexus Credit Union** | [Collections Associate](https://connexuscu.wd1.myworkdayjobs.com/connexuscareers/job/remote/collections-associate_jr1703)<br>**US** · 1+ years |  | Dec 2 |
 | **BCD Travel** | [Travel Consultant I](https://career2.successfactors.eu/career?career_job_req_id=10724&career_ns=job_listing&company=bcdtravels&rcm_site_locale=en_US)<br>**Costa Rica** |  | Dec 2 |
 | **Worldwide Clinical Trials** | [Regulatory Affairs Intern (France)](https://worldwide.wd1.myworkdayjobs.com/external/job/paris-france/regulatory-affairs-intern--france-serbia-_jr103454)<br>**France or Serbia** · Internship |  | Dec 2 |

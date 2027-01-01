@@ -4,7 +4,7 @@
 
 Recruiters, HR partners and people operations.
 
-**648 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
+**647 jobs** from the last 30 days. The last 24 hours come first, and each day starts with the jobs that show their pay.
 
 <p><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../assets/button-apply.png" alt="Auto apply to remote jobs with Tsenta" height="52"></a><br>Tsenta, the job search app that makes this list, fills in and sends the applications you pick, on nearly every company's site. Your first 25 are free, no card needed.</p>
 
@@ -43,7 +43,6 @@ Recruiters, HR partners and people operations.
 | **Sabot Consulting** | [MCP Recruiter](https://jobs.ashbyhq.com/sabot-consulting/60b4d142-497a-4c29-b358-7b04eb002eef)<br>**US** · listed in Sacramento, CA · 5+ years | $90K to $140K | Dec 30 |
 | **Ryder System** | [HR Business Partner II - REMOTE / Indiana/Ohio region](https://ryder.wd5.myworkdayjobs.com/rydercareers/job/usa---indianapolis-in-46225/hr-business-partner-ii---remote---indiana-ohio-region_r192560-1)<br>**US (Indiana or Ohio)** · listed in Indianapolis, IN · up to 25% travel · 4+ years | $85K to $95K | Dec 30 |
 | **Protos Security** | [Manager of Benefits](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c18b01e8-a3be-4a7e-bf6b-bde0d8f14a42&jobId=598970)<br>**US** · 5+ years | $105K to $115K | Dec 30 |
-| **Proliance Surgeons** | [Manager of Benefits and Leave of Absence](https://jobs.dayforcehcm.com/en-US/proliance/PROLIANCECAREERSITE/jobs/16530)<br>**US (Washington)** · listed in Seattle, WA · 5+ years | $125K to $145K | Dec 30 |
 | **ReWorks Solutions** | [HR Generalist](https://apply.workable.com/j/C0BB7240C4)<br>**South Africa** |  | Dec 31 |
 | **GoHealth Urgent Care** | [Sourcing Recruiter - Contract](https://gohealthuc.wd12.myworkdayjobs.com/external/job/remote/sourcing-recruiter_jr113799-1)<br>**US** · 3+ years |  | Dec 30 |
 | **fullthrottle.​ai** | [Talent Acquisition Business Partner](https://ats.rippling.com/fullthrottle1/jobs/f1cd97b4-7fe0-490c-83c7-45ffff4f2f6a)<br>**US** · 1+ years |  | Dec 30 |
@@ -57,7 +56,7 @@ Recruiters, HR partners and people operations.
 | **Mimica** | [Employee Relations & HR Compliance Partner](https://jobs.ashbyhq.com/mimica/3e57e936-3f56-4fbf-bc55-4712f96eab94)<br>**US, Canada, Costa Rica and 2 more (some time zones)** |  | Dec 30 |
 | **JustMarkets** | [Talent Acquisition Specialist (Security)](https://job-boards.eu.greenhouse.io/justmarkets/jobs/5090578101)<br>**Country not stated** · 3+ years |  | Dec 30 |
 | **Quisitive** | [Executive & People Operations Coordinator](https://boards.greenhouse.io/quisitivejobs/jobs/8495436)<br>**Country not stated** |  | Dec 30 |
-| **team.blue Global** | [Talent Acquisition Business Partner (6-Month Fixed-Term Contract)](https://careers.team.blue/jobs/8954808-talent-acquisition-business-partner-6-month-fixed-term-contract)<br>**Spain** · listed in Barcelona · Temporary |  | Dec 30 |
+| **Proliance Surgeons** | [Manager of Benefits and Leave of Absence](https://jobs.dayforcehcm.com/en-US/proliance/PROLIANCECAREERSITE/jobs/16530)<br>**US (Washington)** · listed in Seattle, WA · 5+ years | $125K to $145K | Dec 30 |
 | **L3Harris Technologies** | [Lead, Total Rewards - Digital Experience (ServiceNow)](https://career-hcm20.ns2cloud.com/career?career_job_req_id=49518&career_ns=job_listing&company=L3HHCM20&rcm_site_locale=en_US)<br>**US** · listed in Tallahassee, FL · 9+ years | $106K to $197K | Dec 29 |
 | **Clipboard Health** | [Benefits Adminis­trator](https://jobs.ashbyhq.com/clipboard/45333a65-cce2-4ec5-9298-e647bc2b5d0a)<br>**US or Canada (some time zones)** · 2+ years | $73K to $95K | Dec 29 |
 | **Altasciences** | [Talent Acquisition Partner - Temporary 6 Month Contract](https://altasciences.wd1.myworkdayjobs.com/careers/job/overland-park-kansas/talent-acquisition-partner---temporary-6-month-contract_r103542)<br>**US** · listed in Overland Park, KS and 3 more · 2+ years · Temporary | $70K to $85K | Dec 29 |
@@ -75,6 +74,7 @@ Recruiters, HR partners and people operations.
 | **Vision Government Solutions** | [People Operations Coordinator](https://vgsi.applytojob.com/apply/YyfSVY8QMI/People-Operations-Coordinator)<br>**US (some time zones)** · 3+ years | $55K to $65K | Dec 29 |
 | **MSM Technology** | [Recruiting and HR Generalist](https://recruiting.paylocity.com/recruiting/jobs/Details/4759772/4754fdfb-ff65-491c-812a-b0fe7967fee2)<br>**Country not stated** · 3+ years | $60K to $80K | Dec 29 |
 | **Marie Curie** | [HR Advisor](https://jobs.smartrecruiters.com/MarieCurie1/3743990017646156)<br>**UK** · listed in London · Temporary | £30K to £35K | Dec 29 |
+| **team.blue Global** | [Talent Acquisition Business Partner (6-Month Fixed-Term Contract)](https://careers.team.blue/jobs/8954808-talent-acquisition-business-partner-6-month-fixed-term-contract)<br>**Spain** · listed in Barcelona · Temporary |  | Dec 30 |
 | **Textbook Painting** | [Recruiter/HR Assistant (Remote)](https://jobs.polymer.co/textbook-painting/42588)<br>**US** · listed in Cleveland, OH |  | Dec 29 |
 | **Complete Health** | [Healthcare Recruiter](https://myjobs.adp.com/completehealthcareerexternal/cx/job-details?reqId=5001245055206)<br>**US** · 3+ years |  | Dec 29 |
 | **Strada** | [HR & Payroll Specialist (Polish Payroll)](https://careers.stradaglobal.com/careers/job/1133917802952)<br>**Poland** · 2+ years |  | Dec 29 |
@@ -322,13 +322,9 @@ Recruiters, HR partners and people operations.
 | **Irth Solutions** | [Senior HR Business Partner - Canada](https://apply.workable.com/j/CD50B316DF)<br>**Canada** · 7+ years |  | Dec 17 |
 | **Flexjet** | [Recruitment Coordinator- DAL](https://apply.clearcompany.com/flexjet?jobId=4990a064-32a3-4d83-ce68-d70a2ecda176)<br>**US** · 1+ years · Contract |  | Dec 17 |
 | **Point Wild** | [People Operations Manager](https://jobs.ashbyhq.com/point-wild/8e7924e4-5b88-472c-82df-bcb0b567b13d)<br>**US** · 4+ years |  | Dec 17 |
-| **Hedera Dx** | [HR Lead](https://hederadx.teamtailor.com/jobs/8902313-hr-lead)<br>**Spain** · listed in Málaga |  | Dec 17 |
-| **Kintiga** | [HR & Recruitment Advisor](https://kintiga.bamboohr.com/careers/107)<br>**UK** |  | Dec 17 |
-| **Amazon** | [GSS - Tech Sourcing Recruiter, WWAS TA C Sourcing](https://www.amazon.jobs/en/jobs/10630609)<br>**India** · 4+ years |  | Dec 17 |
 | **World Wide Technology Holding, LLC** | [Resource Manager, IT Recruiter (Contract)](https://myjobs.adp.com/wwtexternalcareersite/cx/job-details?reqId=5001243942706)<br>**US** · 3+ years | $33 to $41 an hour | Dec 17 |
 | **Nando's** | [Regional People Partner - Central Region](https://nandos.wd3.myworkdayjobs.com/nandos/job/remote-location---england/regional-people-partner---central-region_r0000054983-1)<br>**UK** · 5+ years |  | Dec 17 |
 | **Binance** | [HR Business Partner](https://job-boards.eu.greenhouse.io/binance/jobs/5028795101)<br>**Malaysia, Singapore or UAE** · 5+ years |  | Dec 17 |
-| **Amazon** | [GSS- Tech Sourcing Recruiter, WWAS TA C Sourcing](https://www.amazon.jobs/en/jobs/10630613)<br>**India** · 4+ years |  | Dec 17 |
 | **Phaidra** | [Technical Recruiter](https://careers.kula.ai/phaidra/71008)<br>**UK** · 3+ years | £68K to £100K | Dec 16 |
 | **A La C.A.R.T.E. Solutions - ALC** | [HR Manager - Consultant](https://apply.workable.com/j/67AA323AC4)<br>**US** · listed in Boise, ID · 5+ years | $85K to $100K | Dec 16 |
 | **Valet Living** | [Bilingual Operations Recruiter (English/​Spanish)](https://valet.wd1.myworkdayjobs.com/career_site/job/houston-tx/bilingual-operations-recruiter--english-spanish-_r0031372-1)<br>**US, near Houston** · 3+ years | $60K to $65K | Dec 16 |
@@ -342,6 +338,9 @@ Recruiters, HR partners and people operations.
 | **Chapters Health System** | [Human Resources Represe­ntative](https://chaptershealth.wd5.myworkdayjobs.com/jobs/job/remote---florida/human-resources-representative_r2612131)<br>**US (Florida)** · 1+ years | $20 to $30 an hour | Dec 16 |
 | **Quince** | [Senior HRBP](https://boards.greenhouse.io/quince/jobs/5161623008)<br>**US** · 8+ years | $160K to $238K | Dec 16 |
 | **C Teleport** | [Recruiter (Based in Europe, Remote)](https://careers.cteleport.com/jobs/8896059-recruiter-based-in-europe-remote)<br>**Europe** · 2+ years · Contract | €2,800 to €4,000 a month | Dec 16 |
+| **Hedera Dx** | [HR Lead](https://hederadx.teamtailor.com/jobs/8902313-hr-lead)<br>**Spain** · listed in Málaga |  | Dec 17 |
+| **Kintiga** | [HR & Recruitment Advisor](https://kintiga.bamboohr.com/careers/107)<br>**UK** |  | Dec 17 |
+| **Amazon** | [GSS - Tech Sourcing Recruiter, WWAS TA C Sourcing](https://www.amazon.jobs/en/jobs/10630609)<br>**India** · 4+ years |  | Dec 17 |
 | **Tilt (formerly Empower)** | [Recruiter, Americas](https://jobs.ashbyhq.com/tilthq/19a7abc8-58cf-4867-85de-e7119d4a0d72)<br>**Americas** |  | Dec 16 |
 | **Autodesk** | [Executive Recruiter](https://autodesk.eightfold.ai/careers/job/1443155094673)<br>**Singapore** · also [US or Canada](https://autodesk.eightfold.ai/careers/job/1443155096346) · 5+ years |  | Dec 16 |
 | **Generation** | [Global Recruitment Specialist (6 months Fixed-Term/​Remote)](https://generation.bamboohr.com/careers/178)<br>**UK** · Temporary |  | Dec 16 |
@@ -356,6 +355,7 @@ Recruiters, HR partners and people operations.
 | **Mays Home Health** | [Pediatric Recruiter](https://secure5.saashr.com/ta/payserv241001.careers?ShowJob=554019987)<br>**US (Texas)** |  | Dec 16 |
 | **Verve** | [Director, Global People Processes & Strategic Projects](https://boards.greenhouse.io/verve/jobs/8988270002)<br>**Europe** |  | Dec 16 |
 | **Fluent Trade Technologies** | [Talent Acquisition Specialist](https://www.comeet.com/jobs/fluenttech/E5.00E/talent-acquisition-specialist/CD.675)<br>**EU, Asia Pacific or Ukraine** · 5+ years |  | Dec 16 |
+| **Amazon** | [GSS- Tech Sourcing Recruiter, WWAS TA C Sourcing](https://www.amazon.jobs/en/jobs/10630613)<br>**India** · 4+ years |  | Dec 17 |
 | **Generation** | [Global Payroll & HR Specialist (12 months Fixed-Term/​Remote)](https://generation.bamboohr.com/careers/176)<br>**UK** · 8+ years · Temporary |  | Dec 16 |
 | **7-Eleven** | [Senior HR Leader](https://my7elevenhr.wd12.myworkdayjobs.com/careers/job/remote-ab/senior-hr-leader_r26_6925)<br>**Canada** · listed in Alberta · 10+ years | C$150K to C$170K | Dec 16 |
 | **Teach For America** | [MD, Learning & Development](https://teachforamerica.wd1.myworkdayjobs.com/tfa_careers/job/remotehome-office/md--learning---development_req-202612-3709)<br>**US** · 7+ years | $82K to $127K | Dec 15 |
@@ -382,7 +382,6 @@ Recruiters, HR partners and people operations.
 | **Alaska Native Tribal Health Consortium** | [Compensation Analyst III - Human Resources - Remote](https://css-anthc-prd.inforcloudsuite.com/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%281000,6708,1%29.JobPostingDisplayNav?csk.HROrganization=1000&csk.JobBoard=ANTHCEXTERNAL)<br>**Country not stated** · 6+ years |  | Dec 15 |
 | **Nao Medical** | [Healthcare Recruiter](https://secure7.saashr.com/ta/6214087.careers?ShowJob=654816559)<br>**Philippines** · 1+ years |  | Dec 15 |
 | **Capgemini** | [BIlingual Aerospace Engineering Recruiter](https://career5.successfactors.eu/career?career_job_req_id=615240&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US)<br>**Canada** · listed in Montreal · 5+ years |  | Dec 15 |
-| **Mondelez Interna­tional** | [Sr. HR Executive - South Branch](https://mdlz.wd3.myworkdayjobs.com/external/job/india-remote/sr-hr-executive---south-branch_r-180982)<br>**India** · 2+ years |  | Dec 15 |
 | **Genpact** | [Sr. Associate - HRO - Employee Lifecycle Management 5B](https://genpact.wd108.myworkdayjobs.com/external_careers/job/6003-gp-midpoint-71-ul-powstancow-wroclaw-poland/sr-associate---hro---employee-lifecycle-management-5b_jr10040873)<br>**Poland** | PLN 9,000 a month | Dec 15 |
 | **Thyme Care** | [Senior Recruiting Coordinator](https://jobs.ashbyhq.com/thyme-care/1d5f1213-82f1-435f-9646-9eb1a89e3e2f)<br>**US** · 1+ years | $35 to $45 an hour | Dec 14 |
 | **Ambient** | [Benefits Adminis­trator](https://ambiententerprises.wd501.myworkdayjobs.com/careers/job/remote-new-york/benefits-administrator_r26_0000488)<br>**US (New York)** · 3+ years | $57K to $69K | Dec 14 |
@@ -402,6 +401,7 @@ Recruiters, HR partners and people operations.
 | **STARLIMS** | [Head of Talent Acquisition](https://starlims.applytojob.com/apply/KhefVxpDJd/Head-Of-Talent-Acquisition)<br>**US** · 8+ years | $165K to $195K | Dec 14 |
 | **Positively Partners** | [The Health Initiative Director of People](https://positivelypartners.teamtailor.com/jobs/8885141-the-health-initiative-director-of-people)<br>**US** · 6+ years | $124K to $145K | Dec 14 |
 | **Tufts Medicine** | [Leave of Absence Supervisor Tufts Medicine Remote](https://tuftsmedicine.wd1.myworkdayjobs.com/jobs/job/tuftsmedicine/supervisor-leave-of-absence_r27970)<br>**US** · 4+ years | $84K to $107K | Dec 14 |
+| **Mondelez Interna­tional** | [Sr. HR Executive - South Branch](https://mdlz.wd3.myworkdayjobs.com/external/job/india-remote/sr-hr-executive---south-branch_r-180982)<br>**India** · 2+ years |  | Dec 15 |
 | **STERRY** | [Junior Recruiter (Project-Based)](https://sterry.applytojob.com/apply/izVDRtF6gE/ProjectBased-Recruitment-Associate)<br>**Country not stated** · 1+ years |  | Dec 15 |
 | **Recare Deutschland GmbH** | [Senior Talent Acquisition Manager (m/w/d)](https://recaregmbh.recruitee.com/o/senior-talent-acquisition-manager-mwd)<br>**Country not stated** |  | Dec 15 |
 | **The Hershey Company** | [Retirement Benefits Specialist / Especialista en Beneficios de Retiro (US and CANADA)](https://careers.thehersheycompany.com/job/Distrito-Federal-Retirement-Benefits-Specialist-Especialista-en-Beneficios-de-Retiro-%28US-and-CANADA%29-Remo/1458623000)<br>**Mexico** · 1+ years |  | Dec 14 |
@@ -443,7 +443,6 @@ Recruiters, HR partners and people operations.
 | **Oneida Innovations Group** | [People & Operations Specialist](https://oneidainnovationsgroup.applicantpro.com/jobs/4303993)<br>**US (some states)** · 2+ years | $65K to $80K | Dec 11 |
 | **Curriculum Associates** | [Senior Tech Talent Partner](https://curriculumassociates.eightfold.ai/careers/job/1443155051997)<br>**US (Massach­usetts)** · 8+ years | $93K to $166K | Dec 11 |
 | **Ad Hoc** | [Senior Talent Acquisition Specialist (Temporary)](https://jobs.ashbyhq.com/ad-hoc/aaa98d04-9212-42d8-afc2-2812e73b3e40)<br>**US** · 5+ years · Temporary | $65 an hour | Dec 11 |
-| **Vector Outsourcing Solutions Phils. Inc.** | [HR Assistant Manager - Recruitment \| Work from Home](https://www.careers-page.com/vector-outsourcing-solutions-phils-inc/job/8XR83RWR)<br>**Philippines** · 3+ years | ₱50K to ₱70K a month | Dec 11 |
 | **UPMC** | [Supervisor, Absence Management](https://upmcjobs.taleo.net/careersection/upmc_external/jobdetail.ftl?job=8642823303&lang=en)<br>**US** · 2+ years |  | Dec 11 |
 | **NextPower (formerly Nextracker)** | [Recruiter](https://nextracker.wd5.myworkdayjobs.com/nextpower_careers/job/sorocaba-sao-paulo---bra/recruiter_nx-5191)<br>**Brazil** · listed in Sorocaba · 5+ years |  | Dec 11 |
 | **Atlas** | [People Ops and Human Resources Lead](https://jobs.ashbyhq.com/atlasfin/696e1ec1-5946-47cc-b6b0-e7671fc342da)<br>**US** · 5+ years |  | Dec 11 |
@@ -453,6 +452,7 @@ Recruiters, HR partners and people operations.
 | **US Heart & Vascular** | [Non-Clinical Recruiter (3840)](https://www.paycomonline.net/v4/ats/web.php/portal/7E8D9DFD9E3FECEBCE00DBDC533FC016/jobs/88736)<br>**US** · 4+ years |  | Dec 11 |
 | **DATAMARK, Inc.** | [Bilingual Recruiter](https://apply.workable.com/j/7693A487BD)<br>**Mexico** · 1+ years |  | Dec 11 |
 | **Mindy Support** | [Recruiter (Mass hiring)](https://jobs.lever.co/mindy/dd6e57c4-5cf8-4330-9ebb-823b57cef4cd)<br>**Ukraine** |  | Dec 11 |
+| **Vector Outsourcing Solutions Phils. Inc.** | [HR Assistant Manager - Recruitment \| Work from Home](https://www.careers-page.com/vector-outsourcing-solutions-phils-inc/job/8XR83RWR)<br>**Philippines** · 3+ years | ₱50K to ₱70K a month | Dec 11 |
 | **Sehyog Academy** | [HR Manager - Remote](https://sehyog.zohorecruit.in/jobs/Careers/167689000003420015/HR-Manager-Remote)<br>**Country not stated** · 4+ years | £10K | Dec 10 |
 | **Runpod** | [Manager, Enablement & People Programs](https://jobs.ashbyhq.com/runpod/23b31902-f16e-4acb-96a1-268b9fe5c977)<br>**US** · 8+ years | $142K to $189K | Dec 10 |
 | **Carrot Fertility** | [People Systems & Payroll Analyst](https://boards.greenhouse.io/carrotfertility/jobs/6286008004)<br>**US** · 3+ years | $96K to $120K | Dec 10 |
@@ -476,7 +476,7 @@ Recruiters, HR partners and people operations.
 | **Broadway Ventures** | [Recruiter (Mississippi based)](https://boards.greenhouse.io/broadwayventures/jobs/5508481008)<br>**US (Mississippi)** · 3+ years |  | Dec 10 |
 | **TrueCommerce** | [Sr Recruiter- Contract Role](https://recruiting2.ultipro.com/tru1010truec/JobBoard/d983bb7c-f257-4844-9493-9bc22d4265cd/OpportunityDetail?opportunityId=9a8fa192-bc76-4bda-8391-c4403a7cf4a1)<br>**US** · 5+ years |  | Dec 10 |
 | **RemoFirst** | [Lifecycle Management Specialist - AMER](https://apply.workable.com/remofirst/j/16AE960E00)<br>**Mexico** |  | Dec 10 |
-| **Carazo Enterprise SL** | [Senior Recruiter, Europe (Remote)](https://apply.workable.com/j/949198C0BC)<br>**Europe** · 5+ years |  | Dec 10 |
+| **Carazo Enterprise SL** | [Senior Recruiter, Europe (Remote)](https://apply.workable.com/j/949198C0BC)<br>**Europe or Armenia** · 5+ years |  | Dec 10 |
 | **Evergreen Healthcare Partners** | [Director of Consultant Engagement](https://evergreen.wd501.myworkdayjobs.com/evergreen_careers/job/united-states/director-of-consultant-engagement_r-071)<br>**US** · 7+ years |  | Dec 10 |
 | **APV** | [Human Capital Specialist SME - Workforce Relations](https://secure6.saashr.com/ta/6198131.careers?ShowJob=772178882)<br>**US** · 10+ years |  | Dec 10 |
 | **Sistema.bio** | [Prácticas profesi­onales People Operations (estudiantes activos, enero 2027)](https://sistemaaccount.bamboohr.com/careers/491)<br>**Mexico** · Contract |  | Dec 10 |
@@ -498,7 +498,6 @@ Recruiters, HR partners and people operations.
 | **Amgen** | [Associate Director, Capability & Learning](https://amgen.wd1.myworkdayjobs.com/careers/job/united-states---remote/associate-director--capability---learning_r-264277)<br>**US** · 3+ years | $157K to $212K | Dec 9 |
 | **Cushman & Wakefield** | [Senior Recruiter](https://cw.wd1.myworkdayjobs.com/external/job/remote-cw-site---can---virtual-quebec/senior-recruiter_r345894)<br>**Canada** · listed in Toronto · 7+ years | C$96K to C$113K | Dec 9 |
 | **Owner** | [People Operations & Development Lead](https://jobs.ashbyhq.com/owner/d629b715-a491-48a4-93f6-56ac64db13c3)<br>**US or Canada** · 4+ years | $100K to $110K | Dec 9 |
-| **Omnicom** | [Recruiter](https://interpublic.wd5.myworkdayjobs.com/omc/job/remote-new-york-united-states-of-america/recruiter_r16359)<br>**US (New York)** · 5+ years | $110K to $125K | Dec 9 |
 | **Prompt** | [Senior Manager, People Operations](https://jobs.ashbyhq.com/Prompt/ccf80c6f-82ec-48f7-99da-d1886512834b)<br>**US** · 10+ years | $110K to $120K | Dec 9 |
 | **Millennium Physician Group** | [Compensation Lead](https://verawholehealth.wd1.myworkdayjobs.com/external/job/us---remote/compensation-lead_m105981-2)<br>**US** · 7+ years | $108K to $163K | Dec 9 |
 | **Kaye/Bassman Interna­tional** | [Executive Recruiter](https://srahiring.recruitee.com/o/executive-recruiter-44)<br>**US** · 2+ years | $50K to $55K | Dec 9 |
@@ -565,7 +564,7 @@ Recruiters, HR partners and people operations.
 | **IPG** | [Corporate Recruiter - Sales](https://jobs.dayforcehcm.com/en-US/ipg/IPG/jobs/7632)<br>**Country not stated** · 5+ years |  | Dec 8 |
 | **Mays Home Health** | [Senior Recruiter](https://secure5.saashr.com/ta/payserv241001.careers?ShowJob=537247116)<br>**US (Texas)** · 3+ years |  | Dec 7 |
 | **Compass Experience Labs** | [Recruiting Manager (US-Based, Remote Full Time)](https://compassexperiencelabs.clearcompany.com/careers/jobs/83d9f46c-a738-b00c-aacb-4ccde9fec0af?source=CJB-0)<br>**US** · listed in Columbus, OH and 19 more · 5+ years |  | Dec 7 |
-| **Virtasant** | [Global Director of Recruiting - Growth & Operations](https://virtasant.teamtailor.com/jobs/8852097-global-director-of-recruiting-growth-operations)<br>**North America** · 6+ years |  | Dec 7 |
+| **Virtasant** | [Global Director of Recruiting - Growth & Operations](https://virtasant.teamtailor.com/jobs/8852097-global-director-of-recruiting-growth-operations)<br>**North America or Europe** · 6+ years |  | Dec 7 |
 | **Future Tech Enterprise,** | [HR Generalist](https://futuretechenterpriseinc.applytojob.com/apply/B1oldMvKFt/HR-Generalist)<br>**US** · 5+ years |  | Dec 7 |
 | **Meridianlink** | [Technical Recruiting Contractor](https://jobs.ashbyhq.com/meridianlink/6fa5db5f-d5f7-450c-8f40-8300a7e9d01d)<br>**US** · 5+ years |  | Dec 7 |
 | **Thermo Fisher Scientific** | [Manager, Talent Acquisition](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-north-carolina-usa/manager--talent-acquisition_r-01376659)<br>**US (North Carolina)** · 5+ years |  | Dec 7 |
@@ -603,7 +602,6 @@ Recruiters, HR partners and people operations.
 | **NSS** | [Contract Senior Technical Sourcer - Cleared MEP & Facilities Engineering](https://nssfed.catsone.com/careers/1396/jobs/16879147)<br>**US** · listed in Washington, DC · Contract |  | Dec 4 |
 | **virtual7 GmbH** | [IT Active Sourcer (m/w/d)](https://virtual7jobs.recruitee.com/o/it-active-sourcer-mwd)<br>**Germany** |  | Dec 4 |
 | **Amazon** | [DLS Case Manager with German and Engish - 12-month (fixed-term) contract, Disability and Leave Services Team](https://www.amazon.jobs/en/jobs/10620810)<br>**Romania** · also [Slovakia](https://www.amazon.jobs/en/jobs/10620808), [Poland](https://www.amazon.jobs/en/jobs/10620809) · Temporary |  | Dec 4 |
-| **Glassworks London** | [TALENT ACQUISITION & AI RECRUITMENT LEAD](https://apply.clearcompany.com/glassworkslondon?jobId=ca09f770-f52e-c66e-dfe7-b1f5f0465f30)<br>**India** |  | Dec 4 |
 | **Zillow Group** | [Senior Strategist, Career Development](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/remote-usa/senior-strategist--career-development_p752245-1)<br>**US** · 8+ years | $107K to $180K | Dec 4 |
 | **Tailscale** | [People Services Partner, Operations & Compliance](https://boards.greenhouse.io/tailscale/jobs/4761031005)<br>**Canada** · 4+ years | C$145K to C$206K | Dec 4 |
 | **Reserv** | [Corporate Recruiter](https://ats.rippling.com/reserv/jobs/4ca14300-d412-4dec-820b-50994379e804)<br>**US (some states)** · 5+ years |  | Dec 4 |
@@ -618,6 +616,7 @@ Recruiters, HR partners and people operations.
 | **PAR Technology** | [Global Talent Management Partner](https://jobs.ashbyhq.com/PAR%20Technology/53dfd276-f7cb-46fd-9b2e-1699d13d262c)<br>**US (Illinois)** · 4+ years | $100K to $115K | Dec 3 |
 | **Employers** | [HR Business Partner \| 100% Remote Opportunity](https://employers.csod.com/ux/ats/careersite/4/home/requisition/528?c=employers)<br>**US** · 4+ years | $70K to $85K | Dec 3 |
 | **CureCare** | [Talent Acquisition & Onboarding Specialist (Remote)](https://apply-jobs.apploi.com/job/2031963)<br>**US** | $50K to $55K | Dec 3 |
+| **Glassworks London** | [TALENT ACQUISITION & AI RECRUITMENT LEAD](https://apply.clearcompany.com/glassworkslondon?jobId=ca09f770-f52e-c66e-dfe7-b1f5f0465f30)<br>**India** |  | Dec 4 |
 | **medermis clinics GmbH** | [Recruiter (m/w/d) - Ärzte-Recruiting & Active Sourcing](https://medermis-clinics-gmbh.jobs.personio.de/job/2921285)<br>**Germany** |  | Dec 4 |
 | **OpenObserve** | [GTM Recruiter](https://jobs.ashbyhq.com/openobserve-careers/f9bbdcea-4e86-4fd9-bfc1-1a0c74c66998)<br>**US** · 2+ years |  | Dec 4 |
 | **Martin Brûlé Studio** | [Recruiter](https://ats.rippling.com/martinbrulestudio/jobs/e5993cac-a36d-4e1b-982a-35f9a7cd9c30)<br>**Argentina** · 2+ years · Temporary |  | Dec 3 |
