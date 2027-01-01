@@ -20,6 +20,8 @@ FOLDERS = ("regions", "categories", "collections", "jobs")
 NAME = "[a-z0-9-]{1,60}"
 PAGE = re.compile(rf"README\.md|(?:{'|'.join(FOLDERS)})/(?:{NAME}/){{0,2}}(?:README|{NAME})\.md")
 MARK = "<!-- Written by Tsenta."
+# A posting's address in a row, and not one of our own links.
+POSTING = re.compile(rb"\]\((https?://(?!openjobs\.sh/|github\.com/tsenta/|[a-z.]*tsenta\.com/)[^)\s]+)\)")
 TRIES = 4
 
 
@@ -57,6 +59,11 @@ def say(counts):
         output.write(f"message={message}\n")
 
 
+def postings(pages):
+    """How many different jobs these pages link, however they are laid out."""
+    return len({address for page in pages for address in POSTING.findall(page)})
+
+
 def main():
     found = fetch()
     if found is None:
@@ -71,10 +78,10 @@ def main():
     here = pathlib.Path(".")
     inside = [path for folder in FOLDERS for path in here.glob(f"{folder}/**/*.md")]
     ours = [path for path in [*here.glob("*.md"), *inside] if path.is_file() and path.read_bytes().startswith(MARK.encode())]
-    before = sum(path.stat().st_size for path in ours)
-    after = sum(len(body) for body in written.values())
+    before = postings(path.read_bytes() for path in ours)
+    after = postings(written.values())
     if after * 2 < before and os.environ.get("ALLOW_SHORTER") != "true":
-        sys.exit(f"Refused a list of {after} bytes, less than half of the {before} here now.")
+        sys.exit(f"Refused a list of {after} jobs, less than half of the {before} here now.")
 
     for path in ours:
         if path.as_posix() not in written:

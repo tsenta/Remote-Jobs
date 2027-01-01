@@ -46,9 +46,12 @@ jobs:
             exit 0
           fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit --quiet --message "${MESSAGE:-Update jobs}"
-          git push
+          git push --progress
         env:
           MESSAGE: ${{ steps.pages.outputs.message }}
+          # Git finds what changed in a file by comparing it with files of a similar name, and most pages are called
+          # README.md. With version 2 it goes by the whole path: an hour's push is 80 KB and not 2.8 MB.
+          GIT_TEST_NAME_HASH_VERSION: 2
 
   next:
     needs: update
