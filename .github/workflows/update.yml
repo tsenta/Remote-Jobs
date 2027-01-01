@@ -33,6 +33,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Fetch the pages
+        id: pages
         run: python3 .github/update.py
         env:
           ALLOW_SHORTER: ${{ inputs.allow_shorter }}
@@ -44,8 +45,10 @@ jobs:
             echo 'No change.'
             exit 0
           fi
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit --quiet --message 'Update jobs'
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit --quiet --message "${MESSAGE:-Update jobs}"
           git push
+        env:
+          MESSAGE: ${{ steps.pages.outputs.message }}
 
   next:
     needs: update
