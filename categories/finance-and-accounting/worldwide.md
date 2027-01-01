@@ -4,7 +4,7 @@
 
 # Remote jobs: Finance and accounting: Anywhere
 
-**10 jobs**, the newest first.
+**13 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -22,6 +22,9 @@
 | **Drawbridge** | Staff or Senior Revenue Accountant<br><sub>3+ years</sub> | Anywhere |  | [![Apply][apply]](https://drawbridgeco.applytojob.com/apply/eWJj1pwc3K/Staff-Or-Senior-Revenue-Accountant) [![Auto apply][auto]](https://openjobs.sh/j/95057aa4-166b-4ab9-bb1a-712dfafde638?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 17d |
 | **Embrace Software Inc.** | Accounting Analyst<br><sub>2+ years</sub> | Anywhere |  | [![Apply][apply]](https://embracesoftwareinc.zohorecruit.com/jobs/careers/720166000054796074/Accounting-Analyst) [![Auto apply][auto]](https://openjobs.sh/j/627bab30-9d44-494a-b8b1-f98c1fd30dcc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 21d |
 | **Rwazi, Inc.** | Finance Manager<br><sub>5+ years</sub> | Anywhere |  | [![Apply][apply]](https://jobs.ashbyhq.com/rwazi/af3900b1-9390-449e-b722-e5c61ccbd082) [![Auto apply][auto]](https://openjobs.sh/j/4d94321e-ac66-429c-965d-95cb2968a64c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 21d |
+| **Venice.ai** | Token Engineer | Anywhere |  | [![Apply][apply]](https://boards.greenhouse.io/veniceai/jobs/4486219009) [![Auto apply][auto]](https://openjobs.sh/j/100eae08-012f-4ed8-b0a2-88631fcd6e81?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
+| **Oximio** | O2C Systems & Billing Support Specialist | Anywhere |  | [![Apply][apply]](https://oximio.zohorecruit.eu/jobs/Careers/66422000001932050/O2C-Systems-Billing-Support-Specialist) [![Auto apply][auto]](https://openjobs.sh/j/c85a9fd5-a4a3-430b-bc64-820225e8b229?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
+| **Schechter** | Life Insurance Case Design & Product Analyst<br><sub>3+ years</sub> | Anywhere | $70K to $90K | [![Apply][apply]](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08a24e305018a48132e660ce7&id=8a78859ea2397f1201a2517a10185e3b) [![Auto apply][auto]](https://openjobs.sh/j/f3f60c45-32bb-4f5d-8f44-63b9684ac325?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

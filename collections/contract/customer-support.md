@@ -4,7 +4,7 @@
 
 # Contract and temporary: Customer support
 
-**45 jobs**, the newest first.
+**44 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -55,7 +55,6 @@
 | **PointCl­ickCare** | (US) Customer Success Manager - 8 Month Contract - West<br><sub>Contract</sub> | US | $42 to $53 an hour | [![Apply][apply]](https://jobs.lever.co/pointclickcare/1f323fec-afe0-434f-a479-440a5b96acb6) [![Auto apply][auto]](https://openjobs.sh/j/f428b24e-4aac-444b-89aa-2936de5489ab?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **CWB Group** | Bilingual Client Care Associate, Remote - 6 Month Contract<br><sub>Temporary</sub> | Canada<br><sub>listed in Edmonton</sub> | C$49K to C$61K | [![Apply][apply]](https://recruiting.ultipro.ca/cwb5000cwbg/JobBoard/45a3be9f-75f1-477a-a9f4-e722acab65f8/OpportunityDetail?opportunityId=ca9d1912-f40a-426a-a4b4-5bc1c9395bcc) [![Auto apply][auto]](https://openjobs.sh/j/7c96da67-115b-435e-87c1-e0ee776469e1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Project Expedition** | Seasonal Front Line Client Experience Represe­ntative \| March 2027-September 2027<br><sub>Contract</sub> | US (some states)<br><sub>listed in New York, NY</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/project-expedition/a1bed582-4159-441b-bcf7-a5f978c56ab1) [![Auto apply][auto]](https://openjobs.sh/j/7da9bee6-2a08-4f12-a266-f5fc31a73a8b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Wayground** | Customer Success Manager - Argentina<br><sub>3+ years · Contract</sub> | Argentina |  | [![Apply][apply]](https://jobs.lever.co/Wayground/fbf0c802-5072-4732-8909-65e869d1801a) [![Auto apply][auto]](https://openjobs.sh/j/c34065a3-3b68-42e4-8cd4-db40e8175d03?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Employmate** | Client Success Manager<br><sub>Contract</sub> | South Africa | A$2,000 to A$2,500 a month | [![Apply][apply]](https://www.careers-page.com/employmate/job/Y6R7V88V) [![Auto apply][auto]](https://openjobs.sh/j/490dc82a-b823-419c-b607-cf3a795d30c9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)

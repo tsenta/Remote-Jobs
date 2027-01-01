@@ -4,7 +4,7 @@
 
 # 🇨🇦 Remote jobs in Canada: Project management
 
-**28 jobs**, the newest first.
+**27 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -35,10 +35,9 @@
 | **Dropbox** | Strategic Program Manager, GTM Growth<br><sub>8+ years</sub> | Canada | C$148K to C$200K | [![Apply][apply]](https://jobs.dropbox.com/listing/8430522?gh_jid=8430522) [![Auto apply][auto]](https://openjobs.sh/j/3b15a2e2-2b73-4ee8-8806-7b0e05c74299?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 23d |
 | **Masabi** | Project Manager | Canada |  | [![Apply][apply]](https://jobs.ashbyhq.com/masabi/0ab5c97f-2621-4b9d-9ebd-37a0c6e7fb41) [![Auto apply][auto]](https://openjobs.sh/j/9eced9af-5315-4f60-a609-3934e2a2df23?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
 | **Unity** | Gestionnaire de projet, Conception et construction / Project Manager, Design and Construction | Canada or US |  | [![Apply][apply]](https://unitytech.wd1.myworkdayjobs.com/unity/job/montreal-canada/gestionnaire-de-projet--conception-et-construction---project-manager--design-and-construction_jobreq-2616804) [![Auto apply][auto]](https://openjobs.sh/j/7f55c54a-3aca-4b33-adfc-a684301609ed?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
-| **GreenFirst Forest Products** | IT Project Manager<br><sub>5+ years</sub> | Canada<br><sub>listed in North Bay</sub> | C$124K to C$161K | [![Apply][apply]](https://greenfirst.betterteam.com/it-project-manager) [![Auto apply][auto]](https://openjobs.sh/j/b853283a-ee79-44e5-997c-b82a421f97ff?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
+| **GreenFirst Forest Products** | IT Project Manager<br><sub>5+ years</sub> | Canada<br><sub>listed in North Bay</sub> | C$124K to C$161K | [![Apply][apply]](https://greenfirst.betterteam.com/it-project-manager) [![Auto apply][auto]](https://openjobs.sh/j/b853283a-ee79-44e5-997c-b82a421f97ff?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Cencora** | Program Manager | Canada<br><sub>listed in Ontario</sub> |  | [![Apply][apply]](https://myhrabc.wd5.myworkdayjobs.com/global/job/remote-on/program-manager_r2620939-1) [![Auto apply][auto]](https://openjobs.sh/j/850dc00b-f535-436f-8f57-ec3aef22e320?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **BioScript Solutions** | Associate Program Manager (Contract, 12-Months) / d’adjoint(e) au gestionnaire de programme (Contrat, 12 mois)<br><sub>3+ years · Temporary</sub> | Canada |  | [![Apply][apply]](https://recruiting.ultipro.ca/bio5000bios/JobBoard/84b6fcd6-8994-4eef-b83b-3debe9cdc52b/OpportunityDetail?opportunityId=49d7ad81-814e-4032-a292-a70781adba44) [![Auto apply][auto]](https://openjobs.sh/j/c6cb2930-cec8-4140-96d7-f87802249353?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Appspace** | Project Manager<br><sub>5+ years</sub> | Canada |  | [![Apply][apply]](https://boards.greenhouse.io/appspace/jobs/6276369004) [![Auto apply][auto]](https://openjobs.sh/j/1026f91f-b05d-471e-a17c-8041a85f4b28?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **OpenAI** | Program Manager, Critical Harm Operations - Toronto<br><sub>8+ years</sub> | Canada<br><sub>listed in Ontario</sub> | C$170K to C$188K | [![Apply][apply]](https://jobs.ashbyhq.com/openai/3c273445-0166-4d79-9a09-355629b43cc5) [![Auto apply][auto]](https://openjobs.sh/j/7f79dd77-892b-4cbb-bf39-ec522def774b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)

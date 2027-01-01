@@ -4,7 +4,7 @@
 
 # Remote jobs: Operations and admin: Anywhere
 
-**24 jobs**, the newest first.
+**27 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -29,6 +29,9 @@
 | **Accuserve** | Production Specialist<br><sub>3+ years</sub> | Anywhere | $19 to $21 an hour | [![Apply][apply]](https://recruiting.paylocity.com/recruiting/jobs/Details/4741306/9c17efd0-5ff8-4eb8-89df-8f27b236c7de) [![Auto apply][auto]](https://openjobs.sh/j/52172bdc-9ad3-41db-b36e-ac4f10c469f1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 15d |
 | **Direct Travel** | Global Client Services Director | Anywhere |  | [![Apply][apply]](https://myjobs.adp.com/directtravel/cx/job-details?reqId=5001241990106) [![Auto apply][auto]](https://openjobs.sh/j/22cdd29b-9c8d-4aa6-981d-2cb2acc839ad?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 16d |
 | **Dianthus Therapeutics, Inc.** | Associate Director, Clinical Supply Chain<br><sub>5+ years</sub> | Anywhere |  | [![Apply][apply]](https://boards.greenhouse.io/dianthustherapeutics/jobs/4763117005) [![Auto apply][auto]](https://openjobs.sh/j/c1747e4e-588f-46dc-a912-63a15ba7b146?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 21d |
+| **Three Bird Nest** | Inventory Planner<br><sub>3+ years</sub> | Anywhere | $85K to $95K | [![Apply][apply]](https://jobs.gusto.com/postings/three-bird-nest-inventory-planner-025c6b23-0cc3-4bb8-b621-c437fde530da) [![Auto apply][auto]](https://openjobs.sh/j/a570dfba-c340-40ab-8869-2d05ca49313c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
+| **Rise Real Estate Group** | Listing Coordinator | Anywhere | $50K to $58K | [![Apply][apply]](https://jobs.wizehire.com/job/listing-coordinator-in-remote-77a6203c91051058) [![Auto apply][auto]](https://openjobs.sh/j/55e0b74d-3b09-4ddf-a5f8-d692d44284ea?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 23d |
+| **Engine** | Senior Creative Producer<br><sub>6+ years</sub> | Anywhere | $125K to $147K | [![Apply][apply]](https://boards.greenhouse.io/engine/jobs/8226740003) [![Auto apply][auto]](https://openjobs.sh/j/9eca57a4-31cc-493a-ad87-cd0888e313c1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 23d |
 | **Trivium Group** | Head of Client Operations<br><sub>4+ years · Contract</sub> | Anywhere | $4,000 to $5,000 a month | [![Apply][apply]](https://apply.workable.com/j/FD751C39EF) [![Auto apply][auto]](https://openjobs.sh/j/43c9b321-eb99-40dc-96ff-2d7b463065af?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
 | **Rwazi, Inc.** | Quality Assurance Manager (AI Datasets)<br><sub>4+ years</sub> | Anywhere |  | [![Apply][apply]](https://jobs.ashbyhq.com/rwazi/5bd84902-9aca-48b4-9cfe-ac06fd66240c) [![Auto apply][auto]](https://openjobs.sh/j/99a704b4-3308-4082-813b-bb14ec4b115b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
 | **Rwazi, Inc.** | Head of Supply and Delivery<br><sub>8+ years</sub> | Anywhere |  | [![Apply][apply]](https://jobs.ashbyhq.com/rwazi/2309fb2a-5ef6-4808-9f36-a920171433bc) [![Auto apply][auto]](https://openjobs.sh/j/5a2e16aa-8b4c-4c4e-82df-d4604f135d92?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
