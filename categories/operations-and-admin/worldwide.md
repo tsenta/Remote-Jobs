@@ -4,7 +4,7 @@
 
 # Remote jobs: Operations and admin: Anywhere
 
-**28 jobs**, the newest first.
+**27 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -39,7 +39,6 @@
 | **Tyree & D'Angelo Partners** | Strategic Sourcing Manager<br><sub>5+ years</sub> | Anywhere |  | [![Apply][apply]](https://boards.greenhouse.io/tyreeanddangelo/jobs/8971601002) [![Auto apply][auto]](https://openjobs.sh/j/c1493ea4-d018-4434-af6b-0c2fba0c0048?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Grüns** | CX Operations Manager<br><sub>5+ years</sub> | Anywhere | $100K to $110K | [![Apply][apply]](https://boards.greenhouse.io/gruns/jobs/5497219008) [![Auto apply][auto]](https://openjobs.sh/j/8aece0be-083e-4398-85d7-0caa0a7272af?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Claims Management Resources** | Utility Invoicing Underground Specialist<br><sub>1+ years</sub> | Anywhere | $12 to $13 an hour | [![Apply][apply]](https://www.paycomonline.net/v4/ats/web.php/portal/B89C36D56ADE5399E993B1276361B4E1/jobs/232474) [![Auto apply][auto]](https://openjobs.sh/j/8dadb918-bf9f-4a72-a58e-aab8504ee511?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **CoorB** | Business Analyst<br><sub>3+ years</sub> | Anywhere |  | [![Apply][apply]](https://coorb.zohorecruit.com/jobs/Careers/788027000010467130/Business-Analyst) [![Auto apply][auto]](https://openjobs.sh/j/85175f6d-b2c1-4a4a-8644-c991a726c2c5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

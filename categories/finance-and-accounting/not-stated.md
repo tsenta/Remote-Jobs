@@ -4,7 +4,7 @@
 
 # Remote jobs: Finance and accounting: Country not stated
 
-**70 jobs**, the newest first.
+**69 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -78,7 +78,6 @@
 | **Luminoah Inc** | Director of Finance<br><sub>8+ years</sub> | Not stated |  | [![Apply][apply]](https://jobs.gusto.com/postings/luminoah-inc-director-of-finance-9879783e-9c52-495c-8feb-c4aba2ab38a8) [![Auto apply][auto]](https://openjobs.sh/j/0a708eb2-49c6-4347-9dc3-c35ed0330d19?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Evoraa Healthcare** | Corporate Controller-Remote<br><sub>5+ years</sub> | Not stated |  | [![Apply][apply]](https://recruiting.paylocity.com/recruiting/jobs/Details/4710792/a7eb5265-3069-4071-b4fb-0d60dbb455ec) [![Auto apply][auto]](https://openjobs.sh/j/0e6d98d4-096f-4639-9e73-b31b13e45b6c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Episcopal Relief and Development** | Manager, Faith Fundraising &; Engagement<br><sub>3+ years</sub> | Not stated | $83K to $88K | [![Apply][apply]](https://jobs.deel.com/episcopal-relief-and-development-careers/job-details/f4f7e190-647f-4c79-bc52-95c179a19d78/overview) [![Auto apply][auto]](https://openjobs.sh/j/f625bebb-0573-4f03-a5e8-b2c91641f3b5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **eMoney Advisor** | Senior Staff Accountant - Contract<br><sub>5+ years · Temporary</sub> | Not stated | $38 to $50 an hour | [![Apply][apply]](https://boards.greenhouse.io/emoneyadvisor/jobs/4522172009) [![Auto apply][auto]](https://openjobs.sh/j/972bba1c-d141-4153-ab37-4fc5efd05493?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Travelodge Hotels Asia** | Finance Executive<br><sub>3+ years</sub> | Not stated |  | [![Apply][apply]](https://travelodgehotelsasia.applytojob.com/apply/e4kUSd4aUU/Finance-Executive) [![Auto apply][auto]](https://openjobs.sh/j/fe98b7c4-fdf5-4d97-b81c-b6afafd45f87?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **BeyondTrust** | Director, Corporate FP&A<br><sub>10+ years</sub> | Not stated |  | [![Apply][apply]](https://boards.greenhouse.io/beyondtrust/jobs/8443561) [![Auto apply][auto]](https://openjobs.sh/j/f7339227-a836-4f33-aaae-c6ea7bfe67bc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **CFGO** | Senior Accountant | Not stated |  | [![Apply][apply]](https://jobs.gusto.com/postings/gorman-strategies-inc-senior-accountant-5e82f4ac-9e84-4c66-af63-76373c1199b0) [![Auto apply][auto]](https://openjobs.sh/j/b49aace6-7365-4732-98c8-4ee98915ba33?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |

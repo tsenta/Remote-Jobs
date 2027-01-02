@@ -4,18 +4,18 @@
 
 # Remote jobs: Sales
 
-**3,834 jobs**. Account executives, sales development and partnerships. No jobs that pay only a commission, as far as we can see.
+**3,827 jobs**. Account executives, sales development and partnerships. No jobs that pay only a commission, as far as we can see.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 3,834 jobs
+## All 3,827 jobs
 
 <table>
-<tr><td><a href="north-america.md">North America</a> <b>2,608</b></td><td><a href="europe.md">Europe</a> <b>667</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>217</b></td></tr>
+<tr><td><a href="north-america.md">North America</a> <b>2,604</b></td><td><a href="europe.md">Europe</a> <b>665</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>217</b></td></tr>
 <tr><td><a href="latin-america.md">Latin America</a> <b>170</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>97</b></td><td><a href="worldwide.md">Anywhere</a> <b>35</b></td></tr>
-<tr><td><a href="not-stated.md">Country not stated</a> <b>141</b></td></tr>
+<tr><td><a href="not-stated.md">Country not stated</a> <b>140</b></td></tr>
 </table>
 
 ## The newest
@@ -65,7 +65,6 @@
 | **TD Bank** | Relationship Banker I (Upstate NY) Bolton Landing<br><sub>1+ years</sub> | US<br><sub>listed in Bolton Landing, NY</sub> | $23 to $29 an hour | [![Apply][apply]](https://td.wd3.myworkdayjobs.com/td_bank_careers/job/bolton-landing-new-york/relationship-banker-i--upstate-ny--bolton-landing_r_1529921) [![Auto apply][auto]](https://openjobs.sh/j/2d519728-1db1-446b-a2fd-0698ab43cfc7?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Social News Desk** | Account Executive, CivAll<br><sub>3+ years</sub> | US | $70K to $95K | [![Apply][apply]](https://jobs.ashbyhq.com/snd/c74fef8e-4001-4dbc-8371-e9306ff52de7) [![Auto apply][auto]](https://openjobs.sh/j/afbc4aca-5ab4-46a9-b41e-30a2ce4f0634?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Accenture** | Sales Excellence - Sales Excellence Advisor - Avanade<br><sub>5+ years</sub> | US<br><sub>listed in Arlington</sub> | $87K to $245K | [![Apply][apply]](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/arlington-1201-wilson-corp/sales-excellence---sales-excellence-advisor---avanade_r00383417) [![Auto apply][auto]](https://openjobs.sh/j/2fc20978-03fc-42c4-854b-9ededa454b6a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
-| **Trace3** | Federal Account Executive - FedCiv<br><sub>7+ years</sub> | US | $110K to $130K | [![Apply][apply]](https://boards.greenhouse.io/trace3/jobs/8522984?gh_jid=8522984) [![Auto apply][auto]](https://openjobs.sh/j/ebaab793-3903-4e1b-a2d2-f99ac1c162aa?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Simplyright GmbH** | Remote Sales Manager B2B (m/w/d) \| 100% Homeoffice<br><sub>2+ years</sub> | Germany |  | [![Apply][apply]](https://join.com/companies/simplyrightde/17087638-remote-sales-manager-b2b-m-w-d-oder-100-homeoffice) [![Auto apply][auto]](https://openjobs.sh/j/194a0900-21ec-4d45-a62f-4289ef264dfc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Cisco** | Technical Account Manager (Remote) \| ThousandEyes<br><sub>1+ years</sub> | Mexico<br><sub>listed in Guadalajara</sub> |  | [![Apply][apply]](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/mexico-city-mexico/technical-account-manager--remote----thousandeyes_2033905-1) [![Auto apply][auto]](https://openjobs.sh/j/2de075c1-b7c1-4c36-b2a1-9abc5274a835?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Blyss Journeys** | Remote Travel Consultant | US |  | [![Apply][apply]](https://www.careers-page.com/blyss-journeys-2/job/X97XY3WY) [![Auto apply][auto]](https://openjobs.sh/j/fa8a0ca7-59f6-46e3-874e-2f42a100b12f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
@@ -97,6 +96,7 @@
 | **Momentum Solar** | Sales Development Represe­ntative | US (Florida) | $18 an hour | [![Apply][apply]](https://careers.momentumsolar.com/us/en/job/MSYMSKUSP103996ENUS) | 1d |
 | **Simplyright GmbH** | Homeoffice: Sales Consultant (m/w/d) \| Fixgehalt + Erfolgsp­rovision<br><sub>Contract</sub> | Turkey |  | [![Apply][apply]](https://join.com/companies/simplyrightde/17085121-homeoffice-sales-consultant-m-w-d-oder-fixgehalt-erfolgsprovision) [![Auto apply][auto]](https://openjobs.sh/j/2db4fd44-3022-4271-985b-e2efc5671ce1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Simplyright GmbH** | B2B Vertrieb (m/w/d) \| 100 % Remote \| Top-Provisionen & Fixum<br><sub>2+ years</sub> | Germany | €4,000 to €7,000 a month | [![Apply][apply]](https://join.com/companies/simplyrightde/17087637-b2b-vertrieb-m-w-d-oder-100-remote-oder-top-provisionen-und-fixum) [![Auto apply][auto]](https://openjobs.sh/j/4a50fc03-7711-4c26-81cc-94a7813628ea?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
+| **Trace3** | Federal Account Executive - FedCiv<br><sub>7+ years</sub> | US | $110K to $130K | [![Apply][apply]](https://boards.greenhouse.io/trace3/jobs/8522984?gh_jid=8522984) [![Auto apply][auto]](https://openjobs.sh/j/ebaab793-3903-4e1b-a2d2-f99ac1c162aa?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Wisepath Financial Group** | Enterprise Account Executive - Life Sciences | US | $130K to $150K | [![Apply][apply]](https://wisepathgroup.applytojob.com/apply/FociMhCf9Q/Enterprise-Account-Executive-Life-Sciences) [![Auto apply][auto]](https://openjobs.sh/j/2544dcc7-1afc-48dc-afbc-a271d35c3d4b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Sunroof Express** | Remote Sales Specialist | US<br><sub>listed in Troy, MI</sub> | $17 to $21 an hour | [![Apply][apply]](https://www.workstream.us/j/ee1b0ab8/sunroof-express/troy-123872/remote-sales-specialist-8165ea80) [![Auto apply][auto]](https://openjobs.sh/j/ea2818d0-d7ad-44fe-a48c-41f714cec0ad?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Vertex** | Partner Development Manager (Oracle/​Netsuite)<br><sub>7+ years</sub> | US (Washington) | $132K to $171K | [![Apply][apply]](https://vertexinc.wd1.myworkdayjobs.com/vertexinc/job/remote---wa/partner-development-manager--oracle-netsuite-_jr103010-1) [![Auto apply][auto]](https://openjobs.sh/j/9191727a-32a3-44cc-a981-815ab63f5cba?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
