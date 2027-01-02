@@ -4,7 +4,7 @@
 
 # Remote jobs: Operations and admin: North America
 
-**1,549 jobs**, the newest first. Page 2 of 2.
+**1,547 jobs**, the newest first. Page 2 of 2.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -14,9 +14,6 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
-| **Rithum** | Client Operations Associate | US | $19 to $29 an hour | [![Apply][apply]](https://boards.greenhouse.io/rithumliboard/jobs/8474454) [![Auto apply][auto]](https://openjobs.sh/j/795b8200-790e-4da4-b064-9420a8a2e258?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
-| **Marsh & McLennan Companies** | Insurance Quality Assurance Supervisor | US<br><sub>listed in Atlanta, GA and 9 more</sub> | $57K to $107K | [![Apply][apply]](https://mmc.wd1.myworkdayjobs.com/mmc/job/atlanta---overton/insurance-quality-assurance-specialist_r_375742) [![Auto apply][auto]](https://openjobs.sh/j/8f21e6c6-a536-4c0b-bd7b-0127cc94b05b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
-| **Portland Leather Goods** | CX Supervisor<br><sub>3+ years</sub> | US (some states) | $27 to $29 an hour | [![Apply][apply]](https://www.paycomonline.net/v4/ats/web.php/portal/66DC5DB784701EB9299EB7718ABEA171/jobs/274801) [![Auto apply][auto]](https://openjobs.sh/j/b1889bd3-15bb-458a-9fa1-6141dbee7fa6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Numotion** | Material Planning Manager<br><sub>3+ years · up to 25% travel</sub> | US | $77K to $121K | [![Apply][apply]](https://jobs.silkroad.com/Numotion/Careers/jobs/16124) [![Auto apply][auto]](https://openjobs.sh/j/6aaafa62-0c03-420a-9593-015733612889?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Marketbridge** | Resource and Systems Manager<br><sub>5+ years</sub> | US | $70K to $85K | [![Apply][apply]](https://marketbridge.applytojob.com/apply/HKaebgET1z/Resource-And-Systems-Manager) [![Auto apply][auto]](https://openjobs.sh/j/b0586611-b105-4d96-9610-6233748685c9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **KMG Prestige, Inc.** | Certifi­cation Specialist - Remote - Full Time - $18 to $24 per hour | US<br><sub>listed in Mount Pleasant, MI</sub> | $18 to $24 an hour | [![Apply][apply]](https://kmg-prestige.breezy.hr/p/88877466b63b-certification-specialist-remote-full-time-18-to-24-per-hour) [![Auto apply][auto]](https://openjobs.sh/j/dcac4f7f-82d4-4892-807e-bbf2efddf403?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |

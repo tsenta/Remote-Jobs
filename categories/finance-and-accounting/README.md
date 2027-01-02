@@ -4,17 +4,17 @@
 
 # Remote jobs: Finance and accounting
 
-**1,536 jobs**. Accountants, analysts, payroll, tax and insurance.
+**1,535 jobs**. Accountants, analysts, payroll, tax and insurance.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 1,536 jobs
+## All 1,535 jobs
 
 <table>
 <tr><td><a href="north-america.md">North America</a> <b>1,121</b></td><td><a href="europe.md">Europe</a> <b>149</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>122</b></td></tr>
-<tr><td><a href="latin-america.md">Latin America</a> <b>71</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>27</b></td><td><a href="worldwide.md">Anywhere</a> <b>13</b></td></tr>
+<tr><td><a href="latin-america.md">Latin America</a> <b>70</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>27</b></td><td><a href="worldwide.md">Anywhere</a> <b>13</b></td></tr>
 <tr><td><a href="not-stated.md">Country not stated</a> <b>70</b></td></tr>
 </table>
 
@@ -188,8 +188,8 @@
 | **Genpact** | Sr. Associate - F&A - I2C 5B | Romania<br><sub>listed in Cluj-Napoca and 1 more · also [Bulgaria](https://genpact.wd108.myworkdayjobs.com/external_careers/job/7201-g-bulgaria-racho-p-kazandhzhiyata-st-sofia/sr-associate---f-a---i2c-5b_jr10043021), [Poland](https://genpact.wd108.myworkdayjobs.com/external_careers/job/6001-genpact-pl-sp-zooo3-business-park-krakow/sr-associate---f-a---i2c-5b_jr10042681), [Portugal](https://genpact.wd108.myworkdayjobs.com/external_careers/job/7001-genpact-portugal-alexandre-herculano-lisbon/sr-associate---f-a---i2c-5b_jr10034625)</sub> |  | [![Apply][apply]](https://genpact.wd108.myworkdayjobs.com/external_careers/job/6102-g-romania--cluj-napoca-64-teodor-mihail-str/sr-associate---f-a---i2c-5b_jr10043306-1) [![Auto apply][auto]](https://openjobs.sh/j/9dcb3cbf-d054-48f3-8189-e4fb85b969c3?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Johnson & Johnson** | FP&A Finance Analyst IM Japan (Japanese Bilingual) | Philippines<br><sub>listed in Taguig</sub> |  | [![Apply][apply]](https://jj.wd5.myworkdayjobs.com/jj/job/taguig-national-capital-region-manila-philippines/fp-a-finance-analyst-im-japan--japanese-bilingual-_r-117350) [![Auto apply][auto]](https://openjobs.sh/j/3e47d702-fb5a-482c-8a75-d4e7e160718a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Holista** | Accounts Receivable Represe­ntative III<br><sub>2+ years</sub> | US (some states) | $21 to $31 an hour | [![Apply][apply]](https://fa-eqhn-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3512) [![Auto apply][auto]](https://openjobs.sh/j/a60e9a46-206c-4c72-b65e-bc00a4645d67?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
-| **Allstate** | RV Claims Adjuster<br><sub>2+ years</sub> | US (Colorado) | $28 to $50 an hour | [![Apply][apply]](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/usa---co-remote/rv-claims-adjuster---remote_r37915-1) [![Auto apply][auto]](https://openjobs.sh/j/5ef16769-353d-4ee3-ae76-6a58a315cdbf?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Namou Properties** | FinOps Specialist<br><sub>3+ years</sub> | Lebanon<br><sub>listed in Beirut</sub> |  | [![Apply][apply]](https://apply.workable.com/j/EF2FA9D8C3) [![Auto apply][auto]](https://openjobs.sh/j/fc3ed6e2-f055-4ea9-9c75-75d7238d71fd?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
+| **Allstate** | RV Claims Adjuster<br><sub>2+ years</sub> | US (Colorado) | $28 to $50 an hour | [![Apply][apply]](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/usa---co-remote/rv-claims-adjuster---remote_r37915-1) [![Auto apply][auto]](https://openjobs.sh/j/5ef16769-353d-4ee3-ae76-6a58a315cdbf?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **Aligned Labs** | Senior Program Manager (Finance)<br><sub>5+ years</sub> | Canada<br><sub>also [US](https://apply.workable.com/j/5C799A1EC2)</sub> | C$150K | [![Apply][apply]](https://apply.workable.com/j/CEE1C5BFAD) [![Auto apply][auto]](https://openjobs.sh/j/27f11e64-464a-4d41-8c1c-ca398abbe677?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **Jackson Hewitt** | Account Manager - Bookkeeping & Client Advisory<br><sub>2+ years</sub> | US<br><sub>listed in Roanoke and 13 more</sub> | $25 to $27 an hour | [![Apply][apply]](https://jackson-hewitt-careers.careerplug.com/jobs/3751953) [![Auto apply][auto]](https://openjobs.sh/j/244198cb-6f08-4f4c-adfe-89a02cb9dd88?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **Vantage Risk Companies** | Claims Specialist, Healthcare Professional Liability<br><sub>2+ years</sub> | US<br><sub>listed in Atlanta, GA</sub> | $85K to $125K | [![Apply][apply]](https://jobs.dayforcehcm.com/en-US/vantagerisk/CANDIDATEPORTAL/jobs/2752) [![Auto apply][auto]](https://openjobs.sh/j/71596f91-147b-44f7-a451-9728939e90b1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |

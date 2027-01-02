@@ -4,7 +4,7 @@
 
 # Remote jobs: Software engineering: Anywhere
 
-**46 jobs**, the newest first.
+**45 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -42,7 +42,6 @@
 | **Everest Technologies** | Python Developer<br><sub>1+ years</sub> | Anywhere |  | [![Apply][apply]](https://etech.zohorecruit.com/jobs/Careers/661503000017286502/Python-Developer) [![Auto apply][auto]](https://openjobs.sh/j/02949a85-697a-42f5-9fb1-7f48f411d6c4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 18d |
 | **CINC Systems** | Senior Platform Engineer<br><sub>7+ years</sub> | Anywhere |  | [![Apply][apply]](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c686c422980186cc94afce01df&id=8a7887a19b137669019b9ecd40354998) [![Auto apply][auto]](https://openjobs.sh/j/c9e4b2e0-c91a-4132-b67c-db1d02abfd5a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 18d |
 | **Techsa** | Senior Backend Engineer ( Java/ Spring Boot) | Anywhere |  | [![Apply][apply]](https://techsa-careers.zohorecruit.com/jobs/Careers/714520000004179006/Senior-Backend-Engineer) [![Auto apply][auto]](https://openjobs.sh/j/6bacc9c6-efbc-40b9-8742-70c8f5e69599?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 18d |
-| **Supabase** | SecOps Engineer (New Zealand/​Australia/​Japan) | Anywhere |  | [![Apply][apply]](https://jobs.ashbyhq.com/supabase/92ed13d7-60f9-47e4-b952-bceae9f74230) [![Auto apply][auto]](https://openjobs.sh/j/5ddfafb2-43b6-4ef0-9712-1a05608e5412?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 18d |
 | **Inspectiv** | Bug Bounty Security Researcher<br><sub>1+ years · Contract</sub> | Anywhere |  | [![Apply][apply]](https://jobs.ashbyhq.com/Inspectiv/8cacd2a9-80d2-4edf-a6a5-7ace67eec0a9) [![Auto apply][auto]](https://openjobs.sh/j/cc0a4119-d1b9-4549-96e3-39bf887cb0dc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 20d |
 | **Kumaran Systems** | Python Automation Tester<br><sub>5+ years</sub> | Anywhere |  | [![Apply][apply]](https://kumaran.zohorecruit.in/jobs/Careers/31840000022866942/Python-Automation-Tester) [![Auto apply][auto]](https://openjobs.sh/j/4e189d13-8ff3-40fe-94d8-7d14c0d9020c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 21d |
 | **GoodShip** | Senior Software Engineer | Anywhere |  | [![Apply][apply]](https://goodship.applytojob.com/apply/5hAVUvnstR/Senior-Software-Engineer) [![Auto apply][auto]](https://openjobs.sh/j/d9a4f556-2d99-438b-b3f6-23fd2a35fc8f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |

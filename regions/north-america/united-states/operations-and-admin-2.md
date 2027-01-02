@@ -4,7 +4,7 @@
 
 # 🇺🇸 Remote jobs in the United States: Operations and admin
 
-**1,498 jobs**, the newest first. Page 2 of 2.
+**1,496 jobs**, the newest first. Page 2 of 2.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -14,8 +14,6 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
-| **Shaw Industries** | Transpo­rtation Insights Manager - West Coast<br><sub>2+ years · up to 25% travel</sub> | US (some states)<br><sub>listed in Dalton, GA</sub> |  | [![Apply][apply]](https://shawinc.wd1.myworkdayjobs.com/external/job/shaw-plant-54-3435-lower-dug-gap-road-dalton-ga-30721-usa/transportation-insights-manager_r-159493-2) [![Auto apply][auto]](https://openjobs.sh/j/6adce338-1075-43f2-a9bf-bcfdaad8a846?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
-| **MCMC** | Client Coordinator (33447)<br><sub>1+ years</sub> | US |  | [![Apply][apply]](https://www.paycomonline.net/v4/ats/web.php/portal/06CD8AFE2A8100775C9A26A1626B63D0/jobs/290736) [![Auto apply][auto]](https://openjobs.sh/j/9b5776ab-ca17-4f70-b8d9-c3de7df2746b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Cencora** | Indirect Procurement Sourcing Manager II - MHE, Automation, Capex and Construction<br><sub>5+ years</sub> | US (Pennsylvania) |  | [![Apply][apply]](https://myhrabc.wd5.myworkdayjobs.com/global/job/remote-pennsylvania/indirect-procurement-sourcing-manager-ii---mhe--automation--capex-and-construction_r2619784) [![Auto apply][auto]](https://openjobs.sh/j/adb5bcaa-3f9b-433b-ac8c-db87d0a67bb2?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Prince Industries** | Estimator<br><sub>5+ years</sub> | US |  | [![Apply][apply]](https://apply.workable.com/j/45EF01F456) [![Auto apply][auto]](https://openjobs.sh/j/725bfc82-814d-4800-b248-4eff85112c95?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Gap Inc.** | Regional Manager, Asset Protection - Central Plains | US |  | [![Apply][apply]](https://gapinc.wd1.myworkdayjobs.com/gapinc/job/01212-gap-town-center-plaza/regional-manager--asset-protection---central-plains_r225707) [![Auto apply][auto]](https://openjobs.sh/j/1312bcd9-a4ec-464f-9252-9ec469a63d59?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |

@@ -4,7 +4,7 @@
 
 # 🇺🇸 Remote jobs in the United States: Sales
 
-**2,518 jobs**, the newest first. Page 3 of 3.
+**2,516 jobs**, the newest first. Page 3 of 3.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -14,8 +14,6 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
-| **Children's Home Society of Florida** | Major Gifts Officer- Florida Remote<br><sub>5+ years</sub> | US (Florida) |  | [![Apply][apply]](https://chsfl.rec.pro.ukg.net/chi1500tchsf/JobBoard/1cbb9846-210d-4c75-a01d-309230732cea/OpportunityDetail?opportunityId=bb1893f2-75bb-42c6-954e-603d593ddc8d) [![Auto apply][auto]](https://openjobs.sh/j/69c27fb8-90f9-48a7-b774-e428f32300ed?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
-| **Virtual Task Buddie** | Remote Sales Development Represe­ntative | US |  | [![Apply][apply]](https://virtualtaskbuddie.applytojob.com/apply/qmVTxJfqHq/Remote-Sales-Development-Representative) [![Auto apply][auto]](https://openjobs.sh/j/872f747e-424e-4396-b700-0ab63ce616bd?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Fairway Independent Mortgage** | Loan Officer | US |  | [![Apply][apply]](https://fimc.wd1.myworkdayjobs.com/fairway_careers/job/central-time-zone---remote/loan-officer_r015155) [![Auto apply][auto]](https://openjobs.sh/j/bd0e2af7-fb1d-4a41-aecd-718064c6b4fc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Bentley Systems** | Account Manager, Enterprise<br><sub>5+ years</sub> | US (Texas)<br><sub>listed in Huntsville, AL and 1 more</sub> |  | [![Apply][apply]](https://bentleysystems.wd5.myworkdayjobs.com/bentley/job/texas-united-states---remote/account-manager--enterprise_r255-1) [![Auto apply][auto]](https://openjobs.sh/j/bd123557-f5c9-486f-b3a9-d99c960e3b27?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Keeper Security** | Senior Sales Engineer, Identity Security<br><sub>7+ years</sub> | US |  | [![Apply][apply]](https://boards.greenhouse.io/keepersecurity/jobs/4534954009) [![Auto apply][auto]](https://openjobs.sh/j/4000db05-495b-4271-baf9-94404b803700?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |

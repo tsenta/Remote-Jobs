@@ -4,7 +4,7 @@
 
 # 🇺🇾 Remote jobs in Uruguay
 
-**41 jobs** open to people in Uruguay. Jobs open to all of Latin America are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**40 jobs** open to people in Uruguay. Jobs open to all of Latin America are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -36,7 +36,6 @@
 | **Newsweek** | Frontend Software Engineer | Uruguay |  | [![Apply][apply]](https://boards.greenhouse.io/newsweek/jobs/4736752006) [![Auto apply][auto]](https://openjobs.sh/j/deb1ecda-f751-49b5-b155-e116a2abace1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 16d |
 | **LawnStarter** | Lead Data Scientist, Applied ML | Uruguay, Colombia, Mexico and 1 more | $80K to $105K | [![Apply][apply]](https://apply.workable.com/j/4FD2AC1C50) [![Auto apply][auto]](https://openjobs.sh/j/0333d2b2-b687-4159-b579-e536cb880cf1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 17d |
 | **Somnio Software** | Senior Fullstack Developer (.NET / Vue)<br><sub>Contract</sub> | Uruguay or Argentina |  | [![Apply][apply]](https://somniosoftware.recruitee.com/o/senior-fullstack-developer-net-vue) [![Auto apply][auto]](https://openjobs.sh/j/524875f0-aaa2-4dc7-95f5-af8e12545379?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 17d |
-| **Atos** | SECURITY ANALYST<br><sub>10+ years</sub> | Uruguay, US, Canada and 18 more |  | [![Apply][apply]](https://career5.successfactors.eu/career?career_job_req_id=553950&career_ns=job_listing&company=Atos&rcm_site_locale=en_US) [![Auto apply][auto]](https://openjobs.sh/j/62159597-8f1d-40a2-8439-9eccc820213d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 17d |
 | **Ripio** | 🇺🇾 Compliance Officer (Uruguay)<br><sub>3+ years</sub> | Uruguay<br><sub>listed in Montevideo</sub> |  | [![Apply][apply]](https://ripio.teamtailor.com/jobs/8875093-compliance-officer-uruguay) [![Auto apply][auto]](https://openjobs.sh/j/9b3413b1-95d6-40b2-ab25-0a23279ab747?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 21d |
 | **LawnStarter** | Analytics Engineering Manager, Data Platform & Governance | Uruguay, Colombia, Mexico and 1 more | $75K to $120K | [![Apply][apply]](https://apply.workable.com/j/086A3FA120) [![Auto apply][auto]](https://openjobs.sh/j/6543c9e3-574a-4c4b-b8e6-2116b2667cbe?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Workana** | Senior Full Stack Developer<br><sub>5+ years · Contract</sub> | Latin America |  | [![Apply][apply]](https://apply.workable.com/j/81A25EBF70) [![Auto apply][auto]](https://openjobs.sh/j/46124ac0-4200-48b9-9f27-3d3263666d5d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |

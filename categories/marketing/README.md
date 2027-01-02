@@ -4,16 +4,16 @@
 
 # Remote jobs: Marketing
 
-**1,706 jobs**. Growth, content, brand, social media and communications.
+**1,705 jobs**. Growth, content, brand, social media and communications.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 1,706 jobs
+## All 1,705 jobs
 
 <table>
-<tr><td><a href="north-america.md">North America</a> <b>1,113</b></td><td><a href="europe.md">Europe</a> <b>270</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>94</b></td></tr>
+<tr><td><a href="north-america.md">North America</a> <b>1,112</b></td><td><a href="europe.md">Europe</a> <b>270</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>94</b></td></tr>
 <tr><td><a href="latin-america.md">Latin America</a> <b>77</b></td><td><a href="worldwide.md">Anywhere</a> <b>61</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>36</b></td></tr>
 <tr><td><a href="not-stated.md">Country not stated</a> <b>116</b></td></tr>
 </table>
@@ -97,7 +97,6 @@
 | **Armatis** | E-commerce Specialist with Dutch<br><sub>Contract</sub> | Poland<br><sub>listed in Warsaw</sub> |  | [![Apply][apply]](https://emploi.armatis.com/o/e-commerce-specialist-with-dutch) | 2d |
 | **Freiheit Media GmbH** | Creative Strategist für Paid Social (m/w/d) | Germany |  | [![Apply][apply]](https://freiheitmedia.recruitee.com/o/creative-strategist-fur-paid-social-mwd-59) [![Auto apply][auto]](https://openjobs.sh/j/3d88c1cd-8db2-4323-a10d-523aebc69fc8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Nature Heart NEM GmbH** | Creative Strategist Direct Response (m/w/d) | Not stated |  | [![Apply][apply]](https://nature-heart.factorialhr.de/job_posting/creative-strategist-direct-response-m-w-d-327920) [![Auto apply][auto]](https://openjobs.sh/j/581497be-2bee-4ab8-a583-6001ba7fecd2?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
-| **Hammoq** | Marketing Lead<br><sub>3+ years</sub> | India<br><sub>listed in Indore</sub> |  | [![Apply][apply]](https://jobs.smartrecruiters.com/HAMMOQ/744000169358904) [![Auto apply][auto]](https://openjobs.sh/j/bda14252-e797-43d7-adf1-55e65cb0c86f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Best Buy Canada** | AI Product Content Localization Specialist<br><sub>Temporary</sub> | Canada | C$47K to C$53K | [![Apply][apply]](https://bestbuycanada.wd3.myworkdayjobs.com/bestbuyca_career/job/00000-canadian-headquarters/ai-product-content-localization-specialist_r-54992) [![Auto apply][auto]](https://openjobs.sh/j/7f7e68b0-bc87-43bc-8355-c94184061131?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Hook & Ladder** | Mid-Senior SEO Specialist<br><sub>3+ years · Contract</sub> | Not stated |  | [![Apply][apply]](https://hldigital.bamboohr.com/careers/64) [![Auto apply][auto]](https://openjobs.sh/j/d647f84e-5bc5-4adf-a848-41a2ffde02c2?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Freiheit Media GmbH** | Account Manager im Online Marketing in Vollzeit (m/w/d) | Germany |  | [![Apply][apply]](https://freiheitmedia.recruitee.com/o/account-manager-im-online-marketing-in-vollzeit-mwd-18) [![Auto apply][auto]](https://openjobs.sh/j/11af607a-642d-43e6-a1b1-c87a1d1beb1f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
@@ -127,7 +126,7 @@
 | **Gigamon** | Sr. Product Marketing Manager | US | $155K to $194K | [![Apply][apply]](https://jobs.jobvite.com/gigamon/job/oSvgBfwY) [![Auto apply][auto]](https://openjobs.sh/j/77a0d6aa-b825-47f5-b6b2-7afaf42c9276?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **KRIEG Industri­egeräte** | Marketing- und E-Commerce Manager (m/w/d) | Germany | €45K to €54K | [![Apply][apply]](https://kriegonline.recruitee.com/o/marketing-und-e-commerce-manager-mwd) [![Auto apply][auto]](https://openjobs.sh/j/408072eb-f9d5-4204-b962-f3da031b8f4a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Armada** | Director, Product Marketing, AI Factory<br><sub>10+ years</sub> | US | $164K to $205K | [![Apply][apply]](https://boards.greenhouse.io/armada/jobs/5518624008) [![Auto apply][auto]](https://openjobs.sh/j/f0457c1d-fc93-4e8a-a5e4-bc77f29bb0c6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
-| **Customer.io** | Senior Demand Generation Manager, Post Sales - Q42026 - 730 | Americas | $140K to $165K | [![Apply][apply]](https://boards.greenhouse.io/customerio/jobs/8518376) [![Auto apply][auto]](https://openjobs.sh/j/b0e69ecd-6fad-41a0-b7f8-3045d7809716?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
+| **Hammoq** | Marketing Lead<br><sub>3+ years</sub> | India<br><sub>listed in Indore</sub> |  | [![Apply][apply]](https://jobs.smartrecruiters.com/HAMMOQ/744000169358904) [![Auto apply][auto]](https://openjobs.sh/j/bda14252-e797-43d7-adf1-55e65cb0c86f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Improvado** | Marketing Science Lead<br><sub>4+ years</sub> | Not stated |  | [![Apply][apply]](https://improvado.applytojob.com/apply/NaHbcTJnYJ/Marketing-Science-Lead) [![Auto apply][auto]](https://openjobs.sh/j/2c2cda8d-0973-4f6d-98ee-5a082b7b2c44?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **List25** | YouTube Channel Manager | US |  | [![Apply][apply]](https://list25.applytojob.com/apply/7CTvGmmxSP/YouTube-Channel-Manager) [![Auto apply][auto]](https://openjobs.sh/j/0fedf968-e653-461c-a237-e059dba1b65b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Q2** | Marketing Specialist<br><sub>2+ years</sub> | Mexico |  | [![Apply][apply]](https://q2ebanking.wd5.myworkdayjobs.com/q2/job/remote-mexico/marketing-technologist_req-13278) [![Auto apply][auto]](https://openjobs.sh/j/f6291ec0-7f73-4df0-ae34-67c41ad739db?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
@@ -155,6 +154,7 @@
 | **WebIndia Inc.** | Jr. Performance Marketer<br><sub>Temporary</sub> | Anywhere |  | [![Apply][apply]](https://webindiainc.zohorecruit.in/jobs/Careers/194361000003710001/Jr-Performance-Marketer) [![Auto apply][auto]](https://openjobs.sh/j/cc61a07e-9730-4d5a-bea9-dbaf6774db5c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Newfold Digital** | Senior Lifecycle Marketing Manager, Campaigns<br><sub>7+ years</sub> | US |  | [![Apply][apply]](https://web.wd1.myworkdayjobs.com/externalcareersite/job/united-states---remote/senior-lifecycle-marketing-manager--campaigns_r15702) [![Auto apply][auto]](https://openjobs.sh/j/4996760a-0602-40a4-8be3-33fdb25863c8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Newfold Digital** | Community Marketing Specialist - AI Builder Growth<br><sub>1+ years</sub> | India |  | [![Apply][apply]](https://web.wd1.myworkdayjobs.com/externalcareersite/job/india---remote/community-marketing-specialist---ai-builder-growth_r15683-1) [![Auto apply][auto]](https://openjobs.sh/j/5c67e366-12be-4743-827d-4b6c3fc52172?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
+| **Customer.io** | Senior Demand Generation Manager, Post Sales - Q42026 - 730 | Americas | $140K to $165K | [![Apply][apply]](https://boards.greenhouse.io/customerio/jobs/8518376) [![Auto apply][auto]](https://openjobs.sh/j/b0e69ecd-6fad-41a0-b7f8-3045d7809716?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **VeriFast** | Marketing Manager<br><sub>3+ years</sub> | US or Canada | C$95K to C$125K | [![Apply][apply]](https://apply.workable.com/j/2360A11A77) [![Auto apply][auto]](https://openjobs.sh/j/4031a484-9ae2-427e-91b3-ea950dda6d18?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **DefEYE, Inc.** | Marketing Manager<br><sub>4+ years</sub> | Anywhere | $85K to $125K | [![Apply][apply]](https://boards.greenhouse.io/defeyeinc/jobs/4569838009) [![Auto apply][auto]](https://openjobs.sh/j/499807d7-7085-40ff-91f0-e700ef7d0d70?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **Caraway Home** | Performance Creative Manager<br><sub>5+ years</sub> | US | $120K to $135K | [![Apply][apply]](https://carawayhome.applytojob.com/apply/uMTLAWXqxI/Performance-Creative-Manager) [![Auto apply][auto]](https://openjobs.sh/j/78f77c56-10f5-4ba9-9789-0a7029b06064?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |

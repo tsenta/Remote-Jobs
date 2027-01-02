@@ -4,7 +4,7 @@
 
 # Remote jobs: More fields: Middle East and Africa
 
-**50 jobs**, the newest first.
+**49 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -48,7 +48,7 @@
 | **AVANA Companies** | AI and Process Automation Specialist<br><sub>3+ years</sub> | India, Bahrain or Georgia |  | [![Apply][apply]](https://apply.clearcompany.com/avanacompanies?jobId=af71f064-526d-38fb-950d-3f7d2f146f98) [![Auto apply][auto]](https://openjobs.sh/j/69de1c6f-de75-425d-9920-a3a13a1fb57f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Bluprintx** | Adobe Workfront & Workfront Fusion Contractor<br><sub>5+ years</sub> | EMEA |  | [![Apply][apply]](https://bluprintx.teamtailor.com/jobs/8867075-adobe-workfront-workfront-fusion-contractor) [![Auto apply][auto]](https://openjobs.sh/j/4b1154d0-3034-439e-825c-39ae6ffb3f00?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Percona** | Agile Facilitator<br><sub>5+ years</sub> | EMEA |  | [![Apply][apply]](https://jobs.ashbyhq.com/percona/f5b2c0df-b73f-491e-bcda-3bc1acd25ab6) [![Auto apply][auto]](https://openjobs.sh/j/61f17625-a910-4f16-b98c-dd449de7d99c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
-| **Accenture** | CSV Engineer<br><sub>3+ years</sub> | Turkey |  | [![Apply][apply]](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/istanbul/csv-engineer_r00375345-1) [![Auto apply][auto]](https://openjobs.sh/j/57e43a70-e462-4042-b6b4-05d56cc8fbff?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
+| **Accenture** | CSV Engineer<br><sub>3+ years</sub> | Turkey |  | [![Apply][apply]](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/istanbul/csv-engineer_r00375345-1) [![Auto apply][auto]](https://openjobs.sh/j/57e43a70-e462-4042-b6b4-05d56cc8fbff?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 23d |
 | **Eyecare Pro** | Video Editor<br><sub>2+ years</sub> | South Africa |  | [![Apply][apply]](https://www.careers-page.com/ecp/job/Y674W4XV) [![Auto apply][auto]](https://openjobs.sh/j/0845e136-b1c2-4be4-862e-6d4df7ebac2f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 23d |
 | **iSTA Solutions** | Software Impleme­ntation & Support Specialist (HR/Payroll) - EST Hours<br><sub>2+ years</sub> | South Africa |  | [![Apply][apply]](https://apply.workable.com/j/F28A2FDF56) [![Auto apply][auto]](https://openjobs.sh/j/966f8f03-76c1-4e66-b48f-1c4e1edeb1a4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 23d |
 | **Teach For All** | Director, Projects & Programmes - Technology & Innovation<br><sub>6+ years</sub> | Canada, India, Australia and 28 more |  | [![Apply][apply]](https://teachforall.org/jobs?gh_jid=8229512003) [![Auto apply][auto]](https://openjobs.sh/j/79b5709d-50d3-4075-9ff3-547193dcfbac?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 23d |
@@ -60,7 +60,6 @@
 | **SearchApi** | Captcha Solver Engineer | Canada, UK, Albania and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/39902e45-c012-464b-bc08-b39177d5ad00) [![Auto apply][auto]](https://openjobs.sh/j/d2906f7a-4593-4078-ba18-a963e83f539e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
 | **Employmate** | Lead Creative Designer | South Africa | ZAR 45K to ZAR 50K a month | [![Apply][apply]](https://www.careers-page.com/employmate/job/4R84XR8V) [![Auto apply][auto]](https://openjobs.sh/j/44b6571b-3af8-4e3f-915f-54e6fdad3f15?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Valsoft Corporation** | Senior C# Contractor, Product Development<br><sub>5+ years · Contract</sub> | UK, Bulgaria, Portugal and 1 more |  | [![Apply][apply]](https://apply.workable.com/j/1A180F3FF5) [![Auto apply][auto]](https://openjobs.sh/j/b7969d48-9587-4386-8982-0102c2ed7eae?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **OKX** | Social & Motion Brand Designer<br><sub>5+ years</sub> | EMEA |  | [![Apply][apply]](https://boards.greenhouse.io/okx/jobs/8223101003) [![Auto apply][auto]](https://openjobs.sh/j/7cedd3a2-f698-4eeb-a3ee-b1bfa7db8023?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Employmate** | Video Production and Editing Specialist - EMPBLBC01<br><sub>3+ years · Contract</sub> | South Africa | ZAR 26K to ZAR 34K a month | [![Apply][apply]](https://www.careers-page.com/employmate/job/4R456XXV) [![Auto apply][auto]](https://openjobs.sh/j/dd31235e-2a08-455c-9ee6-e8cf9eed22e3?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)

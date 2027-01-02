@@ -4,17 +4,17 @@
 
 # Remote jobs: Software engineering
 
-**3,563 jobs**. Software engineers and developers of every kind, cloud, security, testing, architects and IT systems.
+**3,555 jobs**. Software engineers and developers of every kind, cloud, security, testing, architects and IT systems.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 3,563 jobs
+## All 3,555 jobs
 
 <table>
-<tr><td><a href="north-america.md">North America</a> <b>2,194</b></td><td><a href="europe.md">Europe</a> <b>571</b></td><td><a href="latin-america.md">Latin America</a> <b>299</b></td></tr>
-<tr><td><a href="asia-pacific.md">Asia Pacific</a> <b>246</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>52</b></td><td><a href="worldwide.md">Anywhere</a> <b>46</b></td></tr>
+<tr><td><a href="north-america.md">North America</a> <b>2,190</b></td><td><a href="europe.md">Europe</a> <b>570</b></td><td><a href="latin-america.md">Latin America</a> <b>298</b></td></tr>
+<tr><td><a href="asia-pacific.md">Asia Pacific</a> <b>242</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>51</b></td><td><a href="worldwide.md">Anywhere</a> <b>45</b></td></tr>
 <tr><td><a href="not-stated.md">Country not stated</a> <b>232</b></td></tr>
 </table>
 
@@ -163,7 +163,6 @@
 | **QAPOT** | QA Manual (CR Only) | Not stated |  | [![Apply][apply]](https://qapot.zohorecruit.com/jobs/Careers/774297000000732001/QA-Manual-CR-Only) [![Auto apply][auto]](https://openjobs.sh/j/be8fe2b0-fcd1-41ef-a9ec-fd8fc072062c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Majesco** | Lead Engineer | India |  | [![Apply][apply]](https://fa-emad-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5473) [![Auto apply][auto]](https://openjobs.sh/j/50cf95ac-872d-418f-8c9a-3b360d511fa5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Global App Testing** | Remote Software Tester: Live Projects, Flexible Hours | US |  | [![Apply][apply]](https://global-app.jobsoid.com/j/138905/remote-software-tester-live-projects-flexible-hours) | 2d |
-| **PureSpectrum** | Cloud Security Engineer<br><sub>4+ years</sub> | Brazil |  | [![Apply][apply]](https://jobs.gem.com/purespectrum/am9icG9zdDrKGkMj0gjMn9L2xpb-cM_J) [![Auto apply][auto]](https://openjobs.sh/j/60f6bfc9-1ad7-4a6c-bcee-bbc37278fe8d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Coleson Corp** | Salesforce Database Developer<br><sub>5+ years</sub> | US | $90K to $100K | [![Apply][apply]](https://colesoncorp.isolvedhire.com/jobs/1930177) [![Auto apply][auto]](https://openjobs.sh/j/8dda054c-3666-4821-a276-189edf83c5a8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Allstate** | Senior Detection Content Engineer - Endpoint<br><sub>7+ years</sub> | US | $134K to $210K | [![Apply][apply]](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/us---remote/senior-detection-content-engineer---endpoint_r38161) [![Auto apply][auto]](https://openjobs.sh/j/66257701-971b-40e4-9f4a-0684139dec0b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Agility Technologies** | Senior MuleSoft Developer<br><sub>12+ years</sub> | US<br><sub>listed in Vienna</sub> | $150K to $180K | [![Apply][apply]](https://agility-technologies-inc.careerplug.com/jobs/3755187) [![Auto apply][auto]](https://openjobs.sh/j/0b1f4519-6714-4b3c-9c3a-aebac9d07f04?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
@@ -222,6 +221,7 @@
 | **Prefect** | Security Engineer, Incident Response & Detection | US | $166K to $248K | [![Apply][apply]](https://jobs.ashbyhq.com/prefect/35878950-429e-4d07-ad60-765e8816848f) [![Auto apply][auto]](https://openjobs.sh/j/fc2db291-6780-4c64-80dd-4f05789ce81b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Millennium Physician Group** | Sr. IT Network Engineer<br><sub>5+ years</sub> | US<br><sub>listed in Fort Myers, FL</sub> | $94K to $141K | [![Apply][apply]](https://verawholehealth.wd1.myworkdayjobs.com/mpg/job/fort-myers-fl/sr-it-network-engineer_m106114) [![Auto apply][auto]](https://openjobs.sh/j/44820637-042d-47c2-bfbc-c515aa2af1eb?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Workday** | Sr. Integrations Consultant​(HCM/​Fins) - Workday Success Plans<br><sub>5+ years</sub> | US | $117K to $175K | [![Apply][apply]](https://workday.wd5.myworkdayjobs.com/workday/job/usa-il-remote/sr-integrations-consultant-hcm-fins----workday-success-plans_jr-0112526-1) [![Auto apply][auto]](https://openjobs.sh/j/0b9e7a3a-ca8d-44fb-8e07-7dd1e62dc1a6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
+| **Aledade** | Senior Software Engineer I- Backend/Data | US | $135K to $182K | [![Apply][apply]](https://jobs.lever.co/aledade/2a8a3700-184d-4abb-bbc7-2c1bbcd7e603) [![Auto apply][auto]](https://openjobs.sh/j/c758fb98-1d22-4855-8c4c-4e75b92e1113?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 
