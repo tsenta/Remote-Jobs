@@ -4,7 +4,7 @@
 
 # Remote jobs: Sales: Anywhere
 
-**38 jobs**, the newest first.
+**39 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -15,6 +15,7 @@
 | **Nuvant Consulting Group** | Life Policy Advisor | Anywhere |  | [![Apply][apply]](https://nuvant.applytojob.com/apply/lwDdXY1kpZ/Life-Policy-Advisor) [![Auto apply][auto]](https://openjobs.sh/j/53ea576b-7eb9-4816-95aa-10b250d0358c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Nuvant Consulting Group** | Client Onboarding Specialist | Anywhere |  | [![Apply][apply]](https://nuvant.applytojob.com/apply/sFrDOwotb9/Client-Onboarding-Specialist) [![Auto apply][auto]](https://openjobs.sh/j/9d1c533b-5602-4484-98c4-d1efee6aa148?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Engine** | Sr. Revenue Enablement Manager<br><sub>4+ years</sub> | Anywhere | $116K to $160K | [![Apply][apply]](https://boards.greenhouse.io/engine/jobs/8243962003) [![Auto apply][auto]](https://openjobs.sh/j/2cd4ea08-eefd-479b-81ae-72f111c5cb7d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
+| **Nuvant Consulting Group** | Client Onboarding Represe­ntative | Anywhere |  | [![Apply][apply]](https://nuvant.applytojob.com/apply/IsYCHugXmO/Client-Onboarding-Representative) [![Auto apply][auto]](https://openjobs.sh/j/56e6a67a-eb88-4b7d-aa1e-57292df69cd0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **REVELATION MACHINERY HOLDINGS LLC** | Freight Sales Executive - Machinery & Auctions | Anywhere |  | [![Apply][apply]](https://recruiting.paylocity.com/recruiting/jobs/Details/4755879/40170949-cfe8-4880-9b4f-69654141996a) [![Auto apply][auto]](https://openjobs.sh/j/3afee8f4-a655-4192-954b-a78e1ae749ab?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 8d |
 | **360Dialog** | Senior Account Executive<br><sub>Contract</sub> | Anywhere | €9,996 to €16K a month | [![Apply][apply]](https://apply.workable.com/j/92F8B781A5) [![Auto apply][auto]](https://openjobs.sh/j/d5db2a05-b44c-4b23-92c3-61cc5c349585?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 11d |
 | **Yodo1** | Business Development Manager - AdTech<br><sub>3+ years</sub> | Anywhere |  | [![Apply][apply]](https://careers.yodo1.com/jobs/8920027-business-development-manager-adtech) | 11d |

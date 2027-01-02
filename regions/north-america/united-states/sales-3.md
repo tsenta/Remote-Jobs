@@ -4,7 +4,7 @@
 
 # 🇺🇸 Remote jobs in the United States: Sales
 
-**2,521 jobs**, the newest first. Page 3 of 3.
+**2,517 jobs**, the newest first. Page 3 of 3.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -14,8 +14,6 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
-| **Benevity** | Enterprise Account Executive<br><sub>5+ years</sub> | US or Canada |  | [![Apply][apply]](https://jobs.ashbyhq.com/benevity/59d62f3f-0862-4738-be6d-30d6450f42ac) [![Auto apply][auto]](https://openjobs.sh/j/1740c7ad-f52e-459a-b656-c8f6decba916?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
-| **Children's Home Society of Florida** | Major Gifts Officer- Florida Remote<br><sub>5+ years</sub> | US (Florida) |  | [![Apply][apply]](https://chsfl.rec.pro.ukg.net/chi1500tchsf/JobBoard/1cbb9846-210d-4c75-a01d-309230732cea/OpportunityDetail?opportunityId=bb1893f2-75bb-42c6-954e-603d593ddc8d) [![Auto apply][auto]](https://openjobs.sh/j/69c27fb8-90f9-48a7-b774-e428f32300ed?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Virtual Task Buddie** | Remote Sales Development Represe­ntative | US |  | [![Apply][apply]](https://virtualtaskbuddie.applytojob.com/apply/qmVTxJfqHq/Remote-Sales-Development-Representative) [![Auto apply][auto]](https://openjobs.sh/j/872f747e-424e-4396-b700-0ab63ce616bd?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Fairway Independent Mortgage** | Loan Officer | US |  | [![Apply][apply]](https://fimc.wd1.myworkdayjobs.com/fairway_careers/job/central-time-zone---remote/loan-officer_r015155) [![Auto apply][auto]](https://openjobs.sh/j/bd0e2af7-fb1d-4a41-aecd-718064c6b4fc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Bentley Systems** | Account Manager, Enterprise<br><sub>5+ years</sub> | US (Texas)<br><sub>listed in Huntsville, AL and 1 more</sub> |  | [![Apply][apply]](https://bentleysystems.wd5.myworkdayjobs.com/bentley/job/texas-united-states---remote/account-manager--enterprise_r255-1) [![Auto apply][auto]](https://openjobs.sh/j/bd123557-f5c9-486f-b3a9-d99c960e3b27?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
@@ -170,7 +168,6 @@
 | **Sovos** | Director - Global Embedded ISV Sales | US or UK<br><sub>listed in Brighton and 9 more</sub> |  | [![Apply][apply]](https://recruit.hirebridge.com/v3/application/AppLink.aspx?cid=6875&jid=613171) [![Auto apply][auto]](https://openjobs.sh/j/633c8a62-6b55-4e61-8ab7-84bd34944b96?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Filigran** | Field CTO, GSI & Technology Alliances | US |  | [![Apply][apply]](https://jobs.ashbyhq.com/filigran/a4da9004-a729-4e90-97fb-ff3b998ef0ec) [![Auto apply][auto]](https://openjobs.sh/j/c6581a78-6cd1-49e0-8f7a-0ec66640a866?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Wells Enterprises** | Retail Sales Associate - Jacksonville<br><sub>1+ years · up to 25% travel</sub> | US (Florida) | $23 to $24 an hour | [![Apply][apply]](https://hcsb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2209834) [![Auto apply][auto]](https://openjobs.sh/j/3e076708-6ca8-423a-97f3-e6b34926d18f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Optum** | Go-To-Market Lead, Site Management Organization (SMO)<br><sub>8+ years · up to 25% travel</sub> | US | $135K to $231K | [![Apply][apply]](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2401333&lang=en) [![Auto apply][auto]](https://openjobs.sh/j/6c8aebf9-8518-42ad-81a7-042aac0f348c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Cadence** | Senior Business Development Represe­ntative<br><sub>2+ years</sub> | US |  | [![Apply][apply]](https://boards.greenhouse.io/solutions/jobs/4733725006) [![Auto apply][auto]](https://openjobs.sh/j/56d0b341-715d-4ab1-913b-d8b9e059acf5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Unframe** | Enterprise Account Executive - Atlanta<br><sub>8+ years</sub> | US<br><sub>listed in New York, NY</sub> |  | [![Apply][apply]](https://job-boards.eu.greenhouse.io/unframe/jobs/5058338101) [![Auto apply][auto]](https://openjobs.sh/j/0880f43e-97b7-4b3e-8b0f-37bce07587af?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Wells Enterprises** | Retail Sales Associate - Durham<br><sub>1+ years · up to 25% travel</sub> | US (North Carolina) | $23 to $24 an hour | [![Apply][apply]](https://hcsb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2209833) [![Auto apply][auto]](https://openjobs.sh/j/47ae8d0b-9e2c-4ec7-bb8b-eac5933c8c14?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |

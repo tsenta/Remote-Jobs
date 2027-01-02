@@ -4,7 +4,7 @@
 
 # Remote jobs: Healthcare: Country not stated
 
-**95 jobs**, the newest first.
+**94 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -106,7 +106,6 @@
 | **Grays Counseling of Arizona PLLC** | Psychoth­erapist | Not stated |  | [![Apply][apply]](https://jobs.gusto.com/postings/grays-counseling-of-arizona-pllc-psychotherapist-188e2f41-4238-4718-8581-05f37cf95e04) [![Auto apply][auto]](https://openjobs.sh/j/89b5afec-6a7e-47e9-a5e3-21759097ef02?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Southern California Permanente Medical Group** | 100% Virtual - Dermato­logist<br><sub>1+ years</sub> | Not stated |  | [![Apply][apply]](https://scpmg.taleo.net/careersection/scpmg_mobile/jobdetail.ftl?job=67900&lang=en) [![Auto apply][auto]](https://openjobs.sh/j/442854b3-9217-492e-8979-d367fa04a796?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **AxisCare Home Care Software** | Medicaid Provider Enrollment & Education Specialist | Not stated |  | [![Apply][apply]](https://axiscare.bamboohr.com/careers/189) [![Auto apply][auto]](https://openjobs.sh/j/1ec81a29-953f-41d4-9849-d8841c59b48c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **TimelyCare** | 1099 - Licensed Clinical Therapist - MN<br><sub>Contract</sub> | Not stated |  | [![Apply][apply]](https://timelycare.clearcompany.com/careers/jobs/983336b7-6983-6cda-c632-f79c96942a26?source=CJB-0) [![Auto apply][auto]](https://openjobs.sh/j/d71cf22a-b3e9-496b-a9cb-40b250e86a91?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

@@ -4,7 +4,7 @@
 
 # Remote jobs: Marketing: Country not stated
 
-**117 jobs**, the newest first.
+**116 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -128,7 +128,6 @@
 | **Interdep­endence** | Content Writer<br><sub>2+ years</sub> | Not stated |  | [![Apply][apply]](https://boards.greenhouse.io/interdependence/jobs/5500795008) [![Auto apply][auto]](https://openjobs.sh/j/547de3f4-472c-434b-90ad-a80e70a1b907?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Future Media** | E-mail Marketing Manager<br><sub>4+ years</sub> | Not stated |  | [![Apply][apply]](https://jobs.ashbyhq.com/futuremedia/9cea23f8-bb06-4af4-b2d5-77f531a9121c) [![Auto apply][auto]](https://openjobs.sh/j/e1165edc-5ebd-4f3c-aacc-efbb14d0b9c5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Advanced Digital Media Services** | Social Media & Paid Ads Manager (Strategy & AI Oversight)<br><sub>3+ years</sub> | Not stated |  | [![Apply][apply]](https://advdms.zohorecruit.com/jobs/Careers/533693000017295001/Social-Media-Paid-Ads-Manager-Strategy-AI-Oversight) [![Auto apply][auto]](https://openjobs.sh/j/62052ba4-dfb0-4bb0-b017-afd9de8f8b84?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **NodeShift** | SEO Link Building Specialist<br><sub>2+ years</sub> | Not stated |  | [![Apply][apply]](https://dws.bamboohr.com/careers/75) [![Auto apply][auto]](https://openjobs.sh/j/2f6ab035-b31b-48d6-9ba2-8ed0a905bfd3?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 
