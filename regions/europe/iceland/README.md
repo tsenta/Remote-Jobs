@@ -4,7 +4,7 @@
 
 # 🇮🇸 Remote jobs in Iceland
 
-**14 jobs** open to people in Iceland. Jobs open to all of Europe are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**13 jobs** open to people in Iceland. Jobs open to all of Europe are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -25,7 +25,6 @@
 | **SearchApi** | AI Search Engineer | Iceland, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/e1c8024a-30a8-4ed2-aec5-9439aaa8b1e3) [![Auto apply][auto]](https://openjobs.sh/j/7ea86851-2380-40b0-9a8a-af20294cf476?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **SearchApi** | Reverse Engineer | Iceland, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/607b1bdb-9bef-47e1-a2a1-174a205c8b35) [![Auto apply][auto]](https://openjobs.sh/j/37129819-4145-4e67-a12c-f238cfd4840c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **SearchApi** | Captcha Solver Engineer | Iceland, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/39902e45-c012-464b-bc08-b39177d5ad00) [![Auto apply][auto]](https://openjobs.sh/j/d2906f7a-4593-4078-ba18-a963e83f539e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
-| **Acclaro Inc.** | Icelandic Linguistic Tester (Remote)<br><sub>Contract</sub> | Iceland |  | [![Apply][apply]](https://apply.workable.com/acclaro/j/74AF838B6F) [![Auto apply][auto]](https://openjobs.sh/j/d421fed0-025a-4334-b8f0-2f3a6fddd1af?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

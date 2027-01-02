@@ -4,7 +4,7 @@
 
 # Remote jobs: Marketing: Middle East and Africa
 
-**35 jobs**, the newest first.
+**33 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -24,7 +24,7 @@
 | **SEO Sherpa** | Senior SEO Content Writer & Editor (SEO/GEO Niche) | UK, Lebanon, Malaysia and 2 more |  | [![Apply][apply]](https://apply.workable.com/j/3A6A1CA6D8) [![Auto apply][auto]](https://openjobs.sh/j/e326724f-f2d9-4db8-98cb-61dc12d87ad9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 11d |
 | **inBeat Agency** | Head of UGC Talent & Casting<br><sub>5+ years</sub> | Lithuania, Poland, Romania and 3 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/inbeat-agency/87d18ea8-5a05-49c8-a819-b0bda4fccaff) [![Auto apply][auto]](https://openjobs.sh/j/32a936f0-9c29-4c2a-a33b-0b4f170a9f17?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 11d |
 | **Wise Pelican** | SEO & AEO Growth Specialist<br><sub>2+ years · Contract</sub> | South Africa<br><sub>listed in Cape Town</sub> | $20K | [![Apply][apply]](https://wise-pelican-llc.breezy.hr/p/058f7b43796a-seo-aeo-growth-specialist) [![Auto apply][auto]](https://openjobs.sh/j/3f2a138d-0647-4deb-94e9-bd897d9acbb6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 14d |
-| **SEO Sherpa** | Off-Page SEO & AI Partnerships Manager | Egypt, Georgia, Malaysia and 3 more |  | [![Apply][apply]](https://apply.workable.com/j/B0AC0D6C25) [![Auto apply][auto]](https://openjobs.sh/j/8fd18e78-1f65-44b2-8c05-be245d3a16e2?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 14d |
+| **SEO Sherpa** | Off-Page SEO & AI Partnerships Manager | Egypt, Georgia, Malaysia and 3 more |  | [![Apply][apply]](https://apply.workable.com/j/B0AC0D6C25) [![Auto apply][auto]](https://openjobs.sh/j/8fd18e78-1f65-44b2-8c05-be245d3a16e2?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 15d |
 | **Adfix** | Lead Media Buyer, Meta (Senior)<br><sub>5+ years</sub> | Latvia, Lebanon, Poland and 3 more |  | [![Apply][apply]](https://apply.workable.com/j/3749EBA5EE) [![Auto apply][auto]](https://openjobs.sh/j/a68c3dee-b8e6-4b75-9c30-ef935d1e8e00?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 15d |
 | **350.org** | Campaigner - East Africa<br><sub>3+ years</sub> | Kenya |  | [![Apply][apply]](https://350.bamboohr.com/careers/74) [![Auto apply][auto]](https://openjobs.sh/j/eb685f8c-2f90-43e0-bc8d-812de7c88c6d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 15d |
 | **Binance** | Brand KOL (South Africa)<br><sub>3+ years</sub> | South Africa |  | [![Apply][apply]](https://job-boards.eu.greenhouse.io/binance/jobs/5079283101) [![Auto apply][auto]](https://openjobs.sh/j/6e86110d-2433-460b-9c9a-979310a18ea6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 16d |
@@ -44,9 +44,7 @@
 | **Growth Agency** | Head of PPC Performance & Growth - Morocco<br><sub>5+ years</sub> | Morocco |  | [![Apply][apply]](https://www.careers-page.com/growth-agency/job/8XR6WR3V) [![Auto apply][auto]](https://openjobs.sh/j/9bb31d0b-3d80-46fe-bfcf-fdcb61534248?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
 | **Forbes Advisor** | SEM Strategist<br><sub>8+ years</sub> | Israel<br><sub>listed in Tel Aviv</sub> |  | [![Apply][apply]](https://ats.rippling.com/forbes-advisor/jobs/43457f63-6b1d-4ef2-b7ed-7792c0276d95) [![Auto apply][auto]](https://openjobs.sh/j/49c3f6e5-c203-455f-9731-6b85304681e7?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
 | **Scholar­shipOwl** | Director of Marketing | US, Canada, UK and 21 more |  | [![Apply][apply]](https://careers.scholarshipowl.com/o/director-of-marketing-1) | 25d |
-| **InspHire** | Crypto Affiliate Manager (LATAM Market) - Optional to Remote<br><sub>2+ years</sub> | Cyprus, Czechia, Estonia and 5 more<br><sub>listed in Dubai and 8 more</sub> |  | [![Apply][apply]](https://recruiterflow.com/insphire/jobs/1362) [![Auto apply][auto]](https://openjobs.sh/j/205a3ab0-56c0-4b60-9191-e868a222fb77?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Hadley Designs** | Affiliate & Influencer Growth Manager<br><sub>3+ years</sub> | US, Canada, UK and 3 more |  | [![Apply][apply]](https://apply.workable.com/j/55DBCCD5DA) [![Auto apply][auto]](https://openjobs.sh/j/0eee8321-404c-48fe-997c-f775f4b29c90?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **InspHire** | Affiliate Manager - Indian Market<br><sub>3+ years</sub> | India or UAE |  | [![Apply][apply]](https://recruiterflow.com/insphire/jobs/1318) [![Auto apply][auto]](https://openjobs.sh/j/bddfe61f-47e4-4901-ab7f-d7321bda5e72?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

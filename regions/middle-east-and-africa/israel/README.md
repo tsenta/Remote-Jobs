@@ -4,7 +4,7 @@
 
 # 🇮🇱 Remote jobs in Israel
 
-**29 jobs** open to people in Israel. Jobs open to all of Middle East and Africa are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**22 jobs** open to people in Israel. Jobs open to all of Middle East and Africa are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -34,13 +34,6 @@
 | **SearchApi** | AI Search Engineer | Israel, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/e1c8024a-30a8-4ed2-aec5-9439aaa8b1e3) [![Auto apply][auto]](https://openjobs.sh/j/7ea86851-2380-40b0-9a8a-af20294cf476?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **SearchApi** | Reverse Engineer | Israel, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/607b1bdb-9bef-47e1-a2a1-174a205c8b35) [![Auto apply][auto]](https://openjobs.sh/j/37129819-4145-4e67-a12c-f238cfd4840c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **SearchApi** | Captcha Solver Engineer | Israel, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/39902e45-c012-464b-bc08-b39177d5ad00) [![Auto apply][auto]](https://openjobs.sh/j/d2906f7a-4593-4078-ba18-a963e83f539e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
-| **InspHire** | Crypto Affiliate Manager (LATAM Market) - Optional to Remote<br><sub>2+ years</sub> | Israel, Cyprus, Czechia and 5 more<br><sub>listed in Dubai and 8 more</sub> |  | [![Apply][apply]](https://recruiterflow.com/insphire/jobs/1362) [![Auto apply][auto]](https://openjobs.sh/j/205a3ab0-56c0-4b60-9191-e868a222fb77?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **InspHire** | Full Stack Web Developer - Mid/Senior Level<br><sub>5+ years</sub> | Israel<br><sub>listed in Holon and 2 more</sub> |  | [![Apply][apply]](https://recruiterflow.com/insphire/jobs/543) [![Auto apply][auto]](https://openjobs.sh/j/8e05e5ea-c069-4bff-b42b-03fccd5c7399?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **InspHire** | Machine Learning Engineer, LLM Training & Customi­zation<br><sub>3+ years</sub> | Israel<br><sub>listed in Haifa and 1 more</sub> |  | [![Apply][apply]](https://recruiterflow.com/insphire/jobs/1298) [![Auto apply][auto]](https://openjobs.sh/j/c68151ad-52e7-4cb5-92ad-43d892f6e1e6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **InspHire** | Lead Software Engineer - Go<br><sub>5+ years</sub> | Israel or US<br><sub>listed in Broomall, PA and 3 more</sub> |  | [![Apply][apply]](https://recruiterflow.com/insphire/jobs/478) [![Auto apply][auto]](https://openjobs.sh/j/38f4ab48-e4ec-4935-93e3-8cf7126b2583?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **InspHire** | Principal Engineer/​Deputy CTO<br><sub>10+ years</sub> | Israel<br><sub>listed in Bnei Brak and 3 more</sub> |  | [![Apply][apply]](https://recruiterflow.com/insphire/jobs/1316) [![Auto apply][auto]](https://openjobs.sh/j/3c328517-c67e-4ca1-ba0b-438f078c672d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **InspHire** | Product Manager<br><sub>5+ years</sub> | Israel<br><sub>listed in Jerusalem and 3 more</sub> |  | [![Apply][apply]](https://recruiterflow.com/insphire/jobs/1295) [![Auto apply][auto]](https://openjobs.sh/j/bf414ac9-01c0-4289-b523-c01149e3dbe6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **InspHire** | Senior System Adminis­trator<br><sub>10+ years</sub> | Israel<br><sub>listed in Azor and 5 more</sub> |  | [![Apply][apply]](https://recruiterflow.com/insphire/jobs/488) [![Auto apply][auto]](https://openjobs.sh/j/e8dc04ff-6ce1-404d-8a34-a0cb51efb0d2?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

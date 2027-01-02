@@ -4,7 +4,7 @@
 
 # 🇲🇹 Remote jobs in Malta
 
-**28 jobs** open to people in Malta. Jobs open to all of Europe are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**27 jobs** open to people in Malta. Jobs open to all of Europe are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -27,7 +27,7 @@
 | **GR8 Tech** | Java Tech Lead<br><sub>7+ years</sub> | Europe |  | [![Apply][apply]](https://jobs.ashbyhq.com/GR8-TECH/18591f85-2536-41e8-abd1-24cbc3f6377b) [![Auto apply][auto]](https://openjobs.sh/j/c29b8c6f-40ab-4bf8-b397-4db1f55a829b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 18d |
 | **CapsLock** | Director of Finance (Investment Office) | Malta |  | [![Apply][apply]](https://www.comeet.com/jobs/capslock/59.001/director-of-finance/95.47E-B3.704) [![Auto apply][auto]](https://openjobs.sh/j/1367e2f6-2bdb-445d-ab32-8ad43935e071?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 19d |
 | **CoinPoker** | Junior Poker Room Specialist | Malta, Austria, Belgium and 20 more |  | [![Apply][apply]](https://coinpoker.teamtailor.com/jobs/8880960-junior-poker-room-specialist) [![Auto apply][auto]](https://openjobs.sh/j/1c22ff98-6730-410a-a813-b77c39cc0e92?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 19d |
-| **Ashby** | Manager of Implemen­tations, High Touch - EMEA | EU | €94K to €174K | [![Apply][apply]](https://jobs.ashbyhq.com/Ashby/80c48f2d-125c-4793-85f5-0fc019222c00) [![Auto apply][auto]](https://openjobs.sh/j/5de470fe-3b07-41e2-b90b-6bef253fcf19?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 21d |
+| **Ashby** | Manager of Implemen­tations, High Touch - EMEA | EU | €94K to €174K | [![Apply][apply]](https://jobs.ashbyhq.com/Ashby/80c48f2d-125c-4793-85f5-0fc019222c00) [![Auto apply][auto]](https://openjobs.sh/j/5de470fe-3b07-41e2-b90b-6bef253fcf19?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Progress Partners** | Engagement & Comms Operations Manager | EU |  | [![Apply][apply]](https://jobs.ashbyhq.com/progress-partners/eb667775-6dd2-4a71-8c68-140382bc2a1b) [![Auto apply][auto]](https://openjobs.sh/j/4879978f-095e-4c06-afff-4808fbc57605?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Voodoo** | 2D/UI Artist - Midcore Game<br><sub>5+ years</sub> | Malta, UK, Armenia and 21 more<br><sub>listed in Barcelona</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/voodoo/10328f4d-4dee-46b8-9c68-54b9fdacfe3f) [![Auto apply][auto]](https://openjobs.sh/j/5edeba9e-b260-44b2-8df4-b3657966d33c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Recruit4Work SL** | Full Remote Talent Scout<br><sub>2+ years</sub> | Malta, Belgium, Bulgaria and 12 more |  | [![Apply][apply]](https://alljobs.recruit4work.eu/jobs/6216732-full-remote-talent-scout) | 22d |
@@ -39,7 +39,6 @@
 | **SearchApi** | AI Search Engineer | Malta, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/e1c8024a-30a8-4ed2-aec5-9439aaa8b1e3) [![Auto apply][auto]](https://openjobs.sh/j/7ea86851-2380-40b0-9a8a-af20294cf476?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **SearchApi** | Reverse Engineer | Malta, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/607b1bdb-9bef-47e1-a2a1-174a205c8b35) [![Auto apply][auto]](https://openjobs.sh/j/37129819-4145-4e67-a12c-f238cfd4840c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **SearchApi** | Captcha Solver Engineer | Malta, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/39902e45-c012-464b-bc08-b39177d5ad00) [![Auto apply][auto]](https://openjobs.sh/j/d2906f7a-4593-4078-ba18-a963e83f539e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
-| **InspHire** | Crypto Affiliate Manager (LATAM Market) - Optional to Remote<br><sub>2+ years</sub> | Malta, Cyprus, Czechia and 5 more<br><sub>listed in Dubai and 8 more</sub> |  | [![Apply][apply]](https://recruiterflow.com/insphire/jobs/1362) [![Auto apply][auto]](https://openjobs.sh/j/205a3ab0-56c0-4b60-9191-e868a222fb77?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

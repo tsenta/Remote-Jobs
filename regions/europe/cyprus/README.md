@@ -4,7 +4,7 @@
 
 # 🇨🇾 Remote jobs in Cyprus
 
-**39 jobs** open to people in Cyprus. Jobs open to all of Europe are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**38 jobs** open to people in Cyprus. Jobs open to all of Europe are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -35,7 +35,7 @@
 | **CXM Direct** | DevOps Engineer - Platform and Trading<br><sub>3+ years</sub> | Cyprus |  | [![Apply][apply]](https://cxm.bamboohr.com/careers/274) [![Auto apply][auto]](https://openjobs.sh/j/29c94f71-95a8-42fc-b103-499a219c7fd8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 19d |
 | **CoinPoker** | Midweight Creative Designer | Europe |  | [![Apply][apply]](https://coinpoker.teamtailor.com/jobs/8879760-midweight-creative-designer) [![Auto apply][auto]](https://openjobs.sh/j/0ce12f8e-163e-41f2-ac4e-f279bd775d58?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 19d |
 | **Majescats** | Senior Creative Strategist & Direct Response Copywriter (m/w/d) | Cyprus or Germany<br><sub>listed in Frankfurt and 1 more</sub> |  | [![Apply][apply]](https://karriere.majescats.de/o/senior-creative-strategist-direct-response-copywriter-mwd) | 20d |
-| **Ashby** | Manager of Implemen­tations, High Touch - EMEA | EU | €94K to €174K | [![Apply][apply]](https://jobs.ashbyhq.com/Ashby/80c48f2d-125c-4793-85f5-0fc019222c00) [![Auto apply][auto]](https://openjobs.sh/j/5de470fe-3b07-41e2-b90b-6bef253fcf19?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 21d |
+| **Ashby** | Manager of Implemen­tations, High Touch - EMEA | EU | €94K to €174K | [![Apply][apply]](https://jobs.ashbyhq.com/Ashby/80c48f2d-125c-4793-85f5-0fc019222c00) [![Auto apply][auto]](https://openjobs.sh/j/5de470fe-3b07-41e2-b90b-6bef253fcf19?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Emerging Travel Group** | System / Automation Analyst<br><sub>1+ years</sub> | Cyprus, Armenia, Georgia and 3 more |  | [![Apply][apply]](https://apply.workable.com/j/1DEA185BDE) [![Auto apply][auto]](https://openjobs.sh/j/68ba7f19-f131-4522-ba8d-11c1fc7fe60b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Progress Partners** | Engagement & Comms Operations Manager | EU |  | [![Apply][apply]](https://jobs.ashbyhq.com/progress-partners/eb667775-6dd2-4a71-8c68-140382bc2a1b) [![Auto apply][auto]](https://openjobs.sh/j/4879978f-095e-4c06-afff-4808fbc57605?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Recruit4Work SL** | Full Remote Talent Scout<br><sub>2+ years</sub> | Cyprus, Belgium, Bulgaria and 12 more |  | [![Apply][apply]](https://alljobs.recruit4work.eu/jobs/6216732-full-remote-talent-scout) | 22d |
@@ -50,7 +50,6 @@
 | **SearchApi** | Reverse Engineer | Cyprus, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/607b1bdb-9bef-47e1-a2a1-174a205c8b35) [![Auto apply][auto]](https://openjobs.sh/j/37129819-4145-4e67-a12c-f238cfd4840c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **SearchApi** | Captcha Solver Engineer | Cyprus, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/39902e45-c012-464b-bc08-b39177d5ad00) [![Auto apply][auto]](https://openjobs.sh/j/d2906f7a-4593-4078-ba18-a963e83f539e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Scholar­shipOwl** | Senior Product Manager B2B platform<br><sub>5+ years</sub> | Cyprus, Armenia, Bosnia & Herzegovina and 12 more |  | [![Apply][apply]](https://careers.scholarshipowl.com/o/senior-product-manager-b2b-platform) | 29d |
-| **InspHire** | Crypto Affiliate Manager (LATAM Market) - Optional to Remote<br><sub>2+ years</sub> | Cyprus, Czechia, Estonia and 5 more<br><sub>listed in Dubai and 8 more</sub> |  | [![Apply][apply]](https://recruiterflow.com/insphire/jobs/1362) [![Auto apply][auto]](https://openjobs.sh/j/205a3ab0-56c0-4b60-9191-e868a222fb77?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

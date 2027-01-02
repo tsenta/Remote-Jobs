@@ -4,7 +4,7 @@
 
 # 🇬🇪 Remote jobs in Georgia
 
-**42 jobs** open to people in Georgia. Jobs open to all of Europe are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**41 jobs** open to people in Georgia. Jobs open to all of Europe are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -22,7 +22,7 @@
 | **Scholar­shipOwl** | Sales Development Represe­ntative<br><sub>1+ years</sub> | Georgia, Argentina, Armenia and 20 more |  | [![Apply][apply]](https://careers.scholarshipowl.com/o/sales-development-representative-remote) | 11d |
 | **Tether** | Expansion Strategy Manager<br><sub>5+ years</sub> | Georgia<br><sub>listed in Tbilisi</sub> |  | [![Apply][apply]](https://tether.recruitee.com/o/expansion-strategy-manager-100-remote-1) [![Auto apply][auto]](https://openjobs.sh/j/c6f5191c-7acc-40cb-9e7d-ca33c5dbddfd?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 11d |
 | **Everai** | LLM Engineer - Post-Training (Remote - Georgia) | Georgia | €75K to €125K | [![Apply][apply]](https://jobs.ashbyhq.com/everai/22d0f77f-3bf9-463e-ac67-27fa76d1ead8) [![Auto apply][auto]](https://openjobs.sh/j/48340ffc-e316-4799-b0f3-ce3834cc920a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 14d |
-| **SEO Sherpa** | Off-Page SEO & AI Partnerships Manager | Georgia, Egypt, Malaysia and 3 more |  | [![Apply][apply]](https://apply.workable.com/j/B0AC0D6C25) [![Auto apply][auto]](https://openjobs.sh/j/8fd18e78-1f65-44b2-8c05-be245d3a16e2?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 14d |
+| **SEO Sherpa** | Off-Page SEO & AI Partnerships Manager | Georgia, Egypt, Malaysia and 3 more |  | [![Apply][apply]](https://apply.workable.com/j/B0AC0D6C25) [![Auto apply][auto]](https://openjobs.sh/j/8fd18e78-1f65-44b2-8c05-be245d3a16e2?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 15d |
 | **InfoMediji** | Engineering Manager - Content Processing & Media Platform<br><sub>Contract</sub> | Georgia<br><sub>listed in Tbilisi</sub> |  | [![Apply][apply]](https://infomedijidoo.recruitee.com/o/engineering-manager-content-processing-media-platform) [![Auto apply][auto]](https://openjobs.sh/j/83bcf497-9da8-4db7-adf4-51af20fb4157?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 15d |
 | **iSpeedToLead** | Customer Success Manager - Agent Partners<br><sub>3+ years</sub> | Georgia, US, Canada and 11 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/iSpeedToLead/662cdd19-68b1-49c5-b2de-f769f88dc292) [![Auto apply][auto]](https://openjobs.sh/j/5687bb9a-0fec-4ce3-a17f-b3b9674cd28f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 15d |
 | **iSpeedToLead** | Sales Development Represe­ntative (SDR) - Agent Network (Outbound)<br><sub>2+ years</sub> | Georgia, US, Canada and 9 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/iSpeedToLead/3891891a-0154-4cbe-b278-de6fc0035216) [![Auto apply][auto]](https://openjobs.sh/j/eb039021-8e9f-4476-a40c-b662106f1715?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 15d |
@@ -52,7 +52,6 @@
 | **SearchApi** | Reverse Engineer | Georgia, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/607b1bdb-9bef-47e1-a2a1-174a205c8b35) [![Auto apply][auto]](https://openjobs.sh/j/37129819-4145-4e67-a12c-f238cfd4840c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **SearchApi** | Captcha Solver Engineer | Georgia, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/39902e45-c012-464b-bc08-b39177d5ad00) [![Auto apply][auto]](https://openjobs.sh/j/d2906f7a-4593-4078-ba18-a963e83f539e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Scholar­shipOwl** | DevSecOps Engineer | Georgia, Armenia, Bosnia & Herzegovina and 10 more |  | [![Apply][apply]](https://careers.scholarshipowl.com/o/devsecops-engineer) | 29d |
-| **InspHire** | Operations & Finance Coordinator | Georgia, Bulgaria, Moldova and 2 more<br><sub>listed in Bălți and 10 more</sub> |  | [![Apply][apply]](https://recruiterflow.com/insphire/jobs/1317) [![Auto apply][auto]](https://openjobs.sh/j/69f053cd-3c03-4f24-975a-abe163e648bc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Scholar­shipOwl** | Senior Product Manager B2B platform<br><sub>5+ years</sub> | Georgia, Armenia, Bosnia & Herzegovina and 12 more |  | [![Apply][apply]](https://careers.scholarshipowl.com/o/senior-product-manager-b2b-platform) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
