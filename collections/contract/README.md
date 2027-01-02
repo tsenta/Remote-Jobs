@@ -4,21 +4,21 @@
 
 # Contract and temporary
 
-**1,555 jobs**. Freelance, contract and fixed-term work, by the day, the project or the year.
+**1,552 jobs**. Freelance, contract and fixed-term work, by the day, the project or the year.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 1,555 jobs
+## All 1,552 jobs
 
 <table>
-<tr><td><a href="software-engineering.md">Software engineering</a> <b>260</b></td><td><a href="healthcare.md">Healthcare</a> <b>157</b></td><td><a href="marketing.md">Marketing</a> <b>143</b></td></tr>
+<tr><td><a href="software-engineering.md">Software engineering</a> <b>259</b></td><td><a href="healthcare.md">Healthcare</a> <b>157</b></td><td><a href="marketing.md">Marketing</a> <b>142</b></td></tr>
 <tr><td><a href="operations-and-admin.md">Operations and admin</a> <b>124</b></td><td><a href="sales.md">Sales</a> <b>109</b></td><td><a href="finance-and-accounting.md">Finance and accounting</a> <b>93</b></td></tr>
 <tr><td><a href="hr-and-recruiting.md">HR and recruiting</a> <b>80</b></td><td><a href="teaching-and-training.md">Teaching and training</a> <b>72</b></td><td><a href="product-and-design.md">Product and design</a> <b>44</b></td></tr>
 <tr><td><a href="customer-support.md">Customer support</a> <b>43</b></td><td><a href="project-management.md">Project management</a> <b>43</b></td><td><a href="legal-and-compliance.md">Legal and compliance</a> <b>42</b></td></tr>
 <tr><td><a href="data-and-analytics.md">Data and analytics</a> <b>35</b></td><td><a href="ai-and-data-science.md">AI and data science</a> <b>30</b></td><td><a href="chips-and-hardware.md">Chips and hardware</a> <b>3</b></td></tr>
-<tr><td><a href="more-fields.md">More fields</a> <b>277</b></td></tr>
+<tr><td><a href="more-fields.md">More fields</a> <b>276</b></td></tr>
 </table>
 
 ## The newest
@@ -141,10 +141,6 @@
 | **Panoptyc** | UX Designer<br><sub>3+ years · Temporary</sub> | Brazil, Colombia or Peru |  | [![Apply][apply]](https://jobs.ashbyhq.com/Panoptyc/2e3932e7-acaa-4fec-85e3-bd6b92b0dcad) [![Auto apply][auto]](https://openjobs.sh/j/2973915a-ed5a-4437-ad20-66d9df04d066?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Associated Nerd Global** | Social Media Manager \| iGaming<br><sub>Contract</sub> | Australia |  | [![Apply][apply]](https://jobs.quickin.io/anerd/jobs/6b3377315e660b00139b96c3) | 3d |
 | **Euphoric** | Remote Sales Rep $ SIGN ON BONUS!<br><sub>Contract</sub> | US |  | [![Apply][apply]](https://jobs.gusto.com/postings/euphoric-inc-remote-sales-rep-sign-on-bonus-6c00cf0d-378a-4db4-bdf1-6a95ce39b790) [![Auto apply][auto]](https://openjobs.sh/j/e91aabef-57c5-4347-9970-988e9d3a9ea4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
-| **Moniepoint** | Incident Response Analyst<br><sub>3+ years · Temporary</sub> | Anywhere |  | [![Apply][apply]](https://job-boards.eu.greenhouse.io/moniepoint/jobs/5083927101) [![Auto apply][auto]](https://openjobs.sh/j/6b7ffac9-a828-4940-88c7-fed41de251b0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
-| **WebIndia Inc.** | Jr. Performance Marketer<br><sub>Temporary</sub> | Anywhere |  | [![Apply][apply]](https://webindiainc.zohorecruit.in/jobs/Careers/194361000003710001/Jr-Performance-Marketer) [![Auto apply][auto]](https://openjobs.sh/j/cc61a07e-9730-4d5a-bea9-dbaf6774db5c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
-| **Scale With TARS LLC** | Medical Coder (CCS or CIC) \| Remote U.S. Contract<br><sub>Contract</sub> | US |  | [![Apply][apply]](https://remotejobs.scalewithtars.com/jobs/Careers/853339000002254004/Medical-Coder-CCS-or-CIC-Remote-U-S-Contract) | 3d |
-| **InPost** | Senior JAVA Engineer - remote (m/f/n)<br><sub>7+ years · Contract</sub> | Poland<br><sub>listed in Warszawa</sub> |  | [![Apply][apply]](https://jobs.smartrecruiters.com/InPost/744000169196339) [![Auto apply][auto]](https://openjobs.sh/j/d2971eff-9094-4a6b-85c3-cb5a1b07c212?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Cyberdata Technologies, Inc.** | Color Team Reviewer<br><sub>5+ years · Contract</sub> | US |  | [![Apply][apply]](https://recruit.hirebridge.com/v3/application/AppLink.aspx?cid=7990&jid=740102) [![Auto apply][auto]](https://openjobs.sh/j/aebb09a9-eb72-4cac-8d4c-7dc7db3114a5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Spread Tecnologia** | Especialista em Segurança e SoD (Oracle Fusion) SR - RHA4985<br><sub>Contract</sub> | Brazil |  | [![Apply][apply]](https://spread.gupy.io/jobs/13082881) | 3d |
 | **Nortal** | (1651) Senior QA Engineer<br><sub>7+ years · Temporary</sub> | Latin America |  | [![Apply][apply]](https://boards.greenhouse.io/nortal/jobs/5338693007) [![Auto apply][auto]](https://openjobs.sh/j/aa79a896-bfe6-4cfa-aad8-187563047ef3?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
@@ -169,6 +165,10 @@
 | **AllCares** | Senior Sales Development Represe­ntative<br><sub>2+ years · Temporary</sub> | UK | £45K to £55K | [![Apply][apply]](https://allcares.breezy.hr/p/1bde9b2588ec-senior-sales-development-representative) [![Auto apply][auto]](https://openjobs.sh/j/38de47d5-ee06-4a1b-92c7-7ef3c4cef7ad?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **LWB Group** | Bezahltes Pflichtp­raktikum Vertrieb (m/w/d) \| Chat & Telefon \| Tiervers­icherung<br><sub>Contract</sub> | Germany | €500 a month | [![Apply][apply]](https://join.com/companies/digital-verkaufen-lernen/17077326-bezahltes-pflichtpraktikum-vertrieb-m-w-d-oder-chat-und-telefon-oder-tierversicherung-oder-100-remote) [![Auto apply][auto]](https://openjobs.sh/j/c3f2811a-fd70-489f-bdd0-69325ff2468b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **REIZ TECH UAB** | GERMAN-SPEAKING VIRTUAL­IZATION SYSTEMS ENGINEER (EU ONLY)<br><sub>Temporary</sub> | EU | €3,800 a month | [![Apply][apply]](https://reiztech.recruitee.com/o/german-speaking-virtualization-systems-engineer-eu-only) [![Auto apply][auto]](https://openjobs.sh/j/97e8a75d-2a3c-4dee-abb5-670caa30ff33?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
+| **Moniepoint** | Incident Response Analyst<br><sub>3+ years · Temporary</sub> | Anywhere |  | [![Apply][apply]](https://job-boards.eu.greenhouse.io/moniepoint/jobs/5083927101) [![Auto apply][auto]](https://openjobs.sh/j/6b7ffac9-a828-4940-88c7-fed41de251b0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
+| **WebIndia Inc.** | Jr. Performance Marketer<br><sub>Temporary</sub> | Anywhere |  | [![Apply][apply]](https://webindiainc.zohorecruit.in/jobs/Careers/194361000003710001/Jr-Performance-Marketer) [![Auto apply][auto]](https://openjobs.sh/j/cc61a07e-9730-4d5a-bea9-dbaf6774db5c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
+| **Scale With TARS LLC** | Medical Coder (CCS or CIC) \| Remote U.S. Contract<br><sub>Contract</sub> | US |  | [![Apply][apply]](https://remotejobs.scalewithtars.com/jobs/Careers/853339000002254004/Medical-Coder-CCS-or-CIC-Remote-U-S-Contract) | 4d |
+| **InPost** | Senior JAVA Engineer - remote (m/f/n)<br><sub>7+ years · Contract</sub> | Poland<br><sub>listed in Warszawa</sub> |  | [![Apply][apply]](https://jobs.smartrecruiters.com/InPost/744000169196339) [![Auto apply][auto]](https://openjobs.sh/j/d2971eff-9094-4a6b-85c3-cb5a1b07c212?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **Doing Things Media** | Creative Producer, Overheard Happy Hour<br><sub>3+ years · Contract</sub> | US |  | [![Apply][apply]](https://doingthings.applytojob.com/apply/3Wo9CPVkX6/Creative-Producer-Overheard-Happy-Hour) [![Auto apply][auto]](https://openjobs.sh/j/b2745508-f659-4b31-b584-6057f1c612cd?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **Zero Gravity Marketing LLC** | Analytics Specialist<br><sub>3+ years · Contract</sub> | US |  | [![Apply][apply]](https://jobs.gusto.com/postings/zero-gravity-marketing-llc-analytics-specialist-cf156d46-ec93-4aba-b287-188db0c4dbfd) [![Auto apply][auto]](https://openjobs.sh/j/868e018c-7295-41a3-910b-14979137cf8e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **FundThrough** | People Operations Coordinator (Remote Guatemala)<br><sub>1+ years · Contract</sub> | Guatemala |  | [![Apply][apply]](https://fundthrough.bamboohr.com/careers/33) [![Auto apply][auto]](https://openjobs.sh/j/3cd503e3-06ac-42fd-83b4-32cb0678d938?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |

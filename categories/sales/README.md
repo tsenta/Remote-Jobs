@@ -4,17 +4,17 @@
 
 # Remote jobs: Sales
 
-**3,848 jobs**. Account executives, sales development and partnerships. No jobs that pay only a commission, as far as we can see.
+**3,844 jobs**. Account executives, sales development and partnerships. No jobs that pay only a commission, as far as we can see.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 3,848 jobs
+## All 3,844 jobs
 
 <table>
-<tr><td><a href="north-america.md">North America</a> <b>2,612</b></td><td><a href="europe.md">Europe</a> <b>670</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>219</b></td></tr>
-<tr><td><a href="latin-america.md">Latin America</a> <b>170</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>98</b></td><td><a href="worldwide.md">Anywhere</a> <b>39</b></td></tr>
+<tr><td><a href="north-america.md">North America</a> <b>2,610</b></td><td><a href="europe.md">Europe</a> <b>670</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>218</b></td></tr>
+<tr><td><a href="latin-america.md">Latin America</a> <b>170</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>98</b></td><td><a href="worldwide.md">Anywhere</a> <b>38</b></td></tr>
 <tr><td><a href="not-stated.md">Country not stated</a> <b>141</b></td></tr>
 </table>
 
@@ -208,8 +208,6 @@
 | **Alpine Specialty** | VP of Business Development<br><sub>8+ years</sub> | US<br><sub>listed in Raleigh, NC</sub> |  | [![Apply][apply]](https://jobs.gusto.com/postings/alpine-specialty-vp-of-business-development-bd10ea4e-888d-4fa2-92f6-fadcaf5a2999) [![Auto apply][auto]](https://openjobs.sh/j/ec63ecec-1a79-4d16-97b3-310b34601a23?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Bausch Health** | Key Account Manager - Pharmacy | Serbia |  | [![Apply][apply]](https://careers.bauschhealth.com/job/Key-Account-Manager-Pharmacy/16035-en_GB) | 2d |
 | **Accenture** | Associate Director Inside Sales<br><sub>18+ years</sub> | India<br><sub>listed in Hyderabad</sub> |  | [![Apply][apply]](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/hyderabad/associate-director-inside-sales_15066128) [![Auto apply][auto]](https://openjobs.sh/j/c2c4af6d-8318-4c26-85d3-3bdbeedcaf08?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
-| **Takeda** | MCR, GI, Changchun<br><sub>1+ years</sub> | China<br><sub>listed in Changchun</sub> |  | [![Apply][apply]](https://takeda.wd502.myworkdayjobs.com/external/job/chn---remote---changchun---commercial/mcr--gi--changchun_r0197294-1) [![Auto apply][auto]](https://openjobs.sh/j/f7e1e53a-75ab-493f-8888-721501fe376e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
-| **Google** | Customer Engineer III, Platform, Financial Services, Google Cloud<br><sub>10+ years</sub> | Brazil |  | [![Apply][apply]](https://www.google.com/about/careers/applications/jobs/results/88776481483694790-customer-engineer-iii-platform-financial-services-google-cloud) | 2d |
 | **Zillow Group** | Remote Mortgage Loan Officer (Philadelphia, PA)<br><sub>3+ years</sub> | US<br><sub>listed in Philadelphia</sub> | $12 to $25 an hour | [![Apply][apply]](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/philadelphia-pa-market-street/remote-mortgage-loan-officer--philadelphia--pa-_p750865-1) [![Auto apply][auto]](https://openjobs.sh/j/155de88b-7e5a-4139-8d2c-002b2e332aad?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Teleperf­ormance** | Licensed Represe­ntative - Work From Home | US | $17 to $21 an hour | [![Apply][apply]](https://onetp.wd1.myworkdayjobs.com/teleperformance/job/usa-remote/licensed-representative---work-from-home_req-2026-69656) [![Auto apply][auto]](https://openjobs.sh/j/36488798-6694-4664-8792-415da5fe4738?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Postmedia Network Inc.** | Associate Account Executive<br><sub>1+ years</sub> | Canada<br><sub>listed in Ottawa and 2 more</sub> | C$45K to C$55K | [![Apply][apply]](https://jobs.dayforcehcm.com/en-CA/postmedia/CANDIDATEPORTAL/jobs/10910) [![Auto apply][auto]](https://openjobs.sh/j/28429b8c-0f83-45f8-85e5-2b3a83611b35?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
@@ -222,6 +220,8 @@
 | **Virtual Task Buddie** | Remote Account Manager | US |  | [![Apply][apply]](https://virtualtaskbuddie.applytojob.com/apply/IpcIkKF9sI/Remote-Account-Manager) [![Auto apply][auto]](https://openjobs.sh/j/717bcac0-1df1-4d72-acba-cb7e8db7d8e5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Okendo** | Agency Partner Manager - London<br><sub>3+ years</sub> | UK<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.lever.co/okendo/e472a5be-824f-4e49-bd27-8ffa0e6392b2) [![Auto apply][auto]](https://openjobs.sh/j/7dfceb82-b4ea-4de1-829d-a7de0f6a8238?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **BrowserStack** | Senior Account Executive - Inbound Sales<br><sub>3+ years</sub> | India |  | [![Apply][apply]](https://browserstack.wd3.myworkdayjobs.com/external/job/india-remote/senior-account-executive---inbound-sales_jr103898) [![Auto apply][auto]](https://openjobs.sh/j/7178192d-e6ac-4ba9-92d9-b9a562d5739c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
+| **FFG FINANZCHECK Finanzp­ortale GmbH** | Absicherun­gsspeziali­st - Kredit im Homeoffice (w/m/d) | Germany |  | [![Apply][apply]](https://join.com/companies/finanzcheck/17082961-absicherungsspezialist-kredit-im-homeoffice-w-m-d) [![Auto apply][auto]](https://openjobs.sh/j/3dfe951d-0915-4fa7-8703-def7fb332961?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
+| **smava GmbH** | Baufinanzi­erungsspez­ialist (m/w/d) im Homeoffice (deutschl­andweit) | Germany |  | [![Apply][apply]](https://join.com/companies/smava/17082952-baufinanzierungsspezialist-m-w-d-im-homeoffice-deutschlandweit) [![Auto apply][auto]](https://openjobs.sh/j/0d1c2c68-07ff-49c3-9bac-91f8f6c22e07?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

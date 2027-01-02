@@ -4,10 +4,10 @@
 
 # Remote jobs in North America
 
-**15,878 jobs** open to people in North America. Pick your country. The table has the jobs open to more than one country, and those in a country with too few for a folder.
+**15,859 jobs** open to people in North America. Pick your country. The table has the jobs open to more than one country, and those in a country with too few for a folder.
 
 <table>
-<tr><td>🇺🇸 <a href="united-states/README.md">United States</a> <b>15,126</b></td><td>🇨🇦 <a href="canada/README.md">Canada</a> <b>1,178</b></td></tr>
+<tr><td>🇺🇸 <a href="united-states/README.md">United States</a> <b>15,108</b></td><td>🇨🇦 <a href="canada/README.md">Canada</a> <b>1,177</b></td></tr>
 </table>
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>

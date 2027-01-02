@@ -4,16 +4,16 @@
 
 # Remote jobs: Healthcare
 
-**2,241 jobs**. Telehealth, nursing, coding and billing, and clinical research. Most ask for a license in a state or country.
+**2,239 jobs**. Telehealth, nursing, coding and billing, and clinical research. Most ask for a license in a state or country.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 2,241 jobs
+## All 2,239 jobs
 
 <table>
-<tr><td><a href="north-america.md">North America</a> <b>1,930</b></td><td><a href="europe.md">Europe</a> <b>101</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>57</b></td></tr>
+<tr><td><a href="north-america.md">North America</a> <b>1,928</b></td><td><a href="europe.md">Europe</a> <b>101</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>57</b></td></tr>
 <tr><td><a href="latin-america.md">Latin America</a> <b>47</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>19</b></td><td><a href="worldwide.md">Anywhere</a> <b>2</b></td></tr>
 <tr><td><a href="not-stated.md">Country not stated</a> <b>94</b></td></tr>
 </table>

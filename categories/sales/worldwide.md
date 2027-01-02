@@ -4,7 +4,7 @@
 
 # Remote jobs: Sales: Anywhere
 
-**39 jobs**, the newest first.
+**38 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -41,7 +41,6 @@
 | **C-4 Analytics** | Sales Pipeline Manager<br><sub>5+ years</sub> | Anywhere | $80K | [![Apply][apply]](https://boards.greenhouse.io/c4analytics/jobs/4546059009) [![Auto apply][auto]](https://openjobs.sh/j/f2861a9c-8d40-4359-ad2e-313d55956d88?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Stripe** | Account Executive, Enterprise Marketplaces (Grower)<br><sub>7+ years</sub> | Anywhere |  | [![Apply][apply]](https://stripe.com/jobs/search?gh_jid=8431965) [![Auto apply][auto]](https://openjobs.sh/j/0eaab275-457c-4111-b8b2-7ec4f92c6804?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Cloud5 Communi­cations** | Sales Engineer<br><sub>4+ years · up to 25% travel</sub> | Anywhere |  | [![Apply][apply]](https://www.paycomonline.net/v4/ats/web.php/portal/60FF9CD7315450A9B1CA88F8F04FAE02/jobs/392771) [![Auto apply][auto]](https://openjobs.sh/j/c8f2c3f0-3ec2-49cc-a766-97dff44a8dd9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 23d |
-| **Mapon** | Head of Sales Development & New Markets \| remote (EU)<br><sub>2+ years</sub> | Anywhere | €4,500 a month | [![Apply][apply]](https://mapon.breezy.hr/p/54826e17daea-head-of-sales-development-new-markets-remote-eu) [![Auto apply][auto]](https://openjobs.sh/j/25a950c5-8dbf-449c-b40a-80c437cc8b86?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
 | **Rwazi, Inc.** | Account Executive<br><sub>3+ years</sub> | Anywhere |  | [![Apply][apply]](https://jobs.ashbyhq.com/rwazi/d206ff08-b742-409c-b089-33f0205d974a) [![Auto apply][auto]](https://openjobs.sh/j/ed66e8bf-e44f-4edc-854c-f2469d2a92d1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
 | **BrightHire** | Senior Account Executive<br><sub>8+ years</sub> | Anywhere |  | [![Apply][apply]](https://brighthire.com/careers?gh_jid=6282368004) [![Auto apply][auto]](https://openjobs.sh/j/3412b5b6-6d78-42e1-9575-429bf64f02e6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
 | **Talent Hub Staffing** | Inside Sales & Sales Support Specialist/​Remote<br><sub>3+ years</sub> | Anywhere |  | [![Apply][apply]](https://talenthub.na.teamtailor.com/jobs/755000-inside-sales-sales-support-specialist-remote) [![Auto apply][auto]](https://openjobs.sh/j/1c16ed38-8d83-466c-9263-c92ee3c3fe35?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |

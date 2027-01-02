@@ -4,16 +4,16 @@
 
 # Pays $100K or more
 
-**5,700 jobs**. Even the low end of the pay in the posting is $100,000 a year or more. Other currencies are turned into dollars.
+**5,698 jobs**. Even the low end of the pay in the posting is $100,000 a year or more. Other currencies are turned into dollars.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 5,700 jobs
+## All 5,698 jobs
 
 <table>
-<tr><td><a href="software-engineering.md">Software engineering</a> <b>1,104</b></td><td><a href="sales.md">Sales</a> <b>833</b></td><td><a href="healthcare.md">Healthcare</a> <b>456</b></td></tr>
+<tr><td><a href="software-engineering.md">Software engineering</a> <b>1,103</b></td><td><a href="sales.md">Sales</a> <b>833</b></td><td><a href="healthcare.md">Healthcare</a> <b>455</b></td></tr>
 <tr><td><a href="marketing.md">Marketing</a> <b>452</b></td><td><a href="operations-and-admin.md">Operations and admin</a> <b>428</b></td><td><a href="product-and-design.md">Product and design</a> <b>344</b></td></tr>
 <tr><td><a href="finance-and-accounting.md">Finance and accounting</a> <b>322</b></td><td><a href="legal-and-compliance.md">Legal and compliance</a> <b>271</b></td><td><a href="ai-and-data-science.md">AI and data science</a> <b>208</b></td></tr>
 <tr><td><a href="data-and-analytics.md">Data and analytics</a> <b>174</b></td><td><a href="project-management.md">Project management</a> <b>152</b></td><td><a href="hr-and-recruiting.md">HR and recruiting</a> <b>140</b></td></tr>
@@ -33,7 +33,7 @@
 | **The Better Money Company** | Trading Systems Engineer<br><sub>5+ years</sub> | US<br><sub>listed in New York City, NY</sub> | $175K to $225K | [![Apply][apply]](https://jobs.ashbyhq.com/bettermoney/3b35aa9c-b3ba-46b2-93a4-970aad81ee09) [![Auto apply][auto]](https://openjobs.sh/j/e4a62046-a1fc-48de-8016-b204d97dd163?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Spokeo** | Data Engineering Manager<br><sub>7+ years</sub> | US (some states)<br><sub>listed in Pasadena</sub> | $173K to $206K | [![Apply][apply]](https://spokeo.na.teamtailor.com/jobs/771405-data-engineering-manager) [![Auto apply][auto]](https://openjobs.sh/j/c6650b64-856f-4245-bb13-28193e1565d4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **DaySmart Software** | Brand and Design Manager<br><sub>6+ years</sub> | US | $100K to $120K | [![Apply][apply]](https://apply.clearcompany.com/daysmart?jobId=6615d302-ddca-2294-979e-e5ebbf5993f3) [![Auto apply][auto]](https://openjobs.sh/j/e51a3667-9dc2-4411-bdd6-e002468d5623?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
-| **Spokeo** | Principal Data Scientist - Identity and Matching Models<br><sub>6+ years</sub> | US (some states)<br><sub>listed in Pasadena</sub> | $167K to $216K | [![Apply][apply]](https://spokeo.na.teamtailor.com/jobs/769008-principal-data-scientist-identity-and-matching-models) [![Auto apply][auto]](https://openjobs.sh/j/413f6512-fba7-4331-b154-aa23f06fcb71?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
+| **Spokeo** | Principal Data Scientist - Identity and Matching Models<br><sub>6+ years</sub> | US (some states)<br><sub>listed in Pasadena</sub> | $167K to $216K | [![Apply][apply]](https://spokeo.na.teamtailor.com/jobs/769008-principal-data-scientist-identity-and-matching-models) [![Auto apply][auto]](https://openjobs.sh/j/413f6512-fba7-4331-b154-aa23f06fcb71?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Cisco** | Senior Engineering Program Manager - ThousandEyes<br><sub>7+ years</sub> | US<br><sub>listed in Austin, TX</sub> | $133K to $185K | [![Apply][apply]](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/austin-texas-us/senior-engineering-program-manager---thousandeyes--remote-_2032321) [![Auto apply][auto]](https://openjobs.sh/j/374aae7d-b4e0-4df6-b815-22d62de0d487?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Workiva** | Senior Software Engineer, Growth Engineering<br><sub>4+ years</sub> | US | $111K to $180K | [![Apply][apply]](https://workiva.wd503.myworkdayjobs.com/careers/job/usa---remote/senior-software-engineer--growth-engineering_r12849-1) [![Auto apply][auto]](https://openjobs.sh/j/f79d029b-6180-42d1-be3f-3eb8df25f15b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Clark Hill** | Cyberse­curity Attorney - United States<br><sub>7+ years</sub> | US | $190K to $220K | [![Apply][apply]](https://clarkhillselfapply.viglobalcloud.com/viRecruitSelfApply/RecDefault.aspx?FilterJobCategoryID=1&FilterJobID=1070) | 1d |
