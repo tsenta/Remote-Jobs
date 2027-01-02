@@ -4,16 +4,16 @@
 
 # Remote jobs: More fields
 
-**2,688 jobs**. IT, consulting, engineering outside software, research, writing and everything else.
+**2,684 jobs**. IT, consulting, engineering outside software, research, writing and everything else.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 2,688 jobs
+## All 2,684 jobs
 
 <table>
-<tr><td><a href="north-america.md">North America</a> <b>1,720</b></td><td><a href="europe.md">Europe</a> <b>414</b></td><td><a href="latin-america.md">Latin America</a> <b>212</b></td></tr>
+<tr><td><a href="north-america.md">North America</a> <b>1,717</b></td><td><a href="europe.md">Europe</a> <b>414</b></td><td><a href="latin-america.md">Latin America</a> <b>210</b></td></tr>
 <tr><td><a href="asia-pacific.md">Asia Pacific</a> <b>188</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>50</b></td><td><a href="worldwide.md">Anywhere</a> <b>33</b></td></tr>
 <tr><td><a href="not-stated.md">Country not stated</a> <b>161</b></td></tr>
 </table>
@@ -38,7 +38,6 @@
 | **Gainwell Technologies** | Senior Business Analyst - Remote / Montana<br><sub>6+ years</sub> | US (Montana) | $65K to $93K | [![Apply][apply]](https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Business-Analyst-Remote-Montana-MT-99999/1462035200) | 1d |
 | **Kidde-Fenwal** | Fire Suppression Applications Specialist<br><sub>2+ years</sub> | US | $85K to $105K | [![Apply][apply]](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=927079) [![Auto apply][auto]](https://openjobs.sh/j/f63ad3b9-fc14-42c8-90c2-a44843546e3a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Neo4j** | Engagement Manager, Professional Services' US (East)<br><sub>5+ years</sub> | US (some states) | $120K to $165K | [![Apply][apply]](https://boards.greenhouse.io/neo4j/jobs/4739249006?gh_jid=4739249006) [![Auto apply][auto]](https://openjobs.sh/j/965a6eb4-74a1-4a06-8600-88458ef0c96b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
-| **DentalX­Change** | EDI Specialist | US | $20 to $23 an hour | [![Apply][apply]](https://boards.greenhouse.io/dentalxchange/jobs/5519954008) [![Auto apply][auto]](https://openjobs.sh/j/8e846931-f4c8-413d-89d2-85a93a6a36c4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Red Hat** | Job Description : AI Platform Senior Consultant - EMEA<br><sub>up to 40% travel</sub> | UK |  | [![Apply][apply]](https://redhat.wd5.myworkdayjobs.com/jobs/job/remote-uk/job-description---ai-platform-senior-consultant---emea_r-061089-1) [![Auto apply][auto]](https://openjobs.sh/j/23394ee2-84d9-4258-84e4-9be16883ec9c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **ASR Interna­tional Corporation** | Electrical Engineer | US |  | [![Apply][apply]](https://asrinternationalcorp.applytojob.com/apply/oQcjeVEdVT/Electrical-Engineer) [![Auto apply][auto]](https://openjobs.sh/j/ce28fcf2-bcf5-4cf2-8bbd-a7f5e1183e93?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Rex** | Chief of Staff to Peter Rex, Strategic Projects<br><sub>5+ years</sub> | US |  | [![Apply][apply]](https://jobs.gem.com/rex/am9icG9zdDqNyJKzsO-3_qdMv0h4reok) [![Auto apply][auto]](https://openjobs.sh/j/0990bd6b-5d82-469f-8198-2c95e78627b4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
@@ -59,6 +58,7 @@
 | **Exante360, Inc.** | Designer II<br><sub>3+ years</sub> | US | $90K to $130K | [![Apply][apply]](https://www.paycomonline.net/v4/ats/web.php/portal/287C459C28BBAFB69ED671B619F5AD56/jobs/153772) [![Auto apply][auto]](https://openjobs.sh/j/01ec1a88-722d-4d46-a43e-13dc31e1d369?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Red Hat** | Technical Account Manager - Openshift Container Platform<br><sub>5+ years</sub> | Czechia |  | [![Apply][apply]](https://redhat.wd5.myworkdayjobs.com/jobs/job/remote-czech-republic/technical-account-manager---openshift-container-platform_r-061103-2) [![Auto apply][auto]](https://openjobs.sh/j/6007e7c2-a813-4355-a068-4ab73fefc5ff?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **TECDATA ENGINEERING** | Desarro­llador Cells (Remoto 100%) | Not stated |  | [![Apply][apply]](https://job.tecdata.es/jobs/8957809-desarrollador-cells-remoto-100) | 1d |
+| **DentalX­Change** | EDI Specialist | US | $20 to $23 an hour | [![Apply][apply]](https://boards.greenhouse.io/dentalxchange/jobs/5519954008) [![Auto apply][auto]](https://openjobs.sh/j/8e846931-f4c8-413d-89d2-85a93a6a36c4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **VIATechnik** | Senior VDC Engineer<br><sub>3+ years</sub> | US<br><sub>listed in Chicago, IL</sub> | $84K to $113K | [![Apply][apply]](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764878) [![Auto apply][auto]](https://openjobs.sh/j/3c2e8b92-b0ee-428c-ae21-759460b8cda7?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Royal Concierge Inc** | Head of Configu­ration<br><sub>10+ years · up to 30% travel</sub> | Not stated | $130K to $150K | [![Apply][apply]](https://secure7.saashr.com/ta/6216134.careers?ShowJob=671557632) [![Auto apply][auto]](https://openjobs.sh/j/ba3531db-e5c5-4ca6-89e3-652c3de16a45?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Leidos** | EPC Transmission Line Engineer<br><sub>2+ years</sub> | US | $61K to $110K | [![Apply][apply]](https://leidos.wd5.myworkdayjobs.com/external/job/remote-us/epc-transmission-line-engineer_r-00199588) [![Auto apply][auto]](https://openjobs.sh/j/3f05f46a-dbc2-4265-951c-67e1f1ba4134?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |

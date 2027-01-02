@@ -4,7 +4,7 @@
 
 # Remote jobs: Operations and admin: Country not stated
 
-**119 jobs**, the newest first.
+**118 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -114,7 +114,6 @@
 | **Theory Wellness** | Retail Experience Manager<br><sub>3+ years</sub> | Not stated | $65K to $75K | [![Apply][apply]](https://secure2.saashr.com/ta/evtwi0062.careers?ShowJob=906155973) [![Auto apply][auto]](https://openjobs.sh/j/e32f4a64-365c-46ee-a1a2-b15cb7a57f32?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
 | **Buzz Solutions** | Head of Delivery & Impleme­ntation<br><sub>12+ years</sub> | Not stated |  | [![Apply][apply]](https://boards.greenhouse.io/buzzsolutions/jobs/5505579008) [![Auto apply][auto]](https://openjobs.sh/j/a428eae2-4357-446f-8599-e30cbe48cdc4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
 | **Verified First** | Verific­ations Specialist - Philipppines<br><sub>1+ years</sub> | Not stated |  | [![Apply][apply]](https://verifiedfirst.applytojob.com/apply/OfKIejggR9/Verifications-Specialist-Philipppines) [![Auto apply][auto]](https://openjobs.sh/j/8e15c216-b90c-4ee0-a886-93d65c635ef5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
-| **Focal Point Care** | Licensing Specialist | Not stated | $70K to $75K | [![Apply][apply]](https://recruiting.paylocity.com/recruiting/jobs/Details/4710972/2ab1b7ff-a800-4519-a508-4d0c099db069) [![Auto apply][auto]](https://openjobs.sh/j/79b3548a-ec32-4bef-9780-6eaa0907d53c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **GiveDirectly** | Planned Giving Manager<br><sub>3+ years</sub> | Not stated | $100K | [![Apply][apply]](https://boards.greenhouse.io/givedirectly/jobs/4760751005) [![Auto apply][auto]](https://openjobs.sh/j/0e998bb6-2628-4e7c-834a-02123ab4b043?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Tria Federal (Tria)** | Ambulatory Workflow SME<br><sub>3+ years</sub> | Not stated |  | [![Apply][apply]](https://triafed.com/jobs?gh_jid=5502979008) [![Auto apply][auto]](https://openjobs.sh/j/56f004fc-b50d-4064-aa2f-756b286e54b5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **homewise GmbH** | Operative Leitung Kundenbe­treuung 2027 | Not stated |  | [![Apply][apply]](https://homewise.zohorecruit.com/jobs/Careers/781174000006679130/Operative-Leitung-Kundenbetreuung-2027) [![Auto apply][auto]](https://openjobs.sh/j/ef79ce58-55f9-4f50-b9ce-74c1c25cadfe?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |

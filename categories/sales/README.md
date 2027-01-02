@@ -4,16 +4,16 @@
 
 # Remote jobs: Sales
 
-**3,863 jobs**. Account executives, sales development and partnerships. No jobs that pay only a commission, as far as we can see.
+**3,859 jobs**. Account executives, sales development and partnerships. No jobs that pay only a commission, as far as we can see.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 3,863 jobs
+## All 3,859 jobs
 
 <table>
-<tr><td><a href="north-america.md">North America</a> <b>2,626</b></td><td><a href="europe.md">Europe</a> <b>670</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>217</b></td></tr>
+<tr><td><a href="north-america.md">North America</a> <b>2,622</b></td><td><a href="europe.md">Europe</a> <b>670</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>217</b></td></tr>
 <tr><td><a href="latin-america.md">Latin America</a> <b>170</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>98</b></td><td><a href="worldwide.md">Anywhere</a> <b>38</b></td></tr>
 <tr><td><a href="not-stated.md">Country not stated</a> <b>143</b></td></tr>
 </table>
@@ -22,6 +22,7 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
+| **Allstate - Ben Bucher Agency** | Remote Licensed Insurance Sales Rep<br><sub>1+ years</sub> | US<br><sub>listed in Fort Wayne, IN</sub> | $75K to $95K | [![Apply][apply]](https://app.idealtraits.com/career/Allstate---Ben-Bucher-Agency/383773CPG) [![Auto apply][auto]](https://openjobs.sh/j/9de03a5c-6c74-47a5-a90f-e4e852fc917d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Magellan Health** | Dir, Business Development, Federal - Individual Contributor<br><sub>8+ years</sub> | US | $105K to $179K | [![Apply][apply]](https://magellanhealth.wd5.myworkdayjobs.com/magellan_health_careers/job/united-states/dir--business-development--federal---individual-contributor--remote_r00000071864) [![Auto apply][auto]](https://openjobs.sh/j/d89f7d03-7741-4bfb-a390-a6a8642146dc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Itechra** | Outbound Sales Represe­ntative<br><sub>3+ years</sub> | US | $24 to $29 an hour | [![Apply][apply]](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f67f7ff8-709a-4bcc-9c67-48e44a5e71e6&jobId=579645) [![Auto apply][auto]](https://openjobs.sh/j/4f53f81b-e4b5-4826-a3ef-07b2acb0ac4f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Intelli­source Colorado LLC** | Virtual Senior Inbound Business Sales Represe­ntative<br><sub>1+ years</sub> | US (Utah)<br><sub>also [US (Virginia)](https://secure7.saashr.com/ta/6106576.careers?ShowJob=671559762), [US (Florida)](https://secure7.saashr.com/ta/6106576.careers?ShowJob=671559754), [US (Pennsylvania)](https://secure7.saashr.com/ta/6106576.careers?ShowJob=671559760) and 2 more</sub> | $34 an hour | [![Apply][apply]](https://secure7.saashr.com/ta/6106576.careers?ShowJob=671559761) [![Auto apply][auto]](https://openjobs.sh/j/2d006a30-3159-4bc3-b82f-21a6352cbca9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
@@ -98,7 +99,6 @@
 | **BuzzTech Media** | Remote Account Development Consultant | US |  | [![Apply][apply]](https://buzztechmedia.applytojob.com/apply/xTKAvyFBkm/Remote-Account-Development-Consultant) [![Auto apply][auto]](https://openjobs.sh/j/581f9f31-6c24-44a4-bc80-c6fd2f443ea0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Medtronic** | RGI-PH-Key Account Supervisor-Chengdu<br><sub>4+ years</sub> | China<br><sub>listed in Chengdu</sub> |  | [![Apply][apply]](https://medtronic.wd1.myworkdayjobs.com/medtroniccareers/job/chengdu-sichuan-china/rgi-ph-key-account-supervisor-chengdu_r84463-1) [![Auto apply][auto]](https://openjobs.sh/j/0cbed27a-6b74-4ee3-8095-dba5e2a73a37?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **HSBC Holdings plc** | Remote VRM Channel Manager<br><sub>6+ years</sub> | China<br><sub>listed in Shanghai</sub> |  | [![Apply][apply]](https://apply.careers.hsbc.com/job/Shanghai-Remote-VRM-Channel-Manager-SH-200001/1381220157) | 1d |
-| **EDB** | Senior Account Executive - Public Sector (FedCiv)<br><sub>5+ years · up to 25% travel</sub> | US |  | [![Apply][apply]](https://www.enterprisedb.com/careers/job-openings?gh_jid=8242517003) [![Auto apply][auto]](https://openjobs.sh/j/bc35035f-6938-4163-a98b-a9d1cfb28425?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Activated Insights (formerly Home Care Pulse)** | Sales Manager | US | $80K to $100K | [![Apply][apply]](https://www.paycomonline.net/v4/ats/web.php/portal/3C6419E2DC8D91081A6AD67E311A7994/jobs/465074) [![Auto apply][auto]](https://openjobs.sh/j/eb3e9310-dd2b-4d97-8a64-fc4750e4584c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Momentum Solar** | Sales Development Represe­ntative | US (Florida) | $18 an hour | [![Apply][apply]](https://careers.momentumsolar.com/us/en/job/MSYMSKUSP103996ENUS) | 1d |
 | **Nuvant Consulting Group** | Account Executive | US |  | [![Apply][apply]](https://nuvant.applytojob.com/apply/9YwAgykuvj/Account-Executive) [![Auto apply][auto]](https://openjobs.sh/j/76380ca9-0163-475e-9a88-2541da7e23c4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
@@ -153,7 +153,7 @@
 | **829 Studios** | Senior Manager, Account Management<br><sub>6+ years</sub> | US (some states) | $90K to $110K | [![Apply][apply]](https://jobs.ashbyhq.com/829studios/3962bbf7-8c68-406d-b3fa-9bbac4c79667) [![Auto apply][auto]](https://openjobs.sh/j/9d651824-4b61-40b0-9749-ba3a28192e0c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Driftrock** | Client Partner | UK<br><sub>listed in London</sub> | £55K to £70K | [![Apply][apply]](https://apply.workable.com/j/5E74AB77B8) [![Auto apply][auto]](https://openjobs.sh/j/465b4899-f3bb-4b69-9b7c-3d10389a9723?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Logical Position** | Business Development Represe­ntative<br><sub>1+ years</sub> | US | $60K | [![Apply][apply]](https://www.paycomonline.net/v4/ats/web.php/portal/0ACAED9331FF9AAF9B518ED251936229/jobs/300509) [![Auto apply][auto]](https://openjobs.sh/j/6a117402-a241-417f-863b-11f778b98cf8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
-| **Anchor Line Insurance** | Remote Licensed Insurance Sales Producer | US<br><sub>listed in Cape Coral, FL</sub> | $50K to $150K | [![Apply][apply]](https://app.idealtraits.com/career/Anchor-Line-Insurance/385480CPG) [![Auto apply][auto]](https://openjobs.sh/j/bf02e095-a3f9-41f8-b7c4-c292b4856724?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
+| **EDB** | Senior Account Executive - Public Sector (FedCiv)<br><sub>5+ years · up to 25% travel</sub> | US |  | [![Apply][apply]](https://www.enterprisedb.com/careers/job-openings?gh_jid=8242517003) [![Auto apply][auto]](https://openjobs.sh/j/bc35035f-6938-4163-a98b-a9d1cfb28425?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Gartner** | Executive Partner Member Aquisition - CPO (Chief Procurement Officer)<br><sub>20+ years</sub> | UK |  | [![Apply][apply]](https://gartner.wd5.myworkdayjobs.com/ext/job/remote---united-kingdom/executive-partner-member-aquisition---cpo--chief-procurement-officer-_117086-1) [![Auto apply][auto]](https://openjobs.sh/j/fb268d5b-493d-41f8-bab2-0f9258ed3938?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Vyne Dental** | Account Executive - Payments<br><sub>3+ years</sub> | US |  | [![Apply][apply]](https://ats.rippling.com/vynedental/jobs/0b739af5-6a0f-46cf-863b-adb3ad0ddfe9) [![Auto apply][auto]](https://openjobs.sh/j/9219c008-34fa-4ac8-b25c-32d20601d4cb?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Snap Finance** | Strategic Enterprise Sales Executive<br><sub>6+ years</sub> | US |  | [![Apply][apply]](https://snapfinance.wd1.myworkdayjobs.com/snap_external_careers/job/snap-finance-slc-hq/large-market---enterprise-sales-executive_r-2847) [![Auto apply][auto]](https://openjobs.sh/j/a6b4bc4b-04e3-4acf-a161-4ad3a31937b7?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |

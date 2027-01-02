@@ -4,20 +4,20 @@
 
 # Entry level and internships
 
-**2,335 jobs**. New grad roles, internships, and jobs that ask for a year of experience or less.
+**2,331 jobs**. New grad roles, internships, and jobs that ask for a year of experience or less.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 2,335 jobs
+## All 2,331 jobs
 
 <table>
-<tr><td><a href="sales.md">Sales</a> <b>457</b></td><td><a href="healthcare.md">Healthcare</a> <b>395</b></td><td><a href="operations-and-admin.md">Operations and admin</a> <b>284</b></td></tr>
-<tr><td><a href="customer-support.md">Customer support</a> <b>212</b></td><td><a href="finance-and-accounting.md">Finance and accounting</a> <b>130</b></td><td><a href="marketing.md">Marketing</a> <b>96</b></td></tr>
+<tr><td><a href="sales.md">Sales</a> <b>456</b></td><td><a href="healthcare.md">Healthcare</a> <b>394</b></td><td><a href="operations-and-admin.md">Operations and admin</a> <b>284</b></td></tr>
+<tr><td><a href="customer-support.md">Customer support</a> <b>212</b></td><td><a href="finance-and-accounting.md">Finance and accounting</a> <b>129</b></td><td><a href="marketing.md">Marketing</a> <b>96</b></td></tr>
 <tr><td><a href="software-engineering.md">Software engineering</a> <b>94</b></td><td><a href="legal-and-compliance.md">Legal and compliance</a> <b>62</b></td><td><a href="hr-and-recruiting.md">HR and recruiting</a> <b>58</b></td></tr>
 <tr><td><a href="teaching-and-training.md">Teaching and training</a> <b>35</b></td><td><a href="ai-and-data-science.md">AI and data science</a> <b>22</b></td><td><a href="project-management.md">Project management</a> <b>16</b></td></tr>
-<tr><td><a href="product-and-design.md">Product and design</a> <b>11</b></td><td><a href="data-and-analytics.md">Data and analytics</a> <b>9</b></td><td><a href="more-fields.md">More fields</a> <b>239</b></td></tr>
+<tr><td><a href="product-and-design.md">Product and design</a> <b>11</b></td><td><a href="data-and-analytics.md">Data and analytics</a> <b>9</b></td><td><a href="more-fields.md">More fields</a> <b>238</b></td></tr>
 <tr><td><a href="internships.md">Internships</a> <b>215</b></td></tr>
 </table>
 
@@ -25,6 +25,7 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
+| **Allstate - Ben Bucher Agency** | Remote Licensed Insurance Sales Rep<br><sub>1+ years</sub> | US<br><sub>listed in Fort Wayne, IN</sub> | $75K to $95K | [![Apply][apply]](https://app.idealtraits.com/career/Allstate---Ben-Bucher-Agency/383773CPG) [![Auto apply][auto]](https://openjobs.sh/j/9de03a5c-6c74-47a5-a90f-e4e852fc917d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **DaySmart Software** | Community and Content Specialist<br><sub>1+ years</sub> | US | $60K to $65K | [![Apply][apply]](https://apply.clearcompany.com/daysmart?jobId=c6a7221d-aef7-fdcf-8753-84f126b9e71c) [![Auto apply][auto]](https://openjobs.sh/j/2e3aacce-e91d-4c59-9d56-1cfaa9ebe1d9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Vail Resorts** | Assoc Analyst: Communi­cations & Content | US | $24 to $28 an hour | [![Apply][apply]](https://career8.successfactors.com/career?career_job_req_id=519457&career_ns=job_listing&company=Vail&rcm_site_locale=en_US) [![Auto apply][auto]](https://openjobs.sh/j/f8502266-67f7-4fe8-b8ff-f0813645db90?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **European Wax Center** | Remote Reservation Associate (WA)<br><sub>1+ years</sub> | US (Washington) | $18 an hour | [![Apply][apply]](https://www.paycomonline.net/v4/ats/web.php/portal/156396025CD2BEF8C7046AA93B88B6CF/jobs/196605) [![Auto apply][auto]](https://openjobs.sh/j/60b74f9a-731c-43d2-bbb0-2dcfa4495080?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
@@ -146,7 +147,6 @@
 | **Verisk** | Customer Support Tech I<br><sub>1+ years</sub> | US<br><sub>listed in Lehi, UT</sub> | $45K to $50K | [![Apply][apply]](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5318) [![Auto apply][auto]](https://openjobs.sh/j/da73e0f9-07fd-4727-a146-8271f41f7fd4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Modivcare** | Billing Coordinator II<br><sub>1+ years</sub> | US (Massach­usetts) | $18 to $23 an hour | [![Apply][apply]](https://modivcare.wd1.myworkdayjobs.com/careers/job/remote-ma/billing-coordinator-ii_jr104126) [![Auto apply][auto]](https://openjobs.sh/j/a18ac2a3-f719-4b51-96e1-590e6f8ece54?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Vertosoft** | AI Development Engineer | US | $85K to $130K | [![Apply][apply]](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4763217) [![Auto apply][auto]](https://openjobs.sh/j/e4aaa8d2-db4e-46a1-b9ac-549b6c133c1f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
-| **Samaritan Health Services** | Clinic Call Center Rep - Remote\*\* | US (Oregon) | $17 to $25 an hour | [![Apply][apply]](https://pm.healthcaresource.com/cs/samhealth/?job=31767#/job/31767) | 2d |
 | **CrowdStrike** | Analyst I, Falcon Complete | US<br><sub>also [Japan](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/japan---remote-tokyo/analyst-i--falcon-complete--remote-_r31513)</sub> | $85K to $120K | [![Apply][apply]](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/analyst-i--falcon-complete--remote-_r31530-1) [![Auto apply][auto]](https://openjobs.sh/j/99b13a76-a891-4e8d-a283-663676094b84?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **AdventHealth** | Intern<br><sub>Internship</sub> | US<br><sub>listed in Hinsdale</sub> | $18 to $29 an hour | [![Apply][apply]](https://adventhealth.wd12.myworkdayjobs.com/ah_external_career_site/job/adventhealth-hinsdale/intern_r-0424658) [![Auto apply][auto]](https://openjobs.sh/j/760ba7d3-39bc-489f-bcb5-f7111ce7dbb5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Luminare Health** | Reinsurance Adminis­trator - LHB<br><sub>1+ years</sub> | US (some states) | $18 to $34 an hour | [![Apply][apply]](https://hcsc.wd1.myworkdayjobs.com/hcsc_luminarehealth/job/work-from-home-hb/reinsurance-administrator---lhb_r0056964) [![Auto apply][auto]](https://openjobs.sh/j/0db757ce-60f8-4a70-9b32-d43aa97863ee?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
@@ -173,7 +173,6 @@
 | **Logical Position** | Business Development Represe­ntative<br><sub>1+ years</sub> | US | $60K | [![Apply][apply]](https://www.paycomonline.net/v4/ats/web.php/portal/0ACAED9331FF9AAF9B518ED251936229/jobs/300509) [![Auto apply][auto]](https://openjobs.sh/j/6a117402-a241-417f-863b-11f778b98cf8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Digital Reach Agency** | Marketing Operations Technician - Contract<br><sub>Contract</sub> | US | $35 to $50 an hour | [![Apply][apply]](https://apply.workable.com/j/923875AD52) [![Auto apply][auto]](https://openjobs.sh/j/994d08c5-b82f-4832-98a8-7bac71924e74?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Excella** | IT Support Analyst | US<br><sub>listed in Arlington, VA</sub> | $59K to $97K | [![Apply][apply]](https://www.excella.com/careers/apply?gh_jid=4767529005) [![Auto apply][auto]](https://openjobs.sh/j/866a7620-1f65-4deb-ae53-6b3cb2df80b5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
-| **Conduent** | Remote Fraud Call Center Represe­ntative - Puerto Rico | US<br><sub>listed in Guaynabo</sub> | $12 an hour | [![Apply][apply]](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28215) [![Auto apply][auto]](https://openjobs.sh/j/63c3c4d8-f5f3-4d15-a0c4-39552d699916?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Avive** | Contracts Adminis­trator<br><sub>1+ years</sub> | US |  | [![Apply][apply]](https://jobs.lever.co/AviveSolutions/bd47d76f-d070-4a34-87f7-337f14be0f81) [![Auto apply][auto]](https://openjobs.sh/j/d577b055-1785-4539-b051-02dfc0ee1200?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Pipeline Health** | IT - Service Desk Technician Full Time - Evening Shift Remote | US |  | [![Apply][apply]](https://gusea1p01.rec.pro.ukg.net/PIP1500PPLN/JobBoard/e4b8ba2e-3c6c-4bfd-ae60-9449295e6adf/OpportunityDetail?opportunityId=d21de4fb-a382-41a1-ad27-a9f0ec0d8825) [![Auto apply][auto]](https://openjobs.sh/j/0dc57da9-68c7-436a-881f-c6f8391bce19?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Teleperf­ormance** | Thrive Medical/​WAH/​1.​24.​2027/(25) | US |  | [![Apply][apply]](https://onetp.wd1.myworkdayjobs.com/teleperformance/job/usa-remote/thrive-medical-wah-1242027--25-_req-2026-70756) [![Auto apply][auto]](https://openjobs.sh/j/107c8dc4-9525-4e4a-80d0-0c23a4986ad7?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
@@ -225,6 +224,7 @@
 | **LabCorp** | Accounts Receivable Specialist I<br><sub>1+ years</sub> | US<br><sub>listed in Burlington, NC</sub> | $18 to $20 an hour | [![Apply][apply]](https://labcorp.wd1.myworkdayjobs.com/external/job/usa---nc---burlington---338-s-main-street/accounts-receivable-specialist-i---remote_2642644-1) [![Auto apply][auto]](https://openjobs.sh/j/3401e2c9-cb9a-456f-b1db-0e48dc1f6470?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Teleperf­ormance** | Licensed Represe­ntative - Work From Home | US | $17 to $21 an hour | [![Apply][apply]](https://onetp.wd1.myworkdayjobs.com/teleperformance/job/usa-remote/licensed-representative---work-from-home_req-2026-69656) [![Auto apply][auto]](https://openjobs.sh/j/36488798-6694-4664-8792-415da5fe4738?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Advocate Health** | HIM Operations Specialist II- Remote<br><sub>1+ years</sub> | US<br><sub>listed in Charlotte, NC</sub> | $22 to $33 an hour | [![Apply][apply]](https://aah.wd115.myworkdayjobs.com/external/job/carolinas-medical-center---1000-blythe-blvd-charlotte-nc/him-operations-specialist-ii--remote_r285193) [![Auto apply][auto]](https://openjobs.sh/j/da17b616-82a0-4524-a5e8-0329e99dc55b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
+| **WVU Medicine** | Customer Service Represe­ntative | US |  | [![Apply][apply]](https://wvumedicine.wd1.myworkdayjobs.com/wvuh/job/remote/customer-service-representative_jr26-53236-1) [![Auto apply][auto]](https://openjobs.sh/j/fbda4d1b-9e17-4555-81f5-d44617ae8c33?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

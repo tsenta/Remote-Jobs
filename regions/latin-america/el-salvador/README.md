@@ -4,7 +4,7 @@
 
 # 🇸🇻 Remote jobs in El Salvador
 
-**22 jobs** open to people in El Salvador. Jobs open to all of Latin America are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**27 jobs** open to people in El Salvador. Jobs open to all of Latin America are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -12,6 +12,11 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
+| **Ataraxis** | Mental Health Practice Virtual Assistant (Fully Remote, Long-Term) | El Salvador |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/RYW5R47R) [![Auto apply][auto]](https://openjobs.sh/j/8926ebf8-9d54-4500-8ca8-d268da49a221?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
+| **Ataraxis** | Virtual Medical Receptionist (Fully Remote, Long-Term) | El Salvador |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/8XRV9673) [![Auto apply][auto]](https://openjobs.sh/j/98b39cee-edf1-4cd1-8c04-565ce2630e1c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
+| **Ataraxis** | Healthcare Virtual Assistant (Fully Remote, Long-Term) | El Salvador |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/Y67Y5469) [![Auto apply][auto]](https://openjobs.sh/j/9a7d43ae-2b88-4090-adc7-c30609ef58f6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
+| **Ataraxis** | Bilingual Medical Receptionist (Spanish-English, Fully Remote, Long-Term) | El Salvador |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/V67V4XY8) [![Auto apply][auto]](https://openjobs.sh/j/b87694a1-b492-4b05-82c6-e7b6608da8c8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
+| **Ataraxis** | Medical Billing and Insurance Verification Specialist (Fully Remote, Long-Term) | El Salvador |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/W39W4Y5W) [![Auto apply][auto]](https://openjobs.sh/j/c5be81b7-d362-4b52-a564-f0c1cd8358e8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **The Flex** | Digital Marketing Manager | El Salvador, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/46f083fb-2e53-4c1b-bfbc-13be11ca031d) [![Auto apply][auto]](https://openjobs.sh/j/3372561e-0ae6-4f5b-aa74-c21d0712dd62?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **The Flex** | Head of Growth | El Salvador, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/8ae0e7b2-6b8a-46e0-8db1-af5bf596af24) [![Auto apply][auto]](https://openjobs.sh/j/b50fbef0-95a3-4ec3-bcec-ab99dd43cdbc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **The Flex** | Growth Marketing Manager | El Salvador, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/6b943b88-9263-49cf-8cc2-d65091ad9f85) [![Auto apply][auto]](https://openjobs.sh/j/dad24c2a-0be4-4ad9-ac3c-b83b8e7fb297?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |

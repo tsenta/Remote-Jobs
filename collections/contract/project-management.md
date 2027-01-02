@@ -4,7 +4,7 @@
 
 # Contract and temporary: Project management
 
-**44 jobs**, the newest first.
+**43 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -55,7 +55,6 @@
 | **Digital Forms** | Project Manager (Mid)<br><sub>Contract</sub> | Not stated | PLN 100 to PLN 120 an hour | [![Apply][apply]](https://digitalforms.recruitee.com/o/project-manager-mid) [![Auto apply][auto]](https://openjobs.sh/j/4038afad-e035-4be2-a800-5c8f9a1c191b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Data Ideology** | Senior SAFe Scrum Master<br><sub>5+ years · Contract</sub> | US |  | [![Apply][apply]](https://dataideology.applytojob.com/apply/ZJ40LJF6ik/Senior-SAFe-Scrum-Master) [![Auto apply][auto]](https://openjobs.sh/j/bfff1aca-2c74-4b6e-be02-43c8b9ac8e06?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **BioScript Solutions** | Associate Program Manager (Contract, 12-Months) / d’adjoint(e) au gestionnaire de programme (Contrat, 12 mois)<br><sub>3+ years · Temporary</sub> | Canada |  | [![Apply][apply]](https://recruiting.ultipro.ca/bio5000bios/JobBoard/84b6fcd6-8994-4eef-b83b-3debe9cdc52b/OpportunityDetail?opportunityId=49d7ad81-814e-4032-a292-a70781adba44) [![Auto apply][auto]](https://openjobs.sh/j/c6cb2930-cec8-4140-96d7-f87802249353?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Indigrators** | Project Manager - SAP SCM<br><sub>15+ years · Temporary</sub> | India |  | [![Apply][apply]](https://indigrators.keka.com/careers/jobdetails/98903) [![Auto apply][auto]](https://openjobs.sh/j/1bc988b2-f50e-474a-863e-bd2d0c0fa091?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 
