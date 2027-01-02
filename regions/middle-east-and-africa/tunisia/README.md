@@ -4,7 +4,7 @@
 
 # 🇹🇳 Remote jobs in Tunisia
 
-**17 jobs** open to people in Tunisia. Jobs open to all of Middle East and Africa are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**18 jobs** open to people in Tunisia. Jobs open to all of Middle East and Africa are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -12,6 +12,7 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
+| **Division50** | SDR - B2B Cold Calling \| UAE & Saudi Market<br><sub>1+ years</sub> | Tunisia, Egypt, Jordan and 2 more |  | [![Apply][apply]](https://apply.workable.com/j/29AD67D0CF) [![Auto apply][auto]](https://openjobs.sh/j/6b836780-73ff-4597-9730-41db3c0411f6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Powerpr­ozesse** | Senior AI Agent Engineer, Multi-Agent Systems | Tunisia, Albania, Bosnia & Herzegovina and 15 more | $2,500 to $5,000 a month | [![Apply][apply]](https://powerprozesse.recruitee.com/o/senior-ai-agent-engineer-multi-agent-systems-100-remote-2) [![Auto apply][auto]](https://openjobs.sh/j/4220b111-5e60-4ca7-b160-6fee21b2a942?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **Powerpr­ozesse** | 🇩🇪 IT-Projekt­manager (m/w/d) - 100% Remote - Deutsch fließend | Tunisia, Albania, Bosnia & Herzegovina and 15 more | $1,500 to $3,000 a month | [![Apply][apply]](https://powerprozesse.recruitee.com/o/it-projektmanager-mwd-100-remote-deutsch-flieend-2) [![Auto apply][auto]](https://openjobs.sh/j/b2eb4acf-4742-4848-8bb3-b9ec44b6477f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **Powerpr­ozesse** | Fullstack-Developer | Tunisia, Albania, Bosnia & Herzegovina and 15 more | $1,500 to $3,000 a month | [![Apply][apply]](https://powerprozesse.recruitee.com/o/fullstack-developer-100-remote-8) [![Auto apply][auto]](https://openjobs.sh/j/b76f643f-7931-4228-a015-fa09d612f362?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |

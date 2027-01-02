@@ -4,7 +4,7 @@
 
 # Remote jobs: Finance and accounting: Asia Pacific
 
-**119 jobs**, the newest first.
+**120 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -12,6 +12,7 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
+| **Ataraxis** | Bookkeeper (Fully Remote, Long-Term) | Philippines<br><sub>also [Kenya](https://www.careers-page.com/ataraxismgmt/job/X97XY8RY), [Ethiopia](https://www.careers-page.com/ataraxismgmt/job/3W7468X8), [South Africa](https://www.careers-page.com/ataraxismgmt/job/Y67YR8W5)</sub> |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/X97X857Y) [![Auto apply][auto]](https://openjobs.sh/j/075c5379-5b3c-4a29-b31c-d73da5a75ed3?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Sybridge Technologies** | Senior Accounting Analyst<br><sub>5+ years</sub> | India or Pakistan | $1,300 to $1,700 a month | [![Apply][apply]](https://sybridgetech.bamboohr.com/careers/747) [![Auto apply][auto]](https://openjobs.sh/j/ed5d17a1-4524-48d2-bf6d-462017c18aec?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Cube Care Company** | Certified Public Accountant | Philippines |  | [![Apply][apply]](https://cubecare.bamboohr.com/careers/625) [![Auto apply][auto]](https://openjobs.sh/j/b3060692-f9f4-447e-ba24-8b3aa2336109?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Cube Care Company** | Bookkeeper<br><sub>4+ years</sub> | Philippines |  | [![Apply][apply]](https://cubecare.bamboohr.com/careers/615) [![Auto apply][auto]](https://openjobs.sh/j/18d204df-b346-4208-a6c8-b960328a322c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
@@ -25,9 +26,9 @@
 | **Teladoc Health** | Senior Technology Business Manager<br><sub>7+ years</sub> | India |  | [![Apply][apply]](https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/ind---any-location-remote/senior-technology-business-manager_jr21495) [![Auto apply][auto]](https://openjobs.sh/j/14891f25-5559-47f2-804a-e88495371810?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 5d |
 | **Solenis** | Customs Optimization Analyst - Import<br><sub>3+ years</sub> | India |  | [![Apply][apply]](https://solenis.wd1.myworkdayjobs.com/solenis/job/india-remote/customs-optimization-analyst---import_r0032296) [![Auto apply][auto]](https://openjobs.sh/j/2d3385c5-65c8-4d47-bb98-6da89980d885?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 5d |
 | **World Business Lenders, LLC** | Valuation Analyst<br><sub>2+ years</sub> | India, Argentina, Colombia and 3 more<br><sub>listed in New Delhi</sub> |  | [![Apply][apply]](https://apply.workable.com/j/F0367D9523) [![Auto apply][auto]](https://openjobs.sh/j/c4c95023-9bfa-460d-a4af-f459ac6e7b84?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 8d |
-| **Flosum** | Vice President of Finance (India)<br><sub>10+ years</sub> | India |  | [![Apply][apply]](https://apply.workable.com/j/C65039C939) [![Auto apply][auto]](https://openjobs.sh/j/fad924ea-07cf-4bca-a244-b9dca6085a68?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 8d |
 | **Sleek** | Accountant - UK Clients - Remote - 6 months contract<br><sub>2+ years · Temporary</sub> | India or Philippines |  | [![Apply][apply]](https://apply.workable.com/j/AD1E93887E) [![Auto apply][auto]](https://openjobs.sh/j/b9f5f0b6-47d1-43c8-baa3-de25baf303e8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 9d |
 | **World Business Lenders, LLC** | Senior Tax Manager<br><sub>10+ years</sub> | Argentina, Brazil, Colombia and 3 more<br><sub>listed in San José</sub> |  | [![Apply][apply]](https://apply.workable.com/j/77E983BC47) [![Auto apply][auto]](https://openjobs.sh/j/bc92b0f8-d95f-4b08-a1b3-cee56e790109?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 9d |
+| **Flosum** | Vice President of Finance (India)<br><sub>10+ years</sub> | India |  | [![Apply][apply]](https://apply.workable.com/j/C65039C939) [![Auto apply][auto]](https://openjobs.sh/j/fad924ea-07cf-4bca-a244-b9dca6085a68?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 9d |
 | **Hirani Engineering & Land Surveying** | Accounts Receivable / Accounting Assistant (Remote - Philippines)<br><sub>Contract</sub> | Philippines |  | [![Apply][apply]](https://hiranigroup.hua.hrsmart.com/hr/ats/Posting/view/276) [![Auto apply][auto]](https://openjobs.sh/j/95214c11-f33d-44c6-9137-57a0628a7463?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 10d |
 | **Get Flooring** | Budgeting Specialist<br><sub>2+ years</sub> | Pakistan<br><sub>listed in Karachi and 1 more</sub> |  | [![Apply][apply]](https://ats.rippling.com/get-flooring/jobs/45176adf-a224-4531-8537-a44a4852cabe) [![Auto apply][auto]](https://openjobs.sh/j/21c1e096-7797-440f-aa09-5ec74d6d13d6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 10d |
 | **Sorren** | Tax Manager<br><sub>5+ years</sub> | Philippines |  | [![Apply][apply]](https://sorren.wd12.myworkdayjobs.com/sorrenph/job/philippines-remote/tax-manager_jr100907) [![Auto apply][auto]](https://openjobs.sh/j/6ab11955-c649-446e-9f08-7fe1097379cc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 10d |

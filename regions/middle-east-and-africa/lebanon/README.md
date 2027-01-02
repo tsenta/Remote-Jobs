@@ -4,7 +4,7 @@
 
 # 🇱🇧 Remote jobs in Lebanon
 
-**23 jobs** open to people in Lebanon. Jobs open to all of Middle East and Africa are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**24 jobs** open to people in Lebanon. Jobs open to all of Middle East and Africa are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -12,6 +12,7 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
+| **Division50** | SDR - B2B Cold Calling \| UAE & Saudi Market<br><sub>1+ years</sub> | Lebanon, Egypt, Jordan and 2 more |  | [![Apply][apply]](https://apply.workable.com/j/29AD67D0CF) [![Auto apply][auto]](https://openjobs.sh/j/6b836780-73ff-4597-9730-41db3c0411f6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **The Flex** | Digital Marketing Manager | Lebanon, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/46f083fb-2e53-4c1b-bfbc-13be11ca031d) [![Auto apply][auto]](https://openjobs.sh/j/3372561e-0ae6-4f5b-aa74-c21d0712dd62?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **The Flex** | Head of Growth | Lebanon, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/8ae0e7b2-6b8a-46e0-8db1-af5bf596af24) [![Auto apply][auto]](https://openjobs.sh/j/b50fbef0-95a3-4ec3-bcec-ab99dd43cdbc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **The Flex** | Growth Marketing Manager | Lebanon, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/6b943b88-9263-49cf-8cc2-d65091ad9f85) [![Auto apply][auto]](https://openjobs.sh/j/dad24c2a-0be4-4ad9-ac3c-b83b8e7fb297?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
@@ -26,7 +27,7 @@
 | **Cube Care Company** | B2B Lead Gen Specialist - Lebanon-based Remote Work | Lebanon |  | [![Apply][apply]](https://cubecare.bamboohr.com/careers/608) [![Auto apply][auto]](https://openjobs.sh/j/169ca02c-064c-436e-9478-2e3a6a842a06?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 9d |
 | **SEO Sherpa** | Senior SEO Content Writer & Editor (SEO/GEO Niche) | Lebanon, UK, Malaysia and 2 more |  | [![Apply][apply]](https://apply.workable.com/j/3A6A1CA6D8) [![Auto apply][auto]](https://openjobs.sh/j/e326724f-f2d9-4db8-98cb-61dc12d87ad9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 11d |
 | **Azurreo** | Operational Delivery Manager<br><sub>4+ years</sub> | Lebanon |  | [![Apply][apply]](https://join.com/companies/azurreo/17060499-operational-delivery-manager-remote) [![Auto apply][auto]](https://openjobs.sh/j/df5edea3-dd54-4c48-b155-1f112ee55591?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 12d |
-| **Cube Care Company** | Sales Team Manager (B2B) - Lebanon-based Remote Work<br><sub>2+ years</sub> | Lebanon |  | [![Apply][apply]](https://cubecare.bamboohr.com/careers/607) [![Auto apply][auto]](https://openjobs.sh/j/9a66c764-9f9e-45a4-a950-23fc4fe7fb06?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 13d |
+| **Cube Care Company** | Sales Team Manager (B2B) - Lebanon-based Remote Work<br><sub>2+ years</sub> | Lebanon |  | [![Apply][apply]](https://cubecare.bamboohr.com/careers/607) [![Auto apply][auto]](https://openjobs.sh/j/9a66c764-9f9e-45a4-a950-23fc4fe7fb06?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 14d |
 | **Adfix** | Lead Media Buyer, Meta (Senior)<br><sub>5+ years</sub> | Lebanon, Latvia, Poland and 3 more |  | [![Apply][apply]](https://apply.workable.com/j/3749EBA5EE) [![Auto apply][auto]](https://openjobs.sh/j/a68c3dee-b8e6-4b75-9c30-ef935d1e8e00?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 14d |
 | **Division50** | Video Editor & Graphic Designer (AI Video, VSL & Ads) | Lebanon, Egypt or Jordan |  | [![Apply][apply]](https://apply.workable.com/j/4E59898AB2) [![Auto apply][auto]](https://openjobs.sh/j/e590855f-a5f6-4ab3-b796-a1dd99619cd2?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 17d |
 | **Division50** | B2B Sales Executive (Remote) - Division50 | Lebanon, Egypt or Jordan |  | [![Apply][apply]](https://apply.workable.com/j/999B1DC381) [![Auto apply][auto]](https://openjobs.sh/j/d41ea0a8-0bf0-4c67-af6b-76c3effa8d00?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 18d |

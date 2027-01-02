@@ -4,7 +4,7 @@
 
 # 🇯🇴 Remote jobs in Jordan
 
-**16 jobs** open to people in Jordan. Jobs open to all of Middle East and Africa are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**17 jobs** open to people in Jordan. Jobs open to all of Middle East and Africa are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -12,6 +12,7 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
+| **Division50** | SDR - B2B Cold Calling \| UAE & Saudi Market<br><sub>1+ years</sub> | Jordan, Egypt, Lebanon and 2 more |  | [![Apply][apply]](https://apply.workable.com/j/29AD67D0CF) [![Auto apply][auto]](https://openjobs.sh/j/6b836780-73ff-4597-9730-41db3c0411f6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **The Flex** | Digital Marketing Manager | Jordan, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/46f083fb-2e53-4c1b-bfbc-13be11ca031d) [![Auto apply][auto]](https://openjobs.sh/j/3372561e-0ae6-4f5b-aa74-c21d0712dd62?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **The Flex** | Head of Growth | Jordan, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/8ae0e7b2-6b8a-46e0-8db1-af5bf596af24) [![Auto apply][auto]](https://openjobs.sh/j/b50fbef0-95a3-4ec3-bcec-ab99dd43cdbc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **The Flex** | Growth Marketing Manager | Jordan, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/6b943b88-9263-49cf-8cc2-d65091ad9f85) [![Auto apply][auto]](https://openjobs.sh/j/dad24c2a-0be4-4ad9-ac3c-b83b8e7fb297?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |

@@ -4,7 +4,7 @@
 
 # Remote jobs: Finance and accounting: Middle East and Africa
 
-**27 jobs**, the newest first.
+**26 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -12,7 +12,6 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
-| **Ataraxis** | Bookkeeper (Fully Remote, Long-Term) | Kenya<br><sub>also [Ethiopia](https://www.careers-page.com/ataraxismgmt/job/3W7468X8), [South Africa](https://www.careers-page.com/ataraxismgmt/job/Y67YR8W5), [Philippines](https://www.careers-page.com/ataraxismgmt/job/V67VY856)</sub> |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/X97XY8RY) [![Auto apply][auto]](https://openjobs.sh/j/243d7886-cbf0-4646-bdf9-450764cc4864?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Simplyright GmbH** | 100% Homeoffice: Mitarbeiter/​in Forderungs­management / Mahnwesen (m/w/d)<br><sub>Contract</sub> | Turkey | €1,200 a month | [![Apply][apply]](https://join.com/companies/simplyrightde/17069690-100-homeoffice-mitarbeiter-in-forderungsmanagement-mahnwesen-m-w-d) [![Auto apply][auto]](https://openjobs.sh/j/169f50fd-1307-433a-ae28-f97d19615dea?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Manay CPA** | Jr. Accounting Associate<br><sub>1+ years</sub> | Turkey |  | [![Apply][apply]](https://jobs.lever.co/manaycpa.com/660d9419-f7e3-4d24-b16f-9dfa247a6ff4) [![Auto apply][auto]](https://openjobs.sh/j/29c428e6-d1ac-4f48-9eac-0202a79c6e9b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Simplyright GmbH** | Remote Sachbea­rbeiter/​in Forderungs­management (Inbound & Outbound) (m/w/d)<br><sub>Contract</sub> | Turkey | €1,200 a month | [![Apply][apply]](https://join.com/companies/simplyrightde/17085126-remote-sachbearbeiter-in-forderungsmanagement-inbound-und-outbound-m-w-d) [![Auto apply][auto]](https://openjobs.sh/j/1af2763f-1894-490a-87aa-48f27cf85a41?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |

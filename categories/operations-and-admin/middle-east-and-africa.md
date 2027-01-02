@@ -4,7 +4,7 @@
 
 # Remote jobs: Operations and admin: Middle East and Africa
 
-**38 jobs**, the newest first.
+**37 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -12,7 +12,6 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
-| **Ataraxis** | Executive Assistant (Fully Remote, Long-Term) | Kenya<br><sub>also [South Africa](https://www.careers-page.com/ataraxismgmt/job/93VW47WY), [Ethiopia](https://www.careers-page.com/ataraxismgmt/job/RYW57986), [Philippines](https://www.careers-page.com/ataraxismgmt/job/6389V695)</sub> |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/8XRV75VV) [![Auto apply][auto]](https://openjobs.sh/j/49914335-232d-4644-a784-945c1a8f8a1f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **GC Realty & Development, LLC** | Property Management \| US portfolio<br><sub>4+ years · Contract</sub> | South Africa | $8 to $12 an hour | [![Apply][apply]](https://gcrealtyinc.applicantpro.com/jobs/4321163) [![Auto apply][auto]](https://openjobs.sh/j/1bb5e4b4-985d-4e2e-9f88-446b1ed63827?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **ReWorks Solutions** | Operations Manager | South Africa |  | [![Apply][apply]](https://apply.workable.com/j/33509E5F51) [![Auto apply][auto]](https://openjobs.sh/j/7db9e6dc-3519-4df9-adc3-37a547ef773f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **ScaleSource** | Adminis­trative Assistant, U.S. Swim School - Remote (Africa)<br><sub>3+ years</sub> | Africa | $1,250 to $1,500 a month | [![Apply][apply]](https://apply.workable.com/j/7A1A5E432C) [![Auto apply][auto]](https://openjobs.sh/j/a75c45b1-22d7-467b-8c56-e0e81bb68e0a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
@@ -31,7 +30,7 @@
 | **Azurreo** | Operational Delivery Manager<br><sub>4+ years</sub> | Lebanon |  | [![Apply][apply]](https://join.com/companies/azurreo/17060499-operational-delivery-manager-remote) [![Auto apply][auto]](https://openjobs.sh/j/df5edea3-dd54-4c48-b155-1f112ee55591?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 12d |
 | **Generation** | Mobilization Coordinator-BOOST & Multi-Country Programs (12-Months Fixed Term/Remote)<br><sub>3+ years · Temporary</sub> | Ghana<br><sub>listed in Accra</sub> |  | [![Apply][apply]](https://generation.bamboohr.com/careers/187) [![Auto apply][auto]](https://openjobs.sh/j/69563d8f-ebed-4b56-a7f7-5d93e86f672f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 12d |
 | **Bybit** | Executive Assistant<br><sub>5+ years</sub> | UAE |  | [![Apply][apply]](https://job-boards.eu.greenhouse.io/bybit/jobs/5085155101) [![Auto apply][auto]](https://openjobs.sh/j/65f0b5df-df67-4173-8dba-6f018e46b672?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 13d |
-| **Habitat for Humanity Interna­tional** | Lead, Innovation Adoption<br><sub>8+ years · up to 40% travel</sub> | US, UK, Costa Rica and 2 more<br><sub>listed in London and 2 more</sub> | $85K to $126K | [![Apply][apply]](https://habitat.wd12.myworkdayjobs.com/external/job/us-remote/lead--innovation-adoption_jr103819) [![Auto apply][auto]](https://openjobs.sh/j/560963ad-d4a8-4dd0-ac3f-d237c9a22c05?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 14d |
+| **Habitat for Humanity Interna­tional** | Lead, Innovation Adoption<br><sub>8+ years · up to 40% travel</sub> | US, UK, Costa Rica and 2 more<br><sub>listed in London and 2 more</sub> | $85K to $126K | [![Apply][apply]](https://habitat.wd12.myworkdayjobs.com/external/job/us-remote/lead--innovation-adoption_jr103819) [![Auto apply][auto]](https://openjobs.sh/j/560963ad-d4a8-4dd0-ac3f-d237c9a22c05?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 15d |
 | **Wikimedia Foundation** | Election Liaison (Contract)<br><sub>Temporary</sub> | US, Canada, UK and 17 more (some time zones) | $54K to $88K | [![Apply][apply]](https://boards.greenhouse.io/wikimedia/jobs/8357083) [![Auto apply][auto]](https://openjobs.sh/j/2c328bb8-51e8-4e09-87b4-9e4d5280df8e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 15d |
 | **Darkroom** | Team Travel Associate<br><sub>3+ years</sub> | Brazil or Egypt |  | [![Apply][apply]](https://jobs.ashbyhq.com/darkroom/1f4f8d26-3044-44ea-ad68-293d994b7963) [![Auto apply][auto]](https://openjobs.sh/j/36793187-1f43-4b4a-a51b-124343c9700c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 15d |
 | **Hexagon** | Aftermarket Support Manager (f/m/d)<br><sub>8+ years · up to 30% travel</sub> | EMEA |  | [![Apply][apply]](https://career74.sapsf.eu/career?career_job_req_id=3447&career_ns=job_listing&company=hexagon&rcm_site_locale=en_GB) [![Auto apply][auto]](https://openjobs.sh/j/bfca6127-194b-4ec3-a6fe-db9b78a7152c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 16d |

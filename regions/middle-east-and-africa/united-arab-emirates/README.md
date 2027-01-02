@@ -4,7 +4,7 @@
 
 # 🇦🇪 Remote jobs in the United Arab Emirates
 
-**52 jobs** open to people in the United Arab Emirates. Jobs open to all of Middle East and Africa are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**54 jobs** open to people in the United Arab Emirates. Jobs open to all of Middle East and Africa are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -12,6 +12,8 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
+| **Division50** | Senior Paid Media Buyer - UAE & GCC Market<br><sub>2+ years</sub> | UAE<br><sub>listed in Dubai</sub> |  | [![Apply][apply]](https://apply.workable.com/j/5E0FF89B2C) [![Auto apply][auto]](https://openjobs.sh/j/34f50565-6b5d-48a9-96d5-7434d7d659ef?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
+| **Division50** | Performance Media Buyer (Meta, Google & TikTok Ads)<br><sub>2+ years</sub> | UAE |  | [![Apply][apply]](https://apply.workable.com/j/DCC12CBBB6) [![Auto apply][auto]](https://openjobs.sh/j/58ff5e66-e792-49aa-bbd2-cada156de92c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **OneBullEx** | Product Manager - OneInvest<br><sub>5+ years</sub> | UAE<br><sub>listed in Dubai</sub> |  | [![Apply][apply]](https://job-boards.eu.greenhouse.io/onebullex/jobs/5091354101) [![Auto apply][auto]](https://openjobs.sh/j/511e8ee2-a31f-4a10-b626-fd81ec14a11c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **The Flex** | Digital Marketing Manager | UAE, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/46f083fb-2e53-4c1b-bfbc-13be11ca031d) [![Auto apply][auto]](https://openjobs.sh/j/3372561e-0ae6-4f5b-aa74-c21d0712dd62?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **ADIA Lab** | ADIA Lab Quantitative Graduate Internship<br><sub>Internship</sub> | UAE<br><sub>listed in Abu Dhabi</sub> |  | [![Apply][apply]](https://apply.workable.com/j/9548200F8C) [![Auto apply][auto]](https://openjobs.sh/j/7eab91bb-2d1b-4ff3-a21b-bfaf5845674f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |

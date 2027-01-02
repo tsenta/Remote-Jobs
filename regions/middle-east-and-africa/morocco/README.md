@@ -4,7 +4,7 @@
 
 # 🇲🇦 Remote jobs in Morocco
 
-**32 jobs** open to people in Morocco. Jobs open to all of Middle East and Africa are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**33 jobs** open to people in Morocco. Jobs open to all of Middle East and Africa are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -12,6 +12,7 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
+| **Division50** | SDR - B2B Cold Calling \| UAE & Saudi Market<br><sub>1+ years</sub> | Morocco, Egypt, Jordan and 2 more |  | [![Apply][apply]](https://apply.workable.com/j/29AD67D0CF) [![Auto apply][auto]](https://openjobs.sh/j/6b836780-73ff-4597-9730-41db3c0411f6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **ScaleSource** | Project Manager, U.S. Fence Company - Remote (Africa)<br><sub>3+ years</sub> | Africa | $1,250 to $1,500 a month | [![Apply][apply]](https://apply.workable.com/j/FF9DF82FD8) [![Auto apply][auto]](https://openjobs.sh/j/04e0b818-131c-43f8-9c38-d2466538e88b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **ScaleSource** | Adminis­trative Assistant, U.S. Swim School - Remote (Africa)<br><sub>3+ years</sub> | Africa | $1,250 to $1,500 a month | [![Apply][apply]](https://apply.workable.com/j/7A1A5E432C) [![Auto apply][auto]](https://openjobs.sh/j/a75c45b1-22d7-467b-8c56-e0e81bb68e0a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **ScaleSource** | Customer Service and Sales, U.S. Fence Company - Remote (Africa)<br><sub>3+ years</sub> | Africa | $1,250 to $1,500 a month | [![Apply][apply]](https://apply.workable.com/j/DB82E88315) [![Auto apply][auto]](https://openjobs.sh/j/aeec0547-d62d-463f-88c2-051de0b7a76f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
