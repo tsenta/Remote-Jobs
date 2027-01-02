@@ -12,10 +12,10 @@ A remote job is rarely open to the whole world. Each folder has the jobs that pe
 
 ## [North America](north-america/README.md)
 
-**15,936** jobs, 440 of them open to more than one country.
+**15,932** jobs, 440 of them open to more than one country.
 
 <table>
-<tr><td>🇺🇸 <a href="north-america/united-states/README.md">United States</a> <b>15,180</b></td><td>🇨🇦 <a href="north-america/canada/README.md">Canada</a> <b>1,183</b></td></tr>
+<tr><td>🇺🇸 <a href="north-america/united-states/README.md">United States</a> <b>15,177</b></td><td>🇨🇦 <a href="north-america/canada/README.md">Canada</a> <b>1,182</b></td></tr>
 </table>
 
 ## [Europe](europe/README.md)
@@ -38,10 +38,10 @@ A remote job is rarely open to the whole world. Each folder has the jobs that pe
 
 ## [Asia Pacific](asia-pacific/README.md)
 
-**1,453** jobs, 154 of them open to more than one country.
+**1,452** jobs, 154 of them open to more than one country.
 
 <table>
-<tr><td>🇮🇳 <a href="asia-pacific/india/README.md">India</a> <b>557</b></td><td>🇵🇭 <a href="asia-pacific/philippines/README.md">Philippines</a> <b>398</b></td><td>🇦🇺 <a href="asia-pacific/australia/README.md">Australia</a> <b>149</b></td><td>🇲🇾 <a href="asia-pacific/malaysia/README.md">Malaysia</a> <b>93</b></td></tr>
+<tr><td>🇮🇳 <a href="asia-pacific/india/README.md">India</a> <b>556</b></td><td>🇵🇭 <a href="asia-pacific/philippines/README.md">Philippines</a> <b>398</b></td><td>🇦🇺 <a href="asia-pacific/australia/README.md">Australia</a> <b>149</b></td><td>🇲🇾 <a href="asia-pacific/malaysia/README.md">Malaysia</a> <b>93</b></td></tr>
 <tr><td>🇸🇬 <a href="asia-pacific/singapore/README.md">Singapore</a> <b>92</b></td><td>🇨🇳 <a href="asia-pacific/china/README.md">China</a> <b>88</b></td><td>🇮🇩 <a href="asia-pacific/indonesia/README.md">Indonesia</a> <b>53</b></td><td>🇯🇵 <a href="asia-pacific/japan/README.md">Japan</a> <b>51</b></td></tr>
 <tr><td>🇻🇳 <a href="asia-pacific/vietnam/README.md">Vietnam</a> <b>46</b></td><td>🇵🇰 <a href="asia-pacific/pakistan/README.md">Pakistan</a> <b>45</b></td><td>🇳🇿 <a href="asia-pacific/new-zealand/README.md">New Zealand</a> <b>37</b></td><td>🇹🇼 <a href="asia-pacific/taiwan/README.md">Taiwan</a> <b>36</b></td></tr>
 <tr><td>🇰🇷 <a href="asia-pacific/south-korea/README.md">South Korea</a> <b>35</b></td><td>🇹🇭 <a href="asia-pacific/thailand/README.md">Thailand</a> <b>28</b></td><td>🇭🇰 <a href="asia-pacific/hong-kong/README.md">Hong Kong</a> <b>25</b></td><td>🇰🇿 <a href="asia-pacific/kazakhstan/README.md">Kazakhstan</a> <b>21</b></td></tr>

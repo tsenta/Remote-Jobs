@@ -4,13 +4,13 @@
 
 # Contract and temporary
 
-**1,559 jobs**. Freelance, contract and fixed-term work, by the day, the project or the year.
+**1,558 jobs**. Freelance, contract and fixed-term work, by the day, the project or the year.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 1,559 jobs
+## All 1,558 jobs
 
 <table>
 <tr><td><a href="software-engineering.md">Software engineering</a> <b>261</b></td><td><a href="healthcare.md">Healthcare</a> <b>158</b></td><td><a href="marketing.md">Marketing</a> <b>143</b></td></tr>
@@ -18,7 +18,7 @@
 <tr><td><a href="hr-and-recruiting.md">HR and recruiting</a> <b>80</b></td><td><a href="teaching-and-training.md">Teaching and training</a> <b>72</b></td><td><a href="product-and-design.md">Product and design</a> <b>44</b></td></tr>
 <tr><td><a href="customer-support.md">Customer support</a> <b>43</b></td><td><a href="project-management.md">Project management</a> <b>43</b></td><td><a href="legal-and-compliance.md">Legal and compliance</a> <b>42</b></td></tr>
 <tr><td><a href="data-and-analytics.md">Data and analytics</a> <b>35</b></td><td><a href="ai-and-data-science.md">AI and data science</a> <b>30</b></td><td><a href="chips-and-hardware.md">Chips and hardware</a> <b>3</b></td></tr>
-<tr><td><a href="more-fields.md">More fields</a> <b>279</b></td></tr>
+<tr><td><a href="more-fields.md">More fields</a> <b>278</b></td></tr>
 </table>
 
 ## The newest
@@ -100,7 +100,6 @@
 | **RWS TrainAI** | Generative Audio Evaluation - Hongkong Accent English<br><sub>Contract</sub> | China or Hong Kong |  | [![Apply][apply]](https://jobs.lever.co/rws/df288a0d-0b79-43b4-92b0-015bacffbf87) [![Auto apply][auto]](https://openjobs.sh/j/63a88863-79bc-4067-bc5e-845f3eb353c0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Best Buy Canada** | AI Product Content Localization Specialist<br><sub>Temporary</sub> | Canada | C$47K to C$53K | [![Apply][apply]](https://bestbuycanada.wd3.myworkdayjobs.com/bestbuyca_career/job/00000-canadian-headquarters/ai-product-content-localization-specialist_r-54992) [![Auto apply][auto]](https://openjobs.sh/j/7f7e68b0-bc87-43bc-8355-c94184061131?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Hook & Ladder** | Mid-Senior SEO Specialist<br><sub>3+ years · Contract</sub> | Not stated |  | [![Apply][apply]](https://hldigital.bamboohr.com/careers/64) [![Auto apply][auto]](https://openjobs.sh/j/d647f84e-5bc5-4adf-a848-41a2ffde02c2?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
-| **TransPerfect** | English to Laos Automotive & IT Specialist<br><sub>Contract</sub> | Laos |  | [![Apply][apply]](https://transperfect.recruitee.com/o/english-to-laos-automotive-it-specialist) [![Auto apply][auto]](https://openjobs.sh/j/502966ea-6fa6-4f6d-8ebc-fe9290ea44de?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Hook & Ladder** | Head of SEO<br><sub>7+ years · Contract</sub> | Not stated |  | [![Apply][apply]](https://hldigital.bamboohr.com/careers/63) [![Auto apply][auto]](https://openjobs.sh/j/f2b0fce1-9608-463b-86f7-824f5ee952b5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **GC Realty & Development, LLC** | Property Management \| US portfolio<br><sub>4+ years · Contract</sub> | South Africa | $8 to $12 an hour | [![Apply][apply]](https://gcrealtyinc.applicantpro.com/jobs/4321163) [![Auto apply][auto]](https://openjobs.sh/j/1bb5e4b4-985d-4e2e-9f88-446b1ed63827?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Fullmind** | Virtual Speech Language Pathologist<br><sub>Contract</sub> | US<br><sub>listed in Denver, CO</sub> | $400 a day | [![Apply][apply]](https://apply.workable.com/j/C34B4D93A1) [![Auto apply][auto]](https://openjobs.sh/j/24158363-c836-43d7-b53b-4ff887214dfc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
@@ -116,7 +115,7 @@
 | **LG Energy Solution Vertech, Inc.** | PWA Compliance Adminis­trator - Contractor<br><sub>2+ years · Contract</sub> | Not stated | $70K to $90K | [![Apply][apply]](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=663312) [![Auto apply][auto]](https://openjobs.sh/j/496b6b09-d657-4a35-b170-cecfb0f72b56?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Prestine Health Inc** | Remote Medical Coder (CPC, CRC, CSC)<br><sub>Contract</sub> | US | $16 to $33 an hour | [![Apply][apply]](https://careerspage.io/prestine-health-inc/remote-medical-coder-cpc-crc-csc-pr101) [![Auto apply][auto]](https://openjobs.sh/j/832cf4cd-0f58-414c-8c7e-233972e2fb09?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Marie Curie** | HR Advisor<br><sub>Temporary</sub> | UK<br><sub>listed in London</sub> | £30K to £35K | [![Apply][apply]](https://jobs.smartrecruiters.com/MarieCurie1/3743990017646156) [![Auto apply][auto]](https://openjobs.sh/j/12856dcc-1264-4f04-9d29-6983ca6cbac6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
-| **BetterHelp** | Licensed Mental Health Therapist<br><sub>3+ years · Contract</sub> | US | $60 to $85 an hour | [![Apply][apply]](https://boards.greenhouse.io/betterhelp/jobs/4570902009) [![Auto apply][auto]](https://openjobs.sh/j/0c57424f-48c9-48e8-ab3c-b5b980412a89?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
+| **TransPerfect** | English to Laos Automotive & IT Specialist<br><sub>Contract</sub> | Laos |  | [![Apply][apply]](https://transperfect.recruitee.com/o/english-to-laos-automotive-it-specialist) [![Auto apply][auto]](https://openjobs.sh/j/502966ea-6fa6-4f6d-8ebc-fe9290ea44de?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Nextdata** | Senior Technical Writer - Contract<br><sub>3+ years · Temporary</sub> | US |  | [![Apply][apply]](https://jobs.ashbyhq.com/nextdata/9aaf1dbf-e1f8-4d7b-815b-5a282cd1c585) [![Auto apply][auto]](https://openjobs.sh/j/c2e120a0-b743-44b4-aeb8-9ace005dce19?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Cyberdata Technologies, Inc.** | Proposal Graphic Artist<br><sub>10+ years · Temporary</sub> | US |  | [![Apply][apply]](https://recruit.hirebridge.com/v3/application/AppLink.aspx?cid=7990&jid=740100) [![Auto apply][auto]](https://openjobs.sh/j/4649a73a-d2cb-4c94-963a-800260184f2c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **VIATechnik** | BIM MEP Specialist (India-based; contractor)<br><sub>3+ years · Contract</sub> | India |  | [![Apply][apply]](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745147) [![Auto apply][auto]](https://openjobs.sh/j/cf268b9c-b5ac-4e3a-93f2-fa3bbd8f0f18?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
@@ -153,6 +152,7 @@
 | **United Global Technologies** | Systems Analyst - Secure Configu­ration Engineer-W-2 ONLY<br><sub>5+ years · Contract</sub> | US<br><sub>listed in Columbia, SC</sub> |  | [![Apply][apply]](https://jobs.crelate.com/portal/unitedglobaltechnologies/job/8a5pc7438tiagwh3ohgynnfhcr) [![Auto apply][auto]](https://openjobs.sh/j/77758383-80fe-42aa-bdfe-4118c7825b96?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Cyberdata Technologies, Inc.** | Technical Proposal Writer<br><sub>8+ years · Contract</sub> | US |  | [![Apply][apply]](https://recruit.hirebridge.com/v3/application/AppLink.aspx?cid=7990&jid=740101) [![Auto apply][auto]](https://openjobs.sh/j/cede197f-8ae0-43fd-b5e0-73956333bae5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Spread Tecnologia** | Consultor Funcional Oracle Procurement Cloud SR - RHA4983<br><sub>Contract</sub> | Brazil |  | [![Apply][apply]](https://spread.gupy.io/jobs/13082992) | 3d |
+| **BetterHelp** | Licensed Mental Health Therapist<br><sub>3+ years · Contract</sub> | US | $60 to $85 an hour | [![Apply][apply]](https://boards.greenhouse.io/betterhelp/jobs/4570902009) [![Auto apply][auto]](https://openjobs.sh/j/0c57424f-48c9-48e8-ab3c-b5b980412a89?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **THE EMPLOYEE CONNECT** | Workday Integration Engineer (Remote) 936-1<br><sub>8+ years · Temporary</sub> | US | $83 an hour | [![Apply][apply]](https://www.careers-page.com/the-employee-connect-2/job/638Y7935) [![Auto apply][auto]](https://openjobs.sh/j/49c5d810-2168-4eac-bd28-407573277151?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **Augeo** | Senior Market Research & Insights Strategist (Contract)<br><sub>Temporary</sub> | US<br><sub>listed in St. Paul, MN</sub> | $75 to $85 an hour | [![Apply][apply]](https://recruiting.paylocity.com/recruiting/jobs/Details/4759059/bbb7ef82-fe4e-45d2-acc1-c18505da0567) [![Auto apply][auto]](https://openjobs.sh/j/f2224450-0604-47c0-886b-ffd7ffb309b7?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **LawnStarter** | Remote Escalations Specialist<br><sub>2+ years · Temporary</sub> | Philippines | ₱78K a month | [![Apply][apply]](https://apply.workable.com/j/E362354693) [![Auto apply][auto]](https://openjobs.sh/j/55bc4d27-665a-42fd-8708-3d9545232c2f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |

@@ -4,16 +4,16 @@
 
 # Remote jobs: Operations and admin
 
-**2,214 jobs**. Operations, administrative assistants, procurement and logistics.
+**2,212 jobs**. Operations, administrative assistants, procurement and logistics.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 2,214 jobs
+## All 2,212 jobs
 
 <table>
-<tr><td><a href="north-america.md">North America</a> <b>1,552</b></td><td><a href="europe.md">Europe</a> <b>246</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>159</b></td></tr>
+<tr><td><a href="north-america.md">North America</a> <b>1,550</b></td><td><a href="europe.md">Europe</a> <b>246</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>159</b></td></tr>
 <tr><td><a href="latin-america.md">Latin America</a> <b>119</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>38</b></td><td><a href="worldwide.md">Anywhere</a> <b>28</b></td></tr>
 <tr><td><a href="not-stated.md">Country not stated</a> <b>118</b></td></tr>
 </table>
@@ -203,7 +203,6 @@
 | **Abound Health** | Workforce & Recruitment Operations Manager<br><sub>3+ years</sub> | US | $60K to $70K | [![Apply][apply]](https://apply.clearcompany.com/aboundhealth?jobId=641893e2-e328-4a31-2ef5-3cfed0f144be) [![Auto apply][auto]](https://openjobs.sh/j/745628dc-5726-4f39-ae77-cb31f38d4d02?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **The Fedcap Group** | Performance Manager | UK<br><sub>listed in Chichester</sub> | £38K to £40K | [![Apply][apply]](https://eckb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/103902) [![Auto apply][auto]](https://openjobs.sh/j/8b964348-69de-4525-9a67-f1ccf2376813?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Karman Space & Defense** | Senior/​Principal Enterprise Strategic Sourcing Manager - Facilities & CapEx<br><sub>6+ years · up to 25% travel</sub> | US | $141K to $264K | [![Apply][apply]](https://boards.greenhouse.io/karmanspacedefense/jobs/4571070009) [![Auto apply][auto]](https://openjobs.sh/j/35ed83dc-702d-42fe-80ec-8e9724e07022?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
-| **Turtles** | Live Show Producer (Remote - Canada) | Canada<br><sub>listed in Calgary</sub> | C$6,250 a month | [![Apply][apply]](https://turtles.bamboohr.com/careers/34) [![Auto apply][auto]](https://openjobs.sh/j/6f2a0729-4351-4737-a515-0a8200cdad79?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Agilent Technologies** | Schedule coordinator | Japan |  | [![Apply][apply]](https://agilent.wd5.myworkdayjobs.com/agilent_careers/job/japan-remote-location/schedule-coordinator_4040656-2) [![Auto apply][auto]](https://openjobs.sh/j/08be786b-6da8-460c-9999-7e9e29b912d3?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **CBRE** | Sr. Procurement Analyst<br><sub>2+ years</sub> | US (some time zones)<br><sub>listed in Philadelphia, PA</sub> |  | [![Apply][apply]](https://careers.cbre.com/en_US/careers/JobDetail/309683) [![Auto apply][auto]](https://openjobs.sh/j/35f35a4d-2792-4d8c-b5a9-e42ca4b41d5b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Baesman** | Branded Merchandise Account Coordinator (promotional products)<br><sub>2+ years</sub> | US<br><sub>listed in Columbus, OH</sub> |  | [![Apply][apply]](https://apply.workable.com/j/622F04CCD7) [![Auto apply][auto]](https://openjobs.sh/j/38a8e75a-c74a-42c4-9b84-0f296566f9aa?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
@@ -222,6 +221,7 @@
 | **NextGen Healthcare** | Manager, Sourcing<br><sub>8+ years</sub> | US (Georgia) |  | [![Apply][apply]](https://nextgen.wd5.myworkdayjobs.com/nextgen_careers/job/remote-ga/manager--sourcing_r-101870) [![Auto apply][auto]](https://openjobs.sh/j/6fe1fca2-3cf9-4880-82e8-32732f126475?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **OpenLoop Health** | Patient Billing Specialist Lead, Operations<br><sub>5+ years</sub> | US |  | [![Apply][apply]](https://jobs.ashbyhq.com/openloophealth/5eae77cc-af83-421f-9655-9889e6198922) [![Auto apply][auto]](https://openjobs.sh/j/d7529357-8157-45e0-8a71-c86e39f0c5d4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **US LBM** | US LBM Fulfillment Buyer<br><sub>5+ years</sub> | US (Texas) |  | [![Apply][apply]](https://uslbm.wd1.myworkdayjobs.com/uslbm/job/remote-texas/us-lbm-fulfillment-buyer_r15226) [![Auto apply][auto]](https://openjobs.sh/j/2fe3896f-5acb-44de-b89f-a591fd878315?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
+| **Reach Financial** | Collections Specialist Team Lead<br><sub>1+ years</sub> | US |  | [![Apply][apply]](https://ats.rippling.com/reach-financial-llc/jobs/72e3d7b1-9107-4a31-8f85-1c71c17eac4b) [![Auto apply][auto]](https://openjobs.sh/j/8ac88c00-0ec2-47db-bc9a-f734b8656539?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 
