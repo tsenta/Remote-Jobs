@@ -4,18 +4,18 @@
 
 # Remote jobs: Operations and admin
 
-**2,195 jobs**. Operations, administrative assistants, procurement and logistics.
+**2,192 jobs**. Operations, administrative assistants, procurement and logistics.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 2,195 jobs
+## All 2,192 jobs
 
 <table>
-<tr><td><a href="north-america.md">North America</a> <b>1,544</b></td><td><a href="europe.md">Europe</a> <b>245</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>152</b></td></tr>
+<tr><td><a href="north-america.md">North America</a> <b>1,544</b></td><td><a href="europe.md">Europe</a> <b>244</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>151</b></td></tr>
 <tr><td><a href="latin-america.md">Latin America</a> <b>119</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>38</b></td><td><a href="worldwide.md">Anywhere</a> <b>28</b></td></tr>
-<tr><td><a href="not-stated.md">Country not stated</a> <b>115</b></td></tr>
+<tr><td><a href="not-stated.md">Country not stated</a> <b>114</b></td></tr>
 </table>
 
 ## The newest

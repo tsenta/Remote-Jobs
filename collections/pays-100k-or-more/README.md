@@ -4,17 +4,17 @@
 
 # Pays $100K or more
 
-**5,693 jobs**. Even the low end of the pay in the posting is $100,000 a year or more. Other currencies are turned into dollars.
+**5,692 jobs**. Even the low end of the pay in the posting is $100,000 a year or more. Other currencies are turned into dollars.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 5,693 jobs
+## All 5,692 jobs
 
 <table>
 <tr><td><a href="software-engineering.md">Software engineering</a> <b>1,102</b></td><td><a href="sales.md">Sales</a> <b>833</b></td><td><a href="healthcare.md">Healthcare</a> <b>455</b></td></tr>
-<tr><td><a href="marketing.md">Marketing</a> <b>452</b></td><td><a href="operations-and-admin.md">Operations and admin</a> <b>428</b></td><td><a href="product-and-design.md">Product and design</a> <b>344</b></td></tr>
+<tr><td><a href="marketing.md">Marketing</a> <b>451</b></td><td><a href="operations-and-admin.md">Operations and admin</a> <b>428</b></td><td><a href="product-and-design.md">Product and design</a> <b>344</b></td></tr>
 <tr><td><a href="finance-and-accounting.md">Finance and accounting</a> <b>322</b></td><td><a href="legal-and-compliance.md">Legal and compliance</a> <b>271</b></td><td><a href="ai-and-data-science.md">AI and data science</a> <b>208</b></td></tr>
 <tr><td><a href="data-and-analytics.md">Data and analytics</a> <b>172</b></td><td><a href="project-management.md">Project management</a> <b>151</b></td><td><a href="hr-and-recruiting.md">HR and recruiting</a> <b>140</b></td></tr>
 <tr><td><a href="customer-support.md">Customer support</a> <b>96</b></td><td><a href="teaching-and-training.md">Teaching and training</a> <b>35</b></td><td><a href="chips-and-hardware.md">Chips and hardware</a> <b>28</b></td></tr>

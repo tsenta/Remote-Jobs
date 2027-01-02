@@ -4,7 +4,7 @@
 
 # Companies hiring remotely
 
-The companies in this list with the most open remote jobs, each with its newest. These are the first 1,373 of 8,440.
+The companies in this list with the most open remote jobs, each with its newest. These are the first 1,372 of 8,431.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -28,7 +28,7 @@ The companies in this list with the most open remote jobs, each with its newest.
 | **CACI** | 52 | [ServiceNow Adminis­trator](https://caci.wd1.myworkdayjobs.com/external/job/remote-any-state/servicenow-administrator_336598) | US |
 | **Humana** | 52 | [AD, Provider Engagement](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/remote-indiana/ad--provider-engagement_r-438833-1) | US (Indiana) |
 | **Capgemini** | 50 | [Engenheiro​(a) DevOps](https://career5.successfactors.eu/career?career_job_req_id=622064&career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US) | Brazil |
-| **ICON plc** | 50 | [Clinical Operations Manager](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/spain-barcelona/clinical-operations-manager_jr167374) | Italy, Poland or Spain |
+| **ICON plc** | 49 | [Clinical Operations Manager](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/spain-barcelona/clinical-operations-manager_jr167374) | Italy, Poland or Spain |
 | **Accenture** | 46 | [Sales Excellence - Sales Excellence Advisor - Avanade](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/arlington-1201-wilson-corp/sales-excellence---sales-excellence-advisor---avanade_r00383417) | US |
 | **Thomson Reuters** | 45 | [Impleme­ntation Consultant, HighQ](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/united-states-of-america-new-york-new-york/implementation-consultant--highq_jreq206503) | US |
 | **Binance** | 44 | [Affiliate BD Manager (Taiwan)](https://job-boards.eu.greenhouse.io/binance/jobs/5079287101) | Taiwan |
@@ -164,7 +164,6 @@ The companies in this list with the most open remote jobs, each with its newest.
 | **Palo Alto Networks** | 16 | [Enterprise Identity Account Manager - Idira](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/remote---poland/enterprise-identity-account-manager---idira_jr-025425) | Poland |
 | **Parsons** | 16 | [Sr. Subcontract Adminis­trator](https://parsons.wd5.myworkdayjobs.com/search/job/us---remote-any-location/sr-subcontract-administrator--remote-_r189406) | US |
 | **Prosci** | 16 | [Client Operations Coordinator, UK](https://apply.workable.com/j/3FF1D8AEBF) | UK |
-| **SKELAR** | 16 | [SMM Growh Manager](https://jobs.ashbyhq.com/skelar/c4baa708-eb37-41e4-9b40-529a82afd9be) | Anywhere |
 | **Sentrex Health Solutions** | 16 | [Bilingual Case Manager](https://recruiting.ultipro.ca/sen5000senx/JobBoard/6fb48162-c3e8-4579-93b7-29ce79199149/OpportunityDetail?opportunityId=1e621c1c-745d-425b-8299-87c97d1cf487) | Canada |
 | **TD Bank** | 16 | [Director, Canadian Commercial Banking - TD Equipment Finance](https://td.wd3.myworkdayjobs.com/td_bank_careers/job/burlington-ontario/director--canadian-commercial-banking---td-equipment-finance_r_1529485) | Canada |
 | **TECDATA ENGINEERING** | 16 | [Consultor/a Natural Adabas](https://job.tecdata.es/jobs/8957846-consultor-a-natural-adabas) | Spain |
@@ -178,6 +177,7 @@ The companies in this list with the most open remote jobs, each with its newest.
 | **Koniag Government Services** | 15 | [Security / Firewall Network Engineer](https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17727) | US |
 | **Marrina Decisions** | 15 | [REMOTE: Regional Marketing Program Manager, EMEA (Western Europe)](https://marrinadecisions.bamboohr.com/careers/777) | UK |
 | **Powerpr­ozesse** | 15 | [Senior AI Agent Engineer, Multi-Agent Systems](https://powerprozesse.recruitee.com/o/senior-ai-agent-engineer-multi-agent-systems-100-remote-2) | Albania, Bosnia & Herzegovina, Bulgaria and 15 more |
+| **SKELAR** | 15 | [SMM Growh Manager](https://jobs.ashbyhq.com/skelar/c4baa708-eb37-41e4-9b40-529a82afd9be) | Anywhere |
 | **Simplyright GmbH** | 15 | [Remote Sales Manager B2B (m/w/d) \| 100% Homeoffice](https://join.com/companies/simplyrightde/17087638-remote-sales-manager-b2b-m-w-d-oder-100-homeoffice) | Germany |
 | **Solventum** | 15 | [Virtual Post-Acute Wound Healing Specialist (Mountain Zone)](https://healthcare.wd1.myworkdayjobs.com/search/job/remote---colorado/virtual-post-acute-wound-healing-specialist--mountain-zone-_r01135815-1) | US |
 | **Valsoft Corporation** | 15 | [Head of Engineering](https://apply.workable.com/j/84EEF0720C) | Canada |
@@ -230,7 +230,6 @@ The companies in this list with the most open remote jobs, each with its newest.
 | **ABC Financial** | 12 | [Senior Account Executive](https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/remote-united-states/senior-account-executive_req-1692) | US |
 | **Advarra** | 12 | [Affiliated Board Member I (Non-Scientific)](https://recruiting.ultipro.com/adv1023avr/JobBoard/6051d363-03fe-4650-945e-f836306a8388/OpportunityDetail?opportunityId=abf105e4-20c5-4ada-bac6-68395e3e422f) | US |
 | **Ataraxis** | 12 | [Medical Billing and Insurance Verification Specialist (Fully Remote, Long-Term)](https://www.careers-page.com/ataraxismgmt/job/3W74397W) | Bolivia |
-| **Boston Scientific** | 12 | [Interve­ntional Oncology Consultant - Mobile/​Pensacola](https://career4.successfactors.com/career?career_job_req_id=639909&career_ns=job_listing&company=BScientific&rcm_site_locale=en_US) | US |
 | **Deltek** | 12 | [System Engineer III](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?jobid=623790&PageType=JobDetails&partnerid=25397&siteid=5259) | India |
 | **Directive** | 12 | [Vice President of SEO & Content (Remote Canada)](https://jobs.ashbyhq.com/directive/d7610454-e5ac-40ac-97ef-e9a82ccf29c6) | Canada |
 | **Eli Lilly and Company** | 12 | [Director - Safety Physician - CNS](https://lilly.wd115.myworkdayjobs.com/lly/job/us-boston-ma/director---safety-physician---cns---remote_r-117202-1) | US |
@@ -269,6 +268,7 @@ The companies in this list with the most open remote jobs, each with its newest.
 | **Acxiom** | 11 | [Sales Support Specialist](https://acxiomllc.wd5.myworkdayjobs.com/acxiomusa/job/remotehomebased/sales-support-specialist_jr014811) | US |
 | **BABEL Sistemas de Información** | 11 | [Ingeniero DevOps / Cloud Junior](https://babelgroup.wd103.myworkdayjobs.com/rec_external_career_site/job/madrid/ingeniero-devops---cloud-junior_jr110050) | Spain |
 | **Baltic Assist** | 11 | [Civil/​Infrast­ructure Engineer (Various Seniorities)](https://baltic-assist.talentlyft.com/jobs/civilinfrastructure-engineer-various-seniorities-cmPG) | Lithuania or Poland |
+| **Boston Scientific** | 11 | [Interve­ntional Oncology Consultant - Mobile/​Pensacola](https://career4.successfactors.com/career?career_job_req_id=639909&career_ns=job_listing&company=BScientific&rcm_site_locale=en_US) | US |
 | **BrowserStack** | 11 | [Account Executive - Inbound Sales](https://browserstack.wd3.myworkdayjobs.com/external/job/india-remote/account-executive---inbound-sales_jr103897) | India |
 | **College Board** | 11 | [Senior Full Stack Engineer](https://collegeboard.wd1.myworkdayjobs.com/careers/job/remote---usa/senior-full-stack-engineer_req003108) | US |
 | **Connection** | 11 | [Client Experience Specialist - Ent](https://vizi.vizirecruiter.com/CONNECTION-3063/428952/index.html) | US (Florida) |
@@ -345,6 +345,7 @@ The companies in this list with the most open remote jobs, each with its newest.
 | **Sovos Compliance** | 10 | [VP, Global Sales Engineering](https://recruit.hirebridge.com/v3/application/AppLink.aspx?cid=6875&jid=613120) | US |
 | **Spieldenner Group** | 10 | [Insurance Sales Represe­ntative](https://spieldennerfinancialgroup.applytojob.com/apply/P5wUAeU3ba/Insurance-Sales-Representative-Remote) | US |
 | **Spring Health** | 10 | [Full Time Licensed Therapist - Substance Use Disorders](https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/3d225d35-0d3b-4ef0-882b-86ce26f4b709) | US |
+| **Support­YourApp** | 10 | [(English C2/native) Customer Support Specialist, Fraud & Disputes (remotely)](https://apply.workable.com/j/DFDDF5533C) | Argentina, Colombia, Costa Rica and 3 more |
 | **University of Rochester** | 10 | [RN 1, Utilization Management-2](https://rochester.wd5.myworkdayjobs.com/ur_staff/job/strong-memorial-hospital/rn-1--utilization-management-2_r277359) | US |
 | **Vector Outsourcing Solutions Phils. Inc.** | 10 | [Dental Billing Team Leader (RCM) \| Work from Home](https://www.careers-page.com/vector-outsourcing-solutions-phils-inc/job/RYW359X6) | Philippines |
 | **Veeva** | 10 | [Technical Product Manager (AI) - PromoMats - Commercial Content](https://jobs.lever.co/veeva/c43cad70-834c-4f2b-aa0a-a3949c682df2) | Canada |
@@ -391,7 +392,6 @@ The companies in this list with the most open remote jobs, each with its newest.
 | **Monzo** | 9 | [Disputes Expert](https://boards.greenhouse.io/monzo/jobs/8405454) | UK |
 | **Nemetschek SE2** | 9 | [Marketing Automation Strategist](https://jobs.smartrecruiters.com/NemetschekSE2/744000168850819) | US |
 | **Netrix Global** | 9 | [Customer Success Manager](https://netrix-global.breezy.hr/p/bf93765445b0-customer-success-manager) | US |
-| **OKX** | 9 | [Senior Growth Manager, Southeast Asia](https://boards.greenhouse.io/okx/jobs/8242411003) | Asia |
 | **Octave** | 9 | [Mental Health Therapist, 1099 - New York](https://boards.greenhouse.io/octave/jobs/8988526002?gh_jid=8988526002) | US (New York) |
 | **Octave** | 9 | [User Experience Designer](https://career5.successfactors.eu/career?career_job_req_id=3574&career_ns=job_listing&company=intergraphP2&rcm_site_locale=en_US) | US |
 | **Olsson** | 9 | [Outside Plant Engineering Project Manager](https://boards.greenhouse.io/olsson/jobs/5519723008) | US |
@@ -408,7 +408,6 @@ The companies in this list with the most open remote jobs, each with its newest.
 | **SentinelOne** | 9 | [Legal Intern](https://www.sentinelone.com/jobs?gh_jid=8236578003) | US |
 | **Shutterfly** | 9 | [Director, Merchan­dising - Gifting & Décor](https://jobs.jobvite.com/shutterfly-fr/job/oPa8Afwr) | US (some states) |
 | **Sumitomo Pharma America, Inc.** | 9 | [Analytical Sciences Manager](https://sumitomopharma.wd5.myworkdayjobs.com/smpa/job/us-remote/analytical-sciences-manager_r01675) | US |
-| **Support­YourApp** | 9 | [(fluent Ukrainian) DevOps Engineer (Portugal, remote)](https://apply.workable.com/j/783A5B645E) | Portugal |
 | **Tether** | 9 | [Expansion Strategy Manager](https://tether.recruitee.com/o/expansion-strategy-manager-100-remote-5) | Portugal |
 | **Thatch** | 9 | [Head of Data](https://thatch.com/jobs/5505549008?gh_jid=5505549008) | US |
 | **The Princeton Review** | 9 | [AP Tutor, Human Geography](https://boards.greenhouse.io/theprincetonreview/jobs/4538592009) | US (some states) |
@@ -435,7 +434,6 @@ The companies in this list with the most open remote jobs, each with its newest.
 | **Deloitte Canada** | 8 | [Marketing & Communi­cations Senior Consultant ( 14 - month FTC)](https://career8.successfactors.com/career?career_job_req_id=136525&career_ns=job_listing&company=CADeloitte&rcm_site_locale=en_US) | Canada |
 | **Direct Travel** | 8 | [Gestionnaire Principal de programmes/ Sr. Project Manager - Meetings and Events - Sports](https://myjobs.adp.com/directtravelcanada/cx/job-details?reqId=5001245400406) | Canada |
 | **Docker** | 8 | [\[CONTRACT\] Finance Systems Specialist/​Lead (Pigment)](https://jobs.ashbyhq.com/docker/a1463052-dcbe-4094-8f46-fe928c96822f) | US |
-| **Eaton** | 8 | [Lead Systems Engineer, Boyd Integration](https://eaton.eightfold.ai/careers/job/687240384986) | US |
 | **Fieldguide** | 8 | [Senior Account-Based Marketing (ABM) Manager](https://jobs.ashbyhq.com/fieldguide/36d74389-c0db-42a1-ac9e-44d183617abb) | US |
 | **First Due** | 8 | [Service Provider Network Specialist - ITM](https://boards.greenhouse.io/localitymediallcdbafirstdue/jobs/4559183009) | US |
 | **Guidewire Software** | 8 | [Technical Program Manager](https://guidewire.wd5.myworkdayjobs.com/external/job/ireland---remote/technical-program-manager_jr_15565) | Ireland |
@@ -459,6 +457,7 @@ The companies in this list with the most open remote jobs, each with its newest.
 | **NTT Ltd** | 8 | [Senior Manager, GTM Practice Solutions](https://nttlimited.wd3.myworkdayjobs.com/ntt_careers/job/hyderabad/senior-manager--gtm-practice-solutions_r-153898) | India |
 | **Neolytix** | 8 | [Korean Bilingual Healthcare Patient Care](https://neolytix.applytojob.com/apply/9KOm78xc4U/Korean-Bilingual-Healthcare-Patient-Care) | Not stated |
 | **Nutanix** | 8 | [Executive Communi­cations Manager](https://jobs.jobvite.com/nutanix/job/oBMcBfwU) | US |
+| **OKX** | 8 | [Senior Growth Manager, Southeast Asia](https://boards.greenhouse.io/okx/jobs/8242411003) | Asia |
 | **OLIPOP** | 8 | [Sr. Analyst, Commercial Finance](https://boards.greenhouse.io/olipop/jobs/8239756003) | Not stated |
 | **Optro** | 8 | [Impleme­ntation Project Lead (Remote Philippines)](https://jobs.ashbyhq.com/optro/e96b067b-794b-46a9-a44b-770f582fba07) | Philippines |
 | **Oscilar** | 8 | [People Business Partner](https://jobs.ashbyhq.com/oscilar/e107a2b1-ca72-4eeb-b553-81f6772fe965) | US |
@@ -490,7 +489,6 @@ The companies in this list with the most open remote jobs, each with its newest.
 | **T-Mobile** | 8 | [Account Executive, Government Team Sales, Southern California](https://tmobile.wd1.myworkdayjobs.com/external/job/remote-california/account-executive--government-team-sales--southern-california_req385967-1) | US (California) |
 | **T-Rex Solutions** | 8 | [IBM webMethods Integration Developer](https://www.trexsolutionsllc.com/current-opportunities-at-trex?gh_jid=8996232002) | US |
 | **TELUS Interna­tional** | 8 | [Online Data Analyst - French speakers](https://join.com/companies/telusinternational/17009745-online-data-analyst-french-speakers) | Canada |
-| **TENTENS Tech** | 8 | [Marketing Project Manager](https://jobs.ashbyhq.com/tentens-tech/9c1cacf7-cd75-4f57-ad34-255e8d00dbcf) | Ukraine |
 | **THERA CONSULTING** | 8 | [Consultor (a) SAP SVC Sênior](https://jobs.recrutei.com.br/thera-consulting/vacancy/172115-consultor-a-sap-svc-senior) | Not stated |
 | **TriWest Healthcare Alliance** | 8 | [Clinical Education Training Specialist](https://recruiter.triwest.com/psc/hrprdcg/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Action=U&FOCUS=Applicant&JobOpeningId=31586&Page=HRS_APP_JBPST_FL&PostingSeq=1&SiteId=1) | US (some states) |
 | **Turner & Townsend** | 8 | [Senior Cost Manager / Quantity Surveyor - Real Estate](https://jobs.smartrecruiters.com/TurnerTownsend/744000169178529) | US |
@@ -526,6 +524,7 @@ The companies in this list with the most open remote jobs, each with its newest.
 | **Cyclotron** | 7 | [Incident Response Practice Lead-Microsoft Services Consulting](https://cyclotroninc.applytojob.com/apply/CULhO6KDFF/Incident-Response-Practice-LeadMicrosoft-Services-Consulting) | US or Canada |
 | **Dycom Industries** | 7 | [Analyst Compliance and Controls](https://dycomind.jobs.hr.cloud.sap/job/Analyst-Compliance-and-Controls/17503-en_US) | US |
 | **Dynatrace** | 7 | [Enterprise Expansion Account Executive (Remote, Nebraska)](https://apply.careers.dynatrace.com/job/Omaha-Enterprise-Expansion-Account-Executive-%28Remote%2C-Nebraska%29-Nebr/1461653800) | US (Nebraska) |
+| **Eaton** | 7 | [Lead Systems Engineer, Boyd Integration](https://eaton.eightfold.ai/careers/job/687240384986) | US |
 | **Ehvert Engineering** | 7 | [Controls Designer (Revit)](https://ehvert-engineering-inc.breezy.hr/p/1c06a1165219-controls-designer-revit) | Poland |
 | **Elavate** | 7 | [DTC Lead Video Editor (LATAM)](https://elavate.teamtailor.com/jobs/8875514-dtc-lead-video-editor-latam) | Latin America |
 | **Embrace Software Inc.** | 7 | [Senior .NET Developer](https://embracesoftwareinc.zohorecruit.com/jobs/Careers/720166000056500342/Senior-NET-Developer) | Not stated |
@@ -602,6 +601,7 @@ The companies in this list with the most open remote jobs, each with its newest.
 | **Stayd Collective** | 7 | [Guest Experience Specialist - Renjoy (Remote, Manila, Philippines)](https://www.careers-page.com/stayd-collective/job/Y67Y6X99) | Latin America or Philippines |
 | **Strada** | 7 | [Payroll Specialist (Polish Payroll)](https://careers.stradaglobal.com/careers/job/1133917802570) | Poland |
 | **Sutter Health** | 7 | [Nurse Practitioner, PATH Program](https://sutterhealth.wd1.myworkdayjobs.com/sh/job/sacramento/nurse-practitioner--path-program_r-150311) | US |
+| **TENTENS Tech** | 7 | [Marketing Project Manager](https://jobs.ashbyhq.com/tentens-tech/9c1cacf7-cd75-4f57-ad34-255e8d00dbcf) | Ukraine |
 | **Takeda** | 7 | [MCR, GI, Changchun](https://takeda.wd502.myworkdayjobs.com/external/job/chn---remote---changchun---commercial/mcr--gi--changchun_r0197294-1) | China |
 | **Technolo­gyAdvice** | 7 | [Account Director, Channel Sales (France & Germany)](https://technologyadvice.com/careers/opportunities/6296621004?gh_jid=6296621004) | France or Germany |
 | **The Descartes** | 7 | [Business Development Represe­ntative - ANZ](https://career17.sapsf.com/career?career_job_req_id=6496&career_ns=job_listing&company=thedescart&rcm_site_locale=en_US) | Australia or New Zealand |
@@ -725,7 +725,6 @@ The companies in this list with the most open remote jobs, each with its newest.
 | **Onco360 Oncology Pharmacy** | 6 | [Senior Financial Analyst (FP&A)](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a788267567d40ef015680ba251502a8&id=8a78879ea2397f4701a2cdd8af857f89) | US |
 | **Owner** | 6 | [Head of Corporate FP&A](https://jobs.ashbyhq.com/owner/26ed46d2-3453-445b-a2f3-ba71654f14e7) | US or Canada |
 | **PTC** | 6 | [Principal Regional Enablement Lead Sales](https://ptc.wd1.myworkdayjobs.com/ptc/job/remote-united-kingdom/principal-regional-enablement-lead-sales_jr113416) | UK |
-| **Panda Drum** | 6 | [Technical Project Manager](https://pandadrum.recruitee.com/o/technical-project-manager) | Not stated |
 | **Penn Mutual** | 6 | [Senior Underwriting Consultant](https://pennmutual.wd1.myworkdayjobs.com/_penn-careers/job/remote---united-states/senior-underwriting-consultant_r-100755) | US |
 | **Perseus Operating Group** | 6 | [Lending Solutions Lead](https://talentmanagementsolution.wd3.myworkdayjobs.com/perseus-careers1/job/remote---can/lending-solutions-lead_r56122) | Canada |
 | **Providence** | 6 | [Recruiter - Locum Tenens Adminis­tration](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/481028) | US |
@@ -937,6 +936,7 @@ The companies in this list with the most open remote jobs, each with its newest.
 | **OrderYOYO** | 5 | [Backend Software Engineer](https://orderyoyo.teamtailor.com/jobs/8863063-backend-software-engineer) | Denmark |
 | **PLACE** | 5 | [Post Closing and Treasury Support Specialist (Remote/WFH)](https://place.com/corporate-careers/4766290005?gh_jid=4766290005) | Philippines |
 | **PROLOGA GmbH** | 5 | [Software Developer (m/w/d) SAP - remote DE](https://prologa-1.jobs.personio.de/job/2942647) | Germany |
+| **Panda Drum** | 5 | [Technical Project Manager](https://pandadrum.recruitee.com/o/technical-project-manager) | Not stated |
 | **Peak Support LLC** | 5 | [Healthcare Customer Support Represe­ntative \| Philippines](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762299) | Philippines |
 | **Pencil** | 5 | [Customer Success Partnerships Manager](https://jobs.ashbyhq.com/pencil/5cd5b892-c5d8-43c9-8dc0-0eca5606b296) | Germany |
 | **People Inc.** | 5 | [Home Group Content Update Editor](https://jobs.jobvite.com/dotdash/job/oT3gBfwx) | US |
@@ -1105,7 +1105,6 @@ The companies in this list with the most open remote jobs, each with its newest.
 | **ClearCa­ptions** | 4 | [People Operations & People Generalist](https://jobs.dayforcehcm.com/en-US/clearcaptions/CANDIDATEPORTAL/jobs/10530) | Not stated |
 | **Climate Power** | 4 | [Coordinator, Organiz­ational Impact](https://ats.rippling.com/climatepower/jobs/37694325-43b8-4284-87c0-9cce1e582f6f) | US |
 | **ClinChoice** | 4 | [Principal Statistical Programmer/​Analyst Consultant-Oncology](https://job-boards.eu.greenhouse.io/clinchoice/jobs/5083357101) | US |
-| **Clipboard Health** | 4 | [Benefits Adminis­trator](https://jobs.ashbyhq.com/clipboard/45333a65-cce2-4ec5-9298-e647bc2b5d0a) | US or Canada (some time zones) |
 | **Code and Theory** | 4 | [Director, Content Strategy](https://www.codeandtheory.com/careers/8999194002?gh_jid=8999194002) | US |
 | **Code3** | 4 | [Senior Strategist, Paid Social (B2B)](https://boards.greenhouse.io/code3/jobs/8485463) | US |
 | **Colgate Palmolive** | 4 | [Professional Consultant Veterinary](https://career4.successfactors.com/career?career_job_req_id=177861&career_ns=job_listing&company=colgate&rcm_site_locale=en_GB) | Mexico |
@@ -1355,7 +1354,6 @@ The companies in this list with the most open remote jobs, each with its newest.
 | **Skydio** | 4 | [Senior Manager, Civic & Public Affairs Marketing](https://jobs.ashbyhq.com/skydio/1be57b85-ce6e-4a0c-a0c7-431f1f910765) | US |
 | **Slide** | 4 | [Spécialiste en prévente technique](https://jobs.ashbyhq.com/Slide/ea9236d4-6d24-4865-8305-88e474b649c3) | Canada |
 | **Smart Care Equipment Solutions** | 4 | [Technical Diagnostic Support Represe­ntative](https://smartcare.wd5.myworkdayjobs.com/smart_care/job/usa-remote-worker-minnesota/technical-diagnostic-support-representative_r0008203) | US |
-| **Snapscale** | 4 | [Brand Developer Specialist](https://www.comeet.com/jobs/snapscale/C9.006/brand-developer-specialist/A4.675) | India |
 | **Solen Software Group** | 4 | [Senior Business Analyst](https://solen-software-group.breezy.hr/p/9018a0085099-senior-business-analyst) | US or Canada |
 | **SonicWall** | 4 | [Customer Life Cycle Represe­ntative](https://boards.greenhouse.io/sonicwall/jobs/8371066) | US |
 | **SouthState Bank** | 4 | [SAM Commercial Resolutions Officer](https://southstatebank.wd5.myworkdayjobs.com/external/job/remote-worker/sam-commercial-resolutions-officer_r-06865) | US or Colombia |
@@ -1383,6 +1381,7 @@ The companies in this list with the most open remote jobs, each with its newest.
 | **Teleport** | 4 | [Senior Field Engineer - Federal](https://jobs.ashbyhq.com/goteleport/41be24d3-8bc3-4eb1-b7fb-556249fcf28c) | US |
 | **Tenna** | 4 | [Full Stack Software Engineer](https://jobs.lever.co/tenna/dec8e98d-b0e1-4799-b5b1-3344b2ffef3d) | US |
 | **Texas Sports Academy** | 4 | [VR Sports Game Tester](https://apply.workable.com/texas-sports-academy-main/j/EEC10DEB26) | US or Canada |
+| **The A Career** | 4 | [FDNY Caller - Follow Up Specialist](https://apply.theacareer.com/o/fdny-caller-follow-up-specialist) | El Salvador |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

@@ -4,18 +4,18 @@
 
 # Remote jobs: Software engineering
 
-**3,541 jobs**. Software engineers and developers of every kind, cloud, security, testing, architects and IT systems.
+**3,538 jobs**. Software engineers and developers of every kind, cloud, security, testing, architects and IT systems.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 3,541 jobs
+## All 3,538 jobs
 
 <table>
-<tr><td><a href="north-america.md">North America</a> <b>2,182</b></td><td><a href="europe.md">Europe</a> <b>564</b></td><td><a href="latin-america.md">Latin America</a> <b>298</b></td></tr>
-<tr><td><a href="asia-pacific.md">Asia Pacific</a> <b>242</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>51</b></td><td><a href="worldwide.md">Anywhere</a> <b>45</b></td></tr>
-<tr><td><a href="not-stated.md">Country not stated</a> <b>232</b></td></tr>
+<tr><td><a href="north-america.md">North America</a> <b>2,182</b></td><td><a href="europe.md">Europe</a> <b>563</b></td><td><a href="latin-america.md">Latin America</a> <b>298</b></td></tr>
+<tr><td><a href="asia-pacific.md">Asia Pacific</a> <b>241</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>51</b></td><td><a href="worldwide.md">Anywhere</a> <b>45</b></td></tr>
+<tr><td><a href="not-stated.md">Country not stated</a> <b>231</b></td></tr>
 </table>
 
 ## The newest
@@ -220,8 +220,8 @@
 | **Nexera** | Senior Consultant, Cloud & DevOps Architect | US | $100K to $175K | [![Apply][apply]](https://jobs.gusto.com/postings/nexera-senior-consultant-cloud-devops-architect-86a7fcb5-b8e7-4a2c-a531-240cd3e64ca0) [![Auto apply][auto]](https://openjobs.sh/j/2e2d4f30-1160-4fb1-b788-9a5c85c3efac?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Tarlogic** | Junior Cyberse­curity Consultant<br><sub>2+ years</sub> | Spain<br><sub>listed in Madrid</sub> | €24K to €33K | [![Apply][apply]](https://jobs.tarlogic.com/jobs/8952528-junior-cybersecurity-consultant) | 3d |
 | **Allegheny Health Network** | Senior Information Security Engineer - Secure SDLC<br><sub>7+ years · up to 25% travel</sub> | US | $103K to $168K | [![Apply][apply]](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/pa-working-at-home---pennsylvania/senior-information-security-engineer---secure-sdlc_j291251-1) [![Auto apply][auto]](https://openjobs.sh/j/8ddfbabc-cc43-428e-af8d-510c24d23df0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
-| **Sprout Social, Inc.** | Staff Software Engineer, Platform (Scala)<br><sub>7+ years</sub> | Poland | PLN 30K to PLN 37K a month | [![Apply][apply]](https://sproutsocial.com/careers/open-positions/8456379?gh_jid=8456379) [![Auto apply][auto]](https://openjobs.sh/j/7974b51a-ad0e-4092-88d7-8941bafc3df4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **SuperPlay** | Middle QA Manual Engineer | Poland |  | [![Apply][apply]](https://www.comeet.com/jobs/superplay/28.003/middle-qa-manual-engineer/69.771) [![Auto apply][auto]](https://openjobs.sh/j/bc83fb06-061a-4bca-84ee-61eb0fb81759?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
+| **Licitar Digital** | Tech Lead | Not stated |  | [![Apply][apply]](https://licitar-digital.factorialhr.com.br/job_posting/tech-lead-336149) [![Auto apply][auto]](https://openjobs.sh/j/149333f1-d35a-4ab3-9b78-968d97e806f0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

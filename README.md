@@ -2,11 +2,11 @@
 
 <p align="center"><a href="https://github.com/tsenta/Remote-Jobs"><img src=".github/assets/banner.svg" alt="Remote Jobs" width="100%"></a></p>
 
-<p align="center"><b>22,867</b> open jobs &nbsp;·&nbsp; <b>91</b> new today &nbsp;·&nbsp; <b>8,440</b> companies<br>Every job links to the company's own career page. ⭐ <b>Star this repo</b> to find it again.</p>
+<p align="center"><b>22,843</b> open jobs &nbsp;·&nbsp; <b>91</b> new today &nbsp;·&nbsp; <b>8,431</b> companies<br>Every job links to the company's own career page. ⭐ <b>Star this repo</b> to find it again.</p>
 
 <table align="center">
 <tr><td width="260" align="center"><b><a href="regions/README.md">Browse by region</a></b><br><sub>94 countries</sub></td><td width="260" align="center"><b><a href="categories/README.md">Browse by category</a></b><br><sub>16 kinds of work</sub></td><td width="260" align="center"><b><a href="collections/README.md">Collections</a></b><br><sub>Entry level, contract and more</sub></td></tr>
-<tr><td width="260" align="center"><b><a href="collections/new-today/README.md">New today</a></b><br><sub>91 jobs</sub></td><td width="260" align="center"><b><a href="regions/worldwide/README.md">Work from anywhere</a></b><br><sub>284 jobs</sub></td><td width="260" align="center"><b><a href="collections/pays-100k-or-more/README.md">Pays $100K or more</a></b><br><sub>5,693 jobs</sub></td></tr>
+<tr><td width="260" align="center"><b><a href="collections/new-today/README.md">New today</a></b><br><sub>91 jobs</sub></td><td width="260" align="center"><b><a href="regions/worldwide/README.md">Work from anywhere</a></b><br><sub>283 jobs</sub></td><td width="260" align="center"><b><a href="collections/pays-100k-or-more/README.md">Pays $100K or more</a></b><br><sub>5,692 jobs</sub></td></tr>
 </table>
 
 <p align="center"><a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src=".github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="46"></a><br><sub><b>Apply</b> opens the company's own page. <b>Auto apply</b> has Tsenta fill in the form and send it for you. Your first 25 are free, no card needed.</sub></p>
@@ -18,21 +18,21 @@ From every field and every part of the world. [See all 91 new jobs](collections/
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
 | **ZorroRX** | Clinical Operations Lead (Copy) | US |  | [![Apply][apply]](https://jobs.gem.com/zorrorx/am9icG9zdDq7USWLGQON97MOc1-6da_O) [![Auto apply][auto]](https://openjobs.sh/j/a4bf7c16-c81a-41ae-a25f-cb4eb08aa724?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
-| **Thermo Fisher Scientific** | Senior Scientist-QC<br><sub>5+ years</sub> | US (Virginia) | $70K to $72K | [![Apply][apply]](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-virginia-usa/senior-scientist-qc_r-01379421) [![Auto apply][auto]](https://openjobs.sh/j/66feb8d3-5b83-4913-b5f3-6463426155ea?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **DYOPATH** | Cyberse­curity Analyst (Mexico)<br><sub>5+ years</sub> | Mexico | MXN 35K a month | [![Apply][apply]](https://boards.greenhouse.io/dyopath/jobs/4739153006) [![Auto apply][auto]](https://openjobs.sh/j/32a010f6-a328-4699-b006-a89bdadc2b23?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Social News Desk** | Account Executive, CivAll<br><sub>3+ years</sub> | US | $70K to $95K | [![Apply][apply]](https://jobs.ashbyhq.com/snd/c74fef8e-4001-4dbc-8371-e9306ff52de7) [![Auto apply][auto]](https://openjobs.sh/j/afbc4aca-5ab4-46a9-b41e-30a2ce4f0634?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Yell Ltd** | Client Success Manager \| £27,500 Basic + Up to £7,500 Annual Bonus | UK | £28K | [![Apply][apply]](https://jobs.smartrecruiters.com/YellLtd/744000169534329) [![Auto apply][auto]](https://openjobs.sh/j/91215ba5-166a-40c6-8802-f187ce8c4fd7?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Mercy Corps** | Deputy Director, Corporate Partnerships - US | US | $77K to $91K | [![Apply][apply]](https://jobs.jobvite.com/mercycorps/job/oh7hBfw0) [![Auto apply][auto]](https://openjobs.sh/j/815f8d8a-bee4-4db7-82bb-c2dab3202cf8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **HSP Group** | Sales Operations Specialist<br><sub>2+ years</sub> | India |  | [![Apply][apply]](https://boards.greenhouse.io/hspgroup/jobs/5522172008) [![Auto apply][auto]](https://openjobs.sh/j/c753796a-a513-45bd-87cb-ad984d10eff0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
-| **Guidewire Software** | Technical Program Manager<br><sub>5+ years</sub> | Ireland |  | [![Apply][apply]](https://guidewire.wd5.myworkdayjobs.com/external/job/ireland---remote/technical-program-manager_jr_15565) [![Auto apply][auto]](https://openjobs.sh/j/e2769120-104a-4d6a-98d7-9b441c29fad1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Silverback Strategies** | SEO Manager<br><sub>3+ years</sub> | US | $75K to $90K | [![Apply][apply]](https://jobs.lever.co/silverbackstrategies/265215f1-6f7e-44b5-9d85-ca3ef080e533) [![Auto apply][auto]](https://openjobs.sh/j/6adf4e01-f5e3-4285-acd0-1a35f7e492c1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
+| **PAREXEL** | Principal Regulatory Affairs Consultant - Home based | Croatia, Czechia, Hungary and 3 more |  | [![Apply][apply]](https://wd1.myworkdaysite.com/recruiting/parexel/parexel_external_careers/job/poland-remote/principal-regulatory-affairs-consultant---home-based_r0000048735) [![Auto apply][auto]](https://openjobs.sh/j/9ae1b773-56db-4bfc-b970-cc9adab5f0ff?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
+| **Lumin Digital** | Product Manager, Developer Tools<br><sub>5+ years</sub> | US | $157K to $177K | [![Apply][apply]](https://jobs.ashbyhq.com/lumin-digital/bb8fac5c-3b3f-4cb8-b0fe-3c889090e9d7) [![Auto apply][auto]](https://openjobs.sh/j/03d3ee4e-466a-4f88-a52d-49bd557b94eb?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **TechInsights** | Compliance Specialist (US Export Controls and Sanctions Compliance) - Remote Canada<br><sub>3+ years</sub> | Canada | C$105K to C$115K | [![Apply][apply]](https://techinsights.applytojob.com/apply/uKiCap4Orf/Compliance-Specialist-US-Export-Controls-And-Sanctions-Compliance-Remote-Canada) [![Auto apply][auto]](https://openjobs.sh/j/482c5c9a-81fc-4dfe-8897-7d554ef94d9a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 
 [See all 91 new jobs](collections/new-today/README.md)
 
 ## Work from anywhere
 
-Open to people in any country. [See all 284 jobs](regions/worldwide/README.md)
+Open to people in any country. [See all 283 jobs](regions/worldwide/README.md)
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
@@ -47,9 +47,9 @@ Open to people in any country. [See all 284 jobs](regions/worldwide/README.md)
 | **Peratera** | PHP Developer<br><sub>5+ years</sub> | Anywhere |  | [![Apply][apply]](https://peratera.jobs.personio.de/job/2928395) [![Auto apply][auto]](https://openjobs.sh/j/cbc23c00-f632-49f5-a85a-96a7864d56e4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 23d |
 | **SweetSpot Heating and Cooling** | Senior Direct Response Video Editor | Anywhere | $3,000 to $5,000 a month | [![Apply][apply]](https://jobs.ashbyhq.com/sweetspot/f4fe97dd-72c1-45d7-921f-3572e6aa26fe) [![Auto apply][auto]](https://openjobs.sh/j/15e7a042-e68c-4155-b60a-d81c0f8ad5b1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
 
-[See all 284 jobs](regions/worldwide/README.md)
+[See all 283 jobs](regions/worldwide/README.md)
 
-**22,847 more jobs:** [by region](regions/README.md) · [by category](categories/README.md) · [collections](collections/README.md)
+**22,823 more jobs:** [by region](regions/README.md) · [by category](categories/README.md) · [collections](collections/README.md)
 
 [apply]: .github/assets/apply.svg
 [auto]: .github/assets/auto-apply.svg

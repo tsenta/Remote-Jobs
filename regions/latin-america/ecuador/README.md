@@ -4,7 +4,7 @@
 
 # 🇪🇨 Remote jobs in Ecuador
 
-**33 jobs** open to people in Ecuador. Jobs open to all of Latin America are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**34 jobs** open to people in Ecuador. Jobs open to all of Latin America are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -12,6 +12,7 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
+| **Support­YourApp** | (English C2/native) Customer Support Specialist, Fraud & Disputes (remotely) | Ecuador, Argentina, Colombia and 3 more<br><sub>listed in Bogotá</sub> |  | [![Apply][apply]](https://apply.workable.com/j/DFDDF5533C) [![Auto apply][auto]](https://openjobs.sh/j/7260b8ba-4591-480f-b059-729e423d23cc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Ataraxis** | Medical Billing and Insurance Verification Specialist (Fully Remote, Long-Term) | Ecuador |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/6389R48R) [![Auto apply][auto]](https://openjobs.sh/j/2eb53e0b-b870-4cbd-97e4-9fd17d140877?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Ataraxis** | Talent Sourcer<br><sub>1+ years</sub> | Ecuador |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/3W74399W) [![Auto apply][auto]](https://openjobs.sh/j/96beb0f3-058a-4fb1-8b2f-0205ab2023f3?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Ataraxis** | Bilingual Medical Receptionist (Spanish-English, Fully Remote, Long-Term) | Ecuador |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/V67V4X8R) [![Auto apply][auto]](https://openjobs.sh/j/9e77d9c7-0a43-407e-8a68-bc612207e3d9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
@@ -40,7 +41,7 @@
 | **Wolfram Research** | Software Quality Assurance Engineer (Independent Contractor)<br><sub>Contract</sub> | Ecuador, Argentina, Chile and 3 more |  | [![Apply][apply]](https://wolframresearch.hire.trakstar.com/jobs/fk0z47e) [![Auto apply][auto]](https://openjobs.sh/j/38147dcf-458f-45d1-aebd-a3c1872033e6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Empirical Corporation** | BH - Senior .NET/Blazor Engineer | Latin America |  | [![Apply][apply]](https://jobs.ashbyhq.com/empirical/e796d451-5a9a-42bf-bdf2-3cafc4a76e35) [![Auto apply][auto]](https://openjobs.sh/j/5600af7a-1faa-44ff-a2dd-f7bf96833117?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Power Digital** | Senior Media Manager, (Healthcare)<br><sub>4+ years</sub> | Ecuador, Argentina, Brazil and 6 more |  | [![Apply][apply]](https://boards.greenhouse.io/powerdigitalmarketing/jobs/5322084007) [![Auto apply][auto]](https://openjobs.sh/j/89a12fec-8acf-4881-927a-1d04233cbebe?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 23d |
-| **Teach For All** | Director, Projects & Programmes - Technology & Innovation<br><sub>6+ years</sub> | Ecuador, Canada, India and 28 more |  | [![Apply][apply]](https://teachforall.org/jobs?gh_jid=8229512003) [![Auto apply][auto]](https://openjobs.sh/j/79b5709d-50d3-4075-9ff3-547193dcfbac?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 23d |
+| **Teach For All** | Director, Projects & Programmes - Technology & Innovation<br><sub>6+ years</sub> | Ecuador, Canada, India and 28 more |  | [![Apply][apply]](https://teachforall.org/jobs?gh_jid=8229512003) [![Auto apply][auto]](https://openjobs.sh/j/79b5709d-50d3-4075-9ff3-547193dcfbac?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
 | **Crystalia Glass LLC** | Sales Executive (US Market)<br><sub>2+ years · Contract</sub> | Ecuador, Armenia, Greece and 3 more |  | [![Apply][apply]](https://apply.workable.com/j/D9E2993152) [![Auto apply][auto]](https://openjobs.sh/j/9698cb6d-d571-4ddb-a4f5-d7eca2391009?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
 | **Oxford Economics** | Junior Analyst, LATAM Healthcare Strategic Insights | Ecuador, Argentina, Bolivia and 1 more |  | [![Apply][apply]](https://oxfordeconomics.pinpointhq.com/en/postings/af079626-7711-4f6e-869e-6d2aa98321fa) [![Auto apply][auto]](https://openjobs.sh/j/e2dc4009-d6af-465d-86fc-16c462b0d1cc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Karta** | Compliance Associate<br><sub>2+ years</sub> | Latin America |  | [![Apply][apply]](https://jobs.ashbyhq.com/karta/af37d5d7-dcc2-4e3e-b232-7173565aa8aa) [![Auto apply][auto]](https://openjobs.sh/j/547c0fd0-020d-4525-b17c-85f2b93a8092?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |

@@ -4,19 +4,19 @@
 
 # 🇺🇸 Remote jobs in the United States
 
-**15,087 jobs** open to people in the United States. Jobs open to all of North America are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**15,084 jobs** open to people in the United States. Jobs open to all of North America are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 15,087 jobs
+## All 15,084 jobs
 
 <table>
-<tr><td><a href="sales.md">Sales</a> <b>2,511</b></td><td><a href="software-engineering.md">Software engineering</a> <b>2,073</b></td><td><a href="healthcare.md">Healthcare</a> <b>1,864</b></td></tr>
-<tr><td><a href="operations-and-admin.md">Operations and admin</a> <b>1,493</b></td><td><a href="marketing.md">Marketing</a> <b>1,054</b></td><td><a href="finance-and-accounting.md">Finance and accounting</a> <b>1,052</b></td></tr>
+<tr><td><a href="sales.md">Sales</a> <b>2,511</b></td><td><a href="software-engineering.md">Software engineering</a> <b>2,073</b></td><td><a href="healthcare.md">Healthcare</a> <b>1,863</b></td></tr>
+<tr><td><a href="operations-and-admin.md">Operations and admin</a> <b>1,493</b></td><td><a href="marketing.md">Marketing</a> <b>1,053</b></td><td><a href="finance-and-accounting.md">Finance and accounting</a> <b>1,052</b></td></tr>
 <tr><td><a href="legal-and-compliance.md">Legal and compliance</a> <b>594</b></td><td><a href="customer-support.md">Customer support</a> <b>518</b></td><td><a href="product-and-design.md">Product and design</a> <b>501</b></td></tr>
-<tr><td><a href="hr-and-recruiting.md">HR and recruiting</a> <b>399</b></td><td><a href="project-management.md">Project management</a> <b>379</b></td><td><a href="data-and-analytics.md">Data and analytics</a> <b>319</b></td></tr>
+<tr><td><a href="hr-and-recruiting.md">HR and recruiting</a> <b>399</b></td><td><a href="project-management.md">Project management</a> <b>378</b></td><td><a href="data-and-analytics.md">Data and analytics</a> <b>319</b></td></tr>
 <tr><td><a href="ai-and-data-science.md">AI and data science</a> <b>304</b></td><td><a href="teaching-and-training.md">Teaching and training</a> <b>213</b></td><td><a href="chips-and-hardware.md">Chips and hardware</a> <b>37</b></td></tr>
 <tr><td><a href="more-fields.md">More fields</a> <b>1,635</b></td><td><a href="internships.md">Internships</a> <b>141</b></td></tr>
 </table>
