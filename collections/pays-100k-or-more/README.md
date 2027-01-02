@@ -4,21 +4,21 @@
 
 # Pays $100K or more
 
-**5,681 jobs**. Even the low end of the pay in the posting is $100,000 a year or more. Other currencies are turned into dollars.
+**5,672 jobs**. Even the low end of the pay in the posting is $100,000 a year or more. Other currencies are turned into dollars.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 5,681 jobs
+## All 5,672 jobs
 
 <table>
-<tr><td><a href="software-engineering.md">Software engineering</a> <b>1,100</b></td><td><a href="sales.md">Sales</a> <b>830</b></td><td><a href="healthcare.md">Healthcare</a> <b>455</b></td></tr>
-<tr><td><a href="marketing.md">Marketing</a> <b>451</b></td><td><a href="operations-and-admin.md">Operations and admin</a> <b>428</b></td><td><a href="product-and-design.md">Product and design</a> <b>344</b></td></tr>
+<tr><td><a href="software-engineering.md">Software engineering</a> <b>1,098</b></td><td><a href="sales.md">Sales</a> <b>828</b></td><td><a href="healthcare.md">Healthcare</a> <b>454</b></td></tr>
+<tr><td><a href="marketing.md">Marketing</a> <b>449</b></td><td><a href="operations-and-admin.md">Operations and admin</a> <b>428</b></td><td><a href="product-and-design.md">Product and design</a> <b>344</b></td></tr>
 <tr><td><a href="finance-and-accounting.md">Finance and accounting</a> <b>320</b></td><td><a href="legal-and-compliance.md">Legal and compliance</a> <b>271</b></td><td><a href="ai-and-data-science.md">AI and data science</a> <b>207</b></td></tr>
-<tr><td><a href="data-and-analytics.md">Data and analytics</a> <b>172</b></td><td><a href="project-management.md">Project management</a> <b>150</b></td><td><a href="hr-and-recruiting.md">HR and recruiting</a> <b>140</b></td></tr>
+<tr><td><a href="data-and-analytics.md">Data and analytics</a> <b>172</b></td><td><a href="project-management.md">Project management</a> <b>149</b></td><td><a href="hr-and-recruiting.md">HR and recruiting</a> <b>140</b></td></tr>
 <tr><td><a href="customer-support.md">Customer support</a> <b>96</b></td><td><a href="teaching-and-training.md">Teaching and training</a> <b>35</b></td><td><a href="chips-and-hardware.md">Chips and hardware</a> <b>28</b></td></tr>
-<tr><td><a href="more-fields.md">More fields</a> <b>651</b></td><td><a href="internships.md">Internships</a> <b>3</b></td></tr>
+<tr><td><a href="more-fields.md">More fields</a> <b>650</b></td><td><a href="internships.md">Internships</a> <b>3</b></td></tr>
 </table>
 
 ## The newest
@@ -93,7 +93,6 @@
 | **ManTech** | U.S Air Force Business Development<br><sub>10+ years · up to 30% travel</sub> | US | $140K to $251K | [![Apply][apply]](https://careers.mantech.com/en_US/careers/JobDetail/U-S-Air-Force-Business-Development/67755) [![Auto apply][auto]](https://openjobs.sh/j/607190d9-808b-464e-be4d-77cb84c738d8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Empower Brands** | Director of Franchise Development<br><sub>3+ years</sub> | US | $100K | [![Apply][apply]](https://boards.greenhouse.io/empowerbrands/jobs/5522157008) [![Auto apply][auto]](https://openjobs.sh/j/7a9cac85-1c4d-4314-95c0-69119660c6a9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **DuckDuckGo** | Controller, Techncial Accounting<br><sub>8+ years</sub> | US | $215K | [![Apply][apply]](https://jobs.ashbyhq.com/duck-duck-go/290c31dd-5397-45dc-a67d-6fc96f0f2ed7) [![Auto apply][auto]](https://openjobs.sh/j/18ff5956-6c6b-4a4d-bf28-76438690075c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
-| **Neo4j** | Engagement Manager, Professional Services' US (East)<br><sub>5+ years</sub> | US (some states) | $120K to $165K | [![Apply][apply]](https://boards.greenhouse.io/neo4j/jobs/4739249006?gh_jid=4739249006) [![Auto apply][auto]](https://openjobs.sh/j/965a6eb4-74a1-4a06-8600-88458ef0c96b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Clark Hill** | Insurance & Reinsurance Attorney<br><sub>7+ years</sub> | Not stated | $185K to $210K | [![Apply][apply]](https://clarkhillselfapply.viglobalcloud.com/viRecruitSelfApply/RecDefault.aspx?FilterJobCategoryID=1&FilterJobID=1082) | 1d |
 | **General Dynamics Information Technology** | EHRM Clinical Change Management SME<br><sub>8+ years · up to 25% travel</sub> | US | $128K to $173K | [![Apply][apply]](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/ehrm-clinical-change-management-sme_rq234183) [![Auto apply][auto]](https://openjobs.sh/j/b95c3d31-4870-4ecb-9997-ea36216a64ac?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Nvidia** | Senior Technical Marketing Engineer, Quantum Computing<br><sub>5+ years</sub> | US (California) | $139K to $312K | [![Apply][apply]](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-remote/senior-technical-marketing-engineer--quantum-computing_jr2032634) [![Auto apply][auto]](https://openjobs.sh/j/f37fec30-f4d3-4943-8eaa-388492799fda?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
@@ -108,6 +107,7 @@
 | **Clark Hill** | Cyberse­curity Associate - United States<br><sub>2+ years</sub> | US | $175K to $185K | [![Apply][apply]](https://clarkhillselfapply.viglobalcloud.com/viRecruitSelfApply/RecDefault.aspx?FilterJobCategoryID=1&FilterJobID=1069) | 1d |
 | **Klinedinst PC** | Complex Litigation Attorney (26-009)<br><sub>5+ years</sub> | US | $165K to $190K | [![Apply][apply]](https://klinedinstpc.applytojob.com/apply/J2WO8ff96n/Complex-Litigation-Attorney-26009) [![Auto apply][auto]](https://openjobs.sh/j/21bbfcc5-3df4-4bec-8636-c9314643374d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Talkiatry** | Remote Psychiatric Nurse Practitioner (PMHNP) - California<br><sub>3+ years</sub> | US (California)<br><sub>listed in San Francisco, CA</sub> | $180K to $215K | [![Apply][apply]](https://jobs.ashbyhq.com/talkiatry/d16066fe-20d6-47d0-9378-ee561c517b35) [![Auto apply][auto]](https://openjobs.sh/j/0350148b-6202-4fed-b2b0-7f093d151e70?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
+| **Neo4j** | Engagement Manager, Professional Services' US (East)<br><sub>5+ years</sub> | US (some states) | $120K to $165K | [![Apply][apply]](https://boards.greenhouse.io/neo4j/jobs/4739249006?gh_jid=4739249006) [![Auto apply][auto]](https://openjobs.sh/j/965a6eb4-74a1-4a06-8600-88458ef0c96b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Trace3** | Federal Account Executive - FedCiv<br><sub>7+ years</sub> | US | $110K to $130K | [![Apply][apply]](https://boards.greenhouse.io/trace3/jobs/8522984?gh_jid=8522984) [![Auto apply][auto]](https://openjobs.sh/j/ebaab793-3903-4e1b-a2d2-f99ac1c162aa?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Hiver** | Onboarding & Impleme­ntation Specialist<br><sub>4+ years</sub> | US | $120K to $140K | [![Apply][apply]](https://hiverhq.pinpointhq.com/en/postings/896a989e-4fe4-4d91-8866-ff9c48c33842) [![Auto apply][auto]](https://openjobs.sh/j/a911690e-5a30-4200-93cd-2d27e62b11a1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Cisco** | User Experience Researcher<br><sub>1+ years</sub> | US<br><sub>listed in Houston, TX and 6 more</sub> | $133K to $185K | [![Apply][apply]](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/rtp-north-carolina-us/user-experience-researcher_2033270-1) [![Auto apply][auto]](https://openjobs.sh/j/d1b39e39-11b9-4a2c-8680-9a1ae42a894e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |

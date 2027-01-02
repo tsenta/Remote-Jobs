@@ -4,7 +4,7 @@
 
 # 🇯🇵 Remote jobs in Japan
 
-**51 jobs** open to people in Japan. Jobs open to all of Asia Pacific are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**50 jobs** open to people in Japan. Jobs open to all of Asia Pacific are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -62,7 +62,6 @@
 | **Cresta** | Sales Development Represe­ntative, Japan | Japan |  | [![Apply][apply]](https://boards.greenhouse.io/cresta/jobs/5500803008) [![Auto apply][auto]](https://openjobs.sh/j/e450714a-b0e9-422c-9b02-92edf5896113?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Cloudlinux** | Sales Engineer (Remote, APAC)<br><sub>3+ years</sub> | Asia Pacific |  | [![Apply][apply]](https://apply.workable.com/j/9D4ED26691) [![Auto apply][auto]](https://openjobs.sh/j/fdfb2e0e-0920-466b-afcd-bf103a68e3d7?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **TuxCare** | Sales Engineer (Remote, APAC)<br><sub>3+ years</sub> | Asia Pacific |  | [![Apply][apply]](https://apply.workable.com/j/593AE8B964) [![Auto apply][auto]](https://openjobs.sh/j/e5ea80f5-574e-414c-b2f5-c18e3ad608f8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Sysdig** | Senior Sales Engineer<br><sub>5+ years</sub> | Japan |  | [![Apply][apply]](https://jobs.lever.co/sysdig/607d1a36-e3cb-4da9-bde6-b63f9b56fad4) [![Auto apply][auto]](https://openjobs.sh/j/60996126-2825-4074-a13e-5d3f7d644f87?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

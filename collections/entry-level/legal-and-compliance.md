@@ -4,7 +4,7 @@
 
 # Entry level and internships: Legal and compliance
 
-**62 jobs**, the newest first.
+**61 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -67,7 +67,6 @@
 | **Segal McCambridge Singer & Mahoney** | Associate Attorney - Silica Defense - CA<br><sub>1+ years</sub> | US (California) | $115K to $175K | [![Apply][apply]](https://segal-mccambridge.breezy.hr/p/c9f2144ee685-associate-attorney-silica-defense-ca) [![Auto apply][auto]](https://openjobs.sh/j/6b73a0e6-045c-476a-b4f7-527bbc2782e9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Law Offices of Robert S. Gitmeid & Assoc. PLLC** | Associate Attorney, Arizona<br><sub>1+ years</sub> | US (Arizona) | $90K | [![Apply][apply]](https://safeguardlaw.pinpointhq.com/en/postings/6d0d9f37-6063-4f0c-8a5d-724e166094e9) [![Auto apply][auto]](https://openjobs.sh/j/e25b8b6f-fdd8-4a8c-9354-6de73c4b77e0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Safeguard Law Group** | Associate Attorney, Mississippi<br><sub>1+ years</sub> | US (Mississippi) | $90K | [![Apply][apply]](https://safeguardlaw.pinpointhq.com/en/postings/4bd1d927-f3a0-4bae-9692-e5d545213f14) [![Auto apply][auto]](https://openjobs.sh/j/13176223-8eb8-45d0-aa17-bf2eb7d12569?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Employmate** | Paralegal | South Africa | ZAR 17K to ZAR 22K a month | [![Apply][apply]](https://www.careers-page.com/employmate/job/63V6W3RR) [![Auto apply][auto]](https://openjobs.sh/j/7af50dd9-41e7-4eb1-a48d-34987ccd997e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Mullen Coughlin** | Associate Attorney<br><sub>1+ years</sub> | US<br><sub>listed in Honolulu, HI</sub> |  | [![Apply][apply]](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d072e8b0dc017358fde6ed36fe&id=8a7887a1a2397e2501a23c6e87162245) [![Auto apply][auto]](https://openjobs.sh/j/a438fbd0-55e9-4bf2-8e61-7b88609e66ef?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Law Offices of Robert S. Gitmeid & Assoc. PLLC** | Associate Attorney, Fairfax, VA<br><sub>1+ years</sub> | US (Virginia) | $105K | [![Apply][apply]](https://safeguardlaw.pinpointhq.com/en/postings/8a6ea12c-188b-41c8-80d9-4ccfc31025e4) [![Auto apply][auto]](https://openjobs.sh/j/fe65a490-7826-40c2-bebb-7add07c4a80f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Law Offices of Robert S. Gitmeid & Assoc. PLLC** | Associate Attorney, Indiana<br><sub>1+ years</sub> | US (Indiana) | $90K | [![Apply][apply]](https://safeguardlaw.pinpointhq.com/en/postings/e6ba0ca5-64c1-4af4-be0d-5238b831a851) [![Auto apply][auto]](https://openjobs.sh/j/b647d4cb-0c29-44bc-8766-0f71ca6fa19c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |

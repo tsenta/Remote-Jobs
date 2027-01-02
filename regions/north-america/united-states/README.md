@@ -4,21 +4,21 @@
 
 # 🇺🇸 Remote jobs in the United States
 
-**15,058 jobs** open to people in the United States. Jobs open to all of North America are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**15,040 jobs** open to people in the United States. Jobs open to all of North America are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 15,058 jobs
+## All 15,040 jobs
 
 <table>
-<tr><td><a href="sales.md">Sales</a> <b>2,507</b></td><td><a href="software-engineering.md">Software engineering</a> <b>2,069</b></td><td><a href="healthcare.md">Healthcare</a> <b>1,857</b></td></tr>
-<tr><td><a href="operations-and-admin.md">Operations and admin</a> <b>1,493</b></td><td><a href="marketing.md">Marketing</a> <b>1,051</b></td><td><a href="finance-and-accounting.md">Finance and accounting</a> <b>1,047</b></td></tr>
-<tr><td><a href="legal-and-compliance.md">Legal and compliance</a> <b>593</b></td><td><a href="customer-support.md">Customer support</a> <b>518</b></td><td><a href="product-and-design.md">Product and design</a> <b>501</b></td></tr>
-<tr><td><a href="hr-and-recruiting.md">HR and recruiting</a> <b>399</b></td><td><a href="project-management.md">Project management</a> <b>377</b></td><td><a href="data-and-analytics.md">Data and analytics</a> <b>319</b></td></tr>
+<tr><td><a href="sales.md">Sales</a> <b>2,503</b></td><td><a href="software-engineering.md">Software engineering</a> <b>2,067</b></td><td><a href="healthcare.md">Healthcare</a> <b>1,853</b></td></tr>
+<tr><td><a href="operations-and-admin.md">Operations and admin</a> <b>1,493</b></td><td><a href="marketing.md">Marketing</a> <b>1,048</b></td><td><a href="finance-and-accounting.md">Finance and accounting</a> <b>1,047</b></td></tr>
+<tr><td><a href="legal-and-compliance.md">Legal and compliance</a> <b>593</b></td><td><a href="customer-support.md">Customer support</a> <b>517</b></td><td><a href="product-and-design.md">Product and design</a> <b>501</b></td></tr>
+<tr><td><a href="hr-and-recruiting.md">HR and recruiting</a> <b>399</b></td><td><a href="project-management.md">Project management</a> <b>376</b></td><td><a href="data-and-analytics.md">Data and analytics</a> <b>319</b></td></tr>
 <tr><td><a href="ai-and-data-science.md">AI and data science</a> <b>303</b></td><td><a href="teaching-and-training.md">Teaching and training</a> <b>213</b></td><td><a href="chips-and-hardware.md">Chips and hardware</a> <b>37</b></td></tr>
-<tr><td><a href="more-fields.md">More fields</a> <b>1,633</b></td><td><a href="internships.md">Internships</a> <b>141</b></td></tr>
+<tr><td><a href="more-fields.md">More fields</a> <b>1,630</b></td><td><a href="internships.md">Internships</a> <b>141</b></td></tr>
 </table>
 
 ## The newest
@@ -213,7 +213,6 @@
 | **Hudson Global Scholars** | Digital Community & Engagement Specialist - Contract Consultant<br><sub>2+ years · Contract</sub> | US | $20 an hour | [![Apply][apply]](https://hudsonglobalscholars.com/careers?gh_jid=8247729003) [![Auto apply][auto]](https://openjobs.sh/j/d8aa8894-94c0-4e40-b761-f001e38fa424?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **DuckDuckGo** | Controller, Techncial Accounting<br><sub>8+ years</sub> | US | $215K | [![Apply][apply]](https://jobs.ashbyhq.com/duck-duck-go/290c31dd-5397-45dc-a67d-6fc96f0f2ed7) [![Auto apply][auto]](https://openjobs.sh/j/18ff5956-6c6b-4a4d-bf28-76438690075c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Kidde-Fenwal** | Fire Suppression Applications Specialist<br><sub>2+ years</sub> | US | $85K to $105K | [![Apply][apply]](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=927079) [![Auto apply][auto]](https://openjobs.sh/j/f63ad3b9-fc14-42c8-90c2-a44843546e3a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
-| **Neo4j** | Engagement Manager, Professional Services' US (East)<br><sub>5+ years</sub> | US (some states) | $120K to $165K | [![Apply][apply]](https://boards.greenhouse.io/neo4j/jobs/4739249006?gh_jid=4739249006) [![Auto apply][auto]](https://openjobs.sh/j/965a6eb4-74a1-4a06-8600-88458ef0c96b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Houston Methodist** | Insurance Authori­zation Specialist - Remote (Must Reside in TX)<br><sub>1+ years</sub> | US |  | [![Apply][apply]](https://houstonmethodist.wd12.myworkdayjobs.com/gti/job/hm-specialty-physician-group---central-billing-office---medical-museum-towers/insurance-authorization-specialist---remote--must-reside-in-tx-_jr-19548-2) [![Auto apply][auto]](https://openjobs.sh/j/c841e199-1ba3-440e-bfd9-8bbc3eb51969?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Volaris Group** | DevOps Engineer (AWS & SQL)<br><sub>5+ years</sub> | US |  | [![Apply][apply]](https://volarisgroup.wd3.myworkdayjobs.com/equivant/job/united-states---remote/devops-engineer--aws---sql-_r73366) [![Auto apply][auto]](https://openjobs.sh/j/86b1cddb-250d-4de1-bfea-a240e4fe1f6a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Blyss Journeys** | Remote Travel Consultant | US |  | [![Apply][apply]](https://www.careers-page.com/blyss-journeys-2/job/X97XY3WY) [![Auto apply][auto]](https://openjobs.sh/j/fa8a0ca7-59f6-46e3-874e-2f42a100b12f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
@@ -225,6 +224,7 @@
 | **The Baldwin Group** | Senior Client Executive, Commercial Risk - Insurance Advisory Solutions, SW Region<br><sub>10+ years</sub> | US<br><sub>listed in Dallas, TX</sub> |  | [![Apply][apply]](https://baldwin.wd1.myworkdayjobs.com/baldwin/job/dallas-texas-us/senior-client-executive--commercial-risk---insurance-advisory-solutions--sw-region_jr109691) [![Auto apply][auto]](https://openjobs.sh/j/b1d8959a-92e3-457b-9460-9f8e092b89b6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Cadence** | Medical Assistant - Hawaii<br><sub>5+ years</sub> | US (Hawaii) |  | [![Apply][apply]](https://boards.greenhouse.io/cadencehealth/jobs/4739529006) [![Auto apply][auto]](https://openjobs.sh/j/840f438a-6462-45c1-82b7-7173947fd8b1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Altasciences** | Lead Clinical Research Associate (Lead CRA)<br><sub>5+ years</sub> | US<br><sub>listed in Overland Park, KS</sub> |  | [![Apply][apply]](https://altasciences.wd1.myworkdayjobs.com/careers/job/overland-park-kansas/lead-clinical-research-associate--lead-cra-_r103510) [![Auto apply][auto]](https://openjobs.sh/j/b1cc7108-49ed-4d19-9426-de789c722395?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
+| **Rex** | Chief of Staff to Peter Rex, Strategic Projects<br><sub>5+ years</sub> | US |  | [![Apply][apply]](https://jobs.gem.com/rex/am9icG9zdDqNyJKzsO-3_qdMv0h4reok) [![Auto apply][auto]](https://openjobs.sh/j/0990bd6b-5d82-469f-8198-2c95e78627b4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 
