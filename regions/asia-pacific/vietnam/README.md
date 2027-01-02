@@ -4,7 +4,7 @@
 
 # 🇻🇳 Remote jobs in Vietnam
 
-**46 jobs** open to people in Vietnam. Jobs open to all of Asia Pacific are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**47 jobs** open to people in Vietnam. Jobs open to all of Asia Pacific are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -12,6 +12,7 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
+| **SCG** | Market Development Officer (Vietnamese Speaker) - Vina Kraft Paper, Hanoi<br><sub>3+ years</sub> | Vietnam<br><sub>listed in Hanoi</sub> |  | [![Apply][apply]](https://www.careers-page.com/scg-2/job/63V89W45) [![Auto apply][auto]](https://openjobs.sh/j/1bdf127e-e920-44f9-9109-37a4cbbb3c3e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **The Flex** | Digital Marketing Manager | Vietnam, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/46f083fb-2e53-4c1b-bfbc-13be11ca031d) [![Auto apply][auto]](https://openjobs.sh/j/3372561e-0ae6-4f5b-aa74-c21d0712dd62?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **The Flex** | Head of Growth | Vietnam, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/8ae0e7b2-6b8a-46e0-8db1-af5bf596af24) [![Auto apply][auto]](https://openjobs.sh/j/b50fbef0-95a3-4ec3-bcec-ab99dd43cdbc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **The Flex** | Growth Marketing Manager | Vietnam, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/6b943b88-9263-49cf-8cc2-d65091ad9f85) [![Auto apply][auto]](https://openjobs.sh/j/dad24c2a-0be4-4ad9-ac3c-b83b8e7fb297?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
@@ -52,7 +53,7 @@
 | **Elsa** | AI Security Engineering Lead<br><sub>8+ years</sub> | Vietnam, US, India and 5 more |  | [![Apply][apply]](https://elsa.teamtailor.com/jobs/8870305-ai-security-engineering-lead) [![Auto apply][auto]](https://openjobs.sh/j/3abdecdc-ea53-4329-ad53-71bc707f9716?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 21d |
 | **Binance** | KYC Analyst, Japanese Speaker (12 months contract)<br><sub>3+ years · Contract</sub> | Vietnam, Indonesia, Malaysia and 1 more |  | [![Apply][apply]](https://job-boards.eu.greenhouse.io/binance/jobs/5073090101) [![Auto apply][auto]](https://openjobs.sh/j/75d2a6dd-dbcb-47e4-9ee1-6b947ed612b6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Premier NX** | AI Agent Engineer<br><sub>2+ years</sub> | Vietnam |  | [![Apply][apply]](https://www.careers-page.com/premiernx/job/63849645) [![Auto apply][auto]](https://openjobs.sh/j/421fa7cd-a7d2-4577-9ce6-34d10e038c49?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
-| **Zoetis** | Technical Manager, Swine (Central)<br><sub>5+ years</sub> | Vietnam |  | [![Apply][apply]](https://zoetis.wd5.myworkdayjobs.com/broadbean_external/job/vn-vietnam-remote/technical-manager--swine--central-_jr00022332-1) [![Auto apply][auto]](https://openjobs.sh/j/b24d24ab-7332-497a-81ae-f1ab1646bcd9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
+| **Zoetis** | Technical Manager, Swine (Central)<br><sub>5+ years</sub> | Vietnam |  | [![Apply][apply]](https://zoetis.wd5.myworkdayjobs.com/broadbean_external/job/vn-vietnam-remote/technical-manager--swine--central-_jr00022332-1) [![Auto apply][auto]](https://openjobs.sh/j/b24d24ab-7332-497a-81ae-f1ab1646bcd9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
 | **SearchApi** | AI Loop Engineer | Vietnam, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/49bcea08-b6b0-46c4-87c2-57f896cce7dd) [![Auto apply][auto]](https://openjobs.sh/j/609cb2a7-0372-4f0a-ae8c-446aedeaaaf5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
 | **SearchApi** | AI Search Engineer | Vietnam, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/e1c8024a-30a8-4ed2-aec5-9439aaa8b1e3) [![Auto apply][auto]](https://openjobs.sh/j/7ea86851-2380-40b0-9a8a-af20294cf476?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
 | **SearchApi** | Reverse Engineer | Vietnam, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/607b1bdb-9bef-47e1-a2a1-174a205c8b35) [![Auto apply][auto]](https://openjobs.sh/j/37129819-4145-4e67-a12c-f238cfd4840c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |

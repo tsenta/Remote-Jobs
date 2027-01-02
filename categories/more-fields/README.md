@@ -4,17 +4,17 @@
 
 # Remote jobs: More fields
 
-**2,679 jobs**. IT, consulting, engineering outside software, research, writing and everything else.
+**2,673 jobs**. IT, consulting, engineering outside software, research, writing and everything else.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 2,679 jobs
+## All 2,673 jobs
 
 <table>
-<tr><td><a href="north-america.md">North America</a> <b>1,713</b></td><td><a href="europe.md">Europe</a> <b>414</b></td><td><a href="latin-america.md">Latin America</a> <b>209</b></td></tr>
-<tr><td><a href="asia-pacific.md">Asia Pacific</a> <b>188</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>50</b></td><td><a href="worldwide.md">Anywhere</a> <b>33</b></td></tr>
+<tr><td><a href="north-america.md">North America</a> <b>1,709</b></td><td><a href="europe.md">Europe</a> <b>413</b></td><td><a href="latin-america.md">Latin America</a> <b>209</b></td></tr>
+<tr><td><a href="asia-pacific.md">Asia Pacific</a> <b>187</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>50</b></td><td><a href="worldwide.md">Anywhere</a> <b>33</b></td></tr>
 <tr><td><a href="not-stated.md">Country not stated</a> <b>161</b></td></tr>
 </table>
 
@@ -125,7 +125,6 @@
 | **Sun King** | SDE3 - Quality (Enterprise Products)<br><sub>6+ years</sub> | India |  | [![Apply][apply]](https://sunking.pinpointhq.com/en/postings/bc25c6df-54f9-4120-9075-a7bc24d5a78e) [![Auto apply][auto]](https://openjobs.sh/j/416bcfa3-943b-4237-bf31-fdb2462affe1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **TOPPAN Packaging** | Artworker (Japanese Speaking) | Singapore |  | [![Apply][apply]](https://toppan.wd108.myworkdayjobs.com/toppan-packaging/job/sgp---singapore-trident---k138/artworker--japanese-speaking-_jr-201207) [![Auto apply][auto]](https://openjobs.sh/j/59603f4c-c9f0-4204-917a-644c162bff29?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Sun Pharmac­eutical Industries Ltd** | Data Coordinator<br><sub>5+ years</sub> | India |  | [![Apply][apply]](https://career44.sapsf.com/career?career_job_req_id=66357&career_ns=job_listing&company=sunpharma&rcm_site_locale=en_GB) [![Auto apply][auto]](https://openjobs.sh/j/61b76ea2-50b5-4d9a-a3dd-051dbb5bfc6a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
-| **RWS TrainAI** | Generative Audio Evaluation - Hongkong Accent English<br><sub>Contract</sub> | China or Hong Kong |  | [![Apply][apply]](https://jobs.lever.co/rws/df288a0d-0b79-43b4-92b0-015bacffbf87) [![Auto apply][auto]](https://openjobs.sh/j/63a88863-79bc-4067-bc5e-845f3eb353c0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **CSAA Insurance Group** | Senior Manager, Commercial Product Development and Innovation<br><sub>10+ years</sub> | US | $160K to $214K | [![Apply][apply]](https://aaaie.wd1.myworkdayjobs.com/csaacareers/job/arizona---home-teleworkers/senior-manager--commercial-product-development-and-innovation---remote_r8173) [![Auto apply][auto]](https://openjobs.sh/j/eff1bc75-9477-496c-aab2-3218c03c779a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **UnitedHealth Group** | Senior Healthcare Economics Consultant<br><sub>3+ years</sub> | US | $92K to $164K | [![Apply][apply]](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2404144&lang=en) [![Auto apply][auto]](https://openjobs.sh/j/59ebf938-0f1e-4bc3-ab4b-b90585112bb6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **DEPT** | Associate Director, Art Direction (ABM) - US Remote<br><sub>5+ years</sub> | US | $123K to $150K | [![Apply][apply]](https://boards.greenhouse.io/dept/jobs/8522285) [![Auto apply][auto]](https://openjobs.sh/j/1562b186-1cb9-4ccd-a0f1-750c967041fe?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
@@ -178,6 +177,7 @@
 | **GFT** | Transmission Line Engineer<br><sub>4+ years</sub> | US<br><sub>listed in Monroeville, PA and 5 more</sub> | $90K to $125K | [![Apply][apply]](https://gftinc.wd5.myworkdayjobs.com/gft_careers/job/monroeville-pa/transmission-line-engineer_jr-292) [![Auto apply][auto]](https://openjobs.sh/j/b76a4476-4f09-488f-9ced-12b5ec25bea2?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **The Whiteam** | Analista Programador/​a Senior - Remoto (España) - Sector Bancario<br><sub>5+ years</sub> | Spain | €28K to €30K | [![Apply][apply]](https://careers.twtspain.com/jobs/8950406-analista-programador-a-senior-remoto-espana-sector-bancario) | 3d |
 | **Censeo Consulting Group** | Contract Specialist - Federal Contracting | Not stated | $85K to $130K | [![Apply][apply]](https://censeo.applytojob.com/apply/UehbKJYWeA/Contract-Specialist-Federal-Contracting) [![Auto apply][auto]](https://openjobs.sh/j/bfe47eec-647e-4635-9c17-9aff54114393?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
+| **RWS TrainAI** | Generative Audio Evaluation - Hongkong Accent English<br><sub>Contract</sub> | China or Hong Kong |  | [![Apply][apply]](https://jobs.lever.co/rws/df288a0d-0b79-43b4-92b0-015bacffbf87) [![Auto apply][auto]](https://openjobs.sh/j/63a88863-79bc-4067-bc5e-845f3eb353c0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Travel Incorporated** | Travel Consultant - Senior<br><sub>3+ years</sub> | US (some states)<br><sub>listed in Duluth, GA</sub> |  | [![Apply][apply]](https://jobs.dayforcehcm.com/en-US/travelinc/CANDIDATEPORTAL/jobs/2511) [![Auto apply][auto]](https://openjobs.sh/j/b0a31111-8994-4456-acd7-d43413fec8b5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **CrowdStrike** | Analyst I, Falcon Complete (Remote, GBR) | UK |  | [![Apply][apply]](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/united-kingdom---remote/analyst-i--falcon-complete--remote--gbr-_r31442) [![Auto apply][auto]](https://openjobs.sh/j/da078747-402e-47c6-865e-31ca0551d849?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **IdeaTek** | Internet Support Specialist - Bilingual<br><sub>2+ years</sub> | US<br><sub>listed in Wichita, KS</sub> |  | [![Apply][apply]](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761742) [![Auto apply][auto]](https://openjobs.sh/j/63b8197c-1715-4092-8142-f78437442706?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |

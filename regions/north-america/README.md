@@ -4,10 +4,10 @@
 
 # Remote jobs in North America
 
-**15,909 jobs** open to people in North America. Pick your country. The table has the jobs open to more than one country, and those in a country with too few for a folder.
+**15,897 jobs** open to people in North America. Pick your country. The table has the jobs open to more than one country, and those in a country with too few for a folder.
 
 <table>
-<tr><td>🇺🇸 <a href="united-states/README.md">United States</a> <b>15,157</b></td><td>🇨🇦 <a href="canada/README.md">Canada</a> <b>1,179</b></td></tr>
+<tr><td>🇺🇸 <a href="united-states/README.md">United States</a> <b>15,145</b></td><td>🇨🇦 <a href="canada/README.md">Canada</a> <b>1,179</b></td></tr>
 </table>
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
@@ -18,6 +18,7 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
+| **The Lighthouse** | Business Development - Global Sales - Self-Employed<br><sub>7+ years</sub> | US, Canada, UK and 1 more<br><sub>listed in Auckland</sub> |  | [![Apply][apply]](https://apply.workable.com/j/40B5D7F98E) [![Auto apply][auto]](https://openjobs.sh/j/8da18d58-73bf-4cbf-8adc-5e04dc902080?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Jerry.ai** | People Operations Generalist<br><sub>2+ years</sub> | US or Canada (some states)<br><sub>listed in Palo Alto, CA</sub> | $80K to $100K | [![Apply][apply]](https://jobs.ashbyhq.com/Jerry.ai/db92f025-b707-42ce-bbe3-9884bf49521f) [![Auto apply][auto]](https://openjobs.sh/j/6f82b877-4109-4d6d-9286-d9993baa2abf?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Alpaca** | Account Executive - US<br><sub>5+ years</sub> | Americas |  | [![Apply][apply]](https://boards.greenhouse.io/alpaca/jobs/6294566004) [![Auto apply][auto]](https://openjobs.sh/j/8e5db06c-d8a5-46d5-9782-58c69bfe5aea?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **The Flex** | Digital Marketing Manager | US, Canada, UK and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/46f083fb-2e53-4c1b-bfbc-13be11ca031d) [![Auto apply][auto]](https://openjobs.sh/j/3372561e-0ae6-4f5b-aa74-c21d0712dd62?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
@@ -456,7 +457,6 @@
 | **FlavorCloud** | Partner Solutions Engineer<br><sub>5+ years</sub> | US or Canada |  | [![Apply][apply]](https://recruiting.paylocity.com/recruiting/jobs/Details/4707274/7a68cc97-c4c3-49ad-9b36-b48cf102066e) [![Auto apply][auto]](https://openjobs.sh/j/922e9463-ecd8-493d-9f35-d03301da5325?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Circit** | Account Executive<br><sub>5+ years · up to 30% travel</sub> | US or Canada |  | [![Apply][apply]](https://apply.workable.com/j/A1E77142D2) [![Auto apply][auto]](https://openjobs.sh/j/2ac02e8a-647e-42f1-8d56-bde37175854e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Quanticate** | Contract Principal/​Expert Medical Writer<br><sub>10+ years · Contract</sub> | North America or Europe |  | [![Apply][apply]](https://apply.workable.com/quanticate/j/C8D3E72C99) [![Auto apply][auto]](https://openjobs.sh/j/1b56676e-c66f-4abd-a2db-4eb12a47c8a0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Reacher** | Product Designer<br><sub>3+ years</sub> | US or Canada<br><sub>listed in Los Angeles, CA</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6) [![Auto apply][auto]](https://openjobs.sh/j/05e2e21d-434a-4ed1-85de-9a16f5815b5d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Opswat** | Director of Marketing - Storage Security<br><sub>8+ years</sub> | Americas |  | [![Apply][apply]](https://www.opswat.com/jobs/4760421005?gh_jid=4760421005) [![Auto apply][auto]](https://openjobs.sh/j/6a7b6d84-9c77-47f9-a1cc-bf214f95fc3e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)

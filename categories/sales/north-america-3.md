@@ -4,7 +4,7 @@
 
 # Remote jobs: Sales: North America
 
-**2,613 jobs**, the newest first. Page 3 of 3.
+**2,614 jobs**, the newest first. Page 3 of 3.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -14,6 +14,7 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
+| **Spieldenner Group** | Sales | US<br><sub>listed in Tyler, TX and 1 more</sub> |  | [![Apply][apply]](https://spieldennerfinancialgroup.applytojob.com/apply/i6qtZFA0FR/Sales-Remote) [![Auto apply][auto]](https://openjobs.sh/j/85150e3d-5cb7-46aa-b4cf-7a089fa48d28?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
 | **Fleetworthy** | Account Manager, Mid Market<br><sub>3+ years</sub> | US |  | [![Apply][apply]](https://boards.greenhouse.io/bestpass/jobs/4732861006) [![Auto apply][auto]](https://openjobs.sh/j/25e677db-ba47-4803-94d9-827f444db5e3?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
 | **TRIGO Aerospace Defense & Rail** | Director of Sales-Space Business Development<br><sub>8+ years</sub> | US | $120K to $140K | [![Apply][apply]](https://trigoadramericas.applytojob.com/apply/SGN4UY82Ja/Director-Of-SalesSpace-Business-Development) [![Auto apply][auto]](https://openjobs.sh/j/943bc89c-5c09-445b-84f9-3fd77c021b59?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
 | **Fiserv** | Account Manager-New Orleans, LA<br><sub>3+ years</sub> | US (Louisiana) |  | [![Apply][apply]](https://fiserv.wd5.myworkdayjobs.com/ext/job/remote-louisiana/account-manager-new-orleans--la_r-10408302) [![Auto apply][auto]](https://openjobs.sh/j/6b356663-4802-47f6-84a9-e50bcac61a0c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |

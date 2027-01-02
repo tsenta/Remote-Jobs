@@ -4,7 +4,7 @@
 
 # 🇪🇬 Remote jobs in Egypt
 
-**56 jobs** open to people in Egypt. Jobs open to all of Middle East and Africa are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**55 jobs** open to people in Egypt. Jobs open to all of Middle East and Africa are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -45,7 +45,6 @@
 | **Darkroom** | Team Travel Associate<br><sub>3+ years</sub> | Egypt or Brazil |  | [![Apply][apply]](https://jobs.ashbyhq.com/darkroom/1f4f8d26-3044-44ea-ad68-293d994b7963) [![Auto apply][auto]](https://openjobs.sh/j/36793187-1f43-4b4a-a51b-124343c9700c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 15d |
 | **Utopia** | MEP BIM Modeler<br><sub>3+ years</sub> | Egypt, Brazil, Mexico and 3 more |  | [![Apply][apply]](https://apply.workable.com/j/9EB7B6857B) [![Auto apply][auto]](https://openjobs.sh/j/6651944f-b782-46a7-9491-561ec1726422?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 15d |
 | **Tether** | AI Researcher (100% remote - Worldwide)<br><sub>3+ years</sub> | Egypt, UK, India and 37 more |  | [![Apply][apply]](https://tether.recruitee.com/o/ai-researcher-worldwide) [![Auto apply][auto]](https://openjobs.sh/j/e0a16bbc-5560-4858-9b3c-737d304d14a9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 15d |
-| **Globant** | Flutter Architect<br><sub>8+ years</sub> | Egypt |  | [![Apply][apply]](https://career17.sapsf.com/career?career_job_req_id=79317&career_ns=job_listing&company=globant&rcm_site_locale=en_US) [![Auto apply][auto]](https://openjobs.sh/j/d1c1f2a0-46fa-47c9-a052-961c996cb395?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 15d |
 | **AllCare.ai** | Head of Hardware Engineering<br><sub>8+ years</sub> | Egypt<br><sub>listed in Cairo</sub> |  | [![Apply][apply]](https://apply.workable.com/j/B0D8E0D26E) [![Auto apply][auto]](https://openjobs.sh/j/5030f718-c945-4f0f-b000-88a28d3a5745?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 16d |
 | **Careerflow** | Trainer - Digital Imaging Specialist - Multimo­dality<br><sub>1+ years · Temporary</sub> | Egypt, India, Argentina and 10 more |  | [![Apply][apply]](https://app.dover.com/apply/c9a9b77b-6a08-408d-a99a-251c1444c1b0/c311b4ec-149c-470f-93d0-ed1ab3fa3e7b) [![Auto apply][auto]](https://openjobs.sh/j/16fd4dc9-6d66-4ad2-9f21-2c344cc72656?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 16d |
 | **Division50** | Video Editor & Graphic Designer (AI Video, VSL & Ads) | Egypt, Jordan or Lebanon |  | [![Apply][apply]](https://apply.workable.com/j/4E59898AB2) [![Auto apply][auto]](https://openjobs.sh/j/e590855f-a5f6-4ab3-b796-a1dd99619cd2?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 16d |
