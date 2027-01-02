@@ -4,7 +4,7 @@
 
 # 🇧🇦 Remote jobs in Bosnia & Herzegovina
 
-**36 jobs** open to people in Bosnia & Herzegovina. Jobs open to all of Europe are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**35 jobs** open to people in Bosnia & Herzegovina. Jobs open to all of Europe are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -33,7 +33,7 @@
 | **Foxelli Group** | AI Script Editor\| 100% Remote | Bosnia & Herzegovina, UK, Albania and 22 more | €3,000 a month | [![Apply][apply]](https://jobs.ashbyhq.com/foxelligroup/640b9add-4182-4709-8306-35098b1f9782) [![Auto apply][auto]](https://openjobs.sh/j/5d2d00d1-2129-4694-98d2-a33f432fa8c5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 7d |
 | **Hightouch** | Account Manager, EMEA<br><sub>4+ years</sub> | Europe |  | [![Apply][apply]](https://jobs.ashbyhq.com/hightouch-inc/c4ddddf1-0bcc-44aa-8da7-9092c65c5b35) [![Auto apply][auto]](https://openjobs.sh/j/33ac2cab-b13c-4c0a-9b92-244648393877?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 9d |
 | **Careerflow** | Text Situated Alignment Specialist (LATAM, Southeastern Europe, Asia, Africa)<br><sub>3+ years · Temporary</sub> | Bosnia & Herzegovina, Albania, Algeria and 34 more |  | [![Apply][apply]](https://app.dover.com/apply/c9a9b77b-6a08-408d-a99a-251c1444c1b0/97cefa19-25d7-4665-bfec-93d05960bcbc) [![Auto apply][auto]](https://openjobs.sh/j/3faae9b1-f95e-4aa9-9a17-de4e7db0cbec?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 10d |
-| **Scholar­shipOwl** | Sales Development Represe­ntative<br><sub>1+ years</sub> | Bosnia & Herzegovina, Argentina, Armenia and 20 more |  | [![Apply][apply]](https://careers.scholarshipowl.com/o/sales-development-representative-remote) | 10d |
+| **Scholar­shipOwl** | Sales Development Represe­ntative<br><sub>1+ years</sub> | Bosnia & Herzegovina, Argentina, Armenia and 20 more |  | [![Apply][apply]](https://careers.scholarshipowl.com/o/sales-development-representative-remote) | 11d |
 | **INFUSE** | B2B Content Writer (Remote, Contract)<br><sub>2+ years · Contract</sub> | Bosnia & Herzegovina |  | [![Apply][apply]](https://boards.greenhouse.io/infuse/jobs/4766217005) [![Auto apply][auto]](https://openjobs.sh/j/4a36b833-bdd5-482d-a471-4eafeb208dda?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 11d |
 | **INFUSE** | Middle+ Project Manager (Remote, Contract)<br><sub>4+ years · Contract</sub> | Bosnia & Herzegovina |  | [![Apply][apply]](https://boards.greenhouse.io/infuse/jobs/4765854005) [![Auto apply][auto]](https://openjobs.sh/j/88ad0ac4-94cb-458b-83b5-100870c3f4c9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 14d |
 | **INFUSE** | Proofreader (Remote, Contract)<br><sub>1+ years · Contract</sub> | Bosnia & Herzegovina |  | [![Apply][apply]](https://boards.greenhouse.io/infuse/jobs/4765826005) [![Auto apply][auto]](https://openjobs.sh/j/19514627-79a3-49a2-95c2-9a73f357a2db?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 14d |
@@ -46,7 +46,6 @@
 | **INFUSE** | Client Success, Content Solutions (Remote, Contract)<br><sub>1+ years · Contract</sub> | Bosnia & Herzegovina |  | [![Apply][apply]](https://boards.greenhouse.io/infuse/jobs/4762500005) [![Auto apply][auto]](https://openjobs.sh/j/37c6a307-5488-4367-9198-4fb88d605a71?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Scholar­shipOwl** | Director of Marketing | Bosnia & Herzegovina, US, Canada and 21 more |  | [![Apply][apply]](https://careers.scholarshipowl.com/o/director-of-marketing-1) | 25d |
 | **Scholar­shipOwl** | DevSecOps Engineer | Bosnia & Herzegovina, Armenia, Croatia and 10 more |  | [![Apply][apply]](https://careers.scholarshipowl.com/o/devsecops-engineer) | 29d |
-| **The/Studio** | Sales Development Represe­ntative<br><sub>2+ years</sub> | Bosnia & Herzegovina, Angola, Argentina and 25 more |  | [![Apply][apply]](https://thestudio.na.teamtailor.com/jobs/753051-sales-development-representative) [![Auto apply][auto]](https://openjobs.sh/j/77838916-d40d-425a-9139-c82e21088d29?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Scholar­shipOwl** | Senior Product Manager B2B platform<br><sub>5+ years</sub> | Bosnia & Herzegovina, Armenia, Bulgaria and 12 more |  | [![Apply][apply]](https://careers.scholarshipowl.com/o/senior-product-manager-b2b-platform) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)

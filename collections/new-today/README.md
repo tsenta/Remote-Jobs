@@ -4,7 +4,7 @@
 
 # New today
 
-**88 jobs**. Every job posted in the last 24 hours.
+**89 jobs**. Every job posted in the last 24 hours.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -12,6 +12,7 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
+| **CVS Health** | Staff Security Engineer - Threat Detection & Security Tools<br><sub>7+ years</sub> | US | $107K to $284K | [![Apply][apply]](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/work-at-home-new-york/staff-security-engineer---threat-detection---security-tools_r1118323) [![Auto apply][auto]](https://openjobs.sh/j/9e69c735-15e3-4003-affd-f3dcaba0bb5c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Disabled Veteran Solutions** | Customer Service Agent - Full Time | US (some states)<br><sub>listed in Erie, PA</sub> | $15 an hour | [![Apply][apply]](https://disabledveteransolutions.isolvedhire.com/jobs/1926675) [![Auto apply][auto]](https://openjobs.sh/j/ab7dec42-9664-4caf-8ecd-ddaabcf96771?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Cambridge Investment Research** | Regional Recruiter, Business Development | US<br><sub>listed in Fairfield, IA and 1 more</sub> | $80K to $90K | [![Apply][apply]](https://cir.wd108.myworkdayjobs.com/cir_external_career_site/job/remote/regional-recruiter--business-development_r-2025-335) [![Auto apply][auto]](https://openjobs.sh/j/64311745-f009-4936-98ca-1af58fcf99f5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Natera** | Lead Quality Engineer | US | $165K to $206K | [![Apply][apply]](https://boards.greenhouse.io/natera/jobs/6306836004) [![Auto apply][auto]](https://openjobs.sh/j/ee75f871-c313-48e1-859a-487ca2536562?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |

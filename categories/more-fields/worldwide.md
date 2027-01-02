@@ -4,7 +4,7 @@
 
 # Remote jobs: More fields: Anywhere
 
-**33 jobs**, the newest first.
+**32 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -34,7 +34,7 @@
 | **Incubyte** | Data Craftsperson/​SQL/​Python/​Snowflake/​Azure - III<br><sub>4+ years</sub> | Anywhere |  | [![Apply][apply]](https://incubyte-incubyte.zohorecruit.in/jobs/Careers/141457000011933105/Data-CraftspersonSQLPythonSnowflakeAzure-III) [![Auto apply][auto]](https://openjobs.sh/j/656e0b9e-a7a5-4e6f-9d8c-1a6189130a1e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **The Daily Grace Co.** | Blog Contributor Position - Lent Article<br><sub>3+ years · Contract</sub> | Anywhere |  | [![Apply][apply]](https://tdgc.bamboohr.com/careers/212) [![Auto apply][auto]](https://openjobs.sh/j/3f4939a6-4634-403f-a6ac-c34b7f00ce53?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Engine** | Senior Designer, Growth<br><sub>5+ years</sub> | Anywhere | $106K to $125K | [![Apply][apply]](https://boards.greenhouse.io/engine/jobs/8038817003) [![Auto apply][auto]](https://openjobs.sh/j/5b644af1-9b97-4ff4-b91a-04e802590490?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 23d |
-| **Engine** | Staff Creative Technologist<br><sub>8+ years</sub> | Anywhere | $145K to $170K | [![Apply][apply]](https://boards.greenhouse.io/engine/jobs/8228418003) [![Auto apply][auto]](https://openjobs.sh/j/187b0297-f048-40b4-ab49-15e902182f72?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 23d |
+| **Engine** | Staff Creative Technologist<br><sub>8+ years</sub> | Anywhere | $145K to $170K | [![Apply][apply]](https://boards.greenhouse.io/engine/jobs/8228418003) [![Auto apply][auto]](https://openjobs.sh/j/187b0297-f048-40b4-ab49-15e902182f72?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
 | **Cochrane** | Community and Methods Co-ordinator<br><sub>Temporary</sub> | Anywhere | £40K | [![Apply][apply]](https://jobs.deel.com/Cochrane/job-details/ed29815b-cafb-458f-b6eb-0fb8eb118c21/overview) [![Auto apply][auto]](https://openjobs.sh/j/340e9571-08b9-4e51-9a6a-0ed8118b18a6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
 | **Rime** | Member of Technical Team, Infrast­ructure | Anywhere |  | [![Apply][apply]](https://jobs.ashbyhq.com/rime/5f4fbb85-0a57-4620-9643-938a3432aa5c) [![Auto apply][auto]](https://openjobs.sh/j/6c2f8551-9570-4d81-b220-0306c28364f0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
 | **Tri Delta Fraternity** | Collegiate LCSC Represe­ntative | Anywhere |  | [![Apply][apply]](https://tridelta.applytojob.com/apply/4gS2yidLlm/Collegiate-LCSC-Representative) [![Auto apply][auto]](https://openjobs.sh/j/934061ff-764c-42c7-9a55-6e9f18732524?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
@@ -44,7 +44,6 @@
 | **Healthrise** | Director, Consulting Services - Client Engagement Lead<br><sub>10+ years</sub> | Anywhere |  | [![Apply][apply]](https://recruiting.paylocity.com/recruiting/jobs/Details/4711733/48835125-7fa0-4d7c-87a4-a1aeb66fd297) [![Auto apply][auto]](https://openjobs.sh/j/acc62323-70c7-4381-8677-12b96b6cbcab?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Ruby Labs** | Senior AI Designer<br><sub>2+ years</sub> | Anywhere (some time zones) |  | [![Apply][apply]](https://jobs.ashbyhq.com/ruby-labs/38e2c20f-22cd-41ab-a04d-585e1b8ca5cc) [![Auto apply][auto]](https://openjobs.sh/j/081e8ae2-b63f-4522-9d41-9f43e2f0b986?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Incubyte** | Data Craftsperson/​PowerBI/​SQL - II/III<br><sub>3+ years</sub> | Anywhere |  | [![Apply][apply]](https://incubyte-incubyte.zohorecruit.in/jobs/Careers/141457000011782327/Data-CraftspersonPowerBISQL-IIIII) [![Auto apply][auto]](https://openjobs.sh/j/2d0bcedb-18f5-430f-8551-7a5571982df9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
-| **Supabase** | Detection & Response Lead | Anywhere |  | [![Apply][apply]](https://jobs.ashbyhq.com/supabase/b6a9e6ac-ec33-4cc6-9942-14626b80e0a2) [![Auto apply][auto]](https://openjobs.sh/j/95aa9810-4502-478d-8e0b-530ba828138d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

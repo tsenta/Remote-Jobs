@@ -4,7 +4,7 @@
 
 # 🇳🇬 Remote jobs in Nigeria
 
-**22 jobs** open to people in Nigeria. Jobs open to all of Middle East and Africa are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**21 jobs** open to people in Nigeria. Jobs open to all of Middle East and Africa are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -33,7 +33,6 @@
 | **Tezza Business Solutions LLC** | Frontend Developer (AngularJS)<br><sub>5+ years · Contract</sub> | Nigeria<br><sub>listed in Lagos</sub> |  | [![Apply][apply]](https://tezzasolutions.catsone.com/careers/23509/jobs/16739701) [![Auto apply][auto]](https://openjobs.sh/j/e8c1827b-2572-49b7-ae01-c0f25aabee9b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
 | **Tezza Business Solutions LLC** | Backend Developer (Java)<br><sub>7+ years · Contract</sub> | Nigeria<br><sub>listed in Lagos</sub> |  | [![Apply][apply]](https://tezzasolutions.catsone.com/careers/23509/jobs/16739696) [![Auto apply][auto]](https://openjobs.sh/j/d1d8d0ba-c508-47ee-afe9-9eacc5f3cb7e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
 | **Tezza Business Solutions LLC** | Functional / Integration QA Engineer<br><sub>4+ years · Contract</sub> | Nigeria<br><sub>listed in Lagos</sub> |  | [![Apply][apply]](https://tezzasolutions.catsone.com/careers/23509/jobs/16739826) [![Auto apply][auto]](https://openjobs.sh/j/efd51328-24f8-404b-9f82-bec8b429bbf1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
-| **The/Studio** | Sales Development Represe­ntative<br><sub>2+ years</sub> | Nigeria, Angola, Argentina and 25 more |  | [![Apply][apply]](https://thestudio.na.teamtailor.com/jobs/753051-sales-development-representative) [![Auto apply][auto]](https://openjobs.sh/j/77838916-d40d-425a-9139-c82e21088d29?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

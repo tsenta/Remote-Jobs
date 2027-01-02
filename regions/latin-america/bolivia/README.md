@@ -4,7 +4,7 @@
 
 # 🇧🇴 Remote jobs in Bolivia
 
-**35 jobs** open to people in Bolivia. Jobs open to all of Latin America are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**34 jobs** open to people in Bolivia. Jobs open to all of Latin America are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -46,7 +46,6 @@
 | **Keppri** | Ingeniero SMO (Experiencia en banca)(Remoto)<br><sub>3+ years</sub> | Bolivia |  | [![Apply][apply]](https://www.careers-page.com/keppri/job/W39RYXX6) [![Auto apply][auto]](https://openjobs.sh/j/feb411ee-3a7e-49f9-a320-f65a413e509d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 18d |
 | **Empirical Corporation** | BH - Senior .NET/Blazor Engineer | Latin America |  | [![Apply][apply]](https://jobs.ashbyhq.com/empirical/e796d451-5a9a-42bf-bdf2-3cafc4a76e35) [![Auto apply][auto]](https://openjobs.sh/j/5600af7a-1faa-44ff-a2dd-f7bf96833117?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Oxford Economics** | Junior Analyst, LATAM Healthcare Strategic Insights | Bolivia, Argentina, Colombia and 1 more |  | [![Apply][apply]](https://oxfordeconomics.pinpointhq.com/en/postings/af079626-7711-4f6e-869e-6d2aa98321fa) [![Auto apply][auto]](https://openjobs.sh/j/e2dc4009-d6af-465d-86fc-16c462b0d1cc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
-| **The/Studio** | Sales Development Represe­ntative<br><sub>2+ years</sub> | Bolivia, Angola, Argentina and 25 more |  | [![Apply][apply]](https://thestudio.na.teamtailor.com/jobs/753051-sales-development-representative) [![Auto apply][auto]](https://openjobs.sh/j/77838916-d40d-425a-9139-c82e21088d29?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 
