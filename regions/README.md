@@ -8,25 +8,25 @@ A remote job is rarely open to the whole world. Each folder has the jobs that pe
 
 ## [Worldwide](worldwide/README.md)
 
-**281** jobs open to people anywhere.
+**280** jobs open to people anywhere.
 
 ## [North America](north-america/README.md)
 
-**15,716** jobs, 436 of them open to more than one country.
+**15,649** jobs, 435 of them open to more than one country.
 
 <table>
-<tr><td>🇺🇸 <a href="north-america/united-states/README.md">United States</a> <b>14,974</b></td><td>🇨🇦 <a href="north-america/canada/README.md">Canada</a> <b>1,164</b></td></tr>
+<tr><td>🇺🇸 <a href="north-america/united-states/README.md">United States</a> <b>14,908</b></td><td>🇨🇦 <a href="north-america/canada/README.md">Canada</a> <b>1,162</b></td></tr>
 </table>
 
 ## [Europe](europe/README.md)
 
-**3,116** jobs, 696 of them open to more than one country.
+**3,099** jobs, 688 of them open to more than one country.
 
 <table>
-<tr><td>🇬🇧 <a href="europe/united-kingdom/README.md">United Kingdom</a> <b>1,023</b></td><td>🇩🇪 <a href="europe/germany/README.md">Germany</a> <b>847</b></td><td>🇪🇸 <a href="europe/spain/README.md">Spain</a> <b>392</b></td><td>🇵🇱 <a href="europe/poland/README.md">Poland</a> <b>364</b></td></tr>
-<tr><td>🇵🇹 <a href="europe/portugal/README.md">Portugal</a> <b>198</b></td><td>🇷🇴 <a href="europe/romania/README.md">Romania</a> <b>185</b></td><td>🇮🇪 <a href="europe/ireland/README.md">Ireland</a> <b>152</b></td><td>🇳🇱 <a href="europe/netherlands/README.md">Netherlands</a> <b>151</b></td></tr>
-<tr><td>🇮🇹 <a href="europe/italy/README.md">Italy</a> <b>148</b></td><td>🇫🇷 <a href="europe/france/README.md">France</a> <b>146</b></td><td>🇺🇦 <a href="europe/ukraine/README.md">Ukraine</a> <b>132</b></td><td>🇧🇬 <a href="europe/bulgaria/README.md">Bulgaria</a> <b>131</b></td></tr>
-<tr><td>🇷🇸 <a href="europe/serbia/README.md">Serbia</a> <b>102</b></td><td>🇨🇿 <a href="europe/czechia/README.md">Czechia</a> <b>98</b></td><td>🇭🇺 <a href="europe/hungary/README.md">Hungary</a> <b>94</b></td><td>🇧🇪 <a href="europe/belgium/README.md">Belgium</a> <b>76</b></td></tr>
+<tr><td>🇬🇧 <a href="europe/united-kingdom/README.md">United Kingdom</a> <b>1,018</b></td><td>🇩🇪 <a href="europe/germany/README.md">Germany</a> <b>846</b></td><td>🇪🇸 <a href="europe/spain/README.md">Spain</a> <b>392</b></td><td>🇵🇱 <a href="europe/poland/README.md">Poland</a> <b>363</b></td></tr>
+<tr><td>🇵🇹 <a href="europe/portugal/README.md">Portugal</a> <b>191</b></td><td>🇷🇴 <a href="europe/romania/README.md">Romania</a> <b>184</b></td><td>🇮🇪 <a href="europe/ireland/README.md">Ireland</a> <b>152</b></td><td>🇳🇱 <a href="europe/netherlands/README.md">Netherlands</a> <b>151</b></td></tr>
+<tr><td>🇮🇹 <a href="europe/italy/README.md">Italy</a> <b>147</b></td><td>🇫🇷 <a href="europe/france/README.md">France</a> <b>146</b></td><td>🇺🇦 <a href="europe/ukraine/README.md">Ukraine</a> <b>132</b></td><td>🇧🇬 <a href="europe/bulgaria/README.md">Bulgaria</a> <b>130</b></td></tr>
+<tr><td>🇷🇸 <a href="europe/serbia/README.md">Serbia</a> <b>101</b></td><td>🇨🇿 <a href="europe/czechia/README.md">Czechia</a> <b>98</b></td><td>🇭🇺 <a href="europe/hungary/README.md">Hungary</a> <b>94</b></td><td>🇧🇪 <a href="europe/belgium/README.md">Belgium</a> <b>76</b></td></tr>
 <tr><td>🇬🇷 <a href="europe/greece/README.md">Greece</a> <b>76</b></td><td>🇱🇹 <a href="europe/lithuania/README.md">Lithuania</a> <b>76</b></td><td>🇨🇭 <a href="europe/switzerland/README.md">Switzerland</a> <b>72</b></td><td>🇭🇷 <a href="europe/croatia/README.md">Croatia</a> <b>66</b></td></tr>
 <tr><td>🇪🇪 <a href="europe/estonia/README.md">Estonia</a> <b>60</b></td><td>🇸🇪 <a href="europe/sweden/README.md">Sweden</a> <b>59</b></td><td>🇦🇹 <a href="europe/austria/README.md">Austria</a> <b>57</b></td><td>🇩🇰 <a href="europe/denmark/README.md">Denmark</a> <b>55</b></td></tr>
 <tr><td>🇸🇰 <a href="europe/slovakia/README.md">Slovakia</a> <b>55</b></td><td>🇱🇻 <a href="europe/latvia/README.md">Latvia</a> <b>44</b></td><td>🇬🇪 <a href="europe/georgia/README.md">Georgia</a> <b>42</b></td><td>🇦🇱 <a href="europe/albania/README.md">Albania</a> <b>39</b></td></tr>
@@ -38,22 +38,22 @@ A remote job is rarely open to the whole world. Each folder has the jobs that pe
 
 ## [Asia Pacific](asia-pacific/README.md)
 
-**1,410** jobs, 153 of them open to more than one country.
+**1,397** jobs, 152 of them open to more than one country.
 
 <table>
-<tr><td>🇮🇳 <a href="asia-pacific/india/README.md">India</a> <b>533</b></td><td>🇵🇭 <a href="asia-pacific/philippines/README.md">Philippines</a> <b>384</b></td><td>🇦🇺 <a href="asia-pacific/australia/README.md">Australia</a> <b>147</b></td><td>🇲🇾 <a href="asia-pacific/malaysia/README.md">Malaysia</a> <b>92</b></td></tr>
-<tr><td>🇸🇬 <a href="asia-pacific/singapore/README.md">Singapore</a> <b>89</b></td><td>🇨🇳 <a href="asia-pacific/china/README.md">China</a> <b>86</b></td><td>🇮🇩 <a href="asia-pacific/indonesia/README.md">Indonesia</a> <b>53</b></td><td>🇯🇵 <a href="asia-pacific/japan/README.md">Japan</a> <b>50</b></td></tr>
+<tr><td>🇮🇳 <a href="asia-pacific/india/README.md">India</a> <b>524</b></td><td>🇵🇭 <a href="asia-pacific/philippines/README.md">Philippines</a> <b>382</b></td><td>🇦🇺 <a href="asia-pacific/australia/README.md">Australia</a> <b>146</b></td><td>🇲🇾 <a href="asia-pacific/malaysia/README.md">Malaysia</a> <b>92</b></td></tr>
+<tr><td>🇸🇬 <a href="asia-pacific/singapore/README.md">Singapore</a> <b>87</b></td><td>🇨🇳 <a href="asia-pacific/china/README.md">China</a> <b>86</b></td><td>🇮🇩 <a href="asia-pacific/indonesia/README.md">Indonesia</a> <b>53</b></td><td>🇯🇵 <a href="asia-pacific/japan/README.md">Japan</a> <b>49</b></td></tr>
 <tr><td>🇻🇳 <a href="asia-pacific/vietnam/README.md">Vietnam</a> <b>47</b></td><td>🇵🇰 <a href="asia-pacific/pakistan/README.md">Pakistan</a> <b>45</b></td><td>🇳🇿 <a href="asia-pacific/new-zealand/README.md">New Zealand</a> <b>37</b></td><td>🇹🇼 <a href="asia-pacific/taiwan/README.md">Taiwan</a> <b>36</b></td></tr>
-<tr><td>🇰🇷 <a href="asia-pacific/south-korea/README.md">South Korea</a> <b>35</b></td><td>🇹🇭 <a href="asia-pacific/thailand/README.md">Thailand</a> <b>27</b></td><td>🇭🇰 <a href="asia-pacific/hong-kong/README.md">Hong Kong</a> <b>25</b></td><td>🇰🇿 <a href="asia-pacific/kazakhstan/README.md">Kazakhstan</a> <b>20</b></td></tr>
+<tr><td>🇰🇷 <a href="asia-pacific/south-korea/README.md">South Korea</a> <b>33</b></td><td>🇹🇭 <a href="asia-pacific/thailand/README.md">Thailand</a> <b>27</b></td><td>🇭🇰 <a href="asia-pacific/hong-kong/README.md">Hong Kong</a> <b>25</b></td><td>🇰🇿 <a href="asia-pacific/kazakhstan/README.md">Kazakhstan</a> <b>20</b></td></tr>
 <tr><td>🇧🇩 <a href="asia-pacific/bangladesh/README.md">Bangladesh</a> <b>11</b></td></tr>
 </table>
 
 ## [Latin America](latin-america/README.md)
 
-**1,301** jobs, 351 of them open to more than one country.
+**1,300** jobs, 351 of them open to more than one country.
 
 <table>
-<tr><td>🇧🇷 <a href="latin-america/brazil/README.md">Brazil</a> <b>564</b></td><td>🇲🇽 <a href="latin-america/mexico/README.md">Mexico</a> <b>390</b></td><td>🇨🇴 <a href="latin-america/colombia/README.md">Colombia</a> <b>300</b></td><td>🇦🇷 <a href="latin-america/argentina/README.md">Argentina</a> <b>190</b></td></tr>
+<tr><td>🇧🇷 <a href="latin-america/brazil/README.md">Brazil</a> <b>563</b></td><td>🇲🇽 <a href="latin-america/mexico/README.md">Mexico</a> <b>390</b></td><td>🇨🇴 <a href="latin-america/colombia/README.md">Colombia</a> <b>300</b></td><td>🇦🇷 <a href="latin-america/argentina/README.md">Argentina</a> <b>190</b></td></tr>
 <tr><td>🇵🇪 <a href="latin-america/peru/README.md">Peru</a> <b>110</b></td><td>🇨🇷 <a href="latin-america/costa-rica/README.md">Costa Rica</a> <b>84</b></td><td>🇨🇱 <a href="latin-america/chile/README.md">Chile</a> <b>60</b></td><td>🇺🇾 <a href="latin-america/uruguay/README.md">Uruguay</a> <b>38</b></td></tr>
 <tr><td>🇬🇹 <a href="latin-america/guatemala/README.md">Guatemala</a> <b>37</b></td><td>🇧🇴 <a href="latin-america/bolivia/README.md">Bolivia</a> <b>34</b></td><td>🇪🇨 <a href="latin-america/ecuador/README.md">Ecuador</a> <b>33</b></td><td>🇭🇳 <a href="latin-america/honduras/README.md">Honduras</a> <b>31</b></td></tr>
 <tr><td>🇸🇻 <a href="latin-america/el-salvador/README.md">El Salvador</a> <b>26</b></td><td>🇩🇴 <a href="latin-america/dominican-republic/README.md">Dominican Republic</a> <b>21</b></td><td>🇳🇮 <a href="latin-america/nicaragua/README.md">Nicaragua</a> <b>21</b></td><td>🇵🇾 <a href="latin-america/paraguay/README.md">Paraguay</a> <b>12</b></td></tr>

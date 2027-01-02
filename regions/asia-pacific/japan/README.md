@@ -4,7 +4,7 @@
 
 # 🇯🇵 Remote jobs in Japan
 
-**50 jobs** open to people in Japan. Jobs open to all of Asia Pacific are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**49 jobs** open to people in Japan. Jobs open to all of Asia Pacific are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -59,9 +59,8 @@
 | **SearchApi** | Reverse Engineer | Japan, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/607b1bdb-9bef-47e1-a2a1-174a205c8b35) [![Auto apply][auto]](https://openjobs.sh/j/37129819-4145-4e67-a12c-f238cfd4840c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
 | **SearchApi** | Captcha Solver Engineer | Japan, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/39902e45-c012-464b-bc08-b39177d5ad00) [![Auto apply][auto]](https://openjobs.sh/j/d2906f7a-4593-4078-ba18-a963e83f539e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
 | **Snowflake** | Technical Architect<br><sub>5+ years</sub> | Japan |  | [![Apply][apply]](https://jobs.ashbyhq.com/snowflake/a8bca38c-2c6a-4d83-90a3-34d06124d04a) [![Auto apply][auto]](https://openjobs.sh/j/d67f9c86-d378-4325-bcb2-dcecfbe54af6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
+| **TuxCare** | Sales Engineer (Remote, APAC)<br><sub>3+ years</sub> | Asia Pacific |  | [![Apply][apply]](https://apply.workable.com/tuxcare/j/593AE8B964) [![Auto apply][auto]](https://openjobs.sh/j/3cb4cc55-c70b-4974-99b1-d3cd16874d6d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Cresta** | Sales Development Represe­ntative, Japan | Japan |  | [![Apply][apply]](https://boards.greenhouse.io/cresta/jobs/5500803008) [![Auto apply][auto]](https://openjobs.sh/j/e450714a-b0e9-422c-9b02-92edf5896113?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Cloudlinux** | Sales Engineer (Remote, APAC)<br><sub>3+ years</sub> | Asia Pacific |  | [![Apply][apply]](https://apply.workable.com/j/9D4ED26691) [![Auto apply][auto]](https://openjobs.sh/j/fdfb2e0e-0920-466b-afcd-bf103a68e3d7?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **TuxCare** | Sales Engineer (Remote, APAC)<br><sub>3+ years</sub> | Asia Pacific |  | [![Apply][apply]](https://apply.workable.com/j/593AE8B964) [![Auto apply][auto]](https://openjobs.sh/j/e5ea80f5-574e-414c-b2f5-c18e3ad608f8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

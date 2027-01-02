@@ -4,7 +4,7 @@
 
 # 🇰🇷 Remote jobs in South Korea
 
-**35 jobs** open to people in South Korea. Jobs open to all of Asia Pacific are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**33 jobs** open to people in South Korea. Jobs open to all of Asia Pacific are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -44,8 +44,6 @@
 | **SearchApi** | Captcha Solver Engineer | South Korea, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/39902e45-c012-464b-bc08-b39177d5ad00) [![Auto apply][auto]](https://openjobs.sh/j/d2906f7a-4593-4078-ba18-a963e83f539e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
 | **Thermo Fisher Scientific** | FSP\_Country Approval Specialist (CAS-EC) (Sponsor: Roche)<br><sub>5+ years</sub> | South Korea |  | [![Apply][apply]](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-korea-republic-of/fsp-country-approval-specialist--cas-ec---sponsor--roche-_r-01377917) [![Auto apply][auto]](https://openjobs.sh/j/82abf5ac-f80f-4699-99b6-41e852164610?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **InspHire** | Crypto Affiliate Manager (LATAM Market) - Optional to Remote<br><sub>2+ years</sub> | South Korea, Cyprus, Czechia and 5 more<br><sub>listed in Dubai and 8 more</sub> |  | [![Apply][apply]](https://recruiterflow.com/insphire/jobs/1362) [![Auto apply][auto]](https://openjobs.sh/j/205a3ab0-56c0-4b60-9191-e868a222fb77?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Cloudlinux** | Sales Engineer (Remote, APAC)<br><sub>3+ years</sub> | Asia Pacific |  | [![Apply][apply]](https://apply.workable.com/j/9D4ED26691) [![Auto apply][auto]](https://openjobs.sh/j/fdfb2e0e-0920-466b-afcd-bf103a68e3d7?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **TuxCare** | Sales Engineer (Remote, APAC)<br><sub>3+ years</sub> | Asia Pacific |  | [![Apply][apply]](https://apply.workable.com/j/593AE8B964) [![Auto apply][auto]](https://openjobs.sh/j/e5ea80f5-574e-414c-b2f5-c18e3ad608f8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Thermo Fisher Scientific** | FSP\_Country Approval Specialist (CAS-RA/EC) (Sponsor: Roche)<br><sub>3+ years</sub> | South Korea |  | [![Apply][apply]](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-korea-republic-of/fsp-country-approval-specialist--cas-ra-ec---sponsor--roche-_r-01377916-1) [![Auto apply][auto]](https://openjobs.sh/j/a09e7fb3-4582-4324-9b29-a023fcb9f6d4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
