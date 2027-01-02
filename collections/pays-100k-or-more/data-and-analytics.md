@@ -4,7 +4,7 @@
 
 # Pays $100K or more: Data and analytics
 
-**173 jobs**, the newest first.
+**172 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -184,7 +184,6 @@
 | **Zillow** | Principal Business Intelligence Manager<br><sub>10+ years</sub> | US | $148K to $236K | [![Apply][apply]](https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/remote-usa/principal-business-intelligence-manager_p751934-1) [![Auto apply][auto]](https://openjobs.sh/j/c42a811e-5ae2-43d9-a2ba-1a323820df0e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Salesforce** | Principal Solution Engineer, Tableau - Regulated Industries<br><sub>10+ years</sub> | US<br><sub>listed in Chicago, IL</sub> | $173K to $232K | [![Apply][apply]](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/illinois---chicago/principal-solution-engineer--tableau---regulated-industries_jr369366) [![Auto apply][auto]](https://openjobs.sh/j/1c0d951f-c321-4cbc-8aae-ea41bd757e63?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Upstart** | Senior Manager, Analytics Engineering<br><sub>8+ years</sub> | US or Canada | $195K to $270K | [![Apply][apply]](https://careers.upstart.com/jobs?gh_jid=8412652) [![Auto apply][auto]](https://openjobs.sh/j/f26745ff-b1e2-4f43-80a3-326be5b9f65d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Greystar** | Data Operations Manager<br><sub>5+ years</sub> | US (some states) | $110K to $130K | [![Apply][apply]](https://greystar.wd1.myworkdayjobs.com/external/job/remote-united-states/data-operations-manager_r1226_0207825) [![Auto apply][auto]](https://openjobs.sh/j/9b4f0bbb-d74b-43e3-9326-db0d25b61d5c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

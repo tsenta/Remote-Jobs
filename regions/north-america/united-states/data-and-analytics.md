@@ -4,7 +4,7 @@
 
 # 🇺🇸 Remote jobs in the United States: Data and analytics
 
-**320 jobs**, the newest first.
+**319 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -330,7 +330,6 @@
 | **Upstart** | Senior Manager, Analytics Engineering<br><sub>8+ years</sub> | US or Canada | $195K to $270K | [![Apply][apply]](https://careers.upstart.com/jobs?gh_jid=8412652) [![Auto apply][auto]](https://openjobs.sh/j/f26745ff-b1e2-4f43-80a3-326be5b9f65d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Podium** | Data Engineer<br><sub>3+ years</sub> | US<br><sub>listed in Lehi, UT</sub> |  | [![Apply][apply]](https://boards.greenhouse.io/podium81/jobs/8439924) [![Auto apply][auto]](https://openjobs.sh/j/f2aec062-90f7-4c37-b466-761e8b6753ab?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Blue Rose Consulting Group** | Tableau Server & AWS Systems Adminis­trator<br><sub>7+ years</sub> | US |  | [![Apply][apply]](https://apply.clearcompany.com/blueroseconsultinggroup?jobId=f3f0e551-5547-9dd9-d243-f1aab8a3f9a3) [![Auto apply][auto]](https://openjobs.sh/j/6d0a5be4-c7be-4f66-9b00-6838301c6b87?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Greystar** | Data Operations Manager<br><sub>5+ years</sub> | US (some states) | $110K to $130K | [![Apply][apply]](https://greystar.wd1.myworkdayjobs.com/external/job/remote-united-states/data-operations-manager_r1226_0207825) [![Auto apply][auto]](https://openjobs.sh/j/9b4f0bbb-d74b-43e3-9326-db0d25b61d5c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Interna­tional Justice Mission** | Insights & Analytics Specialist, Audience Insights<br><sub>5+ years</sub> | US |  | [![Apply][apply]](https://ijm.wd5.myworkdayjobs.com/careers-ijm/job/united-states---remote/insights---analytics-specialist--audience-insights_r-02773) [![Auto apply][auto]](https://openjobs.sh/j/c682913b-2c0f-41e2-8de9-12fe69a1dc24?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)

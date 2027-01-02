@@ -4,16 +4,16 @@
 
 # Remote jobs: Operations and admin
 
-**2,196 jobs**. Operations, administrative assistants, procurement and logistics.
+**2,195 jobs**. Operations, administrative assistants, procurement and logistics.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 2,196 jobs
+## All 2,195 jobs
 
 <table>
-<tr><td><a href="north-america.md">North America</a> <b>1,544</b></td><td><a href="europe.md">Europe</a> <b>246</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>152</b></td></tr>
+<tr><td><a href="north-america.md">North America</a> <b>1,544</b></td><td><a href="europe.md">Europe</a> <b>245</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>152</b></td></tr>
 <tr><td><a href="latin-america.md">Latin America</a> <b>119</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>38</b></td><td><a href="worldwide.md">Anywhere</a> <b>28</b></td></tr>
 <tr><td><a href="not-stated.md">Country not stated</a> <b>115</b></td></tr>
 </table>
@@ -23,8 +23,9 @@
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
 | **Flexjet** | Regional Procurement Manager - Fuel & FBO Services, EMEA | UK | €62K | [![Apply][apply]](https://flexjet.clearcompany.com/careers/jobs/d1e3e5eb-49a9-67e7-7e01-168f1cd9478f?source=CJB-0) [![Auto apply][auto]](https://openjobs.sh/j/28492cc3-cf93-4471-8a90-f4f775bd2d0c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
-| **European Wax Center** | Remote Reservation Associate (WA)<br><sub>1+ years</sub> | US (Washington) | $18 an hour | [![Apply][apply]](https://www.paycomonline.net/v4/ats/web.php/portal/156396025CD2BEF8C7046AA93B88B6CF/jobs/196605) [![Auto apply][auto]](https://openjobs.sh/j/60b74f9a-731c-43d2-bbb0-2dcfa4495080?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
+| **Amazon** | Associate, ML Data Operations, GO-AI Operations<br><sub>Temporary</sub> | India |  | [![Apply][apply]](https://www.amazon.jobs/en/jobs/10639109) [![Auto apply][auto]](https://openjobs.sh/j/10701e3e-6951-46f4-9651-eb0cfa92c963?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Resilia** | Phone Support Specialist (Voice) - Tier 1<br><sub>1+ years · Contract</sub> | Anywhere |  | [![Apply][apply]](https://boards.greenhouse.io/resilia/jobs/4571182009) [![Auto apply][auto]](https://openjobs.sh/j/f0289fa8-9160-4630-a8e8-cbdd531635a9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
+| **European Wax Center** | Remote Reservation Associate (WA)<br><sub>1+ years</sub> | US (Washington) | $18 an hour | [![Apply][apply]](https://www.paycomonline.net/v4/ats/web.php/portal/156396025CD2BEF8C7046AA93B88B6CF/jobs/196605) [![Auto apply][auto]](https://openjobs.sh/j/60b74f9a-731c-43d2-bbb0-2dcfa4495080?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Intelli­source Colorado LLC** | Gameplay Data Collector<br><sub>Temporary</sub> | US | $18 an hour | [![Apply][apply]](https://secure7.saashr.com/ta/6106576.careers?ShowJob=671559768) [![Auto apply][auto]](https://openjobs.sh/j/d03a919a-acc5-4a04-9fcb-9eb41512bcd7?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **BOXIE Cat** | Manager, Inventory Control & Purchasing<br><sub>5+ years</sub> | US | $90K | [![Apply][apply]](https://apply.workable.com/j/8291824D55) [![Auto apply][auto]](https://openjobs.sh/j/9f4fe661-7b0d-426c-964e-4df81b7baa42?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Thrive Market** | Senior Food Safety & Supplier Qualifi­cation Manager<br><sub>6+ years · up to 25% travel</sub> | US | $110K to $115K | [![Apply][apply]](https://thrivemarketjobs.com/job_posting.html?gh_jid=4573839009&id=4573839009) [![Auto apply][auto]](https://openjobs.sh/j/92f5ff04-f334-45f4-8288-213deda88865?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
@@ -140,7 +141,6 @@
 | **Entrepr­enista** | Director of Membership Operations<br><sub>5+ years</sub> | US |  | [![Apply][apply]](https://entreprenista.applytojob.com/apply/VabTgncZa3/Director-Of-Membership-Operations) [![Auto apply][auto]](https://openjobs.sh/j/aa0b573d-8143-4ced-97b1-305995763d05?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Gryphon Place** | Resource Specialist (Full-Time)<br><sub>2+ years</sub> | Not stated |  | [![Apply][apply]](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762573) [![Auto apply][auto]](https://openjobs.sh/j/e97cad42-1c9d-4b54-b232-806894c81a7d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **ReWorks Solutions** | Operations Manager | South Africa |  | [![Apply][apply]](https://apply.workable.com/j/33509E5F51) [![Auto apply][auto]](https://openjobs.sh/j/7db9e6dc-3519-4df9-adc3-37a547ef773f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
-| **Amazon** | Associate, ML Data Operations, GO-AI Operations<br><sub>Temporary</sub> | India |  | [![Apply][apply]](https://www.amazon.jobs/en/jobs/10639106) [![Auto apply][auto]](https://openjobs.sh/j/670513ec-f7b0-4e1b-b071-58d93e713989?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Peak Support LLC** | CSR - Emergency Roadside Assistance Dispatcher \| Philippines | Philippines |  | [![Apply][apply]](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762232) [![Auto apply][auto]](https://openjobs.sh/j/8ff23598-1ae1-4869-885d-2842e0123f46?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Invicta Software** | Remote Office Support Specialist | Anywhere | $51K to $64K | [![Apply][apply]](https://jobs.polymer.co/invicta-software/42635) [![Auto apply][auto]](https://openjobs.sh/j/3e6852c8-fecf-42ce-a004-3c71579d9f0d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Ledgebrook** | Head of Claims Operations<br><sub>10+ years</sub> | US | $180K to $300K | [![Apply][apply]](https://www.comeet.com/jobs/ledgebrook/D9.006/head-of-claims-operations/E9.772) [![Auto apply][auto]](https://openjobs.sh/j/9af9040d-e61b-491c-a2c5-0be56c26c965?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
