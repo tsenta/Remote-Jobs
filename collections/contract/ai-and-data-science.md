@@ -4,7 +4,7 @@
 
 # Contract and temporary: AI and data science
 
-**31 jobs**, the newest first.
+**30 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -41,8 +41,7 @@
 | **Veriforce** | Senior Data Scientist<br><sub>Contract</sub> | US |  | [![Apply][apply]](https://alcumus.pinpointhq.com/en/postings/f5b16526-0e9e-4a49-979b-ddae4111a9ec) [![Auto apply][auto]](https://openjobs.sh/j/d0649600-aaab-42b2-bb97-b3161be4c3ef?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Workana** | Software Developer - AI Integrations & Automation<br><sub>Contract</sub> | Argentina |  | [![Apply][apply]](https://apply.workable.com/workana-premium/j/22E24AE432) [![Auto apply][auto]](https://openjobs.sh/j/b6efe249-e368-4b4c-b0cd-d88fad4a9614?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 22d |
 | **Entrada AI** | Senior Semantic Layer & GenAI Engineer (Cube, RAG & Azure)<br><sub>7+ years · Contract</sub> | Greece, Poland or Romania |  | [![Apply][apply]](https://app.dover.com/apply/entrada/81a8e94b-adaf-40fe-86a1-8f4b8eca1fba) [![Auto apply][auto]](https://openjobs.sh/j/19bc269a-305a-4536-84f9-e736afb04f57?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
-| **Metajive Design Corporation** | Tech Lead & Agentic Engineer - Canada<br><sub>6+ years · Temporary</sub> | Canada | $100K to $120K | [![Apply][apply]](https://recruiting.paylocity.com/recruiting/jobs/Details/4713361/1394502b-85fc-4285-8bfb-6602984cfc4a) [![Auto apply][auto]](https://openjobs.sh/j/d90e90e7-36e6-4ad7-bd52-8e7bb129cf05?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
-| **KData AI** | Senior AI Engineer (Databricks & Generative AI)<br><sub>7+ years · Contract</sub> | Anywhere |  | [![Apply][apply]](https://kdataai.zohorecruit.ca/jobs/Careers/3322000001723384/Senior-AI-Engineer-Databricks-Generative-AI) [![Auto apply][auto]](https://openjobs.sh/j/aaa59a73-92ba-4093-86e8-a72e8d970b58?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
+| **Metajive Design Corporation** | Tech Lead & Agentic Engineer - Canada<br><sub>6+ years · Temporary</sub> | Canada | $100K to $120K | [![Apply][apply]](https://recruiting.paylocity.com/recruiting/jobs/Details/4713361/1394502b-85fc-4285-8bfb-6602984cfc4a) [![Auto apply][auto]](https://openjobs.sh/j/d90e90e7-36e6-4ad7-bd52-8e7bb129cf05?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 
