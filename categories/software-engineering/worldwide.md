@@ -4,7 +4,7 @@
 
 # Remote jobs: Software engineering: Anywhere
 
-**47 jobs**, the newest first.
+**46 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -57,7 +57,6 @@
 | **MetaRouter** | Principal Product Engineer<br><sub>10+ years</sub> | Anywhere |  | [![Apply][apply]](https://jobs.deel.com/metarouter/job-details/18b1c5e3-57d4-4de9-9302-ccec61d419de/overview) [![Auto apply][auto]](https://openjobs.sh/j/0772f9a5-7688-4ccc-8ea0-2abece608e24?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Numentica** | Site CTO<br><sub>8+ years</sub> | Anywhere |  | [![Apply][apply]](https://numentica.zohorecruit.com/jobs/Careers/253104000022918002/Site-CTO) [![Auto apply][auto]](https://openjobs.sh/j/d88e4db7-b6e8-4052-8659-385f1ef3a085?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Kodiak Solutions** | iPaas Engineer<br><sub>5+ years</sub> | Anywhere |  | [![Apply][apply]](https://boards.greenhouse.io/kodiaksolutions/jobs/4504051009) [![Auto apply][auto]](https://openjobs.sh/j/2dec02b3-08fd-44db-b0b8-cb13ddbaad6d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Supabase** | Engineering Manager - Warehouse<br><sub>5+ years</sub> | Anywhere |  | [![Apply][apply]](https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba) [![Auto apply][auto]](https://openjobs.sh/j/51a1e965-5fa3-4f66-b2ec-e6d7b6fcf327?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **PCB Apps** | OCI Admin - Hyderbad<br><sub>4+ years</sub> | Anywhere |  | [![Apply][apply]](https://jobs.pentafourgroup.com/jobs/Careers/333216000011478040/OCI-Admin-Hyderbad) | 29d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)

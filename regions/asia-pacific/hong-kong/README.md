@@ -12,7 +12,7 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
-| **The University of Law** | Senior Student Recruitment and Marketing Executive | Hong Kong | HKD 360K | [![Apply][apply]](https://careers.law.ac.uk/jobs/8853005-senior-student-recruitment-and-marketing-executive) | New |
+| **The University of Law** | Senior Student Recruitment and Marketing Executive | Hong Kong | HKD 360K | [![Apply][apply]](https://careers.law.ac.uk/jobs/8853005-senior-student-recruitment-and-marketing-executive) | 1d |
 | **The Flex** | Digital Marketing Manager | Hong Kong, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/46f083fb-2e53-4c1b-bfbc-13be11ca031d) [![Auto apply][auto]](https://openjobs.sh/j/3372561e-0ae6-4f5b-aa74-c21d0712dd62?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **The Flex** | Head of Growth | Hong Kong, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/8ae0e7b2-6b8a-46e0-8db1-af5bf596af24) [![Auto apply][auto]](https://openjobs.sh/j/b50fbef0-95a3-4ec3-bcec-ab99dd43cdbc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **The Flex** | Growth Marketing Manager | Hong Kong, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/6b943b88-9263-49cf-8cc2-d65091ad9f85) [![Auto apply][auto]](https://openjobs.sh/j/dad24c2a-0be4-4ad9-ac3c-b83b8e7fb297?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
