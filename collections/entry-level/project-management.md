@@ -4,7 +4,7 @@
 
 # Entry level and internships: Project management
 
-**17 jobs**, the newest first.
+**16 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -24,11 +24,10 @@
 | **University of Wisconsin-Madison** | Clinical Research Project Coordinator I - Wisconsin Reading Center<br><sub>Temporary</sub> | US<br><sub>listed in Madison</sub> | $46K | [![Apply][apply]](https://wisconsin.wd1.myworkdayjobs.com/uw_madison/job/madison-wi/clinical-research-project-coordinator-i---wisconsin-reading-center_jr10016573) [![Auto apply][auto]](https://openjobs.sh/j/a78f83b3-1226-4ec1-b2cf-67166c973e55?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 21d |
 | **Thermo Fisher Scientific** | Associate Project Manager - Languages Services | Chile, Colombia, Mexico and 1 more |  | [![Apply][apply]](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-mexico/associate-project-manager---languages-services_r-01376555) [![Auto apply][auto]](https://openjobs.sh/j/3d84db39-7364-465d-9e8f-7bc00e55f2d0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 23d |
 | **Thermo Fisher Scientific** | Project Coordinator-FSP | Bulgaria |  | [![Apply][apply]](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-bulgaria/project-coordinator-fsp_r-01377782) [![Auto apply][auto]](https://openjobs.sh/j/cd282c05-765d-463a-b53d-38924a4d619c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 23d |
-| **Nerd Ninjas** | Associate Producer / Scrum Master<br><sub>1+ years</sub> | US | $75K to $95K | [![Apply][apply]](https://nerdninjas.applytojob.com/apply/V54MCw9vwY/Associate-Producer-Scrum-Master-remote) [![Auto apply][auto]](https://openjobs.sh/j/ac97be06-f4c3-4993-9ead-dbc362c1d7ff?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 24d |
+| **Nerd Ninjas** | Associate Producer / Scrum Master<br><sub>1+ years</sub> | US | $75K to $95K | [![Apply][apply]](https://nerdninjas.applytojob.com/apply/V54MCw9vwY/Associate-Producer-Scrum-Master-remote) [![Auto apply][auto]](https://openjobs.sh/j/ac97be06-f4c3-4993-9ead-dbc362c1d7ff?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
 | **Innovas** | Project Manager I<br><sub>1+ years</sub> | US |  | [![Apply][apply]](https://ats.rippling.com/innovas/jobs/aaea9d2e-e643-4369-a6bf-60b7fcdb9a0b) [![Auto apply][auto]](https://openjobs.sh/j/dd5f3e89-b257-4c4f-ba9b-5dba6500dbab?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
 | **OneSource Virtual** | Project Manager I | US |  | [![Apply][apply]](https://vhr-osvhr.wd1.myworkdayjobs.com/osv_external_career_site/job/us-remote/project-manager-i_req-2026-432) [![Auto apply][auto]](https://openjobs.sh/j/95cd65d3-1e65-42b8-b21d-2cdb244b1fa5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Resource Innovations** | Program Coordinator<br><sub>1+ years</sub> | US<br><sub>listed in Collinsville, CT</sub> | $40K to $55K | [![Apply][apply]](https://resourceinnovations.wd504.myworkdayjobs.com/ri/job/collinsville-ct/program-coordinator_jr168) [![Auto apply][auto]](https://openjobs.sh/j/cfa5a941-b0b3-423d-a8c1-768edc3539a0?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Nor-Cal Controls** | Project Manager<br><sub>1+ years</sub> | US<br><sub>listed in El Dorado Hills, CA</sub> | $85K to $105K | [![Apply][apply]](https://norcalcontrols.bamboohr.com/careers/223) [![Auto apply][auto]](https://openjobs.sh/j/06d83ed1-5294-4fe2-a6b7-d3a077fb1775?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

@@ -4,7 +4,7 @@
 
 # 🇭🇺 Remote jobs in Hungary
 
-**96 jobs** open to people in Hungary. Jobs open to all of Europe are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**95 jobs** open to people in Hungary. Jobs open to all of Europe are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -50,7 +50,7 @@
 | **Veeva** | Analyst - Sales Support<br><sub>3+ years</sub> | Hungary<br><sub>listed in Budapest</sub> |  | [![Apply][apply]](https://jobs.lever.co/veeva/c4f2823c-4ad8-4784-b7c8-43d8db6d01d2) [![Auto apply][auto]](https://openjobs.sh/j/33c76705-4dca-49c7-80c9-687ee86533c1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 10d |
 | **Scholar­shipOwl** | Sales Development Represe­ntative<br><sub>1+ years</sub> | Hungary, Argentina, Armenia and 20 more |  | [![Apply][apply]](https://careers.scholarshipowl.com/o/sales-development-representative-remote) | 10d |
 | **Nagarro SE** | SAP FICA Consultant with German | Hungary |  | [![Apply][apply]](https://jobs.smartrecruiters.com/Nagarro1/744000168498339) [![Auto apply][auto]](https://openjobs.sh/j/244d11e0-bfad-4c5c-a157-dd33950bc51b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 10d |
-| **Mimica** | Senior/Lead Machine Learning Engineer - Remote (Europe) | Europe (some time zones) |  | [![Apply][apply]](https://jobs.ashbyhq.com/mimica/c439ea33-291a-42f3-b7f0-6031027cafa1) [![Auto apply][auto]](https://openjobs.sh/j/1b119eb8-b8c8-4171-89fc-410ff7042f28?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 10d |
+| **Mimica** | Senior/Lead Machine Learning Engineer - Remote (Europe) | Europe (some time zones) |  | [![Apply][apply]](https://jobs.ashbyhq.com/mimica/c439ea33-291a-42f3-b7f0-6031027cafa1) [![Auto apply][auto]](https://openjobs.sh/j/1b119eb8-b8c8-4171-89fc-410ff7042f28?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 11d |
 | **Kevel** | Principal Engineer, In-Store Retail Media | Hungary, US, UK and 3 more |  | [![Apply][apply]](https://ats.rippling.com/kevel-careers/jobs/dd8db1af-c411-4fe0-9080-37fc18d8192d) [![Auto apply][auto]](https://openjobs.sh/j/97df6c21-6c30-4593-86c1-72d698cee8d9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 11d |
 | **INFUSE** | B2B Content Writer (Remote, Contract)<br><sub>2+ years · Contract</sub> | Hungary |  | [![Apply][apply]](https://boards.greenhouse.io/infuse/jobs/4766222005) [![Auto apply][auto]](https://openjobs.sh/j/bebe0ab3-eae4-44f0-ba03-141189adff7d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 11d |
 | **Parexel** | Site Payment Lead - Clinical Research | Hungary |  | [![Apply][apply]](https://parexel.wd1.myworkdayjobs.com/parexel_external_careers/job/hungary-remote/site-payment-lead---clinical-research_r0000048965) [![Auto apply][auto]](https://openjobs.sh/j/279ba279-db14-4665-b016-1596ca21938d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 11d |
@@ -107,7 +107,6 @@
 | **Scholar­shipOwl** | DevSecOps Engineer | Hungary, Armenia, Bosnia & Herzegovina and 10 more |  | [![Apply][apply]](https://careers.scholarshipowl.com/o/devsecops-engineer) | 28d |
 | **Scholar­shipOwl** | Senior Product Manager B2B platform<br><sub>5+ years</sub> | Hungary, Armenia, Bosnia & Herzegovina and 12 more |  | [![Apply][apply]](https://careers.scholarshipowl.com/o/senior-product-manager-b2b-platform) | 28d |
 | **Thermo Fisher Scientific** | Global Study Manager/Lead - FSP - EMEA<br><sub>5+ years</sub> | Hungary, UK, Bulgaria and 2 more<br><sub>listed in Sofia</sub> |  | [![Apply][apply]](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/sofia-bulgaria/global-study-manager-lead---fsp---emea_r-01378175-1) [![Auto apply][auto]](https://openjobs.sh/j/96a49b81-8fcb-47b4-b71b-dd3acf48fb24?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **HSP Group** | Global Service Associate - HR Adminis­tration<br><sub>3+ years</sub> | Hungary |  | [![Apply][apply]](https://boards.greenhouse.io/hspgroup/jobs/5499684008) [![Auto apply][auto]](https://openjobs.sh/j/9acbd151-d495-49f2-8a38-d1ed91db7bcc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 
