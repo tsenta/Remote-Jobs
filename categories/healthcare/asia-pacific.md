@@ -4,7 +4,7 @@
 
 # Remote jobs: Healthcare: Asia Pacific
 
-**58 jobs**, the newest first.
+**57 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -69,7 +69,6 @@
 | **Syneos Health** | Clin Ops Specialist - Beijing<br><sub>up to 25% travel</sub> | China |  | [![Apply][apply]](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/chn-client/clin-ops-specialist---beijing_25115252) [![Auto apply][auto]](https://openjobs.sh/j/74a02eb1-e14f-4154-b8cf-de45dc80f4c6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Telstra Health** | Support Specialist - Leaving Violence Program<br><sub>3+ years</sub> | Australia |  | [![Apply][apply]](https://iaaktz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/1298) [![Auto apply][auto]](https://openjobs.sh/j/e97759e7-9bd8-43e0-842f-595cc0e25411?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 | **Nao Medical** | Credent­ialing Manager<br><sub>3+ years</sub> | India |  | [![Apply][apply]](https://secure7.saashr.com/ta/6214087.careers?ShowJob=654811077) [![Auto apply][auto]](https://openjobs.sh/j/ca3fa7f2-55c6-4063-a75d-d18233792a28?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Thermo Fisher Scientific** | FSP Drug Safety Reporting Specialist (Day/​Mid/​Night Shift) | Philippines |  | [![Apply][apply]](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/remote-philippines/fsp-drug-safety-reporting-specialist--day-mid-night-shift-_r-01377548) [![Auto apply][auto]](https://openjobs.sh/j/68318d84-d5e2-492c-afbf-33d84d674291?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

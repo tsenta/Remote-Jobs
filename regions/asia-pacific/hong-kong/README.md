@@ -4,7 +4,7 @@
 
 # 🇭🇰 Remote jobs in Hong Kong
 
-**26 jobs** open to people in Hong Kong. Jobs open to all of Asia Pacific are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**25 jobs** open to people in Hong Kong. Jobs open to all of Asia Pacific are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -37,7 +37,6 @@
 | **SearchApi** | Reverse Engineer | Hong Kong, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/607b1bdb-9bef-47e1-a2a1-174a205c8b35) [![Auto apply][auto]](https://openjobs.sh/j/37129819-4145-4e67-a12c-f238cfd4840c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
 | **SearchApi** | Captcha Solver Engineer | Hong Kong, Canada, UK and 55 more |  | [![Apply][apply]](https://jobs.ashbyhq.com/SearchApi/39902e45-c012-464b-bc08-b39177d5ad00) [![Auto apply][auto]](https://openjobs.sh/j/d2906f7a-4593-4078-ba18-a963e83f539e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 27d |
 | **Carazo Enterprise SL** | Cantonese (Native) Sales Account Manager - Premium E-commerce<br><sub>2+ years</sub> | Hong Kong, Macao SAR China or Malaysia |  | [![Apply][apply]](https://apply.workable.com/j/BD78BF5415) [![Auto apply][auto]](https://openjobs.sh/j/99e91b3a-960b-484d-9850-530e0e91b556?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
-| **JLL** | Regional Program & Transaction Manager<br><sub>1+ years</sub> | Hong Kong |  | [![Apply][apply]](https://jll.wd1.myworkdayjobs.com/jllcareers/job/hong-kong-sar-china/regional-program---transaction-manager_req551983) [![Auto apply][auto]](https://openjobs.sh/j/183f266d-5929-4136-8ea1-c8155b15c1be?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

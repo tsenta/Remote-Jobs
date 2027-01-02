@@ -4,7 +4,7 @@
 
 # 🇹🇭 Remote jobs in Thailand
 
-**29 jobs** open to people in Thailand. Jobs open to all of Asia Pacific are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**28 jobs** open to people in Thailand. Jobs open to all of Asia Pacific are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -40,7 +40,6 @@
 | **Support­YourApp** | (C1 English and B2 Chinese) Product Support Consultant (Water Solutions, remote) | Thailand, Indonesia, Singapore and 1 more |  | [![Apply][apply]](https://apply.workable.com/j/5A97D537C7) [![Auto apply][auto]](https://openjobs.sh/j/bf6f978c-ab59-4e3a-ad73-174913e2b515?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
 | **Ling** | Senior React Native and Node.js Developer<br><sub>5+ years</sub> | Thailand<br><sub>listed in Chiang Mai</sub> |  | [![Apply][apply]](https://ling.jobs.personio.de/job/1498683) [![Auto apply][auto]](https://openjobs.sh/j/6490c57a-69bc-4bb3-bf5b-a275eb70a7a4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 25d |
 | **ICON plc** | Clinical Trial Manager<br><sub>up to 25% travel</sub> | Thailand<br><sub>listed in Bangkok</sub> |  | [![Apply][apply]](https://icon.wd3.myworkdayjobs.com/broadbean_external/job/thailand-bangkok/clinical-trial-manager_jr165254) [![Auto apply][auto]](https://openjobs.sh/j/2adfd907-9a9c-4254-b7b5-d9a037ca496d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
-| **Zscaler** | Senior Partner Sales Specialist | Thailand |  | [![Apply][apply]](https://boards.greenhouse.io/zscaler/jobs/5312088007) [![Auto apply][auto]](https://openjobs.sh/j/a827b707-7e6b-47b0-9238-b6376b990e17?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

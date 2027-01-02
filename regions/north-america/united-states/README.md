@@ -4,21 +4,21 @@
 
 # 🇺🇸 Remote jobs in the United States
 
-**15,192 jobs** open to people in the United States. Jobs open to all of North America are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**15,180 jobs** open to people in the United States. Jobs open to all of North America are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 15,192 jobs
+## All 15,180 jobs
 
 <table>
-<tr><td><a href="sales.md">Sales</a> <b>2,525</b></td><td><a href="software-engineering.md">Software engineering</a> <b>2,093</b></td><td><a href="healthcare.md">Healthcare</a> <b>1,877</b></td></tr>
-<tr><td><a href="operations-and-admin.md">Operations and admin</a> <b>1,500</b></td><td><a href="finance-and-accounting.md">Finance and accounting</a> <b>1,059</b></td><td><a href="marketing.md">Marketing</a> <b>1,057</b></td></tr>
-<tr><td><a href="legal-and-compliance.md">Legal and compliance</a> <b>600</b></td><td><a href="customer-support.md">Customer support</a> <b>521</b></td><td><a href="product-and-design.md">Product and design</a> <b>505</b></td></tr>
-<tr><td><a href="hr-and-recruiting.md">HR and recruiting</a> <b>403</b></td><td><a href="project-management.md">Project management</a> <b>384</b></td><td><a href="data-and-analytics.md">Data and analytics</a> <b>324</b></td></tr>
+<tr><td><a href="sales.md">Sales</a> <b>2,521</b></td><td><a href="software-engineering.md">Software engineering</a> <b>2,092</b></td><td><a href="healthcare.md">Healthcare</a> <b>1,877</b></td></tr>
+<tr><td><a href="operations-and-admin.md">Operations and admin</a> <b>1,500</b></td><td><a href="marketing.md">Marketing</a> <b>1,057</b></td><td><a href="finance-and-accounting.md">Finance and accounting</a> <b>1,057</b></td></tr>
+<tr><td><a href="legal-and-compliance.md">Legal and compliance</a> <b>599</b></td><td><a href="customer-support.md">Customer support</a> <b>521</b></td><td><a href="product-and-design.md">Product and design</a> <b>505</b></td></tr>
+<tr><td><a href="hr-and-recruiting.md">HR and recruiting</a> <b>402</b></td><td><a href="project-management.md">Project management</a> <b>382</b></td><td><a href="data-and-analytics.md">Data and analytics</a> <b>324</b></td></tr>
 <tr><td><a href="ai-and-data-science.md">AI and data science</a> <b>306</b></td><td><a href="teaching-and-training.md">Teaching and training</a> <b>214</b></td><td><a href="chips-and-hardware.md">Chips and hardware</a> <b>37</b></td></tr>
-<tr><td><a href="more-fields.md">More fields</a> <b>1,646</b></td><td><a href="internships.md">Internships</a> <b>141</b></td></tr>
+<tr><td><a href="more-fields.md">More fields</a> <b>1,645</b></td><td><a href="internships.md">Internships</a> <b>141</b></td></tr>
 </table>
 
 ## The newest
@@ -224,7 +224,7 @@
 | **Optiv** | Director, Total Rewards \| Remote, USA<br><sub>10+ years</sub> | US | $153K to $204K | [![Apply][apply]](https://optiv.wd5.myworkdayjobs.com/optiv_careers/job/denver-colorado/director--total-rewards_2026-14288) [![Auto apply][auto]](https://openjobs.sh/j/0a4e2701-bd42-484a-8a0a-fe91d68adccc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Wisepath Financial Group** | Enterprise Account Executive - Life Sciences | US | $130K to $150K | [![Apply][apply]](https://wisepathgroup.applytojob.com/apply/FociMhCf9Q/Enterprise-Account-Executive-Life-Sciences) [![Auto apply][auto]](https://openjobs.sh/j/2544dcc7-1afc-48dc-afbc-a271d35c3d4b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Sunroof Express** | Remote Sales Specialist | US<br><sub>listed in Troy, MI</sub> | $17 to $21 an hour | [![Apply][apply]](https://www.workstream.us/j/ee1b0ab8/sunroof-express/troy-123872/remote-sales-specialist-8165ea80) [![Auto apply][auto]](https://openjobs.sh/j/ea2818d0-d7ad-44fe-a48c-41f714cec0ad?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
-| **Echelon** | AI Engineer<br><sub>3+ years</sub> | US | $125K to $140K | [![Apply][apply]](https://www.paycomonline.net/v4/ats/web.php/portal/7B1A0D487842F2BDD3764C5CF71B7DE1/jobs/389123) [![Auto apply][auto]](https://openjobs.sh/j/93764561-8463-43f0-88bd-9071182f4d4b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
+| **Slate Technologies** | Customer Success & AI Solutions Enablement Lead | US |  | [![Apply][apply]](https://slatetechnologies.applytojob.com/apply/PCyk4MTLrt/Customer-Success-AI-Solutions-Enablement-Lead) [![Auto apply][auto]](https://openjobs.sh/j/a5fe0858-7d4b-4d0c-a452-0c8c1793db7d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 
 [All regions](../../../regions/README.md) · [All categories](../../../categories/README.md) · [Collections](../../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

@@ -4,7 +4,7 @@
 
 # 🇸🇻 Remote jobs in El Salvador
 
-**27 jobs** open to people in El Salvador. Jobs open to all of Latin America are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**28 jobs** open to people in El Salvador. Jobs open to all of Latin America are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -12,6 +12,7 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
+| **Ataraxis** | Talent Sourcer<br><sub>1+ years</sub> | El Salvador |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/W39W4Y9W) [![Auto apply][auto]](https://openjobs.sh/j/df2aedcf-6c7e-4474-833b-6a9f4888a5c2?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Ataraxis** | Mental Health Practice Virtual Assistant (Fully Remote, Long-Term) | El Salvador |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/RYW5R47R) [![Auto apply][auto]](https://openjobs.sh/j/8926ebf8-9d54-4500-8ca8-d268da49a221?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Ataraxis** | Virtual Medical Receptionist (Fully Remote, Long-Term) | El Salvador |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/8XRV9673) [![Auto apply][auto]](https://openjobs.sh/j/98b39cee-edf1-4cd1-8c04-565ce2630e1c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Ataraxis** | Healthcare Virtual Assistant (Fully Remote, Long-Term) | El Salvador |  | [![Apply][apply]](https://www.careers-page.com/ataraxismgmt/job/Y67Y5469) [![Auto apply][auto]](https://openjobs.sh/j/9a7d43ae-2b88-4090-adc7-c30609ef58f6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |

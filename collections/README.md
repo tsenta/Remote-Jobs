@@ -8,9 +8,9 @@ Jobs from every field and every place, put together by what people look for.
 
 | Collection | Jobs | New today | What is in it |
 |:--|:--|:--|:--|
-| **[New today](new-today/README.md)** | 113 | 113 | Posted in the last 24 hours |
-| **[Pays $100K or more](pays-100k-or-more/README.md)** | 5,723 | 13 | Even the low end of the range is $100,000 a year |
-| **[Entry level and internships](entry-level/README.md)** | 2,331 | 17 | New grads, internships, and a year of experience or less |
+| **[New today](new-today/README.md)** | 114 | 114 | Posted in the last 24 hours |
+| **[Pays $100K or more](pays-100k-or-more/README.md)** | 5,716 | 13 | Even the low end of the range is $100,000 a year |
+| **[Entry level and internships](entry-level/README.md)** | 2,331 | 19 | New grads, internships, and a year of experience or less |
 | **[Contract and temporary](contract/README.md)** | 1,559 | 5 | Freelance, contract and fixed-term work |
 | **[Companies hiring remotely](companies-hiring/README.md)** |  |  | Who has the most remote jobs open right now |
 

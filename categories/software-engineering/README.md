@@ -4,16 +4,16 @@
 
 # Remote jobs: Software engineering
 
-**3,577 jobs**. Software engineers and developers of every kind, cloud, security, testing, architects and IT systems.
+**3,576 jobs**. Software engineers and developers of every kind, cloud, security, testing, architects and IT systems.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 3,577 jobs
+## All 3,576 jobs
 
 <table>
-<tr><td><a href="north-america.md">North America</a> <b>2,203</b></td><td><a href="europe.md">Europe</a> <b>571</b></td><td><a href="latin-america.md">Latin America</a> <b>301</b></td></tr>
+<tr><td><a href="north-america.md">North America</a> <b>2,202</b></td><td><a href="europe.md">Europe</a> <b>571</b></td><td><a href="latin-america.md">Latin America</a> <b>301</b></td></tr>
 <tr><td><a href="asia-pacific.md">Asia Pacific</a> <b>248</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>53</b></td><td><a href="worldwide.md">Anywhere</a> <b>46</b></td></tr>
 <tr><td><a href="not-stated.md">Country not stated</a> <b>232</b></td></tr>
 </table>
@@ -76,7 +76,6 @@
 | **Kaufland e-commerce** | PHP Engineer (all genders) | Germany<br><sub>listed in Darmstadt</sub> |  | [![Apply][apply]](https://real-digital.jobs.personio.de/job/1241365) [![Auto apply][auto]](https://openjobs.sh/j/364c8f52-6747-49d3-a902-8f47fd310bb8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Techsurge Private Limited** | Solution Architect Digital Banking- Remote Pakistan<br><sub>10+ years</sub> | Pakistan |  | [![Apply][apply]](https://www.careers-page.com/techsurge-private-limited/job/6389XX4R) [![Auto apply][auto]](https://openjobs.sh/j/61163492-bb8e-4dda-9bcc-f49c17aad0b9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Thermo Fisher Scientific** | Salesforce Application Developer I<br><sub>4+ years</sub> | India<br><sub>listed in Bengaluru</sub> |  | [![Apply][apply]](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/bangalore-india/salesforce-application-developer-i_r-01380735-1) [![Auto apply][auto]](https://openjobs.sh/j/364d8f2b-5dc7-41ca-9ade-5221c9d8cd4c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
-| **Databricks** | Manager - FDE (Forward Deployed Engineering)<br><sub>11+ years</sub> | India |  | [![Apply][apply]](https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002) [![Auto apply][auto]](https://openjobs.sh/j/f9de2433-406c-4ae0-bbe4-2fa0079a1642?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **KnitWell Group** | Senior Security Engineer, Vulnera­bility Management<br><sub>7+ years</sub> | US | $110K to $135K | [![Apply][apply]](https://knitwellgroup.wd1.myworkdayjobs.com/us_corporate_jobs/job/corporate-ascena--remote/senior-security-engineer--vulnerability-management_r-2045843) [![Auto apply][auto]](https://openjobs.sh/j/4c2ba9f4-0245-41ef-95c0-f0cddbbdee88?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **NerdWallet** | Software Engineering Manager, Insurance (Hands-On) - Canada<br><sub>5+ years</sub> | Canada | C$160K to C$242K | [![Apply][apply]](https://jobs.ashbyhq.com/nerdwallet/32a27d0a-2297-4ffc-97b7-48cd71912ef0) [![Auto apply][auto]](https://openjobs.sh/j/04957da9-6852-4a27-a6ce-3d39a2c6d45c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Estrada Consulting, Inc** | Senior Liferay DXP Architect / Technical Lead (Ref #: 1155654)<br><sub>5+ years · Contract</sub> | US | $60 to $70 an hour | [![Apply][apply]](https://estradaci.betterteam.com/senior-liferay-dxp-architect-technical-lead-%28ref-1155654%29) [![Auto apply][auto]](https://openjobs.sh/j/7ef7652c-d573-4e88-a119-f822d3dc216e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
@@ -125,6 +124,7 @@
 | **Insight Enterprises, Inc.** | Senior Infrast­ructure Architect<br><sub>10+ years</sub> | US | $160K to $178K | [![Apply][apply]](https://career4.successfactors.com/career?career_job_req_id=107291&career_ns=job_listing&company=insight&rcm_site_locale=en_US) [![Auto apply][auto]](https://openjobs.sh/j/b6e1cfea-8c74-469f-bf8a-5a6fea0c9b16?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Chamberlain Group** | Staff Engineer, Application Security | US (California) | $134K to $228K | [![Apply][apply]](https://chamberlain.wd1.myworkdayjobs.com/chamberlain_group/job/remote---california/staff-engineer--application-security_jr32147) [![Auto apply][auto]](https://openjobs.sh/j/04ea9364-af8b-4f2b-96f2-9e7a182f1ae1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **UnitedHealth Group** | Senior Software Engineer<br><sub>7+ years</sub> | US | $92K to $164K | [![Apply][apply]](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403807&lang=en) [![Auto apply][auto]](https://openjobs.sh/j/16932186-b3f8-4540-85c4-a0180b2f9bbb?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
+| **Databricks** | Manager - FDE (Forward Deployed Engineering)<br><sub>11+ years</sub> | India |  | [![Apply][apply]](https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002) [![Auto apply][auto]](https://openjobs.sh/j/f9de2433-406c-4ae0-bbe4-2fa0079a1642?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Sparkhound** | Endpoint Engineer - Tier 2<br><sub>3+ years · Contract</sub> | Not stated |  | [![Apply][apply]](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4763192) [![Auto apply][auto]](https://openjobs.sh/j/3d680169-43f8-4f28-a1cc-b20bb58158c5?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Red River** | Senior Cisco Systems Adminis­trator<br><sub>3+ years</sub> | US (District of Columbia)<br><sub>listed in Washington, DC</sub> |  | [![Apply][apply]](https://redriver.rec.pro.ukg.net/RED1507RDRIV/JobBoard/66584047-1f18-48fb-b1b7-b5760ba35dfd/OpportunityDetail?opportunityId=3c7da91e-fb57-4812-96f0-dd2763675407) [![Auto apply][auto]](https://openjobs.sh/j/c24f74ed-a69e-46a2-bc54-329886ada001?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **HF Foods Group** | Senior Systems Engineer<br><sub>7+ years</sub> | US (Mississippi) |  | [![Apply][apply]](https://hffoodsgroup.wd5.myworkdayjobs.com/hffoodscareers/job/remote-mississippi/senior-systems-engineer_jr101822) [![Auto apply][auto]](https://openjobs.sh/j/3b5ff112-233f-43c2-ae64-e4d6550476af?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
