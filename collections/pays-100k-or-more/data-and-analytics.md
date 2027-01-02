@@ -4,7 +4,7 @@
 
 # Pays $100K or more: Data and analytics
 
-**174 jobs**, the newest first.
+**173 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -14,9 +14,8 @@
 |:--|:--|:--|:--|:--|:--|
 | **Spokeo** | Senior Data Engineer<br><sub>7+ years</sub> | US (some states)<br><sub>listed in Pasadena</sub> | $143K to $175K | [![Apply][apply]](https://spokeo.na.teamtailor.com/jobs/771406-senior-data-engineer) [![Auto apply][auto]](https://openjobs.sh/j/e51752f8-26f6-4e39-a474-e40fc92dd63d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
 | **Spokeo** | Data Engineering Manager<br><sub>7+ years</sub> | US (some states)<br><sub>listed in Pasadena</sub> | $173K to $206K | [![Apply][apply]](https://spokeo.na.teamtailor.com/jobs/771405-data-engineering-manager) [![Auto apply][auto]](https://openjobs.sh/j/c6650b64-856f-4245-bb13-28193e1565d4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | New |
-| **onxMaps** | Business Intelligence Analyst<br><sub>4+ years</sub> | US (some states) | $130K to $164K | [![Apply][apply]](https://boards.greenhouse.io/onxmaps/jobs/4738174006) [![Auto apply][auto]](https://openjobs.sh/j/26e6ec8d-8306-44fd-ab9f-6aaea24424fb?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
-| **Magellan Health** | Director, Data and Integration Engineering - Remote Opportunity<br><sub>10+ years</sub> | US | $143K to $257K | [![Apply][apply]](https://magellanhealth.wd5.myworkdayjobs.com/magellan_health_careers/job/united-states/director--data-and-integration-engineering---remote-opportunity_r00000071842-1) [![Auto apply][auto]](https://openjobs.sh/j/bb12b674-acf1-40dc-8744-42ec1a6b627f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **onxMaps** | Director of Business Intelligence<br><sub>10+ years</sub> | US (some states) | $165K to $206K | [![Apply][apply]](https://boards.greenhouse.io/onxmaps/jobs/4738261006) [![Auto apply][auto]](https://openjobs.sh/j/67e0433e-340f-4a34-912b-b5eb337d85a4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
+| **Magellan Health** | Director, Data and Integration Engineering - Remote Opportunity<br><sub>10+ years</sub> | US | $143K to $257K | [![Apply][apply]](https://magellanhealth.wd5.myworkdayjobs.com/magellan_health_careers/job/united-states/director--data-and-integration-engineering---remote-opportunity_r00000071842-1) [![Auto apply][auto]](https://openjobs.sh/j/bb12b674-acf1-40dc-8744-42ec1a6b627f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Mind Computing** | ETL/Data Integration Developer (Remote Opportunity)<br><sub>5+ years</sub> | US | $105K to $115K | [![Apply][apply]](https://mind-computing.breezy.hr/p/026030a82b5b-etl-data-integration-developer-remote-opportunity) [![Auto apply][auto]](https://openjobs.sh/j/b447a4ee-0294-4bb2-84d5-34255a5ccffc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Tia** | Director, Data<br><sub>8+ years</sub> | US | $173K to $224K | [![Apply][apply]](https://boards.greenhouse.io/tia/jobs/8244950003) [![Auto apply][auto]](https://openjobs.sh/j/80c3095f-211f-449e-860c-654b35198d42?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Henry Schein** | Senior Manager, Pricing and Analytics<br><sub>10+ years</sub> | US | $114K to $178K | [![Apply][apply]](https://henryschein.wd1.myworkdayjobs.com/external_careers/job/united-states---remote/senior-manager--pricing-and-analytics_r136694-1) [![Auto apply][auto]](https://openjobs.sh/j/540a8341-2c0c-49a7-9ea4-1f37fcb33d10?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |

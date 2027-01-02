@@ -12,8 +12,8 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
-| **Astreya** | AI/ML Engineer II<br><sub>1+ years</sub> | India |  | [![Apply][apply]](https://astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities/job/remote-india/ai-ml-engineer-ii_r0018927-1) [![Auto apply][auto]](https://openjobs.sh/j/c57ff319-44a7-4287-a650-4547b6f8ed46?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Vertosoft** | AI Development Engineer | US | $85K to $130K | [![Apply][apply]](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4763217) [![Auto apply][auto]](https://openjobs.sh/j/e4aaa8d2-db4e-46a1-b9ac-549b6c133c1f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
+| **Astreya** | AI/ML Engineer II<br><sub>1+ years</sub> | India |  | [![Apply][apply]](https://astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities/job/remote-india/ai-ml-engineer-ii_r0018927-1) [![Auto apply][auto]](https://openjobs.sh/j/c57ff319-44a7-4287-a650-4547b6f8ed46?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **ICS.AI** | Associate AI Service Engineer | UK | £30K | [![Apply][apply]](https://icsai.bamboohr.com/careers/158) [![Auto apply][auto]](https://openjobs.sh/j/7fc8ecdf-29f8-4f59-b909-8f5b589dc32a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Lyncas** | AI Builder Junior (Engenheiro de IA) - Remoto | Brazil |  | [![Apply][apply]](https://lyncas.inhire.app/vagas/ca5c909e-a880-47bc-8344-e6b6c2d45fc9/ai-builder-junior-engenheiro-de-ia-remoto) | 9d |
 | **Rock Bund Capital** | Quant Trader | Taiwan |  | [![Apply][apply]](https://job-boards.eu.greenhouse.io/rockbund/jobs/5086812101) [![Auto apply][auto]](https://openjobs.sh/j/8e9982b1-27d5-4476-98da-26d41af14531?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 10d |

@@ -4,7 +4,7 @@
 
 # 🇲🇦 Remote jobs in Morocco
 
-**33 jobs** open to people in Morocco. Jobs open to all of Middle East and Africa are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**32 jobs** open to people in Morocco. Jobs open to all of Middle East and Africa are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -12,7 +12,6 @@
 
 | Company | Role | Open to | Pay | Apply               | Age |
 |:--|:--|:--|:--|:--|:--|
-| **Support­YourApp** | (English C1) Customer Support Consultant (EMEA, Remote)<br><sub>3+ years · Contract</sub> | EMEA or Armenia |  | [![Apply][apply]](https://apply.workable.com/supportyourapp/j/A389F56FE9) [![Auto apply][auto]](https://openjobs.sh/j/b8160534-3089-49d8-9343-b1e3a5953a67?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **ScaleSource** | Project Manager, U.S. Fence Company - Remote (Africa)<br><sub>3+ years</sub> | Africa | $1,250 to $1,500 a month | [![Apply][apply]](https://apply.workable.com/j/FF9DF82FD8) [![Auto apply][auto]](https://openjobs.sh/j/04e0b818-131c-43f8-9c38-d2466538e88b?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **ScaleSource** | Adminis­trative Assistant, U.S. Swim School - Remote (Africa)<br><sub>3+ years</sub> | Africa | $1,250 to $1,500 a month | [![Apply][apply]](https://apply.workable.com/j/7A1A5E432C) [![Auto apply][auto]](https://openjobs.sh/j/a75c45b1-22d7-467b-8c56-e0e81bb68e0a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **ScaleSource** | Customer Service and Sales, U.S. Fence Company - Remote (Africa)<br><sub>3+ years</sub> | Africa | $1,250 to $1,500 a month | [![Apply][apply]](https://apply.workable.com/j/DB82E88315) [![Auto apply][auto]](https://openjobs.sh/j/aeec0547-d62d-463f-88c2-051de0b7a76f?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |

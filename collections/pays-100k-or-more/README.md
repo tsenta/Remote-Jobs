@@ -4,19 +4,19 @@
 
 # Pays $100K or more
 
-**5,698 jobs**. Even the low end of the pay in the posting is $100,000 a year or more. Other currencies are turned into dollars.
+**5,695 jobs**. Even the low end of the pay in the posting is $100,000 a year or more. Other currencies are turned into dollars.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 5,698 jobs
+## All 5,695 jobs
 
 <table>
-<tr><td><a href="software-engineering.md">Software engineering</a> <b>1,103</b></td><td><a href="sales.md">Sales</a> <b>833</b></td><td><a href="healthcare.md">Healthcare</a> <b>455</b></td></tr>
+<tr><td><a href="software-engineering.md">Software engineering</a> <b>1,102</b></td><td><a href="sales.md">Sales</a> <b>833</b></td><td><a href="healthcare.md">Healthcare</a> <b>455</b></td></tr>
 <tr><td><a href="marketing.md">Marketing</a> <b>452</b></td><td><a href="operations-and-admin.md">Operations and admin</a> <b>428</b></td><td><a href="product-and-design.md">Product and design</a> <b>344</b></td></tr>
 <tr><td><a href="finance-and-accounting.md">Finance and accounting</a> <b>322</b></td><td><a href="legal-and-compliance.md">Legal and compliance</a> <b>271</b></td><td><a href="ai-and-data-science.md">AI and data science</a> <b>208</b></td></tr>
-<tr><td><a href="data-and-analytics.md">Data and analytics</a> <b>174</b></td><td><a href="project-management.md">Project management</a> <b>152</b></td><td><a href="hr-and-recruiting.md">HR and recruiting</a> <b>140</b></td></tr>
+<tr><td><a href="data-and-analytics.md">Data and analytics</a> <b>173</b></td><td><a href="project-management.md">Project management</a> <b>151</b></td><td><a href="hr-and-recruiting.md">HR and recruiting</a> <b>140</b></td></tr>
 <tr><td><a href="customer-support.md">Customer support</a> <b>96</b></td><td><a href="teaching-and-training.md">Teaching and training</a> <b>35</b></td><td><a href="chips-and-hardware.md">Chips and hardware</a> <b>28</b></td></tr>
 <tr><td><a href="more-fields.md">More fields</a> <b>654</b></td><td><a href="internships.md">Internships</a> <b>3</b></td></tr>
 </table>
@@ -85,7 +85,7 @@
 | **Estrada Consulting, Inc** | Senior Full-Stack Liferay DXP Developer (Ref #: 1155655)<br><sub>3+ years · Contract</sub> | US | $60 to $70 an hour | [![Apply][apply]](https://estradaci.betterteam.com/senior-full-stack-liferay-dxp-developer-%28ref-1155655%29) [![Auto apply][auto]](https://openjobs.sh/j/6c7143c7-5baa-44bd-8334-6aca23cd3f66?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **AAMC** | Constituent Engagement Leader<br><sub>8+ years</sub> | US (some states) | $128K to $150K | [![Apply][apply]](https://aamc.wd5.myworkdayjobs.com/aamc/job/washington-dc/constituent-engagement-leader_10009480) [![Auto apply][auto]](https://openjobs.sh/j/67fd7ef9-9d47-40fb-ace7-d0616cd6c6f1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **CareOregon** | Information Security Engineer III<br><sub>5+ years</sub> | US (Oregon) | $114K to $139K | [![Apply][apply]](https://careoregon.wd12.myworkdayjobs.com/co/job/remote-oregon/information-security-engineer-iii_jr101296) [![Auto apply][auto]](https://openjobs.sh/j/e3ee6199-dd35-48e5-a4b0-afb1dfcf0547?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
-| **onxMaps** | Business Intelligence Analyst<br><sub>4+ years</sub> | US (some states) | $130K to $164K | [![Apply][apply]](https://boards.greenhouse.io/onxmaps/jobs/4738174006) [![Auto apply][auto]](https://openjobs.sh/j/26e6ec8d-8306-44fd-ab9f-6aaea24424fb?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
+| **onxMaps** | Director of Business Intelligence<br><sub>10+ years</sub> | US (some states) | $165K to $206K | [![Apply][apply]](https://boards.greenhouse.io/onxmaps/jobs/4738261006) [![Auto apply][auto]](https://openjobs.sh/j/67e0433e-340f-4a34-912b-b5eb337d85a4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Rise8** | Senior Staff Customer Success Manager - Veterans Affairs<br><sub>15+ years · up to 25% travel</sub> | US | $205K to $257K | [![Apply][apply]](https://boards.greenhouse.io/rise8/jobs/5341731007) [![Auto apply][auto]](https://openjobs.sh/j/4bed1382-6299-4a82-b463-80259a4028fa?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Midas Hospitality** | VP of Hotel Operations - Midas Hospitality<br><sub>8+ years</sub> | US | $180K | [![Apply][apply]](https://secure2.saashr.com/ta/midas.careers?ShowJob=922902721) [![Auto apply][auto]](https://openjobs.sh/j/84050626-bf2f-4fab-9126-dbe9476f2bf9?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Engine** | Security Engineering Manager<br><sub>5+ years</sub> | Anywhere | $191K to $225K | [![Apply][apply]](https://boards.greenhouse.io/engine/jobs/8246915003) [![Auto apply][auto]](https://openjobs.sh/j/28d2128d-8fd1-4cfb-91d8-d0cfeba96e92?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
@@ -105,7 +105,6 @@
 | **Cisco** | Splunk Customer Success Technical Leader<br><sub>5+ years</sub> | US<br><sub>listed in Allen, TX</sub> | $165K to $209K | [![Apply][apply]](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/allen-texas-us/splunk-customer-success-technical-leader_2030498) [![Auto apply][auto]](https://openjobs.sh/j/8446574e-c06b-4856-b068-f4ab11f3f438?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Amira Learning** | AI Enablement Engineer<br><sub>7+ years</sub> | US | $200K to $240K | [![Apply][apply]](https://boards.greenhouse.io/amiralearning/jobs/4570847009) [![Auto apply][auto]](https://openjobs.sh/j/bac7b10a-c388-4b24-8349-7074aedc85c6?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Estrada Consulting, Inc** | Senior Liferay DXP Architect / Technical Lead (Ref #: 1155654)<br><sub>5+ years · Contract</sub> | US | $60 to $70 an hour | [![Apply][apply]](https://estradaci.betterteam.com/senior-liferay-dxp-architect-technical-lead-%28ref-1155654%29) [![Auto apply][auto]](https://openjobs.sh/j/7ef7652c-d573-4e88-a119-f822d3dc216e?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
-| **onxMaps** | Director of Business Intelligence<br><sub>10+ years</sub> | US (some states) | $165K to $206K | [![Apply][apply]](https://boards.greenhouse.io/onxmaps/jobs/4738261006) [![Auto apply][auto]](https://openjobs.sh/j/67e0433e-340f-4a34-912b-b5eb337d85a4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Rise8** | Senior Customer Success Manager - Federal Civilian Agency<br><sub>5+ years · up to 25% travel</sub> | US | $149K to $186K | [![Apply][apply]](https://boards.greenhouse.io/rise8/jobs/5341704007) [![Auto apply][auto]](https://openjobs.sh/j/76129d94-6040-4e10-8481-11e5953a33e4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **Clark Hill** | Cyberse­curity Associate - United States<br><sub>2+ years</sub> | US | $175K to $185K | [![Apply][apply]](https://clarkhillselfapply.viglobalcloud.com/viRecruitSelfApply/RecDefault.aspx?FilterJobCategoryID=1&FilterJobID=1069) | 1d |
 | **Klinedinst PC** | Complex Litigation Attorney (26-009)<br><sub>5+ years</sub> | US | $165K to $190K | [![Apply][apply]](https://klinedinstpc.applytojob.com/apply/J2WO8ff96n/Complex-Litigation-Attorney-26009) [![Auto apply][auto]](https://openjobs.sh/j/21bbfcc5-3df4-4bec-8636-c9314643374d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
@@ -225,6 +224,7 @@
 | **Xylem** | Business Development Manager<br><sub>5+ years</sub> | US<br><sub>listed in Tewksbury, MA and 6 more</sub> | $110K to $120K | [![Apply][apply]](https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/tewksbury-massachusetts/business-development-manager_r52328) [![Auto apply][auto]](https://openjobs.sh/j/35821fce-158e-40a2-8279-a28ec195fc52?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Block** | Enterprise Account Executive, Remote US<br><sub>8+ years · up to 40% travel</sub> | US | $224K to $395K | [![Apply][apply]](http://block.xyz/careers/jobs/5514110008?gh_jid=5514110008) [![Auto apply][auto]](https://openjobs.sh/j/61855457-3e70-4a6c-b933-68ed916d7b5d?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Hilton Grand Vacations** | In House Sales Manager - Remote HGV West | US (some states)<br><sub>listed in Las Vegas, NV</sub> | $131K to $219K | [![Apply][apply]](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28856) [![Auto apply][auto]](https://openjobs.sh/j/04316119-70b0-41f2-8fde-597e7548ee7a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
+| **6sense** | Senior Advertising Account Executive<br><sub>10+ years</sub> | US | $120K to $176K | [![Apply][apply]](https://boards.greenhouse.io/6sense/jobs/8512948?gh_jid=8512948) [![Auto apply][auto]](https://openjobs.sh/j/231bc68c-b678-459c-9551-dc1645eb765c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 
 [All regions](../../regions/README.md) · [All categories](../../categories/README.md) · [Collections](../../collections/README.md) · [Report a mistake](https://github.com/tsenta/Remote-Jobs/issues/new?template=wrong-job.yml)
 

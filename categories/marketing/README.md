@@ -4,17 +4,17 @@
 
 # Remote jobs: Marketing
 
-**1,703 jobs**. Growth, content, brand, social media and communications.
+**1,698 jobs**. Growth, content, brand, social media and communications.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
 **Apply** opens the company's own page. **Auto apply** has Tsenta fill in the form and send it for you.
 
-## All 1,703 jobs
+## All 1,698 jobs
 
 <table>
-<tr><td><a href="north-america.md">North America</a> <b>1,111</b></td><td><a href="europe.md">Europe</a> <b>270</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>94</b></td></tr>
-<tr><td><a href="latin-america.md">Latin America</a> <b>77</b></td><td><a href="worldwide.md">Anywhere</a> <b>61</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>36</b></td></tr>
+<tr><td><a href="north-america.md">North America</a> <b>1,109</b></td><td><a href="europe.md">Europe</a> <b>269</b></td><td><a href="asia-pacific.md">Asia Pacific</a> <b>94</b></td></tr>
+<tr><td><a href="latin-america.md">Latin America</a> <b>77</b></td><td><a href="worldwide.md">Anywhere</a> <b>59</b></td><td><a href="middle-east-and-africa.md">Middle East and Africa</a> <b>36</b></td></tr>
 <tr><td><a href="not-stated.md">Country not stated</a> <b>115</b></td></tr>
 </table>
 
@@ -148,7 +148,6 @@
 | **We Are Social** | Bilingual Creative Copywriter | Jordan, Kuwait, Lebanon and 2 more |  | [![Apply][apply]](https://apply.workable.com/j/BEFEBFFC78) [![Auto apply][auto]](https://openjobs.sh/j/90d5b827-0c6b-4b6f-9d7c-491f1f074c18?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **ARRISE** | Streamer Relationship Manager | Canada |  | [![Apply][apply]](https://jobs.jobvite.com/pragmaticplay/job/oSwgBfwZ) [![Auto apply][auto]](https://openjobs.sh/j/b1ced8c3-eeba-4d0a-91bd-543e26fa77c7?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **refurbed** | Senior Lifecycle & Decisioning Manager (f/m/x)<br><sub>5+ years</sub> | Not stated |  | [![Apply][apply]](https://www.refurbed.de/jobs?gh_jid=5089912101) [![Auto apply][auto]](https://openjobs.sh/j/85bafcec-1106-4999-ae98-023bede3a8f4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
-| **Associated Nerd Global** | Social Media Manager \| iGaming<br><sub>Contract</sub> | Australia |  | [![Apply][apply]](https://jobs.quickin.io/anerd/jobs/6b3377315e660b00139b96c3) | 3d |
 | **Nature Heart NEM GmbH** | Copywriter Fokus Performance Marketing & Native Advertising (m/w/d) | Not stated |  | [![Apply][apply]](https://nature-heart.factorialhr.de/job_posting/copywriter-fokus-performance-marketing-native-advertising-m-w-d-327923) [![Auto apply][auto]](https://openjobs.sh/j/d640a3db-8481-4524-a60b-1847f74eee58?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Newfold Digital** | Senior Lifecycle Marketing Manager, Campaigns<br><sub>7+ years</sub> | US |  | [![Apply][apply]](https://web.wd1.myworkdayjobs.com/externalcareersite/job/united-states---remote/senior-lifecycle-marketing-manager--campaigns_r15702) [![Auto apply][auto]](https://openjobs.sh/j/4996760a-0602-40a4-8be3-33fdb25863c8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Newfold Digital** | Community Marketing Specialist - AI Builder Growth<br><sub>1+ years</sub> | India |  | [![Apply][apply]](https://web.wd1.myworkdayjobs.com/externalcareersite/job/india---remote/community-marketing-specialist---ai-builder-growth_r15683-1) [![Auto apply][auto]](https://openjobs.sh/j/5c67e366-12be-4743-827d-4b6c3fc52172?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
@@ -180,6 +179,7 @@
 | **Brafton** | Remote Content Marketing Strategist (Canada)<br><sub>3+ years</sub> | Canada<br><sub>listed in Toronto</sub> | C$80K to C$95K | [![Apply][apply]](https://jobs.lever.co/brafton/a647d475-6641-42f7-af79-60bf386b050f) [![Auto apply][auto]](https://openjobs.sh/j/47863bbb-7c20-46ba-90ff-de87480e2771?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **WIN Reality** | VP of Growth<br><sub>8+ years</sub> | Anywhere | $175K to $250K | [![Apply][apply]](https://jobs.gusto.com/postings/win-reality-llc-vp-of-growth-9b5924f6-8aa0-4193-9378-33ae12682ee6) [![Auto apply][auto]](https://openjobs.sh/j/7e8dcd5f-564f-4963-ad35-846e784d4105?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **Cosuno** | Senior CRM & Lifecycle Manager | Germany<br><sub>listed in Berlin</sub> | €65K to €85K | [![Apply][apply]](https://jobs.ashbyhq.com/cosuno/d20c292b-ec7e-4f3c-9b1e-5ba70b025472) [![Auto apply][auto]](https://openjobs.sh/j/2e1a2858-fb21-4c92-bc7c-d3a4c452a7ec?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
+| **Associated Nerd Global** | Social Media Manager \| iGaming<br><sub>Contract</sub> | Australia |  | [![Apply][apply]](https://jobs.quickin.io/anerd/jobs/6b3377315e660b00139b96c3) | 4d |
 | **WebIndia Inc.** | Jr. Performance Marketer<br><sub>Temporary</sub> | Anywhere |  | [![Apply][apply]](https://webindiainc.zohorecruit.in/jobs/Careers/194361000003710001/Jr-Performance-Marketer) [![Auto apply][auto]](https://openjobs.sh/j/cc61a07e-9730-4d5a-bea9-dbaf6774db5c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **Sprinto** | Senior Content Marketer<br><sub>5+ years</sub> | India<br><sub>listed in Bengaluru</sub> |  | [![Apply][apply]](https://jobs.lever.co/Sprinto/0ec45613-0685-4d1c-9f1f-dc4f53fff229) [![Auto apply][auto]](https://openjobs.sh/j/91cae558-aaa7-4b0a-b6b5-008dc8b3e967?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **Doing Things Media** | Creative Producer, Overheard Happy Hour<br><sub>3+ years · Contract</sub> | US |  | [![Apply][apply]](https://doingthings.applytojob.com/apply/3Wo9CPVkX6/Creative-Producer-Overheard-Happy-Hour) [![Auto apply][auto]](https://openjobs.sh/j/b2745508-f659-4b31-b584-6057f1c612cd?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |

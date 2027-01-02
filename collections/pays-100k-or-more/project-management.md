@@ -4,7 +4,7 @@
 
 # Pays $100K or more: Project management
 
-**152 jobs**, the newest first.
+**151 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -155,7 +155,6 @@
 | **Terawatt Infrast­ructure** | Construction Project Manager (Texas)<br><sub>7+ years</sub> | US (Texas), near Dallas/​Houston | $120K to $155K | [![Apply][apply]](https://jobs.lever.co/terawattinfrastructure/778d3814-51bc-4d2e-96ec-bad44b48262c) [![Auto apply][auto]](https://openjobs.sh/j/f94071f2-26e8-4352-8fec-a479d1b423d8?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Formati­vGroup, LLC** | Project Manager Jr/Business Analyst Sr - Salesforce<br><sub>5+ years</sub> | US (some states) | $100K to $130K | [![Apply][apply]](https://boards.greenhouse.io/formativgroup/jobs/4534961009) [![Auto apply][auto]](https://openjobs.sh/j/15484ce3-e09b-4436-9209-333f933dae36?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Elevated Third** | Digital Project Manager - Contract<br><sub>5+ years · Temporary</sub> | US | $50 to $70 an hour | [![Apply][apply]](https://elevatedthird.applytojob.com/apply/cYDHoJzjxk/Digital-Project-Manager-Contract) [![Auto apply][auto]](https://openjobs.sh/j/ea236ce3-8a35-4beb-91f6-9f5dae248433?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
-| **Exodigo** | Project Manager<br><sub>6+ years · up to 25% travel</sub> | US<br><sub>listed in San Jose, CA</sub> | $120K to $160K | [![Apply][apply]](https://www.comeet.com/jobs/exodigo/89.005/project-manager/9A.579) [![Auto apply][auto]](https://openjobs.sh/j/fe2a56fd-712e-480b-9f55-5ecf8f7a0202?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Merck KGaA, Darmstadt, Germany** | Commercial Project Manager, Customer Applications Americas<br><sub>5+ years</sub> | US<br><sub>listed in Burlington, MA</sub> | $107K to $161K | [![Apply][apply]](https://career5.successfactors.eu/career?career_job_req_id=306712&career_ns=job_listing&company=merckgroup&rcm_site_locale=en_US) [![Auto apply][auto]](https://openjobs.sh/j/85686ea6-b132-4a82-a90c-038e438ac88c?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Vikta Energy Technologies LLC** | Project Manager, EV Charging and Battery Storage<br><sub>5+ years</sub> | US | $100K to $130K | [![Apply][apply]](https://vikta-energy-technologies-llc.breezy.hr/p/43beccac81e3-project-manager-ev-charging-and-battery-storage) [![Auto apply][auto]](https://openjobs.sh/j/dcb5fc0a-e805-4024-a3bc-4e3a6faf1844?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 28d |
 | **Meta** | Program Manager, Data Center Fleet Operations<br><sub>5+ years</sub> | US | $133K to $188K | [![Apply][apply]](https://www.metacareers.com/profile/job_details/2777534669351461/) [![Auto apply][auto]](https://openjobs.sh/j/611a8fd4-0c4e-4194-b574-bc1600cbb7d4?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 29d |

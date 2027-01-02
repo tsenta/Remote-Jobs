@@ -4,7 +4,7 @@
 
 # 🇲🇰 Remote jobs in North Macedonia
 
-**39 jobs** open to people in North Macedonia. Jobs open to all of Europe are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
+**38 jobs** open to people in North Macedonia. Jobs open to all of Europe are on [its own page](../README.md), and those open to people anywhere are on [theirs](../../worldwide/README.md).
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -15,7 +15,6 @@
 | **The Flex** | Digital Marketing Manager | North Macedonia, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/46f083fb-2e53-4c1b-bfbc-13be11ca031d) [![Auto apply][auto]](https://openjobs.sh/j/3372561e-0ae6-4f5b-aa74-c21d0712dd62?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **The Flex** | Head of Growth | North Macedonia, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/8ae0e7b2-6b8a-46e0-8db1-af5bf596af24) [![Auto apply][auto]](https://openjobs.sh/j/b50fbef0-95a3-4ec3-bcec-ab99dd43cdbc?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
 | **The Flex** | Growth Marketing Manager | North Macedonia, US, Canada and 115 more<br><sub>listed in London</sub> |  | [![Apply][apply]](https://jobs.ashbyhq.com/The-Flex/6b943b88-9263-49cf-8cc2-d65091ad9f85) [![Auto apply][auto]](https://openjobs.sh/j/dad24c2a-0be4-4ad9-ac3c-b83b8e7fb297?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 1d |
-| **Support­YourApp** | (English C1) Customer Support Consultant (EMEA, Remote)<br><sub>3+ years · Contract</sub> | EMEA or Armenia |  | [![Apply][apply]](https://apply.workable.com/supportyourapp/j/A389F56FE9) [![Auto apply][auto]](https://openjobs.sh/j/b8160534-3089-49d8-9343-b1e3a5953a67?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Powerpr­ozesse** | Senior AI Agent Engineer, Multi-Agent Systems | North Macedonia, Albania, Bosnia & Herzegovina and 15 more | $2,500 to $5,000 a month | [![Apply][apply]](https://powerprozesse.recruitee.com/o/senior-ai-agent-engineer-multi-agent-systems-100-remote-2) [![Auto apply][auto]](https://openjobs.sh/j/4220b111-5e60-4ca7-b160-6fee21b2a942?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **GR8 Tech** | Middle QA Engineer (with Payment/​Fintech experience)<br><sub>3+ years</sub> | Europe |  | [![Apply][apply]](https://jobs.ashbyhq.com/GR8-TECH/7ab402f2-d7ce-4d2e-a5fa-be920dd5723a) [![Auto apply][auto]](https://openjobs.sh/j/4ad508b5-59a3-42f7-90d6-53629563c86a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |
 | **INFUSE** | Middle Project Manager (Remote, Contract)<br><sub>3+ years · Contract</sub> | North Macedonia |  | [![Apply][apply]](https://boards.greenhouse.io/infuse/jobs/4767229005) [![Auto apply][auto]](https://openjobs.sh/j/c3bdadee-5ca6-463f-859c-ab1ada92b9ee?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 4d |

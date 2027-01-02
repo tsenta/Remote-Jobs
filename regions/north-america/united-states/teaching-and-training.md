@@ -4,7 +4,7 @@
 
 # 🇺🇸 Remote jobs in the United States: Teaching and training
 
-**214 jobs**, the newest first.
+**213 jobs**, the newest first.
 
 <a href="https://dashboard.tsenta.com/login?returnTo=%2Fdashboard%3Flist%3Dremote-jobs&amp;utm_source=remote-jobs&amp;utm_medium=gtm&amp;utm_campaign=remote-jobs&amp;gtm_page=remote-jobs"><img src="../../../.github/assets/auto-apply-all.svg" alt="Auto apply to remote jobs with Tsenta" height="40"></a>
 
@@ -25,7 +25,6 @@
 | **Leidos** | Instruc­tional Designer / eLearning Developer<br><sub>5+ years</sub> | US | $68K to $122K | [![Apply][apply]](https://leidos.wd5.myworkdayjobs.com/external/job/6314-remoteteleworker-us/instructional-designer---elearning-developer_r-00200002) [![Auto apply][auto]](https://openjobs.sh/j/2ff021c0-c6eb-4ce1-9747-4414f69b137a?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **Ledgebrook** | Claims Training Manager<br><sub>7+ years</sub> | US | $120K to $180K | [![Apply][apply]](https://www.comeet.com/jobs/ledgebrook/D9.006/claims-training-manager/E9.771) [![Auto apply][auto]](https://openjobs.sh/j/4ca03418-51d7-4a0b-9c50-5eda364f5556?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 2d |
 | **DLH** | CANES SME Curriculum Developer<br><sub>7+ years</sub> | US | $75K to $105K | [![Apply][apply]](https://boards.greenhouse.io/dlhcorporation/jobs/5340134007) [![Auto apply][auto]](https://openjobs.sh/j/c4d16636-4da5-4813-a906-4fd1bae83f62?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
-| **Intermo­untain Health** | HIT Learning Architect | US (some states)<br><sub>listed in Las Vegas, NV</sub> | $34 to $54 an hour | [![Apply][apply]](https://imh.wd108.myworkdayjobs.com/intermountaincareers/job/central-office---las-vegas/hit-learning-architect_r193543) [![Auto apply][auto]](https://openjobs.sh/j/77b211f3-ba9e-4e95-9dab-fcd18f2f2136?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Dropbox** | Program Manager, GTM Enablement Onboarding & Content<br><sub>8+ years</sub> | US (some states) | $123K to $187K | [![Apply][apply]](https://jobs.dropbox.com/listing/8494956?gh_jid=8494956) [![Auto apply][auto]](https://openjobs.sh/j/5e54a5fc-d27a-4f1c-af1c-f8ca81d6cdf1?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Benchmark Education Company** | Instruc­tional Design & Training Specialist | US |  | [![Apply][apply]](https://benchmarkeducation.wd501.myworkdayjobs.com/ext/job/remote---usa/instructional-design---training-specialist_jr100229) [![Auto apply][auto]](https://openjobs.sh/j/c79a5e32-a422-4dac-aa9f-9323a9c78109?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
 | **Dragonfly Health** | Training Specialist, Payer Svcs<br><sub>2+ years</sub> | US<br><sub>listed in Mesa, AZ</sub> |  | [![Apply][apply]](https://recruiting2.ultipro.com/STA1026SSERV/JobBoard/88f6bf58-d226-4c6f-8429-70fb7f1dc30d/OpportunityDetail?opportunityId=11107541-da7a-4fbf-a1d8-a6219d9355ec) [![Auto apply][auto]](https://openjobs.sh/j/366593f2-ad8f-4b9a-9d12-90324945c730?utm_source=remote-jobs&utm_medium=gtm&utm_campaign=remote-jobs) | 3d |
